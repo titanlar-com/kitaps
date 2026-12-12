@@ -25,6 +25,7 @@
     "@mantine/hooks": "9.6.3",
     "@mantine/spotlight": "9.6.3",
     "@tabler/icons-react": "^3.35.0",
+    "minisearch": "7.2.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-markdown": "^10.1.0",

@@ -33,13 +33,14 @@ Aynı talimat iki bağımsız analizciye verildi: Codex (gpt-6-astra) ve bir Cla
 
 ### K1. Modüler monolit kalır
 
-Tek uygulama, tek yayın ve tek depo vardır. Ayrı bir arka uç, veri tabanı, çalışan iş parçacığı (worker) ya da sorgu kitaplığı eklenmez. Katalogda yaklaşık 1000 kitap var ve bu boyut başka bir altyapıyı gerektirmiyor.
+Tek uygulama, tek yayın ve tek depo vardır. Ayrı bir arka uç, veri tabanı, çalışan iş parçacığı (worker) ya da sorgu kitaplığı eklenmez. Tek istisna arama paketidir. Katalog araması 12 Aralık 2026 Cumartesi gününden beri MiniSearch kullanır. Bu paket tarayıcıda çalışır ve sunucu istemez. Ayrıntı K2'dedir. Katalogda yaklaşık 1000 kitap var ve bu boyut başka bir altyapıyı gerektirmiyor.
 
 ### K2. Katmanlar ve bağımlılık yönü
 
 - **Çekirdek (`src/core/`).** Alan kuralları, sorgular, komutlar, mağazalar ve görünüm modelleri burada durur. Çekirdek düz Node 24'te çalışır.
   - Çekirdek şunları kullanamaz: React, Mantine, Tabler, JSX, CSS, `?raw` gibi Vite içe aktarmaları, `import.meta.env`, `window`, `document`, `localStorage`, `sessionStorage`, `navigator`, `location`, `history` ve `globalThis`.
   - Çekirdeğin dışında yalnız şunları içe aktarabilir: `src/state/*.ts`, `src/ranking/*.ts`, `src/site.js` ve `src/views.js`.
+  - Çekirdek, adıyla izin verilen paketleri de kullanabilir. Bu paketler düz Node'da çalışır ve arayüz teknolojisi içermez. Bugün tek paket `minisearch` paketidir. Paket, katalog aramasının hangi kitapları bulacağına karar verir. Bu izin 12 Aralık 2026 Cumartesi günü eklendi. Yeni bir paket bağımsız inceleme ister. Ekran modelleri (`src/screens/`) çekirdeğin kapısından geçer. Bu yüzden aynı paket izni ekran modelleri için de geçerlidir.
 - **Taşınan modüller.** Çekirdeğin ihtiyaç duyduğu başka bir saf modül çekirdeğe taşınır ve eski yolunda bir cephe bırakır. `translation.js`, `workFormat.js`, `reading.js` ve `app/listing.js` böyle taşındı. `recommendations.js`, `authors.js`, `fairs.js`, `dates.js` ve `routes/planner.js` çekirdek onlara ihtiyaç duyduğunda aynı yolla taşınır. Böylece `scripts/generate-static-seo.mjs` gibi içe aktaranlar değişmez.
 - **Bağdaştırıcılar (`src/adapters/`).** Tarayıcının ve Node'un dış dünyasını çekirdeğin portlarına bağlar: adres ve geçmiş, depolama, belge başlığı, dosya indirme, saat, yaşam döngüsü olayları ve gecikmeli yüklenen veri dosyaları.
 - **UI bağlayıcısı.** `src/adapters/react/useViewModel.js` bir port bağdaştırıcısı değil, React'in çekirdeğe bağlanma noktasıdır. Arayüz teknolojisi değişirse yalnız bu dosya ve bileşenler değişir.
@@ -267,7 +268,7 @@ Her taşınan saf modülün eski kopyası, çekirdekteki karşılığı geldiği
 ## Sınır kapıları
 
 `tests/architecture.test.js`, `npm test` içinde çalışır.
-- `src/core/` yalnız kendisini ve K2'de adı geçen modülleri içe aktarabilir.
+- `src/core/` yalnız kendisini ve K2'de adı geçen modülleri ve paketleri içe aktarabilir. Paketlerin listesi `tests/architecture/boundaries.js` içindeki `CORE_PACKAGES` kümesidir.
 - K2'de sayılan arayüz teknolojileri ve tarayıcı nesneleri çekirdekte yasaktır. Kapı, çekirdeği TypeScript derleyicisiyle yalnız ES2023 kütüphanesine karşı derler ve her adı kendi kapsamında çözer. Çözülemeyen her ad bir ihlaldir: `window`, `document`, `matchMedia`, `process` gibi tarayıcı ve Node nesneleri. `globalThis` de adıyla yasaktır. Bu yüzden bir metindeki kelime, bir nesne alanı ya da yerel bir değişken yasak sayılmaz. Bir fonksiyondaki yerel bir ad, başka bir yerdeki gerçek kullanımı da gizlemez.
 - `src/core/` altındaki her dosya düz Node'da içe aktarılabilir olmalıdır.
 - Kapı, her kural ihlalini yakaladığını ve temiz kodu geçirdiğini bir öz testle kanıtlar.

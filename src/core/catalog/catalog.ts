@@ -4,8 +4,8 @@ import { prepareBooks } from './query.js';
 import { ReadingPriorityEngine, ReadingRankingViewModel } from '../../ranking/ReadingPriorityEngine.ts';
 import type { ReadingRankingSnapshot } from '../../ranking/types.ts';
 
-/** A catalogue book with the search text the queries match against. */
-export type IndexedBook = BookRecord & { searchText: string };
+/** A catalogue book after prepareBooks, which keeps its search index beside it (search.js). */
+export type IndexedBook = BookRecord;
 
 /**
  * The catalogue after its one-time index (ADR 003, K2 and K3): the books, maps, author list and
@@ -27,7 +27,7 @@ export interface Catalog {
 
 export function indexCatalog(opened: OpenedCatalog, { now = () => new Date() }: { now?: () => Date } = {}): Catalog {
   const source = opened.document;
-  const books = prepareBooks(source.books) as IndexedBook[];
+  const books = prepareBooks(source.books, source) as IndexedBook[];
   return {
     document: source,
     books,

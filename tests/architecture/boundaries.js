@@ -8,6 +8,11 @@ import path from 'node:path';
 import ts from 'typescript';
 
 const SRC = path.resolve(new URL('../../src', import.meta.url).pathname);
+// Packages the core may import (ADR 003, K2): plain JavaScript that runs in Node 24 and carries no
+// UI technology. Each is named here, so a new one is a reviewed decision. MiniSearch decides which
+// books a search keeps (owner's decision, 12 December 2026). Screen models pass the same gate.
+const CORE_PACKAGES = new Set(['minisearch']);
+
 /** Framework-free modules outside the core that the core may use. */
 const ALLOWED_OUTSIDE = [
   file => file.startsWith(path.join(SRC, 'state') + path.sep) && file.endsWith('.ts'),
@@ -105,7 +110,7 @@ export function coreViolations(coreRoot, { alsoAllowed = [] } = {}) {
     const source = parse(file);
     for (const specifier of specifiers(source)) {
       if (/\.(jsx|tsx|css|scss|svg|png|md)(\?|$)|\?(raw|url|inline)/.test(specifier)) { problems.push(`${name}: imports a UI or bundler asset (${specifier})`); continue; }
-      if (!specifier.startsWith('.')) { problems.push(`${name}: imports a package (${specifier})`); continue; }
+      if (!specifier.startsWith('.')) { if (!CORE_PACKAGES.has(specifier)) problems.push(`${name}: imports a package (${specifier})`); continue; }
       const target = path.resolve(path.dirname(file), specifier);
       if (target.startsWith(root + path.sep) || alsoAllowed.some(other => target.startsWith(path.resolve(other) + path.sep)) || ALLOWED_OUTSIDE.some(allowed => allowed(target))) continue;
       problems.push(`${name}: imports outside the core (${path.relative(SRC, target)})`);

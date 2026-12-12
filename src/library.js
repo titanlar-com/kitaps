@@ -5,6 +5,7 @@ import { ORIGIN_LABELS, QUALITY_LABELS, formatDay } from './core/text.js';
 
 // The filter, sort and shelf rules live in the data core (ADR 003, phase 3).
 export { booksForShelf, emptyFilters, filterBooks, filterCount, normalize, prepareBooks, sortBooks };
+export { prepareSearch } from './core/catalog/search.js';
 // The rules of a reader's marks live with the personal library (ADR 003, phase 7a).
 export { STATE_LABELS, migrateStates, toggleState };
 // The names of a filter's values and of a day are words the core shows a reader (ADR 003, K8).

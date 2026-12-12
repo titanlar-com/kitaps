@@ -1,4 +1,5 @@
 import { displayTitle } from './translation.js';
+import { searchBooks, shareSearchIndex } from './search.js';
 
 // The catalogue's query rules (ADR 003, phase 3), moved verbatim from src/library.js, which
 // re-exports them. Pure and framework-free: the browser, Node scripts and any UI use the same.
@@ -7,15 +8,19 @@ export function filterCount(f) {
  return Object.entries(f).reduce((n,[k,v])=>n + (k.endsWith('Mode') ? 0 : Array.isArray(v) ? v.length : v ? 1 : 0),0);
 }
 export const normalize = value => String(value ?? '').toLocaleLowerCase('tr-TR').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'");
-export function prepareBooks(books) {
- return books.map(book => ({ ...book, searchText: normalize([book.title, book.titleTr, book.cover?.title, book.cover?.publisher, book.cover?.isbn, book.author, ...book.aliases, ...(book.verifiedEdition?.translators||[]), book.verifiedEdition?.publisher, book.verifiedEdition?.isbn, ...book.editions.flatMap(e => [e.translator,e.publisher,e.turkish,e.original]), ...book.notes.map(n=>n.text)].join(' ')) }));
+// The books with one search index shared by every list cut from them (search.js). The catalogue,
+// when given, names the subjects, collections, lists and purposes a book refers to, so they can be searched.
+export function prepareBooks(books, catalog) {
+ const prepared = books.map(book => ({ ...book }));
+ shareSearchIndex(prepared, catalog);
+ return prepared;
 }
 const matchesValues = (actual, selected, mode = 'any') => !selected.length || (mode === 'all' ? selected.every(x => actual.includes(x)) : selected.some(x => actual.includes(x)));
 export function filterBooks(books, filters, states = {}) {
  const f = { ...emptyFilters(), ...filters };
- const tokens = normalize(f.query).trim().split(/\s+/).filter(Boolean);
- return books.filter(b => {
-  if (!tokens.every(t => b.searchText.includes(t))) return false;
+ // The search runs last, on the books every other filter kept, so "no title matches" (and with it
+ // the turn to the notes) is judged on the list the reader sees. The order stays as given.
+ return searchBooks(books.filter(b => {
   if (!matchesValues(b.categories, f.categories, f.categoryMode)) return false;
   if (!matchesValues(b.collectionIds, f.collections, f.collectionMode)) return false;
   if (!matchesValues(b.groupIds, f.groups)) return false;
@@ -30,7 +35,7 @@ export function filterBooks(books, filters, states = {}) {
   // The award and its year must match the SAME membership, not two unrelated records.
   if ((f.awards.length || f.awardYears.length) && !b.memberships.some(m => m.collectionId === 'ft' && matchesValues([m.award],f.awards) && matchesValues([String(m.awardYear)],f.awardYears))) return false;
   return true;
- });
+ }), f.query);
 }
 /** A list's own order: with exactly one list (group) in the filters, a book's place in it. */
 const listPlace = (book, group) => book.memberships?.find(entry => entry.groupId === group)?.order ?? Infinity;

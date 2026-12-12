@@ -39,3 +39,12 @@ test('it says when nothing matched, and names its parts', () => {
   assert.deepEqual([model.pages, model.books], [[], []]);
   assert.deepEqual({ search: model.search, empty: model.empty, pagesTitle: model.pagesTitle, booksTitle: model.booksTitle }, { search: 'Kitap ya da bölüm ara', empty: 'Eşleşen kitap ya da bölüm yok.', pagesTitle: 'Bölümler', booksTitle: 'Kitaplar' });
 });
+
+test('it finds a book the way the catalogue does: from the start of a word, in the given order', () => {
+  const shelf = [
+    { id: 'devlet', title: 'Devlet', titleTr: 'Devlet', author: 'Platon' },
+    { id: 'evren', title: 'Evren', titleTr: 'Evren', author: 'Carl Sagan' },
+    { id: 'evet', title: 'Evet', titleTr: 'Evet', author: 'Yazar' },
+  ];
+  assert.deepEqual(paletteScreen({ query: 'ev', books: shelf, views }).books.map(book => book.id), ['evren', 'evet']);
+});

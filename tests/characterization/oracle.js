@@ -86,7 +86,7 @@ export function listingQueries(books) {
 
 /** What one implementation of the catalogue listing gives for every query, by query name. */
 export function characterizeListing(listing, catalog) {
-  const books = prepareBooks(catalog.books);
+  const books = prepareBooks(catalog.books, catalog);
   const states = personalStates(books);
   const rankings = new ReadingRankingViewModel(new ReadingPriorityEngine(catalog), () => new Date(0)).build().byId;
   return Object.fromEntries(listingQueries(books).map(({ name, ...query }) => {
@@ -122,7 +122,7 @@ export function seoAddresses(catalog) {
 /** What a page tells the browser and search engines (title, canonical, robots, structured data),
  * and the address it writes back, for every address above. */
 export function characterizeSeo(listing, catalog) {
-  const books = prepareBooks(catalog.books);
+  const books = prepareBooks(catalog.books, catalog);
   const states = personalStates(books);
   const rankings = new ReadingRankingViewModel(new ReadingPriorityEngine(catalog), () => new Date(0)).build().byId;
   // The same addresses again with purchases hidden (on by default). What a page tells search

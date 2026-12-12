@@ -5,6 +5,7 @@ import { IconArrowRight, IconBook2, IconSearch } from '@tabler/icons-react';
 import '@mantine/spotlight/styles.css';
 import { transition } from '../../../motion';
 import { paletteScreen } from '../../../screens/palette.js';
+import { prepareSearch } from '../../../library.js';
 
 // The quick search (Ctrl K or Cmd K, and "Hızlı ara" in the footer menu). The page loads it the
 // first time it is asked for; `request` goes up each time the reader asks. `wanted` says whether the
@@ -14,6 +15,8 @@ export default function CommandPalette({ request, books, views, icons = {}, onBo
   const [query, setQuery] = useState('');
   const reducedMotion = useReducedMotion();
   const model = useMemo(() => paletteScreen({ query, books, views }), [query, books, views]);
+  // The search index is built as the quick search arrives, before the first letter is typed.
+  useEffect(() => { prepareSearch(books); }, [books]);
   // Runs once for each request, however late its code arrived.
   useEffect(() => { if (wanted()) actions.open(); }, [request, actions]);
   // Focus goes back only when the reader left without choosing; a choice moves it on its own.

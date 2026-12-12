@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { DEFAULT_PAGE_SIZE, prepareBooks, filterBooks, sortBooks, formatDay, emptyFilters, toggleState, migrateStates, decodeRoute, encodeRoute, plainTextMarkers, booksForShelf } from '../src/library.js';
 const catalog=JSON.parse(fs.readFileSync(new URL('../src/catalog.json',import.meta.url)));
-const books=prepareBooks(catalog.books);
+const books=prepareBooks(catalog.books,catalog);
 const filter=(f,states)=>filterBooks(books,{...emptyFilters(),...f},states);
 test('all three inputs and every record survive the merge',()=>{
  const atlas=JSON.parse(fs.readFileSync(new URL('../data/sources/atlas-v1.json',import.meta.url)));
@@ -32,8 +32,11 @@ test('the researched entrepreneurship route is unique and stays below the reques
  }
 });
 test('non-Latin titles and missing original titles remain distinct',()=>{
- // Six Dostoyevski works since Ezilenler (Униженные и оскорблённые) joined with the Peker videos list.
- assert.equal(filter({query:'Dostoyevski'}).length,6);
+ // Five Dostoyevski works since Ezilenler (Униженные и оскорблённые) joined with the Peker videos list.
+ // Turgenev's Babalar ve Oğullar names him only in a note, so it no longer counts (search of 12 December 2026).
+ const dostoyevski=filter({query:'Dostoyevski'});
+ assert.equal(dostoyevski.length,5);
+ assert.ok(dostoyevski.every(b=>b.author.includes('Dostoyevski')));
  assert.ok(filter({query:'Abartma Tozu'}).length===1);
  assert.ok(filter({query:'Yılankale'}).length===1);
 });

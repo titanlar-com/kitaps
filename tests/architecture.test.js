@@ -73,7 +73,7 @@ test('every module of the data core loads in plain Node', async () => {
 
 test('the gate catches each kind of violation and passes code that keeps the rules', () => {
   const found = coreViolations(path.join(fixtures, 'violations')).map(line => line.split(':')[0]).sort();
-  assert.deepEqual(found, ['css-import.js', 'document.js', 'env.js', 'global-this.js', 'history.js', 'jsx-import.js', 'location.js', 'mantine-import.js', 'media.js', 'nested/outside.js', 'raw-import.js', 'react-import.js', 'scoped.js', 'storage.js', 'view.jsx', 'window-probe.js']);
+  assert.deepEqual(found, ['css-import.js', 'document.js', 'env.js', 'global-this.js', 'history.js', 'jsx-import.js', 'location.js', 'mantine-import.js', 'media.js', 'nested/outside.js', 'other-package.js', 'raw-import.js', 'react-import.js', 'scoped.js', 'storage.js', 'view.jsx', 'window-probe.js']);
   assert.deepEqual(coreViolations(path.join(fixtures, 'clean')), []);
 });
 

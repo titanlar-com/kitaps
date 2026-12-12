@@ -30,7 +30,7 @@ import BackToTop from './components/BackToTop';
 import { useGitHubStateSync } from '../../state/useGitHubStateSync';
 import { useViewModel } from '../../adapters/react/useViewModel.js';
 import { readingSummary } from '../../reading';
-import { emptyFilters, encodeRoute } from '../../library';
+import { emptyFilters, encodeRoute, prepareSearch } from '../../library';
 import { MOTION_EASE, MOTION_MS, MOTION_PX } from '../../motion';
 import { cssVariablesResolver, theme } from './app/theme';
 import { catalog, books, bookIds, readingRanking, byId, collectionMap, groupMap, orderedGroups, authorOptions, exportAllBooks } from './app/catalogData';
@@ -225,7 +225,7 @@ function AtlasApp({kitaplik}) {
      {catalogue.shelfHeading&&<Title order={1} className="visually-hidden">{catalogue.shelfHeading}</Title>}
      <div className="catalog-bar">
      <div className="search-panel" role="search">
-      <TextInput className="catalog-search" label={catalogue.search.label} placeholder={catalogue.search.placeholder} ref={searchField} leftSection={<IconSearch size={21}/>} rightSectionWidth={catalogue.search.clear?44:36} rightSectionPointerEvents={catalogue.search.clear?'all':'none'} rightSection={catalogue.search.clear?<ActionIcon variant="subtle" aria-label={catalogue.search.clear} onClick={()=>changeFilters({...filters,query:''})}><IconX size={20}/></ActionIcon>:<Kbd className="search-shortcut" size="md" aria-hidden="true">{catalogue.search.shortcut}</Kbd>} value={filters.query} onChange={e=>changeFilters({...filters,query:e.currentTarget.value})}/>
+      <TextInput className="catalog-search" label={catalogue.search.label} placeholder={catalogue.search.placeholder} ref={searchField} leftSection={<IconSearch size={21}/>} rightSectionWidth={catalogue.search.clear?44:36} rightSectionPointerEvents={catalogue.search.clear?'all':'none'} rightSection={catalogue.search.clear?<ActionIcon variant="subtle" aria-label={catalogue.search.clear} onClick={()=>changeFilters({...filters,query:''})}><IconX size={20}/></ActionIcon>:<Kbd className="search-shortcut" size="md" aria-hidden="true">{catalogue.search.shortcut}</Kbd>} value={filters.query} onFocus={()=>prepareSearch(books)} onChange={e=>changeFilters({...filters,query:e.currentTarget.value})}/>
       <div className="search-tools"><Button variant="light" leftSection={<IconFilter size={20}/>} onClick={()=>{setToastShown(false);setDraft(filters);setSheetShown(true);setOpened(true)}}>{catalogue.filtersButton}</Button><WrappingSelect aria-label={catalogue.sort.label} value={catalogue.sort.value} onChange={next=>execute({type:'changeSort',sort:next})} data={catalogue.sort.options}/></div>
       <ActiveFilters filters={filters} onChange={changeFilters}/>
      </div>

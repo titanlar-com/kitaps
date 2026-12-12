@@ -20,6 +20,14 @@ Bu kurallar yalnızca proje sahibinin açık talimatıyla değişir. Hiçbir aja
 6. **Okuma ve satın alma (proje sahibinin 8 Kasım 2026 kararı):** Okunanlar ile satın alınanlar ayrı listedir, ama satın alınmamış bir kitap okunamaz. Bu yüzden bir kitaba okuma işareti (Okunuyor, Okundu, Ara verdim, Bıraktım) konunca kitap Kitaplığım'a da eklenir ve Alınacak işareti kalkar. İşaretlerden biri sonradan kaldırılırsa öteki değişmez. Katalogda okuma işaretine göre süzünce satın alınan kitaplar da listede kalır.
 7. **Bekleme durumları (proje sahibinin 8 Kasım 2026 kararı):** Yükleniyor durumu, okuyucunun siteden çıkmadan beklemesini sağlar. Okuyucunun beklediği her yerde hareketli gösterge ve ne beklendiğini söyleyen bir yazı bulunur. İlk açılışta bu iş `index.html` içinde yapılır, çünkü o anda henüz betik çalışmamıştır. Mantine'in `Loader` bileşeni kendi hareketiyle kullanılır ve bunun için ayrı kod yazılmaz.
 8. **Renk düzeni (proje sahibinin 8 Kasım 2026 kararı):** Varsayılan görünüm koyu cevizdir ve önce koyu tema düşünülür. Okuyucu sağ üstteki renk panelinden Ceviz, Meşe ve Akasya düzenlerinden birini, koyu ya da açık olarak seçer. Koyu temada zemin en koyu katmandır ve ağaç dokusunu taşır. Doku görsel dosyası değil, ek yeri olmayan bir CSS desenidir. Üstteki her katman biraz daha açık siyah veya koyu gridir. Her düzenin adı net söylenebilen bir vurgu rengi ve okuma işaretleri için birkaç farklı rengi vardır. Turuncu, bordo ve kahverengi arasında kararsız kalan kiremit tonları kullanılmaz.
+9. **Arama ve liste sırası (proje sahibinin 12 Aralık 2026 kararı):** Arama yalnız hangi kitapların listede kalacağını seçer. Listenin sırasını seçili sıralama belirler. Varsayılan sıra okuma önceliğidir.
+   - Arama sonuçları uygunluğa göre dizilmez. "Uygunluk" adında bir sıralama seçeneği eklenmez.
+   - Kitap sayfasında görünen her bilgi aranabilir. Örneğin kitap adı, yazar, çevirmen, yayınevi, ISBN, konu ve küme adı aranabilir.
+   - Arama `src/core/catalog/search.js` içindedir ve MiniSearch kullanır. Yazılan her kelime kitapta bulunmalıdır. Kelime, adlarda kelimenin başından eşleşir.
+   - Arama üç adımda genişler. Bir adımda sonuç çıkarsa arama o adımda durur.
+     1. İlk adımda kitabın adları aranır. Bunlar kitap adı, kişi adları, yayınevi, ISBN, konu ve küme adıdır.
+     2. İkinci adımda adlar yeniden aranır. Bu adımda uzun kelimedeki yazım hatası bağışlanır.
+     3. Üçüncü adımda açıklamalar da aranır. Bunlar notlar, okuma amacı, liste başlıkları, ödüller, yıllar ve sayfa sayısıdır. Açıklamada yalnız tam kelime eşleşir.
 
 Bu kuralları koruyan testler:
 
@@ -33,6 +41,7 @@ Bu kuralları koruyan testler:
 - `tests/palette.test.js`, `tests/theme.test.js` ve `tests/e2e/corners.spec.js`: köşe belirteçlerinin en çok 5 px olduğu, stil dosyalarında yalnız belirteç kullanıldığı ve sayfalarda, açılan panellerde hesaplanmış hiçbir köşenin 5 px'i geçmediği; temanın hiçbir yazı boyutunun 14 px'in altına inmediği
 - `tests/seo.test.js`: canonical, sitemap, `robots.txt`, katalogdaki kaynak bağlantıları ve baskı kaynak notu bağlantısının `titanlar-com` altında olduğu
 - `tests/github-state-repository.test.js`, `tests/components/sync.test.jsx` ve `tests/e2e/sync.spec.js`: eşitleme isteklerinin yalnız `titanlar-com/kitaps-state` deposuna gittiği ve anahtar formunun sahip alanını `titanlar-com` olarak doldurduğu
+- `tests/core-catalog-search.test.js`: aramanın listeyi verilen sırada bıraktığı, kelime başından eşleştiği ve notlara yalnız başka sonuç yokken baktığı
 
 Bu testleri kuralı gevşetmek için değiştirme.
 
