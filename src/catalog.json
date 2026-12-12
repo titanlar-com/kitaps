@@ -1596,6 +1596,20 @@
           {
             "id": "blueoceanstrategy",
             "reason": "Mevcut sektör içindeki konumlanmayı, rekabet alanını yeniden tanımlama fikriyle karşılaştırabilirsiniz."
+          },
+          {
+            "id": "deltaproject",
+            "reason": "Delta Projesi, Porter'ın rakip odaklı bakışına karşı müşteriyle bağı merkeze alan bir model sunar."
+          },
+          {
+            "id": "competitiveadvantageofnations",
+            "reason": "Porter bu kitapta beş güç ve değer zinciri fikirlerini ülkelerin rekabetine uygular. Elmas modeli ve kümeler bu kitapla yayılır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "lordsofstrategy",
+            "reason": "The Lords of Strategy, Porter dahil strateji düşüncesini kuran danışman ve yazarların tarihini anlatır. Rekabet Stratejisi, Porter'ın sektörleri beş güçle inceleyen modelini sunar."
           }
         ]
       },
@@ -1610,6 +1624,10 @@
           {
             "id": "strategymaps",
             "reason": "Faaliyetlerden doğan üstünlüğü hedefler ve ölçümler arasındaki ilişkilere taşıyabilirsiniz."
+          },
+          {
+            "id": "endofcompetitiveadvantage",
+            "reason": "The End of Competitive Advantage, kalıcı üstünlük fikri yerine işle aynı hızda değişen stratejiyi önerir."
           }
         ]
       },
@@ -1658,6 +1676,12 @@
           {
             "id": "innovatorssolution",
             "reason": "Sorunun açıklamasından, yeni büyüme alanlarını oluşturma ve yönetme sorularına geçebilirsiniz."
+          }
+        ],
+        "companions": [
+          {
+            "id": "fastsecond",
+            "reason": "Yenilikçinin İkilemi, büyük şirketlerin yeni teknolojiyle gelen girişimlere pazar kaptırdığını anlatır. Fast Second, büyük şirketlerin radikal yeniliği atlayıp yeni pazarı sonradan ele geçirebileceğini savunur."
           }
         ]
       },
@@ -2406,7 +2430,13 @@
             "reason": "Teknoloji ve yapay zekâ kümesinin katalogdaki kendi temeli: bilgisayardan internete dijital çağın nasıl kurulduğunu anlatır; bu kümede önce o okunmalı."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "powerhouse",
+            "reason": "The Powerhouse, gelişmiş pillerin ülkeler arası rekabetini ve lityum iyon pilin gelişimini anlatır. Chip War, benzer bir rekabeti yarı iletken çipler için ABD ve Çin üzerinden anlatır."
+          }
+        ]
       },
       "chokepoints": {
         "before": [
@@ -4031,6 +4061,10 @@
           {
             "id": "innovators",
             "reason": "Teknoloji ve yapay zekâ kümesinin katalogdaki kendi temeli: bilgisayardan internete dijital çağın nasıl kurulduğunu anlatır; bu kümede önce o okunmalı."
+          },
+          {
+            "id": "search",
+            "reason": "The Search, arama motorlarının tarihini ve Google'ın rakipleri arasından yükselişini anlatır. Bu tarih, Google'ın sonraki veri işini anlamaya zemin hazırlar."
           }
         ],
         "after": [],
@@ -4038,6 +4072,10 @@
           {
             "id": "ifthen",
             "reason": "If Then, Google ve Facebook'tan önce seçmen verisi toplayan Simulmatics şirketini anlatır. Zuboff bugün şirketlerin insan davranışını tahmin edip yönlendirmesini inceler."
+          },
+          {
+            "id": "dragnetnation",
+            "reason": "Dragnet Nation, yazarın her yerdeki gözetimden kendi verisini korumaya çalışmasını anlatır. Gözetleme Kapitalizmi Çağı, bu gözetimi Google ve Meta'nın iş modeli olarak açıklar."
           }
         ]
       },
@@ -4204,6 +4242,10 @@
           {
             "id": "experimentationworksthesurprisingpowerofbusinessexperiments",
             "reason": "İki kitap da kararları deneyle vermeyi önerir. Biri girişimlere, diğeri büyük şirketlere seslenir."
+          },
+          {
+            "id": "experimentationmatters",
+            "reason": "Experimentation Matters, yenilikte deneylerin ve yeni teknolojilerin gücünü inceler. Yalın Startup, ürünü hızlı prototip ve doğrulanmış öğrenmeyle geliştirmeyi önerir."
           }
         ]
       },
@@ -4561,12 +4603,22 @@
           {
             "id": "musashiroman",
             "reason": "Önce roman: Musashi’nin hayatını ve dünyasını tanıdıktan sonra Beş Çember daha kolay okunur."
+          },
+          {
+            "id": "bookoffiveringsagraphicnovelillustrated",
+            "reason": "Resimli uyarlama, Beş Çember Kitabı'nı William Scott Wilson çevirisine dayanarak çizgi romanla anlatır. Bu kolay giriş, asıl metni okumayı kolaylaştırır."
           }
         ],
         "after": [
           {
             "id": "葉隠hagakure",
             "reason": "Aynı geleneğin samuray ahlakını anlatan metni."
+          }
+        ],
+        "companions": [
+          {
+            "id": "独行道dokkodothewayofwalkingalone",
+            "reason": "Dokkōdō, Musashi'nin ölümünden bir hafta önce yazdığı 21 kuraldır. Musashi bu metni Beş Çember Kitabı ile birlikte öğrencisi Terao Magonojō'ya verdi."
           }
         ]
       },
@@ -4582,6 +4634,10 @@
           {
             "id": "wayofzen",
             "reason": "Zen düşüncesine giriş sağlayarak Musashi'nin boşluk ve zihin kavramlarını yorumlamayı kolaylaştırır."
+          },
+          {
+            "id": "completemusashithebookoffiveringsandotherworks",
+            "reason": "The Complete Musashi, Musashi'nin kendi yazdıklarının yeni çevirisidir. Yoshikawa'nın Musashi romanı ise aynı kılıç ustasının hayatını roman olarak anlatır."
           }
         ]
       },
@@ -5258,6 +5314,12 @@
             "id": "scrumtheartofdoingtwicetheworkinhalfthetime",
             "reason": "Makaledeki ekip modelinin yazılım geliştirmede yönteme dönüşmüş hâli."
           }
+        ],
+        "companions": [
+          {
+            "id": "spiralmodelofsoftwaredevelopmentandenhancement",
+            "reason": "1986'da çıkan iki makale de sıralı ürün geliştirmeye seçenek önerir. Boehm riske göre dönen sarmal döngüleri, Takeuchi ile Nonaka tek ekipli rugby yaklaşımını savunur."
+          }
         ]
       },
       "highoutputmanagement": {
@@ -5549,6 +5611,12 @@
             "id": "builttolast",
             "reason": "Collins bu kitabı Kalıcı Olmak'ın öncesi sayar. Kalıcı Olmak, büyük şirketlerin başarıyı uzun yıllar nasıl koruduğunu inceler."
           }
+        ],
+        "companions": [
+          {
+            "id": "beyondthecore",
+            "reason": "İyiden Mükemmel Şirkete, şirketin bildiği tek büyük şeye bağlı kalmasını kirpi fikriyle anlatır. Beyond the Core, ana işini tam kullanan şirketin komşu alanlara nasıl büyüyeceğini inceler."
+          }
         ]
       },
       "radicalcandor": {
@@ -5683,6 +5751,10 @@
           {
             "id": "industryandempire",
             "reason": "Biri tarihsel dönüşümü somut olarak inceler, öteki tarihin nasıl yazıldığını sorgular."
+          },
+          {
+            "id": "مقدمةابنخلدونmukaddime",
+            "reason": "Mukaddime, olayları sıralamanın ötesine geçip toplumların yükseliş ve çöküş nedenlerini arar. Tarih Nedir?, tarihçinin olayları nasıl seçtiğini ve nedenleri nasıl açıkladığını tartışır."
           }
         ]
       },
@@ -6017,6 +6089,12 @@
           {
             "id": "strategymaps",
             "reason": "Kaplan ve Norton ölçü kartından sonra strateji haritasını geliştirir. Harita, ölçüler arasındaki bağları görünür kılar."
+          }
+        ],
+        "companions": [
+          {
+            "id": "evachallenge",
+            "reason": "The EVA Challenge, kârdan sermayenin maliyetini düşen tek bir parasal ölçüyü anlatır. Balanced Scorecard ise finansal ölçülerin yanına müşteri, süreç ve öğrenme ölçülerini ekler."
           }
         ]
       },
@@ -6497,6 +6575,12 @@
             "id": "greatbychoice",
             "reason": "Collins bu karşılaştırma yöntemini Mükemmeli Seçmek'te yeniden kullanır. Belirsizlik ve kaos içinde öne çıkan şirketleri rakipleriyle karşılaştırır."
           }
+        ],
+        "companions": [
+          {
+            "id": "creativedestruction",
+            "reason": "Kalıcı Olmak, uzun yaşayan vizyoner şirketleri yakın rakipleriyle karşılaştırır. Creative Destruction ise kalıcı olmak için kurulmuş şirketlerin piyasanın gerisinde kaldığını savunur."
+          }
         ]
       },
       "howthemightyfall": {
@@ -6710,6 +6794,10 @@
           {
             "id": "thatusedtobeus",
             "reason": "Friedman burada küreselleşmeyi Amerika'nın öbür sorunlarıyla birlikte ele alır. Kitap bilişim devrimi, bütçe açıkları ve enerji tüketimini de inceler."
+          },
+          {
+            "id": "thankyouforbeinglate",
+            "reason": "Friedman sonraki kitabında küreselleşmeye teknoloji ve iklimdeki hızlanmayı ekler. Kitap 2007 yılını dönüm noktası sayar."
           }
         ]
       },
@@ -6872,7 +6960,12 @@
             "reason": "Heilbroner'ın kitabında Schumpeter'e ayrılmış bir bölüm vardır. Bu bölüm okuru Schumpeter'in kendi eserine hazırlar."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "creativedestruction",
+            "reason": "Creative Destruction, Schumpeter'in kavramını adına taşır. Kitap, uzun ömürlü şirketlerin piyasanın gerisinde kaldığını savunur."
+          }
+        ]
       },
       "dieprotestantischeethikunddergeistdeskapitalismus": {
         "before": [],
@@ -7281,6 +7374,10 @@
           {
             "id": "fortunesfool",
             "reason": "Fortune's Fool, Bronfman'ın Universal ve Warner Music'te plak işini nasıl yönettiğini anlatır. How Music Got Free, aynı yıllarda müziğin internette nasıl bedava olduğunu anlatır."
+          },
+          {
+            "id": "free",
+            "reason": "How Music Got Free, MP3'ün ve korsan paylaşımın müzik sektörünü nasıl sarstığını anlatır. Bedava, korsanlıkla bedavaya dönen müzik gibi ürünlerden nasıl para kazanılacağını inceler."
           }
         ]
       },
@@ -7318,7 +7415,13 @@
             "reason": "Anderson, The Long Tail'den sonra bu kitabı yazdı. Bedava, dijital ürünlerin fiyatının sıfıra doğru indiğini anlatır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "howmusicgotfree",
+            "reason": "How Music Got Free, MP3'ün ve korsan paylaşımın müzik sektörünü nasıl sarstığını anlatır. Bedava, korsanlıkla bedavaya dönen müzik gibi ürünlerden nasıl para kazanılacağını inceler."
+          }
+        ]
       },
       "longtail": {
         "before": [],
@@ -7499,6 +7602,10 @@
           {
             "id": "makers",
             "reason": "İki kitap da yeniliğin büyük üreticilerin tekelinden çıktığını anlatır. Von Hippel kullanıcıların yeniliğini, Anderson küçük üreticilerin masaüstü üretimini inceler."
+          },
+          {
+            "id": "futureofcompetition",
+            "reason": "The Future of Competition, değerin şirket ve müşteri tarafından birlikte yaratılmasını anlatır. Democratizing Innovation, birçok yeniliği üreticilerin değil kullanıcıların yaptığını gösterir."
           }
         ]
       },
@@ -7523,6 +7630,12 @@
           {
             "id": "frictionproject",
             "reason": "Sutton sonra doğru işi zorlaştıran, yanlış işi kolaylaştıran sürtünmeyi ele alır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "execution",
+            "reason": "Execution, işleri sonuca ulaştırmayı bir yönetim disiplini olarak anlatır. The Knowing-Doing Gap, akıllı şirketlerin bilgiyi nasıl eyleme çevirdiğini inceler."
           }
         ]
       },
@@ -8307,6 +8420,471 @@
           }
         ],
         "after": []
+      },
+      "onedevice": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "losingthesignal",
+            "reason": "The One Device, iPhone'un nasıl yapıldığını ve parçalarının nereden geldiğini anlatır. Losing the Signal, Apple ve Google telefon pazarına girerken BlackBerry'nin düşüşünü anlatır."
+          }
+        ]
+      },
+      "losingthesignal": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "onedevice",
+            "reason": "The One Device, iPhone'un nasıl yapıldığını ve parçalarının nereden geldiğini anlatır. Losing the Signal, Apple ve Google telefon pazarına girerken BlackBerry'nin düşüşünü anlatır."
+          }
+        ]
+      },
+      "thankyouforbeinglate": {
+        "before": [
+          {
+            "id": "worldisflat",
+            "reason": "Dünya Düzdür, bilgisayar ve internetle gelen küreselleşmeyi anlatır. Thank You for Being Late, 2007'den sonra teknoloji, piyasa ve iklimdeki hızlanmayı inceler."
+          }
+        ],
+        "after": []
+      },
+      "driverinthedriverlesscar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "abundance-peterdiamandisstevenkotler",
+            "reason": "Abundance, hızlı teknolojik gelişmeyle dokuz milyar insanın suya, gıdaya ve enerjiye ulaşacağını savunur. The Driver in the Driverless Car, bir teknolojinin herkese eşit yarar sağlayıp sağlamadığını sorar."
+          }
+        ]
+      },
+      "abundance-peterdiamandisstevenkotler": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "driverinthedriverlesscar",
+            "reason": "Abundance, hızlı teknolojik gelişmeyle dokuz milyar insanın suya, gıdaya ve enerjiye ulaşacağını savunur. The Driver in the Driverless Car, bir teknolojinin herkese eşit yarar sağlayıp sağlamadığını sorar."
+          }
+        ]
+      },
+      "wildride": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gigged",
+            "reason": "Wild Ride, Uber'in ve Travis Kalanick'in yükselişini içeriden anlatır. Gigged, Uber gibi platformlarda çalışan düşük ücretli işçilerin zor durumunu inceler."
+          }
+        ]
+      },
+      "gigged": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "wildride",
+            "reason": "Wild Ride, Uber'in ve Travis Kalanick'in yükselişini içeriden anlatır. Gigged, Uber gibi platformlarda çalışan düşük ücretli işçilerin zor durumunu inceler."
+          }
+        ]
+      },
+      "chaosmonkeys": {
+        "before": [
+          {
+            "id": "facebookeffect",
+            "reason": "The Facebook Effect, Facebook'un tarihini ve topluma etkisini anlatır. Bu bilgi, şirketin halka arz öncesi yıllarını anlamayı kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "facebookeffect": {
+        "before": [],
+        "after": [
+          {
+            "id": "chaosmonkeys",
+            "reason": "Chaos Monkeys, Facebook'ta halka arzdan önce çalışan birinin anısıdır. Reklam teknolojisinin nasıl işlediğini içeriden anlatır."
+          }
+        ]
+      },
+      "secondmachineage": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "riseoftherobots",
+            "reason": "İkinci Makine Çağı, teknolojinin refahı artırırken eşitsizliği de büyüttüğünü gösterir. Robotların Yükselişi, eğitimin yetmeyeceğini söyler ve temel gelir önerir."
+          }
+        ]
+      },
+      "riseoftherobots": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "secondmachineage",
+            "reason": "İkinci Makine Çağı, teknolojinin refahı artırırken eşitsizliği de büyüttüğünü gösterir. Robotların Yükselişi, eğitimin yetmeyeceğini söyler ve temel gelir önerir."
+          }
+        ]
+      },
+      "easymoney": {
+        "before": [
+          {
+            "id": "digitalgold",
+            "reason": "Digital Gold, Bitcoin'in doğuşunu ve yeni bir para kurmaya çalışan ilk kişileri anlatır. Bu tarih, sonraki kripto çılgınlığını anlamaya zemin hazırlar."
+          }
+        ],
+        "after": []
+      },
+      "digitalgold": {
+        "before": [],
+        "after": [
+          {
+            "id": "easymoney",
+            "reason": "Easy Money, kripto paranın yükselişini ve çöküşünü eleştirel bir gözle anlatır. Kitap sahtekârlıkları ve fırsatçıları izler."
+          }
+        ]
+      },
+      "cultoftheamateur": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "remix",
+            "reason": "The Cult of the Amateur, remikslerin telif hakkını ve yazarlığı tehdit ettiğini savunur. Keen'in eleştirdiği Lessig, Remix'te bu kültürün ticaretle birlikte yaşayabileceğini anlatır."
+          },
+          {
+            "id": "herecomeseverybody",
+            "reason": "Here Comes Everybody, internetin insanlara kurum olmadan birlikte iş yapma gücü verdiğini anlatır. The Cult of the Amateur ise amatör katkıların kültürü zayıflattığını savunur."
+          }
+        ]
+      },
+      "remix": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "cultoftheamateur",
+            "reason": "The Cult of the Amateur, remikslerin telif hakkını ve yazarlığı tehdit ettiğini savunur. Keen'in eleştirdiği Lessig, Remix'te bu kültürün ticaretle birlikte yaşayabileceğini anlatır."
+          }
+        ]
+      },
+      "herecomeseverybody": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "cultoftheamateur",
+            "reason": "Here Comes Everybody, internetin insanlara kurum olmadan birlikte iş yapma gücü verdiğini anlatır. The Cult of the Amateur ise amatör katkıların kültürü zayıflattığını savunur."
+          },
+          {
+            "id": "wikinomics",
+            "reason": "Here Comes Everybody, Vikipedi gibi örneklerle kurumsuz örgütlenmeyi anlatır. Vikinomi, şirketlerin kitlesel iş birliğini ve açık kaynağı nasıl kullandığını inceler."
+          }
+        ]
+      },
+      "wikinomics": {
+        "before": [],
+        "after": [
+          {
+            "id": "macrowikinomics",
+            "reason": "MacroWikinomics, kitlesel iş birliği fikrini şirketlerden eğitime, bilime ve devlete taşır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "herecomeseverybody",
+            "reason": "Here Comes Everybody, Vikipedi gibi örneklerle kurumsuz örgütlenmeyi anlatır. Vikinomi, şirketlerin kitlesel iş birliğini ve açık kaynağı nasıl kullandığını inceler."
+          }
+        ]
+      },
+      "macrowikinomics": {
+        "before": [
+          {
+            "id": "wikinomics",
+            "reason": "Vikinomi, kitlesel iş birliğinin şirketleri nasıl değiştirdiğini anlatır. MacroWikinomics aynı yazarların bu kitaba yazdığı devam kitabıdır."
+          }
+        ],
+        "after": []
+      },
+      "powerhouse": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "chipwar",
+            "reason": "The Powerhouse, gelişmiş pillerin ülkeler arası rekabetini ve lityum iyon pilin gelişimini anlatır. Chip War, benzer bir rekabeti yarı iletken çipler için ABD ve Çin üzerinden anlatır."
+          },
+          {
+            "id": "zoom",
+            "reason": "Zoom, geleceğin arabasını hangi yakıtın çalıştıracağı yarışını anlatır. The Powerhouse, temiz ulaşım için önemli olan lityum iyon pilin gelişimini anlatır."
+          }
+        ]
+      },
+      "zoom": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "powerhouse",
+            "reason": "Zoom, geleceğin arabasını hangi yakıtın çalıştıracağı yarışını anlatır. The Powerhouse, temiz ulaşım için önemli olan lityum iyon pilin gelişimini anlatır."
+          }
+        ]
+      },
+      "bigdata": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "dragnetnation",
+            "reason": "Big Data, büyük verinin fırsatlarını ve gizlilik risklerini anlatır. Dragnet Nation, her şeyi kaydeden gözetimi anlatır ve yazar bundan kaçmayı dener."
+          }
+        ]
+      },
+      "dragnetnation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "bigdata",
+            "reason": "Big Data, büyük verinin fırsatlarını ve gizlilik risklerini anlatır. Dragnet Nation, her şeyi kaydeden gözetimi anlatır ve yazar bundan kaçmayı dener."
+          },
+          {
+            "id": "ageofsurveillancecapitalism",
+            "reason": "Dragnet Nation, yazarın her yerdeki gözetimden kendi verisini korumaya çalışmasını anlatır. Gözetleme Kapitalizmi Çağı, bu gözetimi Google ve Meta'nın iş modeli olarak açıklar."
+          }
+        ]
+      },
+      "search": {
+        "before": [],
+        "after": [
+          {
+            "id": "ageofsurveillancecapitalism",
+            "reason": "Gözetleme Kapitalizmi Çağı, Google'ı gözetim kapitalizminin öncüsü sayar. Kitap, kullanıcı verisine dayanan hedefli reklamı eleştirir."
+          }
+        ]
+      },
+      "spiralmodelofsoftwaredevelopmentandenhancement": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "newnewproductdevelopmentgame",
+            "reason": "1986'da çıkan iki makale de sıralı ürün geliştirmeye seçenek önerir. Boehm riske göre dönen sarmal döngüleri, Takeuchi ile Nonaka tek ekipli rugby yaklaşımını savunur."
+          }
+        ]
+      },
+      "whosayselephantscantdance": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "hitrefresh",
+            "reason": "Who Says Elephants Can't Dance?, Gerstner'in IBM'i nasıl dönüştürdüğünü anlatır. Hit Refresh, Nadella'nın Microsoft'un şirket kültürünü değiştirme fikirlerini anlatır."
+          }
+        ]
+      },
+      "hitrefresh": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whosayselephantscantdance",
+            "reason": "Who Says Elephants Can't Dance?, Gerstner'in IBM'i nasıl dönüştürdüğünü anlatır. Hit Refresh, Nadella'nın Microsoft'un şirket kültürünü değiştirme fikirlerini anlatır."
+          }
+        ]
+      },
+      "fastsecond": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "innovatorsdilemma",
+            "reason": "Yenilikçinin İkilemi, büyük şirketlerin yeni teknolojiyle gelen girişimlere pazar kaptırdığını anlatır. Fast Second, büyük şirketlerin radikal yeniliği atlayıp yeni pazarı sonradan ele geçirebileceğini savunur."
+          }
+        ]
+      },
+      "beyondthecore": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "goodtogreat",
+            "reason": "İyiden Mükemmel Şirkete, şirketin bildiği tek büyük şeye bağlı kalmasını kirpi fikriyle anlatır. Beyond the Core, ana işini tam kullanan şirketin komşu alanlara nasıl büyüyeceğini inceler."
+          }
+        ]
+      },
+      "deltaproject": {
+        "before": [
+          {
+            "id": "competitivestrategy",
+            "reason": "Rekabet Stratejisi, sektördeki rekabeti Porter'ın beş gücüyle inceler. Delta modeli bu rekabet odağı yerine müşteriyle bağ kurmayı öne alır."
+          }
+        ],
+        "after": []
+      },
+      "lordsofstrategy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "competitivestrategy",
+            "reason": "The Lords of Strategy, Porter dahil strateji düşüncesini kuran danışman ve yazarların tarihini anlatır. Rekabet Stratejisi, Porter'ın sektörleri beş güçle inceleyen modelini sunar."
+          }
+        ]
+      },
+      "competitiveadvantageofnations": {
+        "before": [
+          {
+            "id": "competitivestrategy",
+            "reason": "Rekabet Stratejisi, Porter'ın beş güç modelini sunar. The Competitive Advantage of Nations bu fikirleri ülke düzeyindeki elmas modeline taşır."
+          }
+        ],
+        "after": []
+      },
+      "endofcompetitiveadvantage": {
+        "before": [
+          {
+            "id": "competitiveadvantage",
+            "reason": "Rekabet Avantajı, üstün performansı yaratıp sürdürmeyi değer zinciriyle anlatır. McGrath'in kitabı bu sürdürülebilir üstünlük fikrine karşı çıkar."
+          }
+        ],
+        "after": []
+      },
+      "managingacrossborders": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "designingtheglobalcorporation",
+            "reason": "Managing Across Borders, küresel, çok uluslu ve uluslararası yetenekleri birleştiren ulus ötesi şirketi önerir. Designing the Global Corporation, şirkete uygun küresel yapıyı seçmeyi örneklerle anlatır."
+          }
+        ]
+      },
+      "designingtheglobalcorporation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "managingacrossborders",
+            "reason": "Managing Across Borders, küresel, çok uluslu ve uluslararası yetenekleri birleştiren ulus ötesi şirketi önerir. Designing the Global Corporation, şirkete uygun küresel yapıyı seçmeyi örneklerle anlatır."
+          }
+        ]
+      },
+      "futureofcompetition": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "democratizinginnovation",
+            "reason": "The Future of Competition, değerin şirket ve müşteri tarafından birlikte yaratılmasını anlatır. Democratizing Innovation, birçok yeniliği üreticilerin değil kullanıcıların yaptığını gösterir."
+          }
+        ]
+      },
+      "creativedestruction": {
+        "before": [
+          {
+            "id": "capitalismsocialismanddemocracy",
+            "reason": "Schumpeter, yeniliğin eski şirketlerin değerini yıkarken büyümeyi sürdürdüğünü anlatır. Creative Destruction adını ve çıkış noktasını bu fikirden alır."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "builttolast",
+            "reason": "Kalıcı Olmak, uzun yaşayan vizyoner şirketleri yakın rakipleriyle karşılaştırır. Creative Destruction ise kalıcı olmak için kurulmuş şirketlerin piyasanın gerisinde kaldığını savunur."
+          }
+        ]
+      },
+      "evachallenge": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "balancedscorecard",
+            "reason": "The EVA Challenge, kârdan sermayenin maliyetini düşen tek bir parasal ölçüyü anlatır. Balanced Scorecard ise finansal ölçülerin yanına müşteri, süreç ve öğrenme ölçülerini ekler."
+          }
+        ]
+      },
+      "experimentationmatters": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leanstartup",
+            "reason": "Experimentation Matters, yenilikte deneylerin ve yeni teknolojilerin gücünü inceler. Yalın Startup, ürünü hızlı prototip ve doğrulanmış öğrenmeyle geliştirmeyi önerir."
+          }
+        ]
+      },
+      "execution": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "knowingdoinggap",
+            "reason": "Execution, işleri sonuca ulaştırmayı bir yönetim disiplini olarak anlatır. The Knowing-Doing Gap, akıllı şirketlerin bilgiyi nasıl eyleme çevirdiğini inceler."
+          }
+        ]
+      },
+      "独行道dokkodothewayofwalkingalone": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "五輪書gorinnosho",
+            "reason": "Dokkōdō, Musashi'nin ölümünden bir hafta önce yazdığı 21 kuraldır. Musashi bu metni Beş Çember Kitabı ile birlikte öğrencisi Terao Magonojō'ya verdi."
+          }
+        ]
+      },
+      "bookoffiveringsagraphicnovelillustrated": {
+        "before": [],
+        "after": [
+          {
+            "id": "五輪書gorinnosho",
+            "reason": "Beş Çember Kitabı, bu çizgi romanın dayandığı Musashi'nin asıl metnidir."
+          }
+        ]
+      },
+      "completemusashithebookoffiveringsandotherworks": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "musashiroman",
+            "reason": "The Complete Musashi, Musashi'nin kendi yazdıklarının yeni çevirisidir. Yoshikawa'nın Musashi romanı ise aynı kılıç ustasının hayatını roman olarak anlatır."
+          }
+        ]
+      },
+      "مقدمةابنخلدونmukaddime": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whatishistory",
+            "reason": "Mukaddime, olayları sıralamanın ötesine geçip toplumların yükseliş ve çöküş nedenlerini arar. Tarih Nedir?, tarihçinin olayları nasıl seçtiğini ve nedenleri nasıl açıkladığını tartışır."
+          }
+        ]
+      },
+      "33strategiesofwar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "48lawsofpower",
+            "reason": "İktidar, tarihteki güçlü kişilerden güç kazanma kuralları çıkarır. 33 Stratejide Savaş, Greene'in aynı öne geçme konusunu savaş dersleriyle ele alır."
+          }
+        ]
+      },
+      "48lawsofpower": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "33strategiesofwar",
+            "reason": "İktidar, tarihteki güçlü kişilerden güç kazanma kuralları çıkarır. 33 Stratejide Savaş, Greene'in aynı öne geçme konusunu savaş dersleriyle ele alır."
+          }
+        ]
       }
     },
     "sources": {

@@ -3006,6 +3006,937 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "onedevice",
+    "losingthesignal"
+   ],
+   "reason": "The One Device, iPhone'un nasıl yapıldığını ve parçalarının nereden geldiğini anlatır. Losing the Signal, Apple ve Google telefon pazarına girerken BlackBerry'nin düşüşünü anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.macrumors.com/2017/06/20/the-one-device-book-overview/",
+     "https://www.penguin.co.uk/books/433524/losing-the-signal-by-jacquie-mcnish-and-sean-silcoff/9781847941725"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/BlackBerry_Limited",
+     "https://toplukatalog.tr/?cwid=2&keyword=McNish+Silcoff&tokat_search_field=1&order=0"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "worldisflat",
+   "then": "thankyouforbeinglate",
+   "why": "Dünya Düzdür, bilgisayar ve internetle gelen küreselleşmeyi anlatır. Thank You for Being Late, 2007'den sonra teknoloji, piyasa ve iklimdeki hızlanmayı inceler.",
+   "next": "Friedman sonraki kitabında küreselleşmeye teknoloji ve iklimdeki hızlanmayı ekler. Kitap 2007 yılını dönüm noktası sayar.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_World_Is_Flat",
+     "https://us.macmillan.com/books/9780374273538/thankyouforbeinglate/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/thomas-l-friedman/thank-you-for-being-late/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "driverinthedriverlesscar",
+    "abundance-peterdiamandisstevenkotler"
+   ],
+   "reason": "Abundance, hızlı teknolojik gelişmeyle dokuz milyar insanın suya, gıdaya ve enerjiye ulaşacağını savunur. The Driver in the Driverless Car, bir teknolojinin herkese eşit yarar sağlayıp sağlamadığını sorar.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Abundance:_The_Future_Is_Better_Than_You_Think",
+     "https://www.infoq.com/articles/book-review-driver-driverless-car/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://indiebound.org/book/9781523085538",
+     "https://en.wikipedia.org/wiki/Vivek_Wadhwa"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "wildride",
+    "gigged"
+   ],
+   "reason": "Wild Ride, Uber'in ve Travis Kalanick'in yükselişini içeriden anlatır. Gigged, Uber gibi platformlarda çalışan düşük ücretli işçilerin zor durumunu inceler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/544604/wild-ride-by-adam-lashinsky/",
+     "https://www.publishersweekly.com/9781250097897"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2017/longlist/wild-ride-by-adam-lashinsky/",
+     "https://www.kirkusreviews.com/book-reviews/sarah-kessler/gigged/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "facebookeffect",
+   "then": "chaosmonkeys",
+   "why": "The Facebook Effect, Facebook'un tarihini ve topluma etkisini anlatır. Bu bilgi, şirketin halka arz öncesi yıllarını anlamayı kolaylaştırır.",
+   "next": "Chaos Monkeys, Facebook'ta halka arzdan önce çalışan birinin anısıdır. Reklam teknolojisinin nasıl işlediğini içeriden anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Facebook_Effect",
+     "https://en.wikipedia.org/wiki/Chaos_Monkeys"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/shortlist/the-facebook-effect-by-david-kirkpatrick/",
+     "https://ig.ft.com/sites/business-book-award/books/2016/longlist/chaos-monkeys-by-antonio-garcia-martinez/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "secondmachineage",
+    "riseoftherobots"
+   ],
+   "reason": "İkinci Makine Çağı, teknolojinin refahı artırırken eşitsizliği de büyüttüğünü gösterir. Robotların Yükselişi, eğitimin yetmeyeceğini söyler ve temel gelir önerir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Second_Machine_Age",
+     "https://en.wikipedia.org/wiki/Rise_of_the_Robots_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2014/shortlist/the-second-machine-age-by-erik-brynjolfsson-and-andrew-mcafee/",
+     "https://ig.ft.com/sites/business-book-award/books/2015/winner/the-rise-of-the-robots-by-martin-ford/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "digitalgold",
+   "then": "easymoney",
+   "why": "Digital Gold, Bitcoin'in doğuşunu ve yeni bir para kurmaya çalışan ilk kişileri anlatır. Bu tarih, sonraki kripto çılgınlığını anlamaya zemin hazırlar.",
+   "next": "Easy Money, kripto paranın yükselişini ve çöküşünü eleştirel bir gözle anlatır. Kitap sahtekârlıkları ve fırsatçıları izler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguin.co.uk/books/275412/digital-gold-by-popper-nathaniel/9780241180990",
+     "https://www.abramsbooks.com/product/easy-money_9781419766398/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2015/shortlist/digital-gold-by-nathaniel-popper/",
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/easy-money-by-ben-mckenzie-and-jacob-silverman/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "howmusicgotfree",
+    "free"
+   ],
+   "reason": "How Music Got Free, MP3'ün ve korsan paylaşımın müzik sektörünü nasıl sarstığını anlatır. Bedava, korsanlıkla bedavaya dönen müzik gibi ürünlerden nasıl para kazanılacağını inceler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/How_Music_Got_Free",
+     "https://en.wikipedia.org/wiki/Free:_The_Future_of_a_Radical_Price"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/stephen-witt/how-music-got-free/",
+     "https://podcast.cdbaby.com/2010/03/086-chris-anderson-%E2%80%93-all-about-free/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "cultoftheamateur",
+    "remix"
+   ],
+   "reason": "The Cult of the Amateur, remikslerin telif hakkını ve yazarlığı tehdit ettiğini savunur. Keen'in eleştirdiği Lessig, Remix'te bu kültürün ticaretle birlikte yaşayabileceğini anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Cult_of_the_Amateur",
+     "https://en.wikipedia.org/wiki/Remix_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.archive.org/web/20071101042922/http://www.lessig.org/blog/2007/05/keens_the_cult_of_the_amateur.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "herecomeseverybody",
+    "cultoftheamateur"
+   ],
+   "reason": "Here Comes Everybody, internetin insanlara kurum olmadan birlikte iş yapma gücü verdiğini anlatır. The Cult of the Amateur ise amatör katkıların kültürü zayıflattığını savunur.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Here_Comes_Everybody_(book)",
+     "https://en.wikipedia.org/wiki/The_Cult_of_the_Amateur"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.villagevoice.com/clay-shirky-celebrates-mob-rule/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "herecomeseverybody",
+    "wikinomics"
+   ],
+   "reason": "Here Comes Everybody, Vikipedi gibi örneklerle kurumsuz örgütlenmeyi anlatır. Vikinomi, şirketlerin kitlesel iş birliğini ve açık kaynağı nasıl kullandığını inceler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Here_Comes_Everybody_(book)",
+     "https://en.wikipedia.org/wiki/Wikinomics"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/300615/here-comes-everybody-by-clay-shirky/",
+     "https://ijoc.org/index.php/ijoc/article/download/250/125"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "wikinomics",
+   "then": "macrowikinomics",
+   "why": "Vikinomi, kitlesel iş birliğinin şirketleri nasıl değiştirdiğini anlatır. MacroWikinomics aynı yazarların bu kitaba yazdığı devam kitabıdır.",
+   "next": "MacroWikinomics, kitlesel iş birliği fikrini şirketlerden eğitime, bilime ve devlete taşır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wikinomics"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/macrowikinomics-by-don-tapscott-and-anthony-williams/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "powerhouse",
+    "chipwar"
+   ],
+   "reason": "The Powerhouse, gelişmiş pillerin ülkeler arası rekabetini ve lityum iyon pilin gelişimini anlatır. Chip War, benzer bir rekabeti yarı iletken çipler için ABD ve Çin üzerinden anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Steve_LeVine",
+     "https://www.kirkusreviews.com/book-reviews/steve-levine/the-powerhouse/",
+     "https://en.wikipedia.org/wiki/Chip_War"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL19993194W.json",
+     "https://ig.ft.com/sites/business-book-award/books/2022/winner/chip-war-by-chris-miller/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "zoom",
+    "powerhouse"
+   ],
+   "reason": "Zoom, geleceğin arabasını hangi yakıtın çalıştıracağı yarışını anlatır. The Powerhouse, temiz ulaşım için önemli olan lityum iyon pilin gelişimini anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijay_Vaitheeswaran",
+     "https://www.kirkusreviews.com/book-reviews/steve-levine/the-powerhouse/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2007/shortlist/zoom-by-iain-carson-and-vijay-vaitheeswaran/",
+     "https://openlibrary.org/works/OL19993194W.json"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "bigdata",
+    "dragnetnation"
+   ],
+   "reason": "Big Data, büyük verinin fırsatlarını ve gizlilik risklerini anlatır. Dragnet Nation, her şeyi kaydeden gözetimi anlatır ve yazar bundan kaçmayı dener.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/viktor-mayer-schonberger/big-data/",
+     "https://www.kirkusreviews.com/book-reviews/julia-angwin/dragnet-nation/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.reit.com/news/reit-magazine/may-june-2013/kenneth-cukier-explains-why-big-data-big-deal",
+     "https://www.latimes.com/books/jacketcopy/la-ca-jc-julia-angwin-20140309-story.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "dragnetnation",
+    "ageofsurveillancecapitalism"
+   ],
+   "reason": "Dragnet Nation, yazarın her yerdeki gözetimden kendi verisini korumaya çalışmasını anlatır. Gözetleme Kapitalizmi Çağı, bu gözetimi Google ve Meta'nın iş modeli olarak açıklar.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/julia-angwin/dragnet-nation/",
+     "https://en.wikipedia.org/wiki/The_Age_of_Surveillance_Capitalism"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.latimes.com/books/jacketcopy/la-ca-jc-julia-angwin-20140309-story.html",
+     "https://www.theguardian.com/technology/2019/jan/20/shoshana-zuboff-age-of-surveillance-capitalism-google-facebook"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "search",
+   "then": "ageofsurveillancecapitalism",
+   "why": "The Search, arama motorlarının tarihini ve Google'ın rakipleri arasından yükselişini anlatır. Bu tarih, Google'ın sonraki veri işini anlamaya zemin hazırlar.",
+   "next": "Gözetleme Kapitalizmi Çağı, Google'ı gözetim kapitalizminin öncüsü sayar. Kitap, kullanıcı verisine dayanan hedefli reklamı eleştirir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/John_Battelle",
+     "https://en.wikipedia.org/wiki/The_Age_of_Surveillance_Capitalism"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2005/shortlist/the-search-by-john-battelle/",
+     "https://www.theguardian.com/technology/2019/jan/20/shoshana-zuboff-age-of-surveillance-capitalism-google-facebook"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "spiralmodelofsoftwaredevelopmentandenhancement",
+    "newnewproductdevelopmentgame"
+   ],
+   "reason": "1986'da çıkan iki makale de sıralı ürün geliştirmeye seçenek önerir. Boehm riske göre dönen sarmal döngüleri, Takeuchi ile Nonaka tek ekipli rugby yaklaşımını savunur.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Spiral_model",
+     "https://en.wikipedia.org/wiki/Scrum_(software_development)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbr.org/1986/01/the-new-new-product-development-game",
+     "https://de.wikipedia.org/wiki/Spiralmodell"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whosayselephantscantdance",
+    "hitrefresh"
+   ],
+   "reason": "Who Says Elephants Can't Dance?, Gerstner'in IBM'i nasıl dönüştürdüğünü anlatır. Hit Refresh, Nadella'nın Microsoft'un şirket kültürünü değiştirme fikirlerini anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lou_Gerstner",
+     "https://en.wikipedia.org/wiki/Hit_Refresh"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780062652508",
+     "https://toplukatalog.tr/index.php?cwid=3&keyword=Gerstner%2C+Louis+V.&tokat_search_field=3&language%5b%5d=tur&order=0"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fastsecond",
+    "innovatorsdilemma"
+   ],
+   "reason": "Yenilikçinin İkilemi, büyük şirketlerin yeni teknolojiyle gelen girişimlere pazar kaptırdığını anlatır. Fast Second, büyük şirketlerin radikal yeniliği atlayıp yeni pazarı sonradan ele geçirebileceğini savunur.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma",
+     "https://en.wikipedia.org/wiki/Constantinos_Markides"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2005/shortlist/fast-second-by-constantinos-markides-and-paul-geroski/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "beyondthecore",
+    "goodtogreat"
+   ],
+   "reason": "İyiden Mükemmel Şirkete, şirketin bildiği tek büyük şeye bağlı kalmasını kirpi fikriyle anlatır. Beyond the Core, ana işini tam kullanan şirketin komşu alanlara nasıl büyüyeceğini inceler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Good_to_Great",
+     "https://en.wikipedia.org/wiki/Chris_Zook"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.jimcollins.com/concepts/the-hedgehog-concept.html",
+     "https://www.bain.com/insights/books/beyond-the-core/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "competitivestrategy",
+   "then": "deltaproject",
+   "why": "Rekabet Stratejisi, sektördeki rekabeti Porter'ın beş gücüyle inceler. Delta modeli bu rekabet odağı yerine müşteriyle bağ kurmayı öne alır.",
+   "next": "Delta Projesi, Porter'ın rakip odaklı bakışına karşı müşteriyle bağı merkeze alan bir model sunar.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Competitive_Strategy",
+     "https://en.wikipedia.org/wiki/Delta_Model"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://mitsloan.mit.edu/ideas-made-to-matter/delta-model-how-arnoldo-hax-reprioritized-corporate-strategy"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lordsofstrategy",
+    "competitivestrategy"
+   ],
+   "reason": "The Lords of Strategy, Porter dahil strateji düşüncesini kuran danışman ve yazarların tarihini anlatır. Rekabet Stratejisi, Porter'ın sektörleri beş güçle inceleyen modelini sunar.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Lords_of_Strategy",
+     "https://en.wikipedia.org/wiki/Competitive_Strategy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/the-lords-of-strategy-by-walter-kiechel/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "competitivestrategy",
+   "then": "competitiveadvantageofnations",
+   "why": "Rekabet Stratejisi, Porter'ın beş güç modelini sunar. The Competitive Advantage of Nations bu fikirleri ülke düzeyindeki elmas modeline taşır.",
+   "next": "Porter bu kitapta beş güç ve değer zinciri fikirlerini ülkelerin rekabetine uygular. Elmas modeli ve kümeler bu kitapla yayılır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Diamond_model",
+     "https://en.wikipedia.org/wiki/Business_cluster",
+     "https://en.wikipedia.org/wiki/Competitive_Strategy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbr.org/1990/03/the-competitive-advantage-of-nations"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "competitiveadvantage",
+   "then": "endofcompetitiveadvantage",
+   "why": "Rekabet Avantajı, üstün performansı yaratıp sürdürmeyi değer zinciriyle anlatır. McGrath'in kitabı bu sürdürülebilir üstünlük fikrine karşı çıkar.",
+   "next": "The End of Competitive Advantage, kalıcı üstünlük fikri yerine işle aynı hızda değişen stratejiyi önerir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Michael_Porter",
+     "https://en.wikipedia.org/wiki/Rita_Gunther_McGrath"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2013/longlist/the-end-of-competitive-advantage-by-rita-gunther-mcgrath/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "managingacrossborders",
+    "designingtheglobalcorporation"
+   ],
+   "reason": "Managing Across Borders, küresel, çok uluslu ve uluslararası yetenekleri birleştiren ulus ötesi şirketi önerir. Designing the Global Corporation, şirkete uygun küresel yapıyı seçmeyi örneklerle anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sumantra_Ghoshal",
+     "https://www.wiley.com/en-us/Designing+the+Global+Corporation-p-9780787952754"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jaygalbraith.com/designing-the-global-corporation/",
+     "https://www.researchgate.net/publication/373238248_Designing_Global_Organizations"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "futureofcompetition",
+    "democratizinginnovation"
+   ],
+   "reason": "The Future of Competition, değerin şirket ve müşteri tarafından birlikte yaratılmasını anlatır. Democratizing Innovation, birçok yeniliği üreticilerin değil kullanıcıların yaptığını gösterir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Co-creation",
+     "https://en.wikipedia.org/wiki/Eric_von_Hippel"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Eric_von_Hippel"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "capitalismsocialismanddemocracy",
+   "then": "creativedestruction",
+   "why": "Schumpeter, yeniliğin eski şirketlerin değerini yıkarken büyümeyi sürdürdüğünü anlatır. Creative Destruction adını ve çıkış noktasını bu fikirden alır.",
+   "next": "Creative Destruction, Schumpeter'in kavramını adına taşır. Kitap, uzun ömürlü şirketlerin piyasanın gerisinde kaldığını savunur.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Capitalism,_Socialism_and_Democracy",
+     "https://en.wikipedia.org/wiki/Creative_destruction"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/54982/creative-destruction-by-richard-foster-and-sarah-kaplan/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "builttolast",
+    "creativedestruction"
+   ],
+   "reason": "Kalıcı Olmak, uzun yaşayan vizyoner şirketleri yakın rakipleriyle karşılaştırır. Creative Destruction ise kalıcı olmak için kurulmuş şirketlerin piyasanın gerisinde kaldığını savunur.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Built_to_Last:_Successful_Habits_of_Visionary_Companies",
+     "https://en.wikipedia.org/wiki/Creative_destruction"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/54982/creative-destruction-by-richard-foster-and-sarah-kaplan/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "evachallenge",
+    "balancedscorecard"
+   ],
+   "reason": "The EVA Challenge, kârdan sermayenin maliyetini düşen tek bir parasal ölçüyü anlatır. Balanced Scorecard ise finansal ölçülerin yanına müşteri, süreç ve öğrenme ölçülerini ekler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Economic_value_added",
+     "https://en.wikipedia.org/wiki/Balanced_scorecard"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "experimentationmatters",
+    "leanstartup"
+   ],
+   "reason": "Experimentation Matters, yenilikte deneylerin ve yeni teknolojilerin gücünü inceler. Yalın Startup, ürünü hızlı prototip ve doğrulanmış öğrenmeyle geliştirmeyi önerir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stefan_Thomke",
+     "https://en.wikipedia.org/wiki/The_Lean_Startup"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nehrlich.com/blog/2005/02/13/experimentation-matters-by-stefan-thomke/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "execution",
+    "knowingdoinggap"
+   ],
+   "reason": "Execution, işleri sonuca ulaştırmayı bir yönetim disiplini olarak anlatır. The Knowing-Doing Gap, akıllı şirketlerin bilgiyi nasıl eyleme çevirdiğini inceler.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Larry_Bossidy",
+     "https://en.wikipedia.org/wiki/Jeffrey_Pfeffer"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gsb.stanford.edu/faculty-research/books/knowing-doing-gap-how-smart-companies-turn-knowledge-action"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "独行道dokkodothewayofwalkingalone",
+    "五輪書gorinnosho"
+   ],
+   "reason": "Dokkōdō, Musashi'nin ölümünden bir hafta önce yazdığı 21 kuraldır. Musashi bu metni Beş Çember Kitabı ile birlikte öğrencisi Terao Magonojō'ya verdi.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Dokk%C5%8Dd%C5%8D"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/%E7%8B%AC%E8%A1%8C%E9%81%93"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "bookoffiveringsagraphicnovelillustrated",
+   "then": "五輪書gorinnosho",
+   "why": "Resimli uyarlama, Beş Çember Kitabı'nı William Scott Wilson çevirisine dayanarak çizgi romanla anlatır. Bu kolay giriş, asıl metni okumayı kolaylaştırır.",
+   "next": "Beş Çember Kitabı, bu çizgi romanın dayandığı Musashi'nin asıl metnidir.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.shambhala.com/products/book-of-five-rings-a-graphic-novel"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "completemusashithebookoffiveringsandotherworks",
+    "musashiroman"
+   ],
+   "reason": "The Complete Musashi, Musashi'nin kendi yazdıklarının yeni çevirisidir. Yoshikawa'nın Musashi romanı ise aynı kılıç ustasının hayatını roman olarak anlatır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings",
+     "https://en.wikipedia.org/wiki/Musashi_(novel)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.tuttlepublishing.com/japan/the-complete-musashi-the-book-of-five-rings-and-other-works"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "مقدمةابنخلدونmukaddime",
+    "whatishistory"
+   ],
+   "reason": "Mukaddime, olayları sıralamanın ötesine geçip toplumların yükseliş ve çöküş nedenlerini arar. Tarih Nedir?, tarihçinin olayları nasıl seçtiğini ve nedenleri nasıl açıkladığını tartışır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Muqaddimah",
+     "https://en.wikipedia.org/wiki/What_Is_History%3F"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://islamansiklopedisi.org.tr/mukaddime--ibn-haldun"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "33strategiesofwar",
+    "48lawsofpower"
+   ],
+   "reason": "İktidar, tarihteki güçlü kişilerden güç kazanma kuralları çıkarır. 33 Stratejide Savaş, Greene'in aynı öne geçme konusunu savaş dersleriyle ele alır.",
+   "batch": "bag-4",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_48_Laws_of_Power",
+     "https://www.independent.co.uk/arts-entertainment/books/reviews/the-33-strategies-of-war-by-robert-greene-6107606.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-4",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/291190/the-33-strategies-of-war-by-robert-greene/"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }
