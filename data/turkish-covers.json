@@ -4290,5 +4290,19 @@
     "checkedAt": "2026-12-12",
     "scope": "Türkçe baskı kapağı",
     "matchMethod": "isbn-on-source-page"
+  },
+  "smartchoices": {
+    "src": "covers/tr-smartchoices.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:266417/wi:500/wh:4320d0445",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/karar-verme-sanati/24702.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Karar Verme Sanatı",
+    "author": "J. S. Hammond, R. L. Keeney, H. Raiffa",
+    "publisher": "Beyaz Yayınları",
+    "isbn": "9789758261659",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı",
+    "matchMethod": "isbn-on-source-page"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "12 Aralık 2026",
+  "updated": "13 Aralık 2026",
   "learningFocus": {
     "goal": "Strateji, kurumsal strateji, iş yönetimi, yöneticilik, iletişim ve ilişkiler alanlarında kendini geliştirmek.",
     "categories": {
@@ -16,7 +16,7 @@
       "ethics": 0.5
     }
   },
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-13",
   "readingGuides": {
     "note": "Kitap Atlası için hazırlanmış editoryal okuma amaçları ve isteğe bağlı sıralar. Kaynakların zorunlu önkoşul iddiası değildir. Kitaba özel not bulunmayan eserler için mevcut konu etiketlerinden açıkça belirtilen bir çalışma amacı üretilir.",
     "purposes": {
@@ -26069,7 +26069,7 @@
     {
       "id": "smartchoices",
       "title": "Smart Choices",
-      "titleTr": "",
+      "titleTr": "Karar Verme Sanatı",
       "author": "John S. Hammond, Ralph L. Keeney & Howard Raiffa",
       "aliases": [],
       "years": [
@@ -26086,28 +26086,82 @@
           "source": "https://personalmba.com/review/smart-choices/",
           "award": null,
           "awardYear": null
+        },
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-13",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sipariş etti. Gelecek baskı, Şebnem Özkan çevirisiyle Beyaz Yayınları’nın Karar Verme Sanatı’dır.",
+          "role": "Sipariş"
         }
       ],
-      "notes": [],
+      "notes": [
+        {
+          "text": "Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sipariş etti. Gelecek baskı, Şebnem Özkan çevirisiyle Beyaz Yayınları’nın Karar Verme Sanatı’dır.",
+          "source": "Raftaki kitaplar · Sipariş"
+        }
+      ],
       "editions": [],
       "origins": [
-        "atlas"
+        "atlas",
+        "shelfphotos"
       ],
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Smart choices",
-        "author": "Hammond, John S., John S. Hammond, Ralph L. Keeney, Howard Raiffa",
-        "publisher": "Broadway Books",
-        "isbn": "0875848575",
-        "imageUrl": "https://covers.openlibrary.org/b/id/668157-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL3950658M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/34284e933d3257e1.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-smartchoices.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:266417/wi:500/wh:4320d0445",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/karar-verme-sanati/24702.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Karar Verme Sanatı",
+        "author": "J. S. Hammond, R. L. Keeney, H. Raiffa",
+        "publisher": "Beyaz Yayınları",
+        "isbn": "9789758261659",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-karar-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/karar-verme-sanati/24702.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-karar-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.amazon.com.tr/dp/9758261657",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitantik.com/product/Karar-Verme-Sanati_1br9qfymqfa5n2m18d6",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitantik.com/product/KARAR-VERME-SANATI_0z8kgltjjy88oll1uro",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Karar Verme Sanatı",
+          "publisher": "Beyaz Yayınları",
+          "isbn": "9789758261659",
+          "translators": [
+            "Şebnem Özkan"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Harvard Business School Press",
@@ -26115,16 +26169,18 @@
       "addedAt": "2026-09-26",
       "slugAuthor": "John S. Hammond et al",
       "collectionIds": [
-        "pmba"
+        "pmba",
+        "raf-fotograflari"
       ],
       "groupIds": [
-        "pmba:10"
+        "pmba:10",
+        "raf-fotograflari:2026-12-13"
       ],
       "pageCounts": {
-        "9780875848570": {
-          "pages": 242,
-          "sourceUrl": "https://openlibrary.org/isbn/9780875848570",
-          "sourceName": "Open Library"
+        "9789758261659": {
+          "pages": 234,
+          "sourceUrl": "https://www.amazon.com.tr/dp/9758261657",
+          "sourceName": "amazon.com.tr"
         }
       }
     },
@@ -114464,7 +114520,7 @@
       "id": "raf-fotograflari",
       "title": "Raftaki kitaplar",
       "short": "Raftaki kitaplar",
-      "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı ya da adlarını bir listeye yazdı. Kitaplar fotoğrafın ya da listenin günüyle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
+      "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da sipariş ettiği kitabın sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
       "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
       "context": {
         "purpose": "Rafta duran kitapları katalogda bulmak ve aynı konudaki öteki kitaplarla ilişkilendirmek.",
@@ -114475,10 +114531,11 @@
       "mark": "RF",
       "tag": "Raf fotoğrafı",
       "note": "Rafta bulunmak satın alındı işareti değildir. İşaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı aynı eserdir. Biri Prens, öteki İş Bankası Kültür Yayınları’nın Hükümdar’ıdır. Eser katalogda tek kayıttır.",
-      "count": 59,
+      "count": 60,
       "groupIds": [
         "raf-fotograflari:2026-10-22",
-        "raf-fotograflari:2026-12-12"
+        "raf-fotograflari:2026-12-12",
+        "raf-fotograflari:2026-12-13"
       ],
       "countsAsSelection": false
     },
@@ -115764,6 +115821,12 @@
       "collectionId": "raf-fotograflari",
       "title": "12 Aralık 2026 fotoğrafları ve listesi",
       "count": 45
+    },
+    {
+      "id": "raf-fotograflari:2026-12-13",
+      "collectionId": "raf-fotograflari",
+      "title": "13 Aralık 2026 siparişi",
+      "count": 1
     },
     {
       "id": "sedat-peker-videolari:tavsiye",
@@ -117315,6 +117378,7 @@
     "shelfphotos:howtowinfriends": "howtowinfriendsandinfluencepeople",
     "shelfphotos:howtoreadabook": "howtoreadabook",
     "shelfphotos:thinkingfastandslow": "thinkingfastandslow",
+    "shelfphotos:smartchoices": "smartchoices",
     "peker:birguntekbasina": "birguntekbasina",
     "peker:cyranodebergerac": "cyranodebergerac",
     "peker:fiftyyearsinthesystem": "fiftyyearsinthesystem",
@@ -117461,7 +117525,7 @@
     "managementFounderWorks": 25,
     "managerProgramBooks": 15,
     "managerAreaBooks": 27,
-    "shelfPhotoBooks": 59,
+    "shelfPhotoBooks": 60,
     "pekerVideoBooks": 31,
     "stoicBooks": 6,
     "grandStrategyBooks": 9

@@ -2,9 +2,9 @@
  "id": "raf-fotograflari",
  "title": "Raftaki kitaplar",
  "short": "Raftaki kitaplar",
- "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı ya da adlarını bir listeye yazdı. Kitaplar fotoğrafın ya da listenin günüyle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
+ "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da sipariş ettiği kitabın sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
  "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
- "checkedAt": "2026-12-12",
+ "checkedAt": "2026-12-13",
  "context": {
   "purpose": "Rafta duran kitapları katalogda bulmak ve aynı konudaki öteki kitaplarla ilişkilendirmek.",
   "criterion": "Fotoğrafta sırtı okunan ve listede adı yazan her kitap alındı. Adı okunmayan kitaplar alınmadı. Katalogda zaten olan bir eser yeni bir kayıt olmaz, bu kümeye katılır. Türkçe baskı yalnız iki ayrı sitede doğrulandığında gösterilir.",
@@ -19,6 +19,10 @@
   {
    "id": "2026-12-12",
    "title": "12 Aralık 2026 fotoğrafları ve listesi"
+  },
+  {
+   "id": "2026-12-13",
+   "title": "13 Aralık 2026 siparişi"
   }
  ],
  "books": [
@@ -1401,6 +1405,13 @@
    "role": "Raf",
    "existingId": "thinkingfastandslow",
    "reason": "Rafta Varlık Yayınları baskısıyla."
+  },
+  {
+   "key": "smartchoices",
+   "group": "2026-12-13",
+   "role": "Sipariş",
+   "existingId": "smartchoices",
+   "reason": "Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sipariş etti. Gelecek baskı, Şebnem Özkan çevirisiyle Beyaz Yayınları’nın Karar Verme Sanatı’dır."
   }
  ],
  "links": [

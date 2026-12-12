@@ -1,6 +1,6 @@
 {
  "note": "Each cover's real resolution and, where one existed, the larger copy of the same image from the same source that replaced it. Written by scripts/upgrade-covers.py.",
- "checkedAt": "2026-12-12",
+ "checkedAt": "2026-12-13",
  "target": 540,
  "covers": {
   "covers/00300821ba7a54b2.jpg": {
@@ -1521,21 +1521,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/1150182-L.jpg?default=false",
     "hashDistance": 1
-   }
-  },
-  "covers/34284e933d3257e1.jpg": {
-   "bookId": "smartchoices",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 316,
-    "effective": 316,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/668157-L.jpg?default=false",
-    "hashDistance": 2
    }
   },
   "covers/34ef0a1529492db4.jpg": {
@@ -12227,6 +12212,22 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:4491/wi:1600",
     "hashDistance": 4
+   }
+  },
+  "covers/tr-smartchoices.jpg": {
+   "bookId": "smartchoices",
+   "from": {
+    "width": 500,
+    "effective": 300,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:266417/wi:1600",
+    "hashDistance": 0
    }
   },
   "covers/tr-smartestguysintheroom.jpg": {

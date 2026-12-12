@@ -12302,6 +12302,47 @@
         ],
         "year": 2023
       }
+    },
+    "smartchoices": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-karar-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/karar-verme-sanati/24702.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-karar-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/9758261657",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitantik.com/product/Karar-Verme-Sanati_1br9qfymqfa5n2m18d6",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitantik.com/product/KARAR-VERME-SANATI_0z8kgltjjy88oll1uro",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Karar Verme Sanatı",
+        "publisher": "Beyaz Yayınları",
+        "isbn": "9789758261659",
+        "translators": [
+          "Şebnem Özkan"
+        ]
+      }
     }
   }
 }
