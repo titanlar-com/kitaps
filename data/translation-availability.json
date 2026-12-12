@@ -9610,6 +9610,44 @@
           "Gökçesu Tamer"
         ]
       }
+    },
+    "blackswan": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/siyah-kugu-olasiliksiz-gorunenin-etkisi/114313.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Siyah+ku%C4%9Fu+Taleb&tokat_search_field=1&language%5b%5d=tur&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Siyah+Ku%C4%9Fu+Taleb",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Siyah Kuğu - Olasılıksız Görünenin Etkisi",
+        "publisher": "VARLIK YAYINLARI",
+        "isbn": "9789754344141",
+        "translators": [
+          "Osman Deniztekin",
+          "Nazan Arıbaş Erbil"
+        ]
+      }
     }
   }
 }
