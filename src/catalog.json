@@ -34331,7 +34331,7 @@
     {
       "id": "bignine",
       "title": "The Big Nine",
-      "titleTr": "",
+      "titleTr": "Dokuz Dünya Devi: Teknoloji Devleri ve Onların Düşünen Makineleri İnsanlığı Nasıl Tahrip Edebilir?",
       "author": "Amy Webb",
       "aliases": [],
       "years": [
@@ -34368,6 +34368,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=Amy+Webb&tokat_search_field=1&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/dokuz-dunya-devi-teknoloji-devleri-ve-onlarin-dusunen-makineleri-insanligi-nasil-tahrip-edebilir/592714.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/dokuz-dunya-devi/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001938616001",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9786257631433",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Dokuz Dünya Devi: Teknoloji Devleri ve Onların Düşünen Makineleri İnsanlığı Nasıl Tahrip Edebilir?",
+          "publisher": "Kronik Kitap",
+          "isbn": "9786257631433",
+          "translators": [
+            "Duygu Dalgakıran"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "PublicAffairs",
@@ -39767,7 +39808,7 @@
     {
       "id": "bigdata",
       "title": "Big Data",
-      "titleTr": "",
+      "titleTr": "Büyük Veri: Yaşama, Çalışma ve Düşünme Şeklimizi Dönüştürecek Bir Devrim",
       "author": "Viktor Mayer-Schönberger, Kenneth Cukier",
       "aliases": [],
       "years": [
@@ -39804,6 +39845,51 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=Mayer-Sch%C3%B6nberger&tokat_search_field=1&order=0&wildcard=1&library=",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/buyuk-veri-yasama-calisma-ve-dusunme-seklimizi-donusturecek-bir-devrim/306144.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/buyuk-veri/viktor-mayer-schonberger/edebiyat/deneme-yazin/urunno=0000000446432",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/buyuk-veri-yasama-calisma-ve-dusunme-seklimizi-donusturecek-bir-devrim-viktor-mayer-schonberger-kenneth-cukier-kitap44277893.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=b%C3%BCy%C3%BCk+veri+cukier",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Büyük Veri: Yaşama, Çalışma ve Düşünme Şeklimizi Dönüştürecek Bir Devrim",
+          "publisher": "Paloma Yayınları",
+          "isbn": "9786058597013",
+          "translators": [
+            "Banu Erol"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Houghton Mifflin Harcourt",
