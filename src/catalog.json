@@ -79202,7 +79202,9 @@
       "title": "Capitalism, Socialism and Democracy",
       "titleTr": "Kapitalizm, Sosyalizm ve Demokrasi",
       "author": "Joseph A. Schumpeter",
-      "aliases": [],
+      "aliases": [
+        "Kapitalizm, Sosyalizm ve Demokrasi"
+      ],
       "years": [
         1942
       ],
@@ -79232,21 +79234,33 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "en",
-      "cover": {
-        "src": "covers/originals-capitalismsocialismanddemocracy.jpg",
-        "imageUrl": "https://covers.openlibrary.org/b/isbn/9780061330087-L.jpg",
-        "sourceUrl": "https://openlibrary.org/isbn/9780061330087",
-        "sourceName": "Open Library",
-        "title": "Capitalism, Socialism and Democracy",
-        "author": "Joseph A. Schumpeter",
-        "publisher": "Harper Perennial",
-        "isbn": "9780061330087",
-        "language": "en",
-        "checkedAt": "2026-10-21",
-        "scope": "Uluslararası baskı kapağı"
+      "verifiedEdition": {
+        "title": "Kapitalizm, Sosyalizm ve Demokrasi",
+        "isbn": "9786057389732",
+        "publisher": "Serbest Kitaplar",
+        "translators": [
+          "Mustafa Acar"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kapitalizm-sosyalizm-ve-demokrasi/630901.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.bkmkitap.com/arama?q=9786057389732",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-12",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve bkmkitap.com aynı ISBN’i (9786057389732) gösteriyor. Yayınevi: Serbest Kitaplar. Çevirmen: Mustafa Acar. Eski bir çevirisi de var: Varlık Yayınları, 1981, çeviren Tunay Akoğlu."
       },
-      "sourceIssue": {
-        "note": "Türkçe çevirileri var (Varlık Yayınları, 1981, çeviren Tunay Akoğlu; daha yeni baskılar), ancak güncel bir baskının künyesi iki ayrı sitede doğrulanamadı."
+      "cover": {
+        "src": "covers/originals-capitalismsocialismanddemocracy-tr.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11629425",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kapitalizm-sosyalizm-ve-demokrasi/630901.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kapitalizm, Sosyalizm ve Demokrasi",
+        "author": "Joseph A. Schumpeter",
+        "publisher": "Serbest Kitaplar",
+        "isbn": "9786057389732",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
       },
       "translationResearch": {
         "status": "available",
@@ -79301,14 +79315,7 @@
       ],
       "groupIds": [
         "ozgun-kaynaklar:strateji"
-      ],
-      "pageCounts": {
-        "9780061330087": {
-          "pages": 448,
-          "sourceUrl": "https://openlibrary.org/isbn/9780061330087",
-          "sourceName": "Open Library"
-        }
-      }
+      ]
     },
     {
       "id": "sciencestrategyandwar",

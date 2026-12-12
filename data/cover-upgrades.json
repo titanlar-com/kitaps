@@ -10817,13 +10817,14 @@
    },
    "status": "kept"
   },
-  "covers/originals-capitalismsocialismanddemocracy.jpg": {
+  "covers/originals-capitalismsocialismanddemocracy-tr.jpg": {
    "bookId": "capitalismsocialismanddemocracy",
    "from": {
-    "width": 313,
-    "effective": 313
+    "width": 600,
+    "effective": 600,
+    "watermark": true
    },
-   "status": "kept-no-larger-copy"
+   "status": "kept"
   },
   "covers/originals-changebydesign.jpg": {
    "bookId": "changebydesign",
