@@ -219,7 +219,35 @@
    ],
    "reason": "Üretim örgütlenmesi ve işlerin standartlaştırılması üzerine Taylor’ın öncü çalışması.",
    "year": 1903,
-   "issue": "Türkçe baskısı doğrulanamadı; özgün baskının kapağı henüz eklenmedi."
+   "titleTr": "İşlik Yönetimi",
+   "edition": {
+    "title": "İşlik Yönetimi",
+    "isbn": "9786253740016",
+    "publisher": "Dorlion Yayınları",
+    "translators": [
+     "Selcen Yılmazer"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/islik-yonetimi/680244.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://toplukatalog.tr/index.php?_f=1&cwid=3&keyword=%C4%B0%C5%9Flik+y%C3%B6netimi&tokat_search_field=2&command=Tara",
+    "secondSourceType": "library-catalog",
+    "note": "kitapyurdu.com ve toplukatalog.tr bu çeviriyi gösteriyor. ISBN 9786253740016. Yayınevi: Dorlion Yayınları. Çevirmen: Selcen Yılmazer.",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check"
+   },
+   "cover": {
+    "src": "covers/founders-shopmanagement-tr.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11878319",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/islik-yonetimi/680244.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İşlik Yönetimi",
+    "author": "Frederick Winslow Taylor",
+    "publisher": "Dorlion Yayınları",
+    "isbn": "9786253740016",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "outofthecrisis",
@@ -513,7 +541,7 @@
     "checkedAt": "2026-10-22",
     "scope": "Uluslararası baskı kapağı"
    },
-   "issue": "Türkçe baskı adayı: İşinizi Yeniden Yaratın! (Boyner Yayınları, ISBN 9789757004486). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı."
+   "issue": "Türkçe baskısı var: İşinizi Yeniden Yaratın! (Boyner Yayınları, ISBN 9789757004486). kitapyurdu.com ve nadirkitap.com bu baskıyı gösteriyor. Bu baskının net bir kapak görseli bulunamadı. Bu yüzden sayfa özgün baskının kapağını gösteriyor."
   },
   {
    "key": "littlebigthings",
@@ -527,7 +555,33 @@
    ],
    "reason": "Gündelik yönetim davranışlarının toplam etkisi.",
    "year": 2010,
-   "issue": "Türkçe baskı adayı: Küçük Ama Önemli Şeyler: Mükemmel’e Ulaşmanın 163 Yolu (Boyner Yayınları, çeviren İclal Büyükdevrim Özçelik, ISBN 9789757004608). ISBN, ad ve yayınevi bağımsız bir sayfada birlikte görülemediği için doğrulanmış sayılmadı."
+   "titleTr": "Küçük Ama Önemli Şeyler: Mükemmel’e Ulaşmanın 163 Yolu",
+   "edition": {
+    "title": "Küçük Ama Önemli Şeyler: Mükemmel’e Ulaşmanın 163 Yolu",
+    "isbn": "9789757004608",
+    "publisher": "Boyner Yayınları",
+    "translators": [],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kucuk-ama-onemli-seyler-mukemmele-ulasmanin-163-yolu/243321.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/kucuk-ama-onemli-seyler-mukemmel-e-ulasmanin-163-yolu-tom-peters-kitap13059225.html",
+    "secondSourceType": "retailer",
+    "note": "kitapyurdu.com ve nadirkitap.com bu çeviriyi gösteriyor. ISBN 9789757004608. Yayınevi: Boyner Yayınları. Çevirmen iki sitede birlikte görülemedi.",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check"
+   },
+   "cover": {
+    "src": "covers/founders-littlebigthings-tr.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:173609",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kucuk-ama-onemli-seyler-mukemmele-ulasmanin-163-yolu/243321.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Küçük Ama Önemli Şeyler: Mükemmel’e Ulaşmanın 163 Yolu",
+    "author": "Tom Peters",
+    "publisher": "Boyner Yayınları",
+    "isbn": "9789757004608",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "innovatorsdilemma",

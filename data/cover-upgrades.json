@@ -10197,6 +10197,22 @@
     "hashDistance": 4
    }
   },
+  "covers/founders-littlebigthings-tr.jpg": {
+   "bookId": "littlebigthings",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 480,
+    "effective": 480,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:173609/wi:1600",
+    "hashDistance": 1
+   }
+  },
   "covers/founders-managementtasksresponsibilitiespractices.jpg": {
    "bookId": "managementtasksresponsibilitiespractices",
    "from": {
@@ -10220,6 +10236,22 @@
     "effective": 363
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/founders-shopmanagement-tr.jpg": {
+   "bookId": "shopmanagement",
+   "from": {
+    "width": 335,
+    "effective": 335,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11878319/wi:1600",
+    "hashDistance": 1
+   }
   },
   "covers/founders-thrivingonchaos.jpg": {
    "bookId": "thrivingonchaos",

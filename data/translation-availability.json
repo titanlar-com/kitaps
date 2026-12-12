@@ -8693,6 +8693,313 @@
         "isbn": "6050950236",
         "translators": []
       }
+    },
+    "leadershipbs": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/liderlik-efsaneler-ve-gercekler/622944.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786257232333",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Liderlik+efsaneler+ve+ger%C3%A7ekler+Pfeffer&tokat_search_field=1&order=0&detailed=1&page=3",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.petakitap.com/urun/liderlik-efsaneler-ve-gercekler-jeffrey-pfeffer-9786257232333",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/liderlik-efsaneler-ve-gercekler/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001991669001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Liderlik : Efsaneler ve Gerçekler",
+        "publisher": "PETA KİTAP YAYINCILIK",
+        "isbn": "9786257232333",
+        "translators": [
+          "Eda Pak"
+        ]
+      }
+    },
+    "leadershipchallenge": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/olaganustu-liderlik-sirketlerde-buyuk-isler-basarmak/337857.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Kouzes+Posner",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=9786054584451&tokat_search_field=4&order=0&detailed=1&page=1",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Olağanüstü Liderlik & Şirketlerde Büyük İşler Başarmak",
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9786054584451",
+        "translators": [
+          "Mirel Benveniste"
+        ]
+      }
+    },
+    "littlebigthings": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kucuk-ama-onemli-seyler-mukemmele-ulasmanin-163-yolu/243321.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Tom+Peters",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=K%C3%BC%C3%A7%C3%BCk+ama+%C3%B6nemli+%C5%9Feyler+Peters&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kucuk-ama-onemli-seyler-mukemmel-e-ulasmanin-163-yolu-tom-peters-kitap13059225.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Küçük Ama Önemli Şeyler: Mükemmel’e Ulaşmanın 163 Yolu",
+        "publisher": "BOYNER YAYINLARI",
+        "isbn": "9789757004608",
+        "translators": []
+      }
+    },
+    "oneminutemanager": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/bir-dakikalik-yonetici-kennetch-blanchard-spencer-johnson-kitap49960659.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara.php?ara=aramayap&kitap_Adi=Bir+Dakika&yazar=Blanchard",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/index.php?cwid=2&keyword=Bir+dakikal%C4%B1k+y%C3%B6netici&tokat_search_field=2&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://toplukatalog.tr/index.php?cwid=2&keyword=Blanchard+Johnson+dakika&tokat_search_field=1&language%5b%5d=tur&order=0",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Bir Dakikalık Yönetici",
+        "publisher": "İlgi Yayıncılık",
+        "isbn": "",
+        "translators": [
+          "Duygu Uğur"
+        ],
+        "isbnUnavailable": true
+      }
+    },
+    "playingtowin": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kazanmak-icin-oynamak-strateji-nasil-yaratilir-ve-uygulanir/580333.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Kazanmak+%C4%B0%C3%A7in+Oynamak",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/index.php?cwid=2&keyword=Kazanmak+i%C3%A7in+oynamak&tokat_search_field=2&order=0",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Kazanmak İçin Oynamak: Strateji Nasıl Yaratılır ve Uygulanır",
+        "publisher": "Modus Kitap",
+        "isbn": "9786056825149",
+        "translators": [
+          "Meriç Aydonat"
+        ]
+      }
+    },
+    "rightkindofwrong": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hata-yap-dogru-yap/772288.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/hata-yap-dogru-yap",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/hata-yap-dogru-yap-basarisizligi-basariya-donusturmenin-bilimi/amy-edmondson/basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002249391001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hata Yap Doğru Yap",
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9786255813107",
+        "translators": [
+          "Yasemin Fletcher"
+        ]
+      }
+    },
+    "shopmanagement": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/islik-yonetimi/680244.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/yazar/frederick-winslow-taylor/84178.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/index.php?_f=1&cwid=3&keyword=%C4%B0%C5%9Flik+y%C3%B6netimi&tokat_search_field=2&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "İşlik Yönetimi",
+        "publisher": "DORLİON YAYINLARI",
+        "isbn": "9786253740016",
+        "translators": [
+          "Selcen Yılmazer"
+        ]
+      }
+    },
+    "smallgiants": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kucuk-devler/104260.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/index.php?_f=1&cwid=3&keyword=Burlingham&tokat_search_field=3&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Küçük Devler",
+        "publisher": "LEDO YAYINCILIK",
+        "isbn": "9789756110140",
+        "translators": [
+          "Ferhan Sevilir"
+        ]
+      }
     }
   }
 }
