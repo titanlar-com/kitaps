@@ -1,6 +1,21 @@
 {
   "schemaVersion": 1,
   "updated": "16 Kasım 2026",
+  "learningFocus": {
+    "goal": "Strateji, kurumsal strateji, iş yönetimi, yöneticilik, iletişim ve ilişkiler alanlarında kendini geliştirmek.",
+    "categories": {
+      "strategy": 1,
+      "management": 1,
+      "communication": 1,
+      "enterprise": 0.5,
+      "marketing": 0.5,
+      "psychology": 0.5,
+      "systems": 0.5,
+      "innovation": 0.5,
+      "politics": 0.5,
+      "ethics": 0.5
+    }
+  },
   "updatedOn": "2026-11-16",
   "readingGuides": {
     "note": "Kitap Atlası için hazırlanmış editoryal okuma amaçları ve isteğe bağlı sıralar. Kaynakların zorunlu önkoşul iddiası değildir. Kitaba özel not bulunmayan eserler için mevcut konu etiketlerinden açıkça belirtilen bir çalışma amacı üretilir.",
@@ -7772,7 +7787,9 @@
         1989
       ],
       "categories": [
-        "productivity"
+        "productivity",
+        "management",
+        "communication"
       ],
       "memberships": [
         {
@@ -10463,7 +10480,8 @@
         2007
       ],
       "categories": [
-        "productivity"
+        "productivity",
+        "management"
       ],
       "memberships": [
         {
@@ -36743,7 +36761,9 @@
         1988
       ],
       "categories": [
-        "productivity"
+        "productivity",
+        "communication",
+        "marketing"
       ],
       "memberships": [
         {
@@ -36836,7 +36856,8 @@
         2004
       ],
       "categories": [
-        "productivity"
+        "productivity",
+        "psychology"
       ],
       "memberships": [
         {
@@ -36950,7 +36971,8 @@
         2003
       ],
       "categories": [
-        "productivity"
+        "productivity",
+        "management"
       ],
       "memberships": [
         {
@@ -39308,7 +39330,8 @@
         2006
       ],
       "categories": [
-        "economy"
+        "economy",
+        "management"
       ],
       "memberships": [
         {
@@ -39395,7 +39418,9 @@
         1996
       ],
       "categories": [
-        "economy"
+        "economy",
+        "strategy",
+        "management"
       ],
       "memberships": [
         {
@@ -39454,7 +39479,8 @@
         2001
       ],
       "categories": [
-        "economy"
+        "economy",
+        "management"
       ],
       "memberships": [
         {
@@ -40052,7 +40078,8 @@
         1995
       ],
       "categories": [
-        "biography"
+        "biography",
+        "management"
       ],
       "memberships": [
         {
@@ -40170,7 +40197,9 @@
         1985
       ],
       "categories": [
-        "biography"
+        "biography",
+        "management",
+        "strategy"
       ],
       "memberships": [
         {
@@ -40230,7 +40259,9 @@
         1992
       ],
       "categories": [
-        "biography"
+        "biography",
+        "management",
+        "enterprise"
       ],
       "memberships": [
         {
@@ -40349,7 +40380,8 @@
         1963
       ],
       "categories": [
-        "biography"
+        "biography",
+        "management"
       ],
       "memberships": [
         {
@@ -40691,7 +40723,9 @@
       ],
       "categories": [
         "biography",
-        "economy"
+        "economy",
+        "marketing",
+        "communication"
       ],
       "memberships": [
         {
@@ -40871,7 +40905,8 @@
       ],
       "categories": [
         "biography",
-        "economy"
+        "economy",
+        "strategy"
       ],
       "memberships": [
         {
@@ -40964,7 +40999,8 @@
       ],
       "categories": [
         "biography",
-        "economy"
+        "economy",
+        "politics"
       ],
       "memberships": [
         {
@@ -89095,32 +89131,32 @@
     {
       "id": "strategy",
       "label": "Strateji ve rekabet",
-      "count": 87
+      "count": 90
     },
     {
       "id": "management",
       "label": "Yönetim ve liderlik",
-      "count": 139
+      "count": 149
     },
     {
       "id": "enterprise",
       "label": "Girişimcilik",
-      "count": 68
+      "count": 69
     },
     {
       "id": "marketing",
       "label": "Pazarlama ve satış",
-      "count": 37
+      "count": 39
     },
     {
       "id": "communication",
       "label": "İletişim ve müzakere",
-      "count": 40
+      "count": 43
     },
     {
       "id": "psychology",
       "label": "Psikoloji ve davranış",
-      "count": 90
+      "count": 91
     },
     {
       "id": "productivity",
@@ -89165,7 +89201,7 @@
     {
       "id": "politics",
       "label": "Siyaset ve jeopolitik",
-      "count": 66
+      "count": 67
     },
     {
       "id": "ethics",

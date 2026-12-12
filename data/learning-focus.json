@@ -1,0 +1,17 @@
+{
+  "note": "Kitaplık sahibinin öğrenme hedefi. Puan kuralının “Öğrenme hedefine uyum” ölçütü bu dosyayı okur. Hedefin kendisi 1, hedefe hizmet eden alan 0,5 değerini alır. Listede olmayan konu 0 değerini alır.",
+  "decidedOn": "2026-12-12",
+  "goal": "Strateji, kurumsal strateji, iş yönetimi, yöneticilik, iletişim ve ilişkiler alanlarında kendini geliştirmek.",
+  "categories": {
+    "strategy": 1,
+    "management": 1,
+    "communication": 1,
+    "enterprise": 0.5,
+    "marketing": 0.5,
+    "psychology": 0.5,
+    "systems": 0.5,
+    "innovation": 0.5,
+    "politics": 0.5,
+    "ethics": 0.5
+  }
+}

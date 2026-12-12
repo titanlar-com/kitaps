@@ -10,15 +10,20 @@ import type { CriterionId, ReadingRankingPolicy } from './types.ts';
 // recommending sources; only a required prerequisite costs points, so the
 // preparation weight shrinks and the rest keep their proportions; difficulty
 // reads the page count; durability tells a lasting classic from a recent book.
+// v4 (owner's decision, 12 December 2026): the owner reads to grow in strategy,
+// corporate strategy, management, leadership, communication and relationships.
+// goalFit measures how directly a book serves that goal and is the largest
+// criterion; the other five keep their v3 proportions in the remaining 0.70.
 export const DEFAULT_READING_POLICY: ReadingRankingPolicy = {
-  version: 'reading-priority-v3.0.0',
+  version: 'reading-priority-v4.0.0',
   referenceYear: 2026,
   weights: {
-    editorialConsensus: 0.20,
-    learningLeverage: 0.34,
-    preparationFit: 0.05,
-    difficultyFit: 0.19,
-    durability: 0.22,
+    goalFit: 0.30,
+    editorialConsensus: 0.14,
+    learningLeverage: 0.24,
+    preparationFit: 0.03,
+    difficultyFit: 0.13,
+    durability: 0.16,
   },
   // The v1 thresholds (72/58/43/28) expressed on the rescaled v2 score.
   maturity: [
@@ -31,6 +36,7 @@ export const DEFAULT_READING_POLICY: ReadingRankingPolicy = {
 };
 
 export const CRITERION_LABELS: Readonly<Record<CriterionId, string>> = {
+  goalFit: 'Öğrenme hedefine uyum',
   editorialConsensus: 'Editoryal kesişim',
   learningLeverage: 'Öğrenme kaldıracı',
   preparationFit: 'Hazırlık uygunluğu',

@@ -43,12 +43,16 @@ export class CatalogReadingProfile {
   private readonly referenceYear: number;
   private readonly collections: ReadonlyMap<string, SelectionCollection>;
   private readonly groups: ReadonlyMap<string, SelectionGroup>;
+  private readonly focus: Readonly<Record<string, number>> | undefined;
+  private readonly categoryLabels: ReadonlyMap<string, string>;
 
   constructor(catalog: Catalog, referenceYear = DEFAULT_READING_POLICY.referenceYear) {
     this.graph = readingGraphFor(catalog);
     this.referenceYear = referenceYear;
     this.collections = new Map((catalog.collections ?? []).map((item) => [item.id, item]));
     this.groups = new Map((catalog.groups ?? []).map((item) => [item.id, item]));
+    this.focus = catalog.learningFocus?.categories;
+    this.categoryLabels = new Map((catalog.categories ?? []).map((item) => [item.id, item.label]));
     this.maxSources = Math.max(1, ...catalog.books.map((book) => this.sources(book).size));
     this.maxLeverage = Math.max(1, ...catalog.books.map((book) => this.leverage(book.id)));
   }
@@ -57,6 +61,7 @@ export class CatalogReadingProfile {
     return {
       book,
       raw: {
+        goalFit: this.goalFit(book),
         editorialConsensus: this.editorialConsensus(book),
         learningLeverage: this.leverage(book.id) / this.maxLeverage,
         preparationFit: this.preparationFit(book),
@@ -77,6 +82,16 @@ export class CatalogReadingProfile {
     const children = readingAudience(book) === 'children';
 
     switch (id) {
+      case 'goalFit': {
+        if (children) return 'Çocuk kitabı. Çocuk kitapları kendi aralarında sıralanır. Yetişkin öğrenme hedefi bu kitaplara uygulanmaz.';
+        if (!this.focus) return 'Katalogda bir öğrenme hedefi yok. Bu ölçüt sıralamayı değiştirmez.';
+        const best = this.focusCategory(book);
+        if (!best) return 'Kitabın konusu öğrenme hedefinizin dışında.';
+        const label = this.categoryLabels.get(best.id) ?? best.id;
+        return best.weight >= 1
+          ? `${label} öğrenme hedefinizde. Uyum %${percent}.`
+          : `${label} öğrenme hedefinize yakın bir alan. Uyum %${percent}.`;
+      }
       case 'editorialConsensus':
         return `${this.sources(book).size} bağımsız kaynak öneriyor; ${children ? 'çocuk kitapları arasında' : 'güncel kataloğa göre'} %${percent}.`;
       case 'learningLeverage':
@@ -98,6 +113,24 @@ export class CatalogReadingProfile {
           ? `Güncellik ve kalıcı ilke dengesi %${percent}.`
           : `Yayın yılı katalogda yok; kalıcılık tahmini %${percent}.`;
     }
+  }
+
+  /** The book's category that serves the learning goal most. */
+  private focusCategory(book: CatalogBook): { id: string; weight: number } | undefined {
+    let best: { id: string; weight: number } | undefined;
+    for (const id of book.categories ?? []) {
+      const weight = this.focus?.[id] ?? 0;
+      if (weight > 0 && (!best || weight > best.weight)) best = { id, weight };
+    }
+    return best;
+  }
+
+  /** 1 when a category is the goal itself, 0.5 for a related field, 0 otherwise.
+   * Children's books are ranked among themselves, so the adult goal does not apply;
+   * without a goal in the catalog every book scores the same and the order is unchanged. */
+  private goalFit(book: CatalogBook): number {
+    if (!this.focus || readingAudience(book) === 'children') return 1;
+    return clamp(this.focusCategory(book)?.weight ?? 0);
   }
 
   private leverage(bookId: string): number {
@@ -173,6 +206,7 @@ export class CatalogReadingProfile {
     const hasYear = (book.years?.length ?? 0) > 0;
 
     return {
+      goalFit: hasCategories ? 0.85 : 0.4,
       editorialConsensus: hasCollections ? 1 : 0.55,
       learningLeverage: 0.9,
       preparationFit: 0.9,

@@ -1,4 +1,5 @@
 export type CriterionId =
+  | 'goalFit'
   | 'editorialConsensus'
   | 'learningLeverage'
   | 'preparationFit'
@@ -39,8 +40,17 @@ export interface ReadingGuideRoute {
   reasons?: Readonly<Record<string, string>>;
 }
 
+/** The owner's learning goal (ADR-001, v4): a weight per category, 1 for the
+ * goal itself and 0.5 for a field that serves it. Other categories count 0. */
+export interface LearningFocus {
+  goal?: string;
+  categories: Readonly<Record<string, number>>;
+}
+
 export interface Catalog {
   books: readonly CatalogBook[];
+  categories?: readonly { id: string; label: string }[];
+  learningFocus?: LearningFocus;
   collections?: readonly SelectionCollection[];
   groups?: readonly SelectionGroup[];
   readingGuides?: {

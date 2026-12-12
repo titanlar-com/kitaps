@@ -106,7 +106,7 @@ describe('reading priority', () => {
     fireEvent.click(toggle);
     expect(toggle.getAttribute('aria-expanded')).toBe('true');
     await vi.waitFor(() => expect(detail.style.display).not.toBe('none'));
-    expect(screen.getByText(/5 ölçüt/)).toBeTruthy();
+    expect(screen.getByText(/6 ölçüt/)).toBeTruthy();
     expect(screen.queryByText(/Şu an ilk/)).toBeNull();
   });
 });

@@ -1,12 +1,12 @@
 {
- "version": "reading-priority-v3.0.0",
+ "version": "reading-priority-v4.0.0",
  "ordered": [
   [
    "competitivestrategy",
    "general",
    1,
    1,
-   92.56,
+   94.86,
    5
   ],
   [
@@ -14,7 +14,7 @@
    "general",
    2,
    2,
-   80,
+   86,
    5
   ],
   [
@@ -22,7 +22,7 @@
    "general",
    3,
    3,
-   79.78,
+   85.84,
    5
   ],
   [
@@ -30,7 +30,7 @@
    "general",
    4,
    4,
-   79.52,
+   85.76,
    5
   ],
   [
@@ -38,7 +38,7 @@
    "general",
    5,
    5,
-   78.33,
+   84.51,
    5
   ],
   [
@@ -46,39 +46,39 @@
    "general",
    6,
    6,
-   71.94,
-   4
+   80.14,
+   5
   ],
   [
    "innovators",
    "general",
    7,
    7,
-   70.83,
-   4
+   79.45,
+   5
   ],
   [
    "ancientgreece",
    "general",
    8,
    8,
-   68.11,
-   4
+   77.62,
+   5
   ],
   [
    "finansciolmayanlaricinfinans",
    "general",
    9,
    9,
-   66.44,
-   4
+   76.41,
+   5
   ],
   [
    "spqr",
    "general",
    10,
    10,
-   62.83,
+   73.78,
    4
   ],
   [
@@ -86,207 +86,207 @@
    "general",
    11,
    11,
-   59.16,
+   70.84,
+   4
+  ],
+  [
+   "prize",
+   "general",
+   12,
+   12,
+   70.17,
    4
   ],
   [
    "highoutputmanagement",
    "general",
-   12,
-   12,
-   57.27,
-   3
-  ],
-  [
-   "prize",
-   "general",
    13,
    13,
-   57.11,
-   3
+   69.84,
+   4
   ],
   [
    "emythrevisited",
    "general",
    14,
    14,
-   53.5,
-   3
+   67.18,
+   4
   ],
   [
    "myyearswithgeneralmotors",
    "general",
    15,
    15,
-   51.85,
-   3
+   66.09,
+   4
   ],
   [
    "смертьиванаильича",
    "general",
    15,
    16,
-   51.85,
-   3
+   66.09,
+   4
   ],
   [
    "blueoceanstrategy",
    "general",
    16,
    17,
-   49.68,
-   3
+   64.46,
+   4
   ],
   [
    "administrationindustrielleetgenerale",
    "general",
    17,
    18,
-   46,
-   3
+   62,
+   4
   ],
   [
    "bravenewworld",
    "general",
    17,
    19,
-   46,
-   3
+   62,
+   4
   ],
   [
    "humansideofenterprise",
    "general",
    17,
    20,
-   46,
-   3
+   62,
+   4
   ],
   [
    "влюдяхvlyudyah",
    "general",
    17,
    21,
-   46,
-   3
+   62,
+   4
   ],
   [
    "tolkien",
    "general",
    18,
    22,
-   45.72,
-   3
+   61.8,
+   4
   ],
   [
    "epistulaemoralesadlucilium",
    "general",
    19,
    23,
-   45.52,
-   3
+   61.76,
+   4
   ],
   [
    "strategytheindirectapproach",
    "general",
    19,
    24,
-   45.52,
-   3
+   61.76,
+   4
   ],
   [
    "infinitymachine",
    "general",
    20,
    25,
-   44.26,
-   3
+   60.74,
+   4
   ],
   [
    "summerofkatya",
    "general",
    21,
    26,
-   44.05,
-   3
+   60.59,
+   4
   ],
   [
    "48lawsofpower",
    "general",
    22,
    27,
-   43.55,
-   3
+   60.22,
+   4
   ],
   [
    "sixthinkinghats",
    "general",
    23,
    28,
-   43.5,
-   3
-  ],
-  [
-   "leanin",
-   "general",
-   24,
-   29,
-   41.57,
-   3
+   60.18,
+   4
   ],
   [
    "konstantinospaleologos",
    "general",
-   25,
-   30,
-   41.55,
-   3
+   24,
+   29,
+   58.77,
+   4
   ],
   [
    "samwalton",
    "general",
+   24,
+   30,
+   58.77,
+   4
+  ],
+  [
+   "leanin",
+   "general",
    25,
    31,
-   41.55,
-   3
+   58.62,
+   4
   ],
   [
    "100bestbusinessbooksofalltime",
    "general",
    26,
    32,
-   40.73,
-   3
+   58.01,
+   4
   ],
   [
    "howtomakemillionswithyourideas",
    "general",
    27,
    33,
-   40.44,
-   3
+   57.96,
+   4
   ],
   [
    "fatihsultanmehmedvezamani",
    "general",
    28,
    34,
-   39.67,
-   3
+   57.67,
+   4
   ],
   [
    "whatishistory",
    "general",
    28,
    35,
-   39.67,
-   3
+   57.67,
+   4
   ],
   [
    "oncompetition",
    "general",
    29,
    36,
-   39.4,
+   57.32,
    3
   ],
   [
@@ -294,7 +294,7 @@
    "general",
    30,
    37,
-   39.33,
+   57.15,
    3
   ],
   [
@@ -302,23 +302,23 @@
    "general",
    30,
    38,
-   39.33,
-   3
-  ],
-  [
-   "caseforgoodjobs",
-   "general",
-   31,
-   39,
-   38.79,
+   57.15,
    3
   ],
   [
    "execution",
    "general",
+   31,
+   39,
+   56.75,
+   3
+  ],
+  [
+   "caseforgoodjobs",
+   "general",
    32,
    40,
-   38.77,
+   56.6,
    3
   ],
   [
@@ -326,7 +326,7 @@
    "general",
    33,
    41,
-   38.22,
+   56.34,
    3
   ],
   [
@@ -334,7 +334,7 @@
    "general",
    33,
    42,
-   38.22,
+   56.34,
    3
   ],
   [
@@ -342,687 +342,687 @@
    "general",
    34,
    43,
-   37.94,
-   2
+   56.14,
+   3
   ],
   [
    "nevereatalone",
    "general",
    34,
    44,
-   37.94,
-   2
+   56.14,
+   3
   ],
   [
    "3dnegotiation",
    "general",
    35,
    45,
-   37.66,
-   2
+   55.94,
+   3
   ],
   [
    "afrikalileo",
    "general",
    35,
    46,
-   37.66,
-   2
+   55.94,
+   3
   ],
   [
    "lasttycoons",
    "general",
    36,
    47,
-   37.39,
-   2
+   55.73,
+   3
   ],
   [
    "marcopolo",
    "general",
    36,
    48,
-   37.39,
-   2
+   55.73,
+   3
   ],
   [
    "sciencestrategyandwar",
    "general",
    36,
    49,
-   37.39,
-   2
-  ],
-  [
-   "matchking",
-   "general",
-   37,
-   50,
-   36.83,
-   2
-  ],
-  [
-   "waste",
-   "general",
-   37,
-   51,
-   36.83,
-   2
+   55.73,
+   3
   ],
   [
    "thrivingonchaos",
    "general",
+   37,
+   50,
+   55.44,
+   3
+  ],
+  [
+   "matchking",
+   "general",
+   38,
+   51,
+   55.33,
+   3
+  ],
+  [
+   "waste",
+   "general",
    38,
    52,
-   36.61,
-   2
+   55.33,
+   3
   ],
   [
    "孫子兵法sunzibingfa",
    "general",
    39,
    53,
-   36.22,
-   2
+   54.73,
+   3
   ],
   [
    "outsiderseightunconventionalceosandtheirradicallyrationalblueprintforsuccess",
    "general",
    40,
    54,
-   36,
-   2
+   54.72,
+   3
   ],
   [
    "psych101",
    "general",
    40,
    55,
-   36,
-   2
+   54.72,
+   3
   ],
   [
    "robespierre",
    "general",
    40,
    56,
-   36,
-   2
+   54.72,
+   3
   ],
   [
    "venturedeals",
    "general",
    41,
    57,
-   35.79,
-   2
-  ],
-  [
-   "disciplinedentrepreneurship",
-   "general",
-   42,
-   58,
-   35.72,
-   2
+   54.69,
+   3
   ],
   [
    "economistnumbersguide",
    "general",
+   42,
+   58,
+   54.64,
+   3
+  ],
+  [
+   "disciplinedentrepreneurship",
+   "general",
    43,
    59,
-   35.5,
-   2
+   54.52,
+   3
   ],
   [
    "100yearlife",
    "general",
    44,
    60,
-   34.88,
-   2
+   53.92,
+   3
   ],
   [
    "monetizinginnovation",
    "general",
    44,
    61,
-   34.88,
-   2
+   53.92,
+   3
   ],
   [
    "undoingproject",
    "general",
    44,
    62,
-   34.88,
-   2
+   53.92,
+   3
   ],
   [
    "millionairenextdoor",
    "general",
    45,
    63,
-   34.11,
-   2
+   53.62,
+   3
   ],
   [
    "dialecticalimagination",
    "general",
    46,
    64,
-   33.33,
-   2
+   53.33,
+   3
   ],
   [
    "sociologicalimagination",
    "general",
    46,
    65,
-   33.33,
-   2
+   53.33,
+   3
+  ],
+  [
+   "organizationalbehavior",
+   "general",
+   47,
+   66,
+   52.73,
+   3
   ],
   [
    "talent",
    "general",
-   47,
-   66,
-   33.22,
-   2
-  ],
-  [
-   "magicwords",
-   "general",
    48,
    67,
-   32.94,
-   2
-  ],
-  [
-   "rightkindofwrong",
-   "general",
-   48,
-   68,
-   32.94,
-   2
+   52.7,
+   3
   ],
   [
    "deltaproject",
    "general",
    49,
+   68,
+   52.61,
+   3
+  ],
+  [
+   "magicwords",
+   "general",
+   50,
    69,
-   32.72,
-   2
+   52.5,
+   3
+  ],
+  [
+   "rightkindofwrong",
+   "general",
+   50,
+   70,
+   52.5,
+   3
   ],
   [
    "zag",
    "general",
-   50,
-   70,
-   32.68,
-   2
-  ],
-  [
-   "organizationalbehavior",
-   "general",
    51,
    71,
-   32.5,
-   2
+   52.32,
+   3
   ],
   [
    "atomichabitsworkbook",
    "general",
    52,
    72,
-   32.38,
-   2
+   52.1,
+   3
   ],
   [
    "geniusmyth",
    "general",
    52,
    73,
-   32.38,
-   2
+   52.1,
+   3
   ],
   [
    "upsman",
    "general",
    53,
    74,
-   32.11,
-   2
+   51.89,
+   3
   ],
   [
    "howmusicgotfree",
    "general",
    54,
    75,
-   31.56,
-   2
+   51.77,
+   3
   ],
   [
    "caesar",
    "general",
    55,
    76,
-   31.33,
-   2
+   51.6,
+   3
   ],
   [
    "makingthingshappen",
    "general",
    56,
    77,
-   30.77,
-   2
-  ],
-  [
-   "burokrasiveotorite",
-   "general",
-   57,
-   78,
-   30.37,
-   2
-  ],
-  [
-   "remoteworkrevolution",
-   "general",
-   57,
-   79,
-   30.37,
-   2
-  ],
-  [
-   "wilfulblindness",
-   "general",
-   57,
-   80,
-   30.37,
-   2
+   51.2,
+   3
   ],
   [
    "elonmusk-walterisaacson",
    "general",
+   57,
+   78,
+   50.81,
+   3
+  ],
+  [
+   "burokrasiveotorite",
+   "general",
+   58,
+   79,
+   50.63,
+   3
+  ],
+  [
+   "remoteworkrevolution",
+   "general",
+   58,
+   80,
+   50.63,
+   3
+  ],
+  [
+   "wilfulblindness",
+   "general",
    58,
    81,
-   29.86,
-   2
+   50.63,
+   3
   ],
   [
    "crossingthechasm",
    "general",
    59,
    82,
-   29.85,
-   2
+   50.09,
+   3
   ],
   [
    "phishingforphools",
    "general",
    60,
    83,
-   28.83,
-   2
-  ],
-  [
-   "newrulesfortheneweconomy",
-   "general",
-   61,
-   84,
-   28.05,
-   2
+   49.78,
+   3
   ],
   [
    "badblood",
    "general",
+   61,
+   84,
+   49.18,
+   3
+  ],
+  [
+   "newrulesfortheneweconomy",
+   "general",
    62,
    85,
-   28,
-   2
+   48.95,
+   3
   ],
   [
    "deathsofdespair",
    "general",
    63,
    86,
-   27.44,
-   2
+   48.77,
+   3
   ],
   [
    "gigged",
    "general",
    64,
    87,
-   26.96,
-   2
+   48.7,
+   3
   ],
   [
    "driverinthedriverlesscar",
    "general",
    65,
    88,
-   26.39,
-   2
-  ],
-  [
-   "5typesofwealth",
-   "general",
-   66,
-   89,
-   26.05,
-   2
+   48.28,
+   3
   ],
   [
    "thankyouforbeinglate",
    "general",
+   66,
+   89,
+   47.86,
+   3
+  ],
+  [
+   "5typesofwealth",
+   "general",
    67,
    90,
-   25.81,
-   2
+   47.76,
+   3
   ],
   [
    "battleforthesoulofcapitalism",
    "general",
    68,
    91,
-   25.27,
-   2
+   47.47,
+   3
   ],
   [
    "whymostthingsfail",
    "general",
    68,
    92,
-   25.27,
-   2
+   47.47,
+   3
   ],
   [
    "losingthesignal",
    "general",
    69,
    93,
-   25.23,
-   2
+   47.44,
+   3
   ],
   [
    "33strategiesofwar",
    "general",
    70,
    94,
-   25,
-   2
+   47.27,
+   3
   ],
   [
    "hedgehogging",
    "general",
    70,
    95,
-   25,
-   2
+   47.27,
+   3
   ],
   [
    "blackswan",
    "general",
    71,
    96,
-   24.72,
-   2
+   47.07,
+   3
   ],
   [
    "artofstrategy",
    "general",
    72,
    97,
-   24.44,
-   2
+   46.87,
+   3
   ],
   [
    "houseofcards",
    "general",
    73,
    98,
-   24.16,
-   2
+   46.66,
+   3
   ],
   [
    "bigdata",
    "general",
    74,
    99,
-   24.07,
-   2
-  ],
-  [
-   "gravenewworld",
-   "general",
-   75,
-   100,
-   24.04,
-   2
+   46.6,
+   3
   ],
   [
    "circleofgreed",
    "general",
-   76,
-   101,
-   23.88,
-   2
+   75,
+   100,
+   46.46,
+   3
   ],
   [
    "rationaloptimist",
    "general",
+   75,
+   101,
+   46.46,
+   3
+  ],
+  [
+   "gravenewworld",
+   "general",
    76,
    102,
-   23.88,
-   2
+   46.3,
+   3
   ],
   [
    "quest",
    "general",
    77,
    103,
-   23.61,
-   2
+   46.26,
+   3
   ],
   [
    "abundance-peterdiamandisstevenkotler",
    "general",
    78,
    104,
-   23.49,
-   2
+   46.18,
+   3
   ],
   [
    "octopus",
    "general",
    79,
    105,
-   23.33,
-   2
+   46.06,
+   3
   ],
   [
    "facebookeffect",
    "general",
    80,
    106,
-   22.33,
-   2
+   45.33,
+   3
   ],
   [
    "wisdomoffinance",
    "general",
    81,
    107,
-   21.94,
-   2
-  ],
-  [
-   "boom-michaelshnayerson",
-   "general",
-   82,
-   108,
-   21.38,
-   2
+   45.05,
+   3
   ],
   [
    "corporatestrategy",
    "general",
-   83,
-   109,
-   21.16,
-   2
+   82,
+   108,
+   44.76,
+   3
   ],
   [
    "gunsgermsandsteel",
    "general",
+   82,
+   109,
+   44.76,
+   3
+  ],
+  [
+   "boom-michaelshnayerson",
+   "general",
    83,
    110,
-   21.16,
-   2
+   44.64,
+   3
   ],
   [
    "flashcrash",
    "general",
    84,
    111,
-   21.11,
-   2
+   44.44,
+   3
   ],
   [
    "tradewarsareclasswars",
    "general",
    84,
    112,
-   21.11,
-   2
+   44.44,
+   3
   ],
   [
    "aristocracyoftalent",
    "general",
    85,
    113,
-   20.83,
-   2
+   44.24,
+   3
   ],
   [
    "longevityimperative",
    "general",
    86,
    114,
-   19.99,
-   2
+   43.63,
+   3
   ],
   [
    "abundance-ezrakleinderekthompson",
    "general",
    87,
    115,
-   19.72,
-   2
+   43.43,
+   3
   ],
   [
    "nomoretears",
    "general",
    87,
    116,
-   19.72,
-   2
+   43.43,
+   3
   ],
   [
    "1873",
    "general",
    88,
    117,
-   19.44,
-   2
+   43.23,
+   3
   ],
   [
    "frontierlands",
    "general",
    88,
    118,
-   19.44,
-   2
+   43.23,
+   3
   ],
   [
    "adimadimmatematikessizbirgorselrehber",
    "general",
    89,
    119,
-   17.7,
-   1
+   41.96,
+   3
   ],
   [
    "billionairesrow",
    "general",
    89,
    120,
-   17.7,
-   1
+   41.96,
+   3
   ],
   [
    "imaginingindia",
    "general",
    89,
    121,
-   17.7,
-   1
+   41.96,
+   3
   ],
   [
    "movefastandbreakthings",
    "general",
    89,
    122,
-   17.7,
-   1
+   41.96,
+   3
   ],
   [
    "powerhouse",
    "general",
    89,
    123,
-   17.7,
-   1
+   41.96,
+   3
   ],
   [
    "comingtechnologicalsingularity",
    "general",
    90,
    124,
-   12.49,
-   1
+   38.18,
+   3
   ],
   [
    "ageofsurveillancecapitalism",
    "general",
    91,
    125,
-   11.37,
-   1
+   37.63,
+   2
   ],
   [
    "strategicoperations",
    "general",
    91,
    126,
-   11.37,
-   1
+   37.63,
+   2
   ],
   [
    "allavibarnibullerbyn",
    "children",
    1,
    127,
-   66,
-   4
+   76,
+   5
   ],
   [
    "aliceharikalardiyarinda",
    "children",
    2,
    128,
-   61.13,
+   72.59,
    4
   ],
   [
@@ -1030,7 +1030,7 @@
    "children",
    2,
    129,
-   61.13,
+   72.59,
    4
   ],
   [
@@ -1038,7 +1038,7 @@
    "children",
    2,
    130,
-   61.13,
+   72.59,
    4
   ],
   [
@@ -1046,112 +1046,112 @@
    "children",
    3,
    131,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "happyprince",
    "children",
    3,
    132,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "lionthewitchandthewardrobe",
    "children",
    3,
    133,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "pollyanna",
    "children",
    3,
    134,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "sevdalibulut",
    "children",
    3,
    135,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "tuckeverlasting",
    "children",
    3,
    136,
-   54.85,
-   3
+   68.2,
+   4
   ],
   [
    "adventuresofsherlockholmes",
    "children",
    4,
    137,
-   46,
-   3
+   62,
+   4
   ],
   [
    "godnattalfonsaberg",
    "children",
    4,
    138,
-   46,
-   3
+   62,
+   4
   ],
   [
    "karlssonpataket",
    "children",
    4,
    139,
-   46,
-   3
+   62,
+   4
   ],
   [
    "simdikicocuklarharika",
    "children",
    4,
    140,
-   46,
-   3
+   62,
+   4
   ],
   [
    "yasasincharfikardesligi",
    "children",
    5,
    141,
-   31.53,
-   2
+   51.48,
+   3
   ],
   [
    "adatwistbiliminsani",
    "children",
    6,
    142,
-   30.36,
-   2
+   50.62,
+   3
   ],
   [
    "abartmatozu",
    "children",
    7,
    143,
-   24,
-   2
+   46,
+   3
   ],
   [
    "dostlukekmegi",
    "children",
    7,
    144,
-   24,
-   2
+   46,
+   3
   ]
  ]
 }

@@ -1,0 +1,21 @@
+{
+  "note": "Kaynak listeler kategoriyi kitabın grubundan verir. Bazı kitaplar bu yüzden konusuna uymayan tek bir kategoride kalır. Bu dosya o kitaplara gerekçeli ek kategori verir. Dosya kategori eklemez, kaldırmaz.",
+  "checkedOn": "2026-12-12",
+  "books": [
+    { "id": "balancedscorecard", "categories": ["strategy", "management"], "reason": "Kaplan ile Norton stratejiyi ölçülebilir hedeflere çevirmeyi anlatır. Kitap bir strateji ve yönetim aracıdır." },
+    { "id": "first90days", "categories": ["management"], "reason": "Watkins yeni göreve başlayan yöneticinin ilk 90 gününü adım adım anlatır." },
+    { "id": "7habitsofhighlyeffectivepeople", "categories": ["management", "communication"], "reason": "TIME bu kitabı en etkili 25 yönetim kitabı arasında sayar. Kitabın dört, beş ve altıncı alışkanlığı karşılıklı ilişkileri ve dinlemeyi anlatır." },
+    { "id": "strengthsfinder20", "categories": ["management"], "reason": "Gallup yöneticinin ekibi güçlü yanlarına göre kurmasını anlatır." },
+    { "id": "swimwiththesharkswithoutbeingeatenalive", "categories": ["communication", "marketing"], "reason": "Mackay satışı, pazarlığı ve iş ilişkilerini kurmayı anlatır." },
+    { "id": "whattheceowantsyoutoknow", "categories": ["management"], "reason": "Charan bir şirketin para kazanma mantığını yönetici gözüyle anlatır." },
+    { "id": "financialintelligence", "categories": ["management"], "reason": "Kitabın alt başlığı yöneticiler için yazıldığını söyler. Kitap yöneticiye finansal tabloları okumayı öğretir." },
+    { "id": "hpway", "categories": ["management"], "reason": "Packard Hewlett-Packard şirketinin yönetim anlayışını kurucunun gözünden anlatır." },
+    { "id": "abusinessanditsbeliefs", "categories": ["management"], "reason": "Watson IBM şirketini ayakta tutan ilkeleri ve yönetim kültürünü anlatır." },
+    { "id": "momentsoftruth", "categories": ["management", "strategy"], "reason": "Carlzon bir havayolu şirketini müşteriye dönük bir stratejiyle yeniden kurmayı anlatır." },
+    { "id": "samwalton", "categories": ["management", "enterprise"], "reason": "Walton Walmart şirketini nasıl kurduğunu ve yönettiğini kendi ağzından anlatır." },
+    { "id": "moneyball", "categories": ["strategy"], "reason": "Lewis az parası olan bir takımın veriye dayalı stratejiyle güçlülerle yarışmasını anlatır." },
+    { "id": "force", "categories": ["marketing", "communication"], "reason": "Dorsey bir Xerox satış ekibinin bir yılını ve müşteriyle kurduğu ilişkiyi anlatır." },
+    { "id": "lexusandtheolivetree", "categories": ["politics"], "reason": "Friedman küreselleşmenin devletlere ve şirketlere getirdiği yeni rekabeti anlatır." },
+    { "id": "powerofintuition", "categories": ["psychology"], "reason": "Klein deneyimli insanların baskı altında nasıl karar verdiğini anlatır." }
+  ]
+}

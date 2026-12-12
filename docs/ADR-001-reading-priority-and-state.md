@@ -10,17 +10,32 @@ Uygulama mevcut React görünüm katmanını korur. İş kuralları TypeScript s
 - **Repository:** `GitHubStateRepository`, `kitaps-state/state.json` dosyasını okur ve yazar.
 - **Batcher:** `GitHubStateBatcher`, her değişikliği önce kalıcı yerel kuyruğa alır; uzak yazımı ilk değişiklikten en az 30 saniye sonra yapar.
 
-## Okuma önceliği politikası (reading-priority-v3.0.0)
+## Okuma önceliği politikası (reading-priority-v4.0.0)
 
-Varsayılan sıralama okuma önceliğidir. Motor beş katalog ölçütü kullanır:
+Varsayılan sıralama okuma önceliğidir. Motor altı katalog ölçütü kullanır:
 
 | Ölçüt | Ağırlık | Kaynak |
 |---|---:|---|
-| Editoryal kesişim | %20 | Kitabı öneren bağımsız kaynak sayısı |
-| Öğrenme kaldıracı | %34 | Kitabın açtığı devam kitapları ve eşlikçileri |
-| Hazırlık uygunluğu | %5 | Yalnız zorunlu önkoşulların yükü |
-| Okuma eşiği | %19 | Konudan ve sayfa sayısından türetilen zorluk; çocuk kitapları genç okura göre |
-| Kalıcılık | %22 | Eserin ilk yayınından bu yana geçen süre; hızla eskiyen konularda güncellik |
+| Öğrenme hedefine uyum | %30 | Kitabın konusunun sahibin öğrenme hedefine uzaklığı |
+| Editoryal kesişim | %14 | Kitabı öneren bağımsız kaynak sayısı |
+| Öğrenme kaldıracı | %24 | Kitabın açtığı devam kitapları ve eşlikçileri |
+| Hazırlık uygunluğu | %3 | Yalnız zorunlu önkoşulların yükü |
+| Okuma eşiği | %13 | Konudan ve sayfa sayısından türetilen zorluk. Çocuk kitaplarında genç okurun eşiği |
+| Kalıcılık | %16 | Eserin ilk yayınından bu yana geçen süre. Hızla eskiyen konularda güncellik |
+
+### v4 değişikliği (proje sahibinin 12 Aralık 2026 Cumartesi günkü kararı)
+
+Sahip kitaplığın amacını anlattı. Sahip şu alanlarda kendini geliştirmek istiyor: strateji, kurumsal strateji, iş yönetimi, yöneticilik, iletişim ve ilişkiler. Sahip bu alanlardaki değerli kitapların önce gelmesini istedi.
+
+v3 kuralı bu amacı hiç okumuyordu. Ölçüm 12 Aralık 2026 günü yapıldı. Genel listenin ilk 20 kitabından yalnız 7'si bu alanlardaydı. İlk 100 kitapta bu sayı 39'du.
+
+- **Yeni ölçüt öğrenme hedefini okur.** Hedef `data/learning-focus.json` dosyasındadır. Strateji, yönetim ve iletişim kategorileri hedefin kendisidir ve 1 değerini alır. Hedefe hizmet eden alanlar 0,5 değerini alır. Bu alanlar girişimcilik, pazarlama, psikoloji, sistemler, yenilik, siyaset ve etiktir. Öteki konular 0 alır. Kitabın en yüksek değerli kategorisi sayılır.
+- **Yeni ölçüt en büyük ağırlığı alır.** Ağırlığı %30'dur. Öteki beş ölçüt kalan %70'i v3 oranlarıyla paylaşır.
+- **Çocuk kitapları bu ölçütten etkilenmez.** Çocuk kitapları kendi aralarında sıralanır. Yetişkin hedefi onlara uygulanmaz.
+- **Yanlış kategorideki kitaplar düzeltildi.** Kaynak listeler kategoriyi kitabın grubundan verir. Örneğin *The Balanced Scorecard* ekonomi grubundaydı. *The First 90 Days* yalnız üretkenlik grubundaydı. Bu kitaplara gerekçeli ek kategori verildi. Ekler ve gerekçeleri `data/category-additions.json` dosyasındadır.
+- **Hedef değişirse yalnız veri dosyası değişir.** Katalogda hedef yoksa bütün kitaplar aynı değeri alır. Bu durumda sıralama v3 ile aynıdır.
+
+Ölçüm v4 ile yinelendi. İlk 20 kitabın 20'si de hedef alanlarındadır. İlk 100 kitapta bu sayı 97'dir. Farklı puan sayısı 367'den 491'e çıktı.
 
 ### v3 değişiklikleri (proje sahibinin 12 Aralık 2026 Cumartesi günkü kararı)
 

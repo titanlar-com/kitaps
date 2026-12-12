@@ -73,7 +73,7 @@ test('the engine has no personal input: purchase, wishlist, favorites, reading s
 
 test('no criterion or explanation refers to ownership',()=>{
  const ranked=new ReadingPriorityEngine(catalog).rank();
- assert.deepEqual(Object.keys(DEFAULT_READING_POLICY.weights).sort(),['difficultyFit','durability','editorialConsensus','learningLeverage','preparationFit']);
+ assert.deepEqual(Object.keys(DEFAULT_READING_POLICY.weights).sort(),['difficultyFit','durability','editorialConsensus','goalFit','learningLeverage','preparationFit']);
  for(const item of ranked)for(const criterion of item.criteria)assert.doesNotMatch(criterion.evidence,/sahip olun|satın/i,`${item.bookId}:${criterion.id}`);
  assert.equal(Object.hasOwn(ranked[0],'signals'),false);
 });
@@ -183,10 +183,41 @@ test('durability tells a lasting classic from a recent book, and a fast field ke
  assert.ok(raw('new-tech')>raw('old-tech'));
 });
 
-test('the v3 policy keeps five criteria whose weights total 1',()=>{
- assert.equal(DEFAULT_READING_POLICY.version,'reading-priority-v3.0.0');
+test('the v4 policy adds the owner’s learning goal as the largest criterion, and the weights total 1',()=>{
+ assert.equal(DEFAULT_READING_POLICY.version,'reading-priority-v4.0.0');
  assert.equal(DEFAULT_READING_POLICY.referenceYear,2026);
- assert.deepEqual(DEFAULT_READING_POLICY.weights,{editorialConsensus:0.20,learningLeverage:0.34,preparationFit:0.05,difficultyFit:0.19,durability:0.22});
+ assert.deepEqual(DEFAULT_READING_POLICY.weights,{goalFit:0.30,editorialConsensus:0.14,learningLeverage:0.24,preparationFit:0.03,difficultyFit:0.13,durability:0.16});
+});
+
+test('the learning goal puts strategy, management and communication first, and related fields halfway',()=>{
+ const goal={categories:{strategy:1,management:1,communication:1,psychology:0.5}};
+ const books=[
+  fixtureBook('strategy-book',{categories:['strategy']}),
+  fixtureBook('talk-book',{categories:['communication']}),
+  fixtureBook('mind-book',{categories:['psychology']}),
+  fixtureBook('history-book',{categories:['history']}),
+ ];
+ const catalogWith={...fixtureCatalog(books),learningFocus:goal,categories:[{id:'strategy',label:'Strateji ve rekabet'},{id:'communication',label:'İletişim ve müzakere'},{id:'psychology',label:'Psikoloji ve davranış'},{id:'history',label:'Tarih'}]};
+ const ranked=new ReadingPriorityEngine(catalogWith).rank();
+ const by=Object.fromEntries(ranked.map(item=>[item.bookId,item]));
+ const goalFit=id=>by[id].criteria.find(item=>item.id==='goalFit');
+ assert.equal(goalFit('strategy-book').raw,1);
+ assert.equal(goalFit('talk-book').raw,1);
+ assert.equal(goalFit('mind-book').raw,0.5);
+ assert.equal(goalFit('history-book').raw,0);
+ assert.ok(by['strategy-book'].score>by['mind-book'].score);
+ assert.ok(by['mind-book'].score>by['history-book'].score);
+ assert.match(goalFit('strategy-book').evidence,/Strateji ve rekabet öğrenme hedefinizde/);
+ assert.match(goalFit('history-book').evidence,/öğrenme hedefinizin dışında/);
+});
+
+test('in the live catalogue every book in the general top twenty serves the learning goal',()=>{
+ const focus=catalog.learningFocus.categories;
+ const top=new ReadingPriorityEngine(catalog).rank().filter(item=>item.audience==='general').slice(0,20);
+ for(const item of top){
+  const book=catalog.books.find(entry=>entry.id===item.bookId);
+  assert.ok(book.categories.some(id=>focus[id]===1),`${book.id}: ${book.categories.join(', ')}`);
+ }
 });
 
 test('routes contribute consecutive steps only, and one-sided links become reciprocal',()=>{
@@ -275,7 +306,7 @@ test('every reading score is explained, mature enough to display, and numericall
   assert.ok(Number.isFinite(item.confidence)&&item.confidence>=0&&item.confidence<=100,item.bookId);
   assert.ok([1,2,3,4,5].includes(item.maturity),item.bookId);
   assert.ok(item.maturityLabel.trim().length>0,item.bookId);
-  assert.equal(item.criteria.length,5,item.bookId);
+  assert.equal(item.criteria.length,6,item.bookId);
   assert.ok(item.reasons.length>=2,item.bookId);
   for(const criterion of item.criteria){
    assert.ok(criterion.evidence.trim().length>0,`${item.bookId}:${criterion.id}`);
