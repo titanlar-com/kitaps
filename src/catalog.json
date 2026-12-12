@@ -54315,7 +54315,7 @@
     {
       "id": "thinkertoys",
       "title": "Thinkertoys",
-      "titleTr": "",
+      "titleTr": "Dahilerin Oynadığı Oyunlar",
       "author": "Michael Michalko",
       "aliases": [],
       "years": [
@@ -54352,6 +54352,51 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/dahilerin-oynadigi-oyunlar/393850.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/yazar/michael-michalko/48246.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.koridoryayincilik.com.tr/urun/dahilerin-oynadigi-oyunlar",
+              "type": "publisher"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=9786059702102&tokat_search_field=4&order=0&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/dahilerin-oynadigi-oyunlar/egitim-basvuru/kisisel-gelisim/urunno=0000000690104",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Dahilerin Oynadığı Oyunlar",
+          "publisher": "KORİDOR YAYINCILIK",
+          "isbn": "9786059702102",
+          "translators": [
+            "Korkmaz Haktanır"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Ten Speed Press",
@@ -93938,7 +93983,7 @@
     {
       "id": "sociologicalimagination",
       "title": "The Sociological Imagination",
-      "titleTr": "",
+      "titleTr": "Sosyolojik Tahayyül",
       "author": "C. Wright Mills",
       "aliases": [],
       "years": [
@@ -93972,6 +94017,47 @@
       "originalLanguage": "en",
       "sourceIssue": {
         "note": "Türkçe baskı adayı: Sosyolojik Tahayyül (Hil Yayın, çeviren Ömer Küçük, ISBN 9786057017574). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı."
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/sosyolojik-tahayyul/628637.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=9786057017574&tokat_search_field=4&order=0&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/sosyolojik-tahayyul/arastirma-tarih/sosyoloji/urunno=0000000701097",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.bkmkitap.com/sosyolojik-tahayyul",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Sosyolojik Tahayyül",
+          "publisher": "HİL YAYINLARI",
+          "isbn": "9786057017574",
+          "translators": [
+            "Ömer Küçük"
+          ]
+        }
       },
       "originalPublisher": "Oxford University Press",
       "originalTitle": "The Sociological Imagination",
