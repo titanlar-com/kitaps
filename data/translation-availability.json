@@ -10527,6 +10527,129 @@
           "Nalan Başkal Ünver"
         ]
       }
+    },
+    "grandpursuit": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Sylvia+Nasar&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/buyuk-dusunenler-ekonomi-dehalarinin-oykuleri/293372.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/buyuk-dusunenler/egitim-basvuru/is-ekonomi-hukuk/ekonomi/urunno=0000000433476",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Büyük Düşünenler: Ekonomi Dehalarının Öyküleri",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752116290",
+        "translators": [
+          "Berna Gülpınar"
+        ]
+      }
+    },
+    "hedgehogging": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Barton+Biggs&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hedge-cambazlari/561095.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786257191081",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/hedge-cambazlari/earl-derr-biggers/egitim-ve-sinav-kitaplari/akademik-kitaplar/isletme-is-idaresi/urunno=0000000256965",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hedge Cambazları: Yatırım Dünyasından Altın Deneyimler",
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9786257191081",
+        "translators": [
+          "Neşenur Domaniç"
+        ]
+      }
+    },
+    "loosanction": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=9789753904155&tokat_search_field=4&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9789753904155",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/hesaplasma/edebiyat/roman/macera/urunno=0000000058916",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/hesaplasma-trevanian-kitap46878420.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hesaplaşma",
+        "publisher": "E Yayınları",
+        "isbn": "9789753904155",
+        "translators": [
+          "Zeynep Umuroğlu Çetinol"
+        ]
+      }
     }
   }
 }

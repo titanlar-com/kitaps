@@ -969,7 +969,35 @@
    ],
    "reason": "10 Haziran 2021 tweet zincirinde önerdiği sırada 3. kitap. İnfazcı’nın devamı: aynı kahramanın Londra’da geçen ikinci macerası (1973).",
    "year": 1973,
-   "issue": "Türkçesi: Hesaplaşma (E Yayınları, ISBN 9789753904155). Çevirmen kaynaklarda farklı geçiyor (Ebru Çanlıoğlu, Zeynep Umuroğlu Çetinol) ve ISBN ikinci, bağımsız bir sitede görülemedi; bu yüzden doğrulanmış sayılmadı."
+   "titleTr": "Hesaplaşma",
+   "edition": {
+    "title": "Hesaplaşma",
+    "isbn": "9789753904155",
+    "publisher": "E Yayınları",
+    "translators": [
+     "Zeynep Umuroğlu Çetinol"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.bkmkitap.com/arama?q=9789753904155",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com eserin özgün adını “The Loo Sanction” olarak yazıyor. bkmkitap.com ve dr.com.tr aynı ISBN'i (9789753904155) Trevanian adıyla gösteriyor. Kitapyurdu ve Ulusal Toplu Katalog yeni baskının çevirmenini Zeynep Umuroğlu Çetinol olarak yazıyor. D&R ve 1993 tarihli bir sahaf kaydı ise Ebru Çanlıoğlu adını yazıyor. Burada yeni baskının çevirmeni gösteriliyor."
+   },
+   "cover": {
+    "src": "covers/peker-loosanction.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11999130/wi:500/wh:f3ec44b6e",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Hesaplaşma",
+    "author": "Trevanian",
+    "publisher": "E Yayınları",
+    "isbn": "9789753904155",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "incidentattwentymile",

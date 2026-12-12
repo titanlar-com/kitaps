@@ -38,7 +38,11 @@ test('the Trevanian order is the order of the tweets, as a chain of relations',(
 });
 
 test('unverified editions say why and are not shown as Turkish',()=>{
- for(const key of ['fiftyyearsinthesystem','loosanction']){
+ // The Loo Sanction's E Yayınları edition was confirmed by two research stages on 12 December 2026.
+ const loo=byId[resolve('loosanction')];
+ assert.equal(translationStatus(loo).status,'available');
+ assert.equal(source.books.find(item=>item.key==='loosanction').edition?.isbn,'9789753904155');
+ for(const key of source.books.filter(item=>item.issue).map(item=>item.key)){
   const book=byId[resolve(key)];
   assert.ok(book.sourceIssue?.note,key);
   assert.notEqual(translationStatus(book).status,'available',key);

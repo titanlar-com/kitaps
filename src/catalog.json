@@ -45082,7 +45082,7 @@
     {
       "id": "grandpursuit",
       "title": "Grand Pursuit",
-      "titleTr": "",
+      "titleTr": "Büyük Düşünenler: Ekonomi Dehalarının Öyküleri",
       "author": "Sylvia Nasar",
       "aliases": [],
       "years": [
@@ -45120,6 +45120,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Sylvia+Nasar&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/buyuk-dusunenler-ekonomi-dehalarinin-oykuleri/293372.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/buyuk-dusunenler/egitim-basvuru/is-ekonomi-hukuk/ekonomi/urunno=0000000433476",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Büyük Düşünenler: Ekonomi Dehalarının Öyküleri",
+          "publisher": "Altın Kitaplar",
+          "isbn": "9789752116290",
+          "translators": [
+            "Berna Gülpınar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Simon & Schuster",
@@ -49545,7 +49582,7 @@
     {
       "id": "hedgehogging",
       "title": "Hedgehogging",
-      "titleTr": "",
+      "titleTr": "Hedge Cambazları: Yatırım Dünyasından Altın Deneyimler",
       "author": "Barton Biggs",
       "aliases": [],
       "years": [
@@ -49582,6 +49619,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Barton+Biggs&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hedge-cambazlari/561095.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9786257191081",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/hedge-cambazlari/earl-derr-biggers/egitim-ve-sinav-kitaplari/akademik-kitaplar/isletme-is-idaresi/urunno=0000000256965",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hedge Cambazları: Yatırım Dünyasından Altın Deneyimler",
+          "publisher": "Scala Yayıncılık",
+          "isbn": "9786257191081",
+          "translators": [
+            "Neşenur Domaniç"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Wiley",
@@ -101258,9 +101336,11 @@
     {
       "id": "loosanction",
       "title": "The Loo Sanction",
-      "titleTr": "",
+      "titleTr": "Hesaplaşma",
       "author": "Trevanian",
-      "aliases": [],
+      "aliases": [
+        "Hesaplaşma"
+      ],
       "years": [
         1973
       ],
@@ -101289,8 +101369,78 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "en",
-      "sourceIssue": {
-        "note": "Türkçesi: Hesaplaşma (E Yayınları, ISBN 9789753904155). Çevirmen kaynaklarda farklı geçiyor (Ebru Çanlıoğlu, Zeynep Umuroğlu Çetinol) ve ISBN ikinci, bağımsız bir sitede görülemedi; bu yüzden doğrulanmış sayılmadı."
+      "verifiedEdition": {
+        "title": "Hesaplaşma",
+        "isbn": "9789753904155",
+        "publisher": "E Yayınları",
+        "translators": [
+          "Zeynep Umuroğlu Çetinol"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.bkmkitap.com/arama?q=9789753904155",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-12",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com eserin özgün adını “The Loo Sanction” olarak yazıyor. bkmkitap.com ve dr.com.tr aynı ISBN'i (9789753904155) Trevanian adıyla gösteriyor. Kitapyurdu ve Ulusal Toplu Katalog yeni baskının çevirmenini Zeynep Umuroğlu Çetinol olarak yazıyor. D&R ve 1993 tarihli bir sahaf kaydı ise Ebru Çanlıoğlu adını yazıyor. Burada yeni baskının çevirmeni gösteriliyor."
+      },
+      "cover": {
+        "src": "covers/peker-loosanction.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11999130/wi:500/wh:f3ec44b6e",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hesaplaşma",
+        "author": "Trevanian",
+        "publisher": "E Yayınları",
+        "isbn": "9789753904155",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=9789753904155&tokat_search_field=4&command=Tara",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9789753904155",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/hesaplasma/edebiyat/roman/macera/urunno=0000000058916",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/hesaplasma-trevanian-kitap46878420.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hesaplaşma",
+          "publisher": "E Yayınları",
+          "isbn": "9789753904155",
+          "translators": [
+            "Zeynep Umuroğlu Çetinol"
+          ]
+        }
       },
       "originalPublisher": "Crown Publishers",
       "originalTitle": "The Loo Sanction",

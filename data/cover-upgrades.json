@@ -11318,6 +11318,22 @@
    },
    "status": "kept"
   },
+  "covers/peker-loosanction.jpg": {
+   "bookId": "loosanction",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11999130/wi:1600",
+    "hashDistance": 3
+   }
+  },
   "covers/peker-manualdoguerreirodaluz.jpg": {
    "bookId": "manualdoguerreirodaluz",
    "from": {
