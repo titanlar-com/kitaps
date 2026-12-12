@@ -10477,6 +10477,56 @@
           "Duygu Dalgakıran"
         ]
       }
+    },
+    "chinainc": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Ted+Fishman&tokat_search_field=3&language%5b%5d=tur&order=0&detailed=1&page=5",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Ted%20Fishman&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/cin-inc-dunyanin-yeni-super-gucunun-yukselisi-ve-hem-dunya-ya-hem-de-amerika-ya-meydan-okuyusu-ted-c-fishman-kitap15766062.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/cin-inc-uykudaki-kizil-dev-nasil-uyandi-ve-kendini-akil-almaz-bir-hizla-yakin-gelecegin-super-gucune-nasil-donusturdu-ted-c-fishman-kitap46963172.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=%C3%A7in+inc+fishman",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/search?q=9789756388525",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Çin, Inc. : Dünyanın yeni süper gücünün yükselişi ve hem Dünyaya hem de Amerika'ya meydan okuyuşu",
+        "publisher": "Klan Yayınları",
+        "isbn": "9789756388525",
+        "translators": [
+          "Güneş Tokcan",
+          "Nalan Başkal Ünver"
+        ]
+      }
     }
   }
 }

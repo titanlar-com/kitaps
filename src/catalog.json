@@ -2186,6 +2186,10 @@
           {
             "id": "saleseffectivenesstraining",
             "reason": "İki kitabın yazarı da Carl Rogers'la çalışmış bir psikologdur. Gordon dikkatle dinlemeyi satıcılara da öğretir, Rosenberg şiddetsiz iletişimi anlatır."
+          },
+          {
+            "id": "boundaries",
+            "reason": "İki kitap da ilişkilerde kişinin kendi ihtiyacını ve sorumluluğunu açıkça ayırmasını öğretir. Cloud ve Townsend sınır koymayı, Rosenberg ihtiyacı yargısız söylemeyi anlatır."
           }
         ]
       },
@@ -2419,12 +2423,20 @@
           {
             "id": "administrationindustrielleetgenerale",
             "reason": "Bu temelden sonra geçilecek yönetim klasiği: Drucker ve Fayol’un yönetim işlevleri."
+          },
+          {
+            "id": "unwrittenlawsofbusiness",
+            "reason": "Kaufman'ın en iyi iş kitapları listesi The Unwritten Laws of Business kitabını da önerir."
           }
         ],
         "companions": [
           {
             "id": "100bestbusinessbooksofalltime",
             "reason": "İki kitap da en iyi iş kitaplarından derlenmiş bir okuma rehberidir. Covert ile Sattersten yüz kitabı özetler, Kaufman okuma listesinin özünü tek kitapta toplar."
+          },
+          {
+            "id": "whattheyteachyouatharvardbusinessschool",
+            "reason": "İki kitap da MBA eğitiminin değerini sorgular. Broughton Harvard'daki iki yılını içeriden anlatır, Kaufman pahalı MBA yerine kendi kendine öğrenmeyi önerir."
           }
         ]
       },
@@ -2469,7 +2481,12 @@
             "reason": "Coğrafya ve kurum açıklamalarını karşılaştırmak için güçlü bir karşı tez oluşturur."
           }
         ],
-        "after": [],
+        "after": [
+          {
+            "id": "bourgeoisequality",
+            "reason": "Kurumlar açıklamasından sonra McCloskey'nin ona karşı çıkan fikirler açıklaması okunabilir."
+          }
+        ],
         "companions": [
           {
             "id": "ilprincipe",
@@ -2527,7 +2544,13 @@
             "reason": "Smith'ten Schumpeter'e fikirlerin tarihini kurar; iktisat tarihi anlatılarına zemin sağlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "anxioustriumph",
+            "reason": "İki kitap da kapitalizmin 1870'ler civarında başlayan büyük yükselişini anlatır. Sassoon 1860'tan 1914'e kadar olan dönemi, DeLong 1870'ten başlayan uzun yirminci yüzyılı inceler."
+          }
+        ]
       },
       "maniaspanicsandcrashes": {
         "before": [],
@@ -2601,6 +2624,10 @@
           {
             "id": "faultlines",
             "reason": "İki kitap da 2008 krizini hane borcu ve konut kredisiyle açıklar. Rajan bu kolay kredinin arkasında artan gelir eşitsizliğini görür."
+          },
+          {
+            "id": "landtrap",
+            "reason": "İki kitap da konut ve arsaya dayalı borcun ekonomik krizlere yol açtığını anlatır. Bird yüzyıllar boyunca arsa kredisini, Mian ve Sufi 2008 krizindeki hane borcunu inceler."
           }
         ]
       },
@@ -2717,7 +2744,13 @@
             "reason": "Petrol endüstrisinin tarihini ve jeopolitiğini kurar; enerji piyasası anlatılarına temel olur."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "boom-russellgold",
+            "reason": "İki kitap da kayayı suyla çatlatarak gaz çıkarma yöntemiyle gelen kaya gazı devrimini anlatır. Gold bu yöntemin tarihini, Yergin devrimin dünya enerjisine etkisini inceler."
+          }
+        ]
       },
       "worldforsale": {
         "before": [
@@ -2744,7 +2777,17 @@
             "reason": "Petrol endüstrisinin tarihini ve jeopolitiğini kurar; enerji piyasası anlatılarına temel olur."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "bloodwillflow",
+            "reason": "İki kitap da büyük petrol şirketlerinin çatışma bölgelerindeki işlerini anlatır. Perry Total'in Mozambik'teki gaz projesini, Coll ExxonMobil'in iç savaş yaşanan ülkelerdeki işlerini izler."
+          },
+          {
+            "id": "profiteers",
+            "reason": "İki kitap da hükümetle iç içe büyüyen dev bir Amerikan şirketini anlatır. Denton inşaat şirketi Bechtel'i, Coll petrol şirketi ExxonMobil'i inceler."
+          }
+        ]
       },
       "prisonersofgeography": {
         "before": [],
@@ -3238,6 +3281,10 @@
           {
             "id": "strategyahistory",
             "reason": "Askerî, siyasi ve iş stratejisini tarihsel bir çizgide bağlayarak parçalı strateji rafını bütünler."
+          },
+          {
+            "id": "strategicthinkingfortheneweconomy",
+            "reason": "Derlemede Mintzberg ve Lampel'in strateji süreci üzerine bir yazısı vardır. Aynı yazarlar Strategy Safari'de on strateji okulunu tek tek anlatır."
           }
         ],
         "after": [],
@@ -3331,6 +3378,10 @@
           {
             "id": "discorsisopralaprimadecadititolivio",
             "reason": "Machiavelli’nin cumhuriyet üzerine düşüncesini görmek için."
+          },
+          {
+            "id": "dellartedellaguerra",
+            "reason": "Prens'teki paralı asker eleştirisinden sonra Savaş Sanatı yurttaş ordusunun nasıl kurulacağını anlatır."
           }
         ],
         "companions": [
@@ -3596,7 +3647,12 @@
             "reason": "Başlıca adalet yaklaşımlarını örneklerle karşılaştırır; ahlaki ekonomi tartışmalarını çerçeveler."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "economicsforthecommongood",
+            "reason": "Sandel'in sorusundan sonra Tirole'un piyasanın ahlaki sınırları bölümü okunabilir."
+          }
+        ]
       },
       "whatweoweeachother": {
         "before": [
@@ -3730,7 +3786,13 @@
             "reason": "Çalışma hayatını çalışanın tarafından görmek için: esnek kapitalizmde değişimin, belirsizliğin ve kısa vadeli iş ilişkilerinin insan üzerindeki sonuçları. Sosyolojik Düşünmek’ten sonra ikinci okuma."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "outclassed",
+            "reason": "İki kitap da Amerika'daki işçi sınıfını anlatır. Case ve Deaton diploması olmayanlarda artan ölümleri, Williams işçilerin Demokratlardan kopuşunu inceler."
+          }
+        ]
       },
       "thirdpillar": {
         "before": [
@@ -4227,7 +4289,13 @@
             "reason": "Katalogdaki Asya kitaplarının kendi içindeki en iyi girişi: Çin üzerine ekonomi-politik kitaplara geçmeden önce oku."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "abundance-ezrakleinderekthompson",
+            "reason": "İki kitap da ABD'de kuralların ve izinlerin inşaatı yavaşlattığını savunur. Klein ve Thompson ABD'nin artık hızlı inşa edemediğini, Wang Çin'in hızlı inşa eden devletini anlatır."
+          }
+        ]
       },
       "chinainc": {
         "before": [
@@ -4294,7 +4362,12 @@
         ]
       },
       "howasiaworks": {
-        "before": [],
+        "before": [
+          {
+            "id": "asiangodfathers",
+            "reason": "Asian Godfathers, Güneydoğu Asya ekonomilerini birkaç zengin ailenin yönettiğini gösterir. Studwell How Asia Works'te bu ülkelerin neden geride kaldığını açıklar."
+          }
+        ],
         "after": [
           {
             "id": "houseofhuawei",
@@ -4319,6 +4392,10 @@
           {
             "id": "whatchinesewant",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          },
+          {
+            "id": "howafricaworks",
+            "reason": "Asya modelinden sonra Studwell'in aynı modeli Afrika ülkelerinde sınadığı kitap okunabilir."
           }
         ]
       },
@@ -5352,7 +5429,12 @@
             "reason": "Aynı yazarların yalın üretimi tanıttığı ilk kitap: Toyota üzerine yapılan MIT araştırması, Yalın Düşünce’deki ilkelerin nereden geldiğini gösterir."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment",
+            "reason": "Yalın üretimden sonra Reinertsen'in bekleyen işin maliyetine dayanan ikinci kuşak yalın ürün geliştirmesi okunabilir."
+          }
+        ]
       },
       "machinethatchangedtheworld": {
         "before": [],
@@ -5537,6 +5619,10 @@
           {
             "id": "swimwiththesharkswithoutbeingeatenalive",
             "reason": "İki kitap da işte başarıyı insan ilişkilerine bağlar. Mackay müşteriyi 66 soruyla tanımayı, Ferrazzi başkasına yardım ederek bağ kurmayı önerir."
+          },
+          {
+            "id": "giveandtake",
+            "reason": "İki kitap da iş hayatında ilişki ağı kurmayı anlatır. Grant başkalarına yardım edenlerin başarısını araştırır, Ferrazzi kendi deneyimini anlatır."
           }
         ]
       },
@@ -5683,6 +5769,10 @@
           {
             "id": "psychologicalsafetyandlearningbehaviorinworkteams",
             "reason": "Makale kavramı ölçütüyle tanımlar; kitap aynı yazarın daha okunaklı anlatımıdır ve kavramın yanlış anlaşılmasına karşı korur."
+          },
+          {
+            "id": "culturecode",
+            "reason": "İki kitap da ekipte insanların korkmadan konuşabildiği güven ortamını anlatır. Coyle bunu aidiyet işaretleriyle, Edmondson psikolojik güvenlik araştırmasıyla açıklar."
           }
         ]
       },
@@ -6130,6 +6220,10 @@
           {
             "id": "smartchoices",
             "reason": "Smart Choices kararı sorun, hedef, seçenek, sonuç ve ödünleşim adımlarıyla kurar. Decisive seçenekleri genişletme ve varsayımları sınama gibi dört adım önerir."
+          },
+          {
+            "id": "intelligentthinking",
+            "reason": "İki kitap da kararları bozan düşünme hatalarını ve çarelerini anlatır. Heath kardeşler dört hatayı ve dört adımlı WRAP yöntemini önerir."
           }
         ]
       },
@@ -6490,12 +6584,22 @@
           {
             "id": "makersofmodernstrategymilitarythoughtfrommachiavellitohitler",
             "reason": "Paret 1986’da diziyi yeniden derledi. Üç makaleyi korudu, dördünü yeniledi ve yirmi iki yeni makale ekledi."
+          },
+          {
+            "id": "dellartedellaguerra",
+            "reason": "Paret'in derlemesi modern stratejiyi anlatmaya Machiavelli yazısıyla başlar. Savaş Sanatı'nı önce okumak bu yazıyı anlamayı kolaylaştırır."
           }
         ],
         "after": [
           {
             "id": "newmakersofmodernstrategyfromtheancientworldtothedigitalage",
             "reason": "Dizinin güncel kitabıyla bugüne gelmek için."
+          }
+        ],
+        "companions": [
+          {
+            "id": "askeristratejinintemellerikuramcilar",
+            "reason": "İki kitap da strateji kuramcılarını ayrı yazılarla tanıtır. İkisinde de Machiavelli, Vauban ve Clausewitz üzerine yazılar vardır."
           }
         ]
       },
@@ -6777,6 +6881,10 @@
           {
             "id": "difficultconversationshowtodiscusswhatmattersmost",
             "reason": "Müzakere yöntemini günlük zor konuşmalara uygulamak için."
+          },
+          {
+            "id": "neversplitthedifference",
+            "reason": "İlkeli müzakereyi öğrendikten sonra Voss'un duygulara dayanan yöntemi onunla karşılaştırılabilir."
           }
         ],
         "companions": [
@@ -6787,6 +6895,10 @@
           {
             "id": "3dnegotiation",
             "reason": "Getting to Yes çıkarlara ve nesnel ölçütlere dayalı müzakereyi anlatır. Lax ve Sebenius masadaki taktiğe anlaşma tasarımını ve masa dışı hazırlığı ekler."
+          },
+          {
+            "id": "negotiationgenius",
+            "reason": "İki kitap da pazarlıkta daha iyi anlaşma yapmayı öğretir. Fisher ve Ury ilkeli müzakereyi, Malhotra ve Bazerman düşünme hatalarının anlaşmayı nasıl bozduğunu anlatır."
           }
         ]
       },
@@ -6856,6 +6968,10 @@
           {
             "id": "storyfactor",
             "reason": "Simmons etkilemek için altı tür hikâye anlatmayı önerir. Heath kardeşler hikâyeyi akılda kalan fikrin altı ilkesinden biri sayar."
+          },
+          {
+            "id": "communicatewithmastery",
+            "reason": "İki kitap da bir fikri dinleyiciye etkili biçimde aktarmayı öğretir. Schramm liderin konuşmasını ve yazısını, Heath kardeşler akılda kalan fikrin altı özelliğini anlatır."
           }
         ]
       },
@@ -7045,12 +7161,21 @@
         ]
       },
       "howbrandsgrow": {
-        "before": [],
+        "before": [
+          {
+            "id": "marketingmanagement",
+            "reason": "Kotler ve Keller'in ders kitabı pazarı bölümlere ayırıp her bölüme ayrı marka sunmayı öğretir. Sharp satın alma verileriyle markaların aynı müşterileri paylaştığını gösterir."
+          }
+        ],
         "after": [],
         "companions": [
           {
             "id": "longandtheshortofitbalancingshortandlongtermmarketingstrategies",
             "reason": "İki kitap da reklamın etkisini verilerle ölçer. Biri marka büyümesini, diğeri uzun ve kısa vadeli reklamın dengesini anlatır."
+          },
+          {
+            "id": "anewbrandworld",
+            "reason": "İki kitap da markaların nasıl büyüdüğünü anlatır. Bedbury Nike ve Starbucks deneyiminden sekiz ilke çıkarır, Sharp satın alma verilerinden yasalar çıkarır."
           }
         ]
       },
@@ -7401,6 +7526,10 @@
           {
             "id": "trilliondollarmeltdown",
             "reason": "Morris büyük kredi çöküşünü kolay para ve karmaşık kredi ürünleriyle açıklar. Rajan kolay konut kredisinin arkasında artan eşitsizliği görür."
+          },
+          {
+            "id": "tradewarsareclasswars",
+            "reason": "İki kitap da gelir eşitsizliğini dünya ticaretindeki dengesizliklere ve borç krizlerine bağlar. Rajan 2008 krizini, Klein ve Pettis ticaret kavgalarını açıklar."
           }
         ]
       },
@@ -7499,6 +7628,12 @@
           {
             "id": "smartestplacesonearth",
             "reason": "Yazar sonraki kitabında kendi görüşünü tersine çevirir. Yenilik artık Amerika ve Kuzey Avrupa'nın eski sanayi bölgelerinde doğar."
+          }
+        ],
+        "companions": [
+          {
+            "id": "standingonthesun",
+            "reason": "İki kitap da yükselen ekonomilerin dünya iş hayatını değiştireceğini savunur. Van Agtmael bu ülkelerin dev şirketlerini, Meyer ve Kirby orada doğacak yeni kapitalizmi anlatır."
           }
         ]
       },
@@ -8025,6 +8160,10 @@
           {
             "id": "8020principle",
             "reason": "Koch, emeğin küçük bir bölümünün sonuçların çoğunu getirdiğini savunur. Anderson internette az satan ürünlerin toplamının çok satanlara yetişebileceğini gösterir."
+          },
+          {
+            "id": "futureshop",
+            "reason": "İki kitap da 2006'da internetin alışverişi nasıl değiştirdiğini anlatır. Nissanoff eBay'deki ikinci el açık artırmaları, Anderson az satan çok sayıda ürünün gücünü anlatır."
           }
         ]
       },
@@ -8101,7 +8240,12 @@
         ]
       },
       "informationrules": {
-        "before": [],
+        "before": [
+          {
+            "id": "strategicmanagement",
+            "reason": "Strategic Management talep tarafında artan getirili pazarlara bir bölüm ayırır. Information Rules ağ etkisini ve müşteri kilitlenmesini bütün kitapta işler."
+          }
+        ],
         "after": [],
         "companions": [
           {
@@ -8266,7 +8410,13 @@
             "reason": "Reynolds, akılda kalan mesaj bölümünde Made to Stick'in altı ilkesini kullanır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "artofthestart20",
+            "reason": "İki kitap da sunumda az ve büyük yazılı slayt kullanmayı önerir. Kawasaki on slayt, yirmi dakika ve otuz punto kuralını verir, Reynolds sade sunumu anlatır."
+          }
+        ]
       },
       "awhackonthesideofthehead": {
         "before": [],
@@ -8289,6 +8439,10 @@
           {
             "id": "awhackonthesideofthehead",
             "reason": "İki kitap da alışılmış düşünceden çıkıp yeni fikir bulmayı öğretir. Von Oech düşünceyi kilitleyen alışkanlıkları, Michalko fikir üretme tekniklerini anlatır."
+          },
+          {
+            "id": "sixthinkinghats",
+            "reason": "İki kitap da düşünmeyi belli tekniklerle düzene sokar. De Bono grubun aynı anda aynı yönde düşünmesini, Michalko yaratıcı düşünme yöntemlerini önerir."
           }
         ]
       },
@@ -9158,6 +9312,12 @@
             "id": "easymoney",
             "reason": "Easy Money, kripto paranın yükselişini ve çöküşünü eleştirel bir gözle anlatır. Kitap sahtekârlıkları ve fırsatçıları izler."
           }
+        ],
+        "companions": [
+          {
+            "id": "curseofcash",
+            "reason": "İki kitap da paranın geleceğini tartışır. Rogoff büyük banknotların kaldırılmasını önerir, Popper devlete bağlı olmayan dijital para Bitcoin'in doğuşunu anlatır."
+          }
         ]
       },
       "cultoftheamateur": {
@@ -9348,6 +9508,10 @@
           {
             "id": "competitivestrategy",
             "reason": "Rekabet Stratejisi, sektördeki rekabeti Porter'ın beş gücüyle inceler. Delta modeli bu rekabet odağı yerine müşteriyle bağ kurmayı öne alır."
+          },
+          {
+            "id": "strategicthinkingfortheneweconomy",
+            "reason": "Derlemede Hax ve Wilde, Delta Modeli'ni kısa bir makaleyle tanıtır. The Delta Project modeli müşteriye bağlılık üzerinden ayrıntılı kurar."
           }
         ],
         "after": []
@@ -9603,6 +9767,10 @@
           {
             "id": "humansideofenterprise",
             "reason": "McGregor, X ve Y kuramıyla çalışanın denetimle mi güvenle mi yönetileceğini sordu. Pink güdü tarihini bu kuramla bitirir ve kendi X ve I tiplerini kurar."
+          },
+          {
+            "id": "organizationalbehavior",
+            "reason": "Örgütsel Davranış, motivasyon kuramlarını öz belirleme kuramıyla birlikte tanıtır. Drive, ödüllerin iç motivasyonu zayıflatabildiğini iş yeri örnekleriyle anlatır."
           }
         ],
         "after": []
@@ -9661,7 +9829,13 @@
             "reason": "Sloan, GM'nin yönetim düzenini kuran yönetici olarak kendi dönemini anlatır. Lutz aynı şirketin rakamcı yöneticiler yüzünden nasıl gerilediğini yazar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "americanicon",
+            "reason": "İki kitap da 2008 krizi döneminde Detroit otomobil devlerini içeriden anlatır. Hoffman Ford'un toparlanmasını, Lutz GM'deki ürün ve finans çatışmasını anlatır."
+          }
+        ]
       },
       "myyearswithgeneralmotors": {
         "before": [],
@@ -9685,6 +9859,10 @@
           {
             "id": "whomovedmycheese",
             "reason": "İki kitap da Spencer Johnson'ın kısa masal biçiminde yazdığı iş kitaplarıdır. Biri içten övgü ve uyarıyı, öbürü değişime uyumu anlatır."
+          },
+          {
+            "id": "radicalleap",
+            "reason": "İki kitap da liderliği bir öğrencinin bir ustadan öğrendiği kısa bir öyküyle anlatır. Farber LEAP ilkelerini, Blanchard ve Johnson üç kısa yönetim alışkanlığını öğretir."
           }
         ]
       },
@@ -9926,6 +10104,10 @@
           {
             "id": "financialintelligenceforentrepreneurs",
             "reason": "İki kitap da küçük işletme sahibine rakamları okumayı öğretir. Crabtree en az yüzde 10 vergi öncesi kâr ve işgücü verimliliği oranı önerir."
+          },
+          {
+            "id": "profitfirst",
+            "reason": "İki kitap da küçük işletmenin kârlı kalmasını öğretir. Michalowicz her gelirden önce kâr payını ayırmayı, Crabtree sahibin maaşını ve gerçek kârı hesaplamayı anlatır."
           }
         ]
       },
@@ -10203,6 +10385,10 @@
           {
             "id": "unfinishedbusiness",
             "reason": "Sandberg kadınların işte daha çok öne çıkmasını savunur. Slaughter ise değişmesi gerekenin kadınlar değil kurumlar olduğunu söyler."
+          },
+          {
+            "id": "glasscloset",
+            "reason": "İki kitapta da üst düzey bir yönetici iş yerinde geri planda kalan bir grubu anlatır. Browne eşcinsel çalışanları, Sandberg kadınları araştırma ve kişisel öykülerle ele alır."
           }
         ]
       },
@@ -10376,6 +10562,14 @@
           {
             "id": "dirtbagbillionaire",
             "reason": "Gelles, Chouinard'ın Patagonia'yı kurup servetini bağışlamasını anlatır. Polman ve Winston şirketlerin dünyaya aldığından çok vermesini savunur ve Patagonia'yı öncü sayar."
+          },
+          {
+            "id": "higherground",
+            "reason": "İki kitap da şirketin topluma karşı sorumluluğunu tartışır. Net Pozitif büyük hedefler koyar, Higher Ground abartısız ve ulaşılabilir adımlar ister."
+          },
+          {
+            "id": "supercorp",
+            "reason": "İki kitap da kârla birlikte topluma değer üreten şirketleri savunur. Kanter dünyadaki öncü şirketleri, Polman Unilever deneyimini anlatır."
           }
         ]
       },
@@ -10406,6 +10600,10 @@
           {
             "id": "travelsofatshirtintheglobaleconomy",
             "reason": "İki kitap da tek bir giysiyi Teksas'taki pamuk tarlasından başlayarak izler. Bédat bir kotu Gana'daki çöplüğe, Rivoli bir tişörtü ikinci el pazarına kadar izler."
+          },
+          {
+            "id": "consumed",
+            "reason": "İki kitap da kullanıp atma alışkanlığının doğaya bedelini anlatır. Chaudhuri büyük markaların plastiğini, Bédat bir kot pantolonun tarladan çöpe yolculuğunu izler."
           }
         ]
       },
@@ -10430,6 +10628,10 @@
           {
             "id": "travelsofatshirtintheglobaleconomy",
             "reason": "Minshall gündelik eşyaların fabrikadan limana, oradan evimize uzanan yolunu izler. Rivoli bir tişörtün pamuk tarlasından Çin'deki fabrikaya yolculuğunu anlatır."
+          },
+          {
+            "id": "resiliententerprise",
+            "reason": "İki kitap da kırılgan tedarik zincirlerini konu alır. Sheffi şirketlerin kesintiye hazırlığını, Minshall üretimin görünmeyen ağını anlatır."
           }
         ]
       },
@@ -10460,7 +10662,13 @@
             "reason": "Edmondson önce çalışanın korkmadan konuşabildiği psikolojik güvenliği anlattı. Bu kitapta başarısızlığı basit, karmaşık ve akıllı başarısızlık diye üçe ayırır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "toengineerishuman",
+            "reason": "İki kitap da başarısızlıktan öğrenmeyi anlatır. Petroski çöken köprü ve yapılardan mühendislik dersi çıkarır, Edmondson başarısızlık türlerini birbirinden ayırır."
+          }
+        ]
       },
       "howbigthingsgetdone": {
         "before": [
@@ -10557,6 +10765,12 @@
             "id": "norulesrules",
             "reason": "No Rules Rules, Netflix'in özgürlük ve sorumluluk kültürünü anlatır. Bu kültürde açık sözlü geri bildirim temel bir kuraldır."
           }
+        ],
+        "companions": [
+          {
+            "id": "remoteworkrevolution",
+            "reason": "İki kitap da uzaktaki ve farklı insanlarla birlikte çalışmayı anlatır. Neeley uzaktan ekipte güven kurmayı, Meyer ülkeler arası kültür farklarını anlatır."
+          }
         ]
       },
       "wilfulblindness": {
@@ -10585,6 +10799,10 @@
           {
             "id": "leadershipbs",
             "reason": "İki kitap da liderlik eğitimi sektörünü eleştirir. Pfeffer liderlik önerilerinin işe yaradığına dair kanıt olmadığını, Kellerman gücün liderlerden izleyenlere geçtiğini savunur."
+          },
+          {
+            "id": "powerstolead",
+            "reason": "İki kitap da liderin gücünü sorgular. Nye sert ve yumuşak güç dengesini, Kellerman gücün liderden izleyenlere kaymasını anlatır."
           }
         ]
       },
@@ -10760,6 +10978,10 @@
           {
             "id": "momentsoftruth",
             "reason": "İki kitap da hizmet şirketinin başarısını müşteriyle kurulan ilişkide arar. Carlzon kısa müşteri karşılaşmalarını, Berry güvene dayalı ilişkileri öne çıkarır."
+          },
+          {
+            "id": "sellingtheinvisible",
+            "reason": "İki kitap da hizmet işletmelerini anlatır. Beckwith görünmeyen hizmetin pazarlanmasını, Berry on dört hizmet şirketini ayakta tutan değerleri inceler."
           }
         ]
       },
@@ -10910,7 +11132,12 @@
             "reason": "Walton, Walmart'ı küçük bir dükkândan nasıl büyüttüğünü kendisi anlatır. Fishman sonra bu şirketin tedarikçilere ve ekonomiye etkisini inceler."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "direct",
+            "reason": "Walmart örneğinden sonra Direct, büyük aracıların ekonomideki gücünü ve doğrudan alışverişi tartışır."
+          }
+        ]
       },
       "samwalton": {
         "before": [],
@@ -10994,6 +11221,10 @@
           {
             "id": "theoryofthegrowthofthefirm",
             "reason": "Penrose şirketin büyümesini elindeki kaynaklara bağladı. Collis ile Montgomery bu kaynak temelli görüşle kurumsal stratejiyi anlatır."
+          },
+          {
+            "id": "strategicmanagement",
+            "reason": "Strategic Management iş stratejisinden çok işli şirket stratejisine geçen genel bir ders kitabıdır. Corporate Strategy çok işli şirketin kapsamını kaynaklarla açıklar."
           }
         ],
         "after": []
@@ -11059,6 +11290,10 @@
           {
             "id": "greatgameofbusiness",
             "reason": "Pfeffer'in önerdiği uygulamalardan biri, şirketin mali bilgisini çalışanlarla paylaşmaktır. Stack bu paylaşımı açık defter yönetimiyle uygular."
+          },
+          {
+            "id": "humanresourcechampions",
+            "reason": "İki kitap da insan yönetimini şirketin başarısına bağlar. Ulrich insan kaynakları biriminin değer katmasını, Pfeffer insanı öne koyarak kâr etmeyi anlatır."
           }
         ]
       },
@@ -11219,9 +11454,18 @@
           {
             "id": "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization",
             "reason": "Williamson, Herbert Simon'ın öğrencisiydi. Bu kitapta Simon'ın sınırlı akılcılık fikrini şirket ile pazar arasındaki seçimi açıklamakta kullanır."
+          },
+          {
+            "id": "org",
+            "reason": "The Org örgütlerin neden var olduğunu günlük ofis örnekleriyle anlatır. Bu kolay giriş, Williamson'ın piyasa ile şirket karşılaştırmasına hazırlar."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "sumantraghoshalonmanagement",
+            "reason": "İşlem maliyeti kuramından sonra Ghoshal'ın bu kurama yönelttiği eleştiri okunabilir."
+          }
+        ]
       },
       "exitvoiceandloyaltyresponsestodeclineinfirmsorganizationsandstates": {
         "before": [],
@@ -11270,6 +11514,10 @@
           {
             "id": "virandoapropriamesa",
             "reason": "İki kitabı da şirketini dönüştüren bir yönetici yazdı. Townsend kararların en alt kademede alınmasını, Semler şirkette demokrasiyi savunur."
+          },
+          {
+            "id": "bonjourlaziness",
+            "reason": "İki kitap da büyük şirket bürokrasisine karşı yazılmıştır. Townsend şirketin insanı boğmasını önleme yollarını, Maier büyük şirkette az çalışmayı alaycı bir dille anlatır."
           }
         ]
       },
@@ -11304,7 +11552,13 @@
             "reason": "Stewart, Eisner'in Disney'deki yirmi yılını anlatır. Eisner'den sonra göreve gelen Iger, bu kitapta Disney'in başındaki on beş yılını anlatır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "creativityinc",
+            "reason": "Iger, Disney'in Pixar'ı satın alışını ve Jobs'la dostluğunu anlatır. Catmull Pixar'ın yaratıcı kültürünü içeriden anlatır."
+          }
+        ]
       },
       "workingbackwards": {
         "before": [],
@@ -11333,6 +11587,10 @@
           {
             "id": "ampitup",
             "reason": "İki kitap da hızla büyüyen şirketleri yönetmeyi anlatır. Gil büyüme dönemindeki zorlukları, Slootman başkalarının kurduğu şirketleri büyütme deneyimini yazar."
+          },
+          {
+            "id": "greatceowithin",
+            "reason": "İki kitap da hızla büyüyen girişimlerin yöneticileri için el kitabıdır. Mochary şirket kurmanın taktiklerini, Gil yönetici ekibi kurmayı ve yönetim kurulunu anlatır."
           }
         ]
       },
@@ -11345,6 +11603,1120 @@
             "reason": "İki kitap da hızla büyüyen şirketleri yönetmeyi anlatır. Gil büyüme dönemindeki zorlukları, Slootman başkalarının kurduğu şirketleri büyütme deneyimini yazar."
           }
         ]
+      },
+      "coldsteel": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "americansteel",
+            "reason": "İki kitap da çelik sanayisini yakından anlatır. Cold Steel Mittal'in Arcelor'u alma savaşını, American Steel Nucor'un yeni fabrikasını izler."
+          }
+        ]
+      },
+      "americansteel": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "coldsteel",
+            "reason": "İki kitap da çelik sanayisini yakından anlatır. Cold Steel Mittal'in Arcelor'u alma savaşını, American Steel Nucor'un yeni fabrikasını izler."
+          }
+        ]
+      },
+      "resiliententerprise": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yourlifeismanufactured",
+            "reason": "İki kitap da kırılgan tedarik zincirlerini konu alır. Sheffi şirketlerin kesintiye hazırlığını, Minshall üretimin görünmeyen ağını anlatır."
+          }
+        ]
+      },
+      "strategicthinkingfortheneweconomy": {
+        "before": [],
+        "after": [
+          {
+            "id": "strategysafari",
+            "reason": "Derlemedeki strateji süreci yazısından sonra Strategy Safari on strateji okulunu ayrıntılı tanıtır."
+          },
+          {
+            "id": "deltaproject",
+            "reason": "Derlemedeki Delta Modeli makalesinden sonra The Delta Project aynı modeli kitap boyunda anlatır."
+          }
+        ]
+      },
+      "strategicmanagement": {
+        "before": [],
+        "after": [
+          {
+            "id": "corporatestrategy",
+            "reason": "Çok işli şirket bölümünden sonra Corporate Strategy çeşitlendirmeyi şirketin kaynakları üzerinden işler."
+          },
+          {
+            "id": "informationrules",
+            "reason": "Ağ etkili pazarlar bölümünden sonra Information Rules kilitlenme ve standart savaşlarını ayrıntılı anlatır."
+          }
+        ]
+      },
+      "humanresourcechampions": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "humanequation",
+            "reason": "İki kitap da insan yönetimini şirketin başarısına bağlar. Ulrich insan kaynakları biriminin değer katmasını, Pfeffer insanı öne koyarak kâr etmeyi anlatır."
+          }
+        ]
+      },
+      "askeristratejinintemellerikuramcilar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "makersofmodernstrategyfrommachiavellitothenuclearage",
+            "reason": "İki kitap da strateji kuramcılarını ayrı yazılarla tanıtır. İkisinde de Machiavelli, Vauban ve Clausewitz üzerine yazılar vardır."
+          }
+        ]
+      },
+      "intelligentthinking": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "decisive",
+            "reason": "İki kitap da kararları bozan düşünme hatalarını ve çarelerini anlatır. Heath kardeşler dört hatayı ve dört adımlı WRAP yöntemini önerir."
+          }
+        ]
+      },
+      "dellartedellaguerra": {
+        "before": [
+          {
+            "id": "ilprincipe",
+            "reason": "Prens paralı askerleri eleştirir ve yerli orduyu savunur. Savaş Sanatı bu yurttaş ordusu fikrini ayrıntılı bir plana dönüştürür."
+          }
+        ],
+        "after": [
+          {
+            "id": "makersofmodernstrategyfrommachiavellitothenuclearage",
+            "reason": "Savaş Sanatı'ndan sonra Paret'in derlemesi Machiavelli'yi modern stratejinin başlangıcına yerleştirir."
+          }
+        ]
+      },
+      "higherground": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "netpositive",
+            "reason": "İki kitap da şirketin topluma karşı sorumluluğunu tartışır. Net Pozitif büyük hedefler koyar, Higher Ground abartısız ve ulaşılabilir adımlar ister."
+          }
+        ]
+      },
+      "direct": {
+        "before": [
+          {
+            "id": "walmarteffect",
+            "reason": "Wal-Mart Etkisi tek bir dev aracının tedarikçiler üzerindeki gücünü gösterir. Direct, Walmart, Amazon ve bankaları aynı aracı ekonomisinde inceler."
+          }
+        ],
+        "after": []
+      },
+      "unwrittenlawsofbusiness": {
+        "before": [
+          {
+            "id": "personalmbamastertheartofbusiness",
+            "reason": "Kendi Kendine MBA, Kaufman'ın en iyi iş kitapları listesine dayanır. Bu listede The Unwritten Laws of Business da vardır."
+          }
+        ],
+        "after": []
+      },
+      "remoteworkrevolution": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "culturemap",
+            "reason": "İki kitap da uzaktaki ve farklı insanlarla birlikte çalışmayı anlatır. Neeley uzaktan ekipte güven kurmayı, Meyer ülkeler arası kültür farklarını anlatır."
+          }
+        ]
+      },
+      "creativityinc": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "rideofalifetime",
+            "reason": "Iger, Disney'in Pixar'ı satın alışını ve Jobs'la dostluğunu anlatır. Catmull Pixar'ın yaratıcı kültürünü içeriden anlatır."
+          },
+          {
+            "id": "stevejobs",
+            "reason": "Isaacson, Jobs'un animasyon sinemasını da değiştirdiğini anlatır. Catmull, Jobs'la kurduğu Pixar'ın yaratıcılık kültürünü içeriden anlatır."
+          }
+        ]
+      },
+      "stevejobs": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "creativityinc",
+            "reason": "Isaacson, Jobs'un animasyon sinemasını da değiştirdiğini anlatır. Catmull, Jobs'la kurduğu Pixar'ın yaratıcılık kültürünü içeriden anlatır."
+          }
+        ]
+      },
+      "glasscloset": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leanin",
+            "reason": "İki kitapta da üst düzey bir yönetici iş yerinde geri planda kalan bir grubu anlatır. Browne eşcinsel çalışanları, Sandberg kadınları araştırma ve kişisel öykülerle ele alır."
+          }
+        ]
+      },
+      "giveandtake": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "nevereatalone",
+            "reason": "İki kitap da iş hayatında ilişki ağı kurmayı anlatır. Grant başkalarına yardım edenlerin başarısını araştırır, Ferrazzi kendi deneyimini anlatır."
+          }
+        ]
+      },
+      "org": {
+        "before": [],
+        "after": [
+          {
+            "id": "marketsandhierarchiesanalysisandantitrustimplications",
+            "reason": "The Org'dan sonra Williamson, bir işin piyasada mı şirket içinde mi yapılacağını işlem maliyetleriyle açıklar."
+          }
+        ]
+      },
+      "americanicon": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "carguysvsbeancounters",
+            "reason": "İki kitap da 2008 krizi döneminde Detroit otomobil devlerini içeriden anlatır. Hoffman Ford'un toparlanmasını, Lutz GM'deki ürün ve finans çatışmasını anlatır."
+          }
+        ]
+      },
+      "supercorp": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "netpositive",
+            "reason": "İki kitap da kârla birlikte topluma değer üreten şirketleri savunur. Kanter dünyadaki öncü şirketleri, Polman Unilever deneyimini anlatır."
+          }
+        ]
+      },
+      "powerstolead": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "endofleadership",
+            "reason": "İki kitap da liderin gücünü sorgular. Nye sert ve yumuşak güç dengesini, Kellerman gücün liderden izleyenlere kaymasını anlatır."
+          }
+        ]
+      },
+      "whattheyteachyouatharvardbusinessschool": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "personalmbamastertheartofbusiness",
+            "reason": "İki kitap da MBA eğitiminin değerini sorgular. Broughton Harvard'daki iki yılını içeriden anlatır, Kaufman pahalı MBA yerine kendi kendine öğrenmeyi önerir."
+          }
+        ]
+      },
+      "bonjourlaziness": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "uptheorganization",
+            "reason": "İki kitap da büyük şirket bürokrasisine karşı yazılmıştır. Townsend şirketin insanı boğmasını önleme yollarını, Maier büyük şirkette az çalışmayı alaycı bir dille anlatır."
+          }
+        ]
+      },
+      "paywithoutperformance": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "battleforthesoulofcapitalism",
+            "reason": "İki kitap da üst yönetici ücretlerinin başarıdan koptuğunu savunur. Bebchuk ve Fried yöneticilerin kendi ücretini etkilemesini, Bogle yönetici ücretlerinin kârdan hızlı artmasını eleştirir."
+          }
+        ]
+      },
+      "battleforthesoulofcapitalism": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "paywithoutperformance",
+            "reason": "İki kitap da üst yönetici ücretlerinin başarıdan koptuğunu savunur. Bebchuk ve Fried yöneticilerin kendi ücretini etkilemesini, Bogle yönetici ücretlerinin kârdan hızlı artmasını eleştirir."
+          }
+        ]
+      },
+      "sumantraghoshalonmanagement": {
+        "before": [
+          {
+            "id": "marketsandhierarchiesanalysisandantitrustimplications",
+            "reason": "Williamson işlem maliyeti ekonomisini kurar. Ghoshal ve Moran bu ekonomiyi yönetim uygulamasını kötü etkileyen kuramlar arasında sayar."
+          }
+        ],
+        "after": []
+      },
+      "leadershipmoment": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "questionsofcharacter",
+            "reason": "İki kitap da liderliği seçilmiş öykülerle öğretir. Useem dokuz gerçek olayı, Badaracco romanlardaki ve oyunlardaki karakterleri inceler."
+          }
+        ]
+      },
+      "questionsofcharacter": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leadershipmoment",
+            "reason": "İki kitap da liderliği seçilmiş öykülerle öğretir. Useem dokuz gerçek olayı, Badaracco romanlardaki ve oyunlardaki karakterleri inceler."
+          }
+        ]
+      },
+      "radicalleap": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "oneminutemanager",
+            "reason": "İki kitap da liderliği bir öğrencinin bir ustadan öğrendiği kısa bir öyküyle anlatır. Farber LEAP ilkelerini, Blanchard ve Johnson üç kısa yönetim alışkanlığını öğretir."
+          }
+        ]
+      },
+      "sixthinkinghats": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thinkertoys",
+            "reason": "İki kitap da düşünmeyi belli tekniklerle düzene sokar. De Bono grubun aynı anda aynı yönde düşünmesini, Michalko yaratıcı düşünme yöntemlerini önerir."
+          }
+        ]
+      },
+      "toengineerishuman": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "rightkindofwrong",
+            "reason": "İki kitap da başarısızlıktan öğrenmeyi anlatır. Petroski çöken köprü ve yapılardan mühendislik dersi çıkarır, Edmondson başarısızlık türlerini birbirinden ayırır."
+          }
+        ]
+      },
+      "organizationalbehavior": {
+        "before": [],
+        "after": [
+          {
+            "id": "drive",
+            "reason": "Motivasyon bölümünden sonra Drive, iç motivasyonu özerklik, ustalık ve amaç üzerinden anlatır."
+          }
+        ]
+      },
+      "inspiredhowtocreateproductscustomerslove": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays",
+            "reason": "İki kitap da ürünü yapmadan önce fikri prototiple müşteriye denemeyi önerir. Cagan bunu sürekli keşif süreci, Knapp beş günlük tasarım koşusu olarak anlatır."
+          }
+        ]
+      },
+      "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "inspiredhowtocreateproductscustomerslove",
+            "reason": "İki kitap da ürünü yapmadan önce fikri prototiple müşteriye denemeyi önerir. Cagan bunu sürekli keşif süreci, Knapp beş günlük tasarım koşusu olarak anlatır."
+          }
+        ]
+      },
+      "culturecode": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "fearlessorganization",
+            "reason": "İki kitap da ekipte insanların korkmadan konuşabildiği güven ortamını anlatır. Coyle bunu aidiyet işaretleriyle, Edmondson psikolojik güvenlik araştırmasıyla açıklar."
+          }
+        ]
+      },
+      "neversplitthedifference": {
+        "before": [
+          {
+            "id": "gettingtoyes",
+            "reason": "Fisher ve Ury, çıkarlara ve nesnel ölçütlere dayanan akılcı müzakereyi öğretir. Voss müzakereyi duygusal bulur ve taktik empatiyi önerir."
+          }
+        ],
+        "after": []
+      },
+      "negotiationgenius": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gettingtoyes",
+            "reason": "İki kitap da pazarlıkta daha iyi anlaşma yapmayı öğretir. Fisher ve Ury ilkeli müzakereyi, Malhotra ve Bazerman düşünme hatalarının anlaşmayı nasıl bozduğunu anlatır."
+          }
+        ]
+      },
+      "communicatewithmastery": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "madetostick",
+            "reason": "İki kitap da bir fikri dinleyiciye etkili biçimde aktarmayı öğretir. Schramm liderin konuşmasını ve yazısını, Heath kardeşler akılda kalan fikrin altı özelliğini anlatır."
+          }
+        ]
+      },
+      "boundaries": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "nonviolentcommunication",
+            "reason": "İki kitap da ilişkilerde kişinin kendi ihtiyacını ve sorumluluğunu açıkça ayırmasını öğretir. Cloud ve Townsend sınır koymayı, Rosenberg ihtiyacı yargısız söylemeyi anlatır."
+          }
+        ]
+      },
+      "bloodwillflow": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "privateempire",
+            "reason": "İki kitap da büyük petrol şirketlerinin çatışma bölgelerindeki işlerini anlatır. Perry Total'in Mozambik'teki gaz projesini, Coll ExxonMobil'in iç savaş yaşanan ülkelerdeki işlerini izler."
+          }
+        ]
+      },
+      "bonfireofthemurdochs": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "hackattack",
+            "reason": "İki kitap da Rupert Murdoch'un medya şirketini anlatır. Davies telefon dinleme skandalını, Sherman aile içindeki miras kavgasını inceler."
+          }
+        ]
+      },
+      "hackattack": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "bonfireofthemurdochs",
+            "reason": "İki kitap da Rupert Murdoch'un medya şirketini anlatır. Davies telefon dinleme skandalını, Sherman aile içindeki miras kavgasını inceler."
+          }
+        ]
+      },
+      "frontierlands": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "janesville",
+            "reason": "İki kitap da ekonominin geride bıraktığı yerlerde yaşayanları izler. Goldstein GM fabrikası kapanan Janesville'i, Sheffield İngiltere'nin unutulmuş yerlerini anlatır."
+          },
+          {
+            "id": "extremeeconomies",
+            "reason": "İki kitap da zor durumdaki yerlerde insanların nasıl ayakta kaldığını yerinde anlatır. Davies Kinşasa ve mülteci kampları gibi yerleri, Sheffield İngiltere'nin unutulmuş yerlerini gezer."
+          }
+        ]
+      },
+      "janesville": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "frontierlands",
+            "reason": "İki kitap da ekonominin geride bıraktığı yerlerde yaşayanları izler. Goldstein GM fabrikası kapanan Janesville'i, Sheffield İngiltere'nin unutulmuş yerlerini anlatır."
+          }
+        ]
+      },
+      "howafricaworks": {
+        "before": [
+          {
+            "id": "howasiaworks",
+            "reason": "How Asia Works başarılı Asya ülkelerinin toprak reformu, imalat ve finans sırasını anlatır. Studwell yeni kitabında bu sıranın Afrika'da işleyip işlemeyeceğini sorar."
+          }
+        ],
+        "after": []
+      },
+      "asiangodfathers": {
+        "before": [],
+        "after": [
+          {
+            "id": "howasiaworks",
+            "reason": "Patron ailelerini tanıdıktan sonra Studwell'in Asya'da kalkınmayı karşılaştırdığı kitap okunabilir."
+          }
+        ]
+      },
+      "offthescales": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ashottosavetheworld",
+            "reason": "İki kitap da bir ilaç yarışının iç yüzünü anlatır. Donnellan zayıflama ilacı Ozempic'i, Zuckerman Covid-19 aşısı yarışını inceler."
+          }
+        ]
+      },
+      "ashottosavetheworld": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "offthescales",
+            "reason": "İki kitap da bir ilaç yarışının iç yüzünü anlatır. Donnellan zayıflama ilacı Ozempic'i, Zuckerman Covid-19 aşısı yarışını inceler."
+          }
+        ]
+      },
+      "abundance-ezrakleinderekthompson": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "breakneck",
+            "reason": "İki kitap da ABD'de kuralların ve izinlerin inşaatı yavaşlattığını savunur. Klein ve Thompson ABD'nin artık hızlı inşa edemediğini, Wang Çin'in hızlı inşa eden devletini anlatır."
+          }
+        ]
+      },
+      "outclassed": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "deathsofdespair",
+            "reason": "İki kitap da Amerika'daki işçi sınıfını anlatır. Case ve Deaton diploması olmayanlarda artan ölümleri, Williams işçilerin Demokratlardan kopuşunu inceler."
+          }
+        ]
+      },
+      "longevityimperative": {
+        "before": [
+          {
+            "id": "100yearlife",
+            "reason": "Gratton ve Scott, uzayan ömrün eğitim, iş ve emeklilik sırasını değiştirdiğini anlatır. Scott yeni kitabında uzayan ömrün çok daha ciddiye alınması gerektiğini savunur."
+          }
+        ],
+        "after": []
+      },
+      "100yearlife": {
+        "before": [],
+        "after": [
+          {
+            "id": "longevityimperative",
+            "reason": "Uzun ömrün kişiye etkisinden sonra Scott'ın toplum ve ekonomi üzerine kitabı okunabilir."
+          }
+        ]
+      },
+      "phishingforphools": {
+        "before": [
+          {
+            "id": "animalspirits",
+            "reason": "Akerlof ve Shiller, Animal Spirits'te insan duygularının ekonomideki rolünü anlatır. Phishing for Phools'ta piyasanın insanların zaaflarını nasıl sömürdüğünü gösterirler."
+          }
+        ],
+        "after": []
+      },
+      "animalspirits": {
+        "before": [],
+        "after": [
+          {
+            "id": "phishingforphools",
+            "reason": "Duygulara dayanan ekonomiden sonra aynı yazarların aldatma ve kandırma ekonomisi okunabilir."
+          }
+        ]
+      },
+      "valueofeverything": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "makersandtakers",
+            "reason": "İki kitap da finansın değer üretmeden pay aldığını savunur. Mazzucato değer yaratma ile değere el koymayı ayırır, Foroohar Amerikan şirketlerindeki finansallaşmayı anlatır."
+          }
+        ]
+      },
+      "makersandtakers": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "valueofeverything",
+            "reason": "İki kitap da finansın değer üretmeden pay aldığını savunur. Mazzucato değer yaratma ile değere el koymayı ayırır, Foroohar Amerikan şirketlerindeki finansallaşmayı anlatır."
+          }
+        ]
+      },
+      "aristocracyoftalent": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "successandluck",
+            "reason": "İki kitap da yeteneğe göre yükselme düzenini, yani meritokrasiyi tartışır. Wooldridge bu düzeni savunur, Frank başarıda şansın sanıldığından büyük olduğunu gösterir."
+          }
+        ]
+      },
+      "successandluck": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "aristocracyoftalent",
+            "reason": "İki kitap da yeteneğe göre yükselme düzenini, yani meritokrasiyi tartışır. Wooldridge bu düzeni savunur, Frank başarıda şansın sanıldığından büyük olduğunu gösterir."
+          }
+        ]
+      },
+      "capitalisminamerica": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "riseandfallofamericangrowth",
+            "reason": "İki kitap da Amerikan ekonomisinin uzun tarihini anlatır. Greenspan ve Wooldridge yaratıcı yıkımı öne çıkarır, Gordon büyük icatlar bitince büyümenin yavaşladığını savunur."
+          }
+        ]
+      },
+      "riseandfallofamericangrowth": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "capitalisminamerica",
+            "reason": "İki kitap da Amerikan ekonomisinin uzun tarihini anlatır. Greenspan ve Wooldridge yaratıcı yıkımı öne çıkarır, Gordon büyük icatlar bitince büyümenin yavaşladığını savunur."
+          }
+        ]
+      },
+      "tradewarsareclasswars": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "faultlines",
+            "reason": "İki kitap da gelir eşitsizliğini dünya ticaretindeki dengesizliklere ve borç krizlerine bağlar. Rajan 2008 krizini, Klein ve Pettis ticaret kavgalarını açıklar."
+          }
+        ]
+      },
+      "economicsforthecommongood": {
+        "before": [
+          {
+            "id": "whatmoneycantbuy",
+            "reason": "Sandel paranın satın almaması gereken şeyleri, yani piyasanın ahlaki sınırlarını sorgular. Tirole'un ikinci bölümü de piyasanın ahlaki sınırlarını bir ekonomist gözüyle ele alır."
+          }
+        ],
+        "after": []
+      },
+      "doughnuteconomics": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gdp",
+            "reason": "İki kitap da ekonominin başarısını GDP ile ölçmeyi tartışır. Raworth büyümenin başarı ölçüsü olmaması gerektiğini, Coyle GDP'nin tarihini ve nasıl hesaplandığını anlatır."
+          },
+          {
+            "id": "growth",
+            "reason": "İki kitap da ekonomik büyümenin bedelini tartışır. Raworth büyümeyi değil gezegenin sınırları içinde ihtiyaçları öne koyar, Susskind büyümeyi bırakmayı yanlış bulur."
+          }
+        ]
+      },
+      "gdp": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "doughnuteconomics",
+            "reason": "İki kitap da ekonominin başarısını GDP ile ölçmeyi tartışır. Raworth büyümenin başarı ölçüsü olmaması gerektiğini, Coyle GDP'nin tarihini ve nasıl hesaplandığını anlatır."
+          }
+        ]
+      },
+      "growth": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "doughnuteconomics",
+            "reason": "İki kitap da ekonomik büyümenin bedelini tartışır. Raworth büyümeyi değil gezegenin sınırları içinde ihtiyaçları öne koyar, Susskind büyümeyi bırakmayı yanlış bulur."
+          }
+        ]
+      },
+      "equal": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "doublexeconomy",
+            "reason": "İki kitap da kadınların ekonomide eşit pay almadığını anlatır. Gracie BBC'deki ücret kavgasını, Scott dünya ekonomisindeki cinsiyet ayrımcılığını inceler."
+          }
+        ]
+      },
+      "doublexeconomy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "equal",
+            "reason": "İki kitap da kadınların ekonomide eşit pay almadığını anlatır. Gracie BBC'deki ücret kavgasını, Scott dünya ekonomisindeki cinsiyet ayrımcılığını inceler."
+          },
+          {
+            "id": "fiftymillionrising",
+            "reason": "İki kitap da kadınların iş hayatına katılmasının ekonomiye etkisini anlatır. Scott dünyadaki engelleri, Zahidi Müslüman ülkelerde çalışmaya başlayan kadınları inceler."
+          }
+        ]
+      },
+      "fiftymillionrising": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "doublexeconomy",
+            "reason": "İki kitap da kadınların iş hayatına katılmasının ekonomiye etkisini anlatır. Scott dünyadaki engelleri, Zahidi Müslüman ülkelerde çalışmaya başlayan kadınları inceler."
+          }
+        ]
+      },
+      "howprogressends": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "powerandprogress",
+            "reason": "İki kitap da teknolojinin getirdiği ilerlemeyi toplumun kurumlarına ve seçimlerine bağlar. Frey kurumların uyum sağlayıp sağlamadığını, Acemoglu ve Johnson güç sahiplerinin kararlarını inceler."
+          }
+        ]
+      },
+      "powerandprogress": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howprogressends",
+            "reason": "İki kitap da teknolojinin getirdiği ilerlemeyi toplumun kurumlarına ve seçimlerine bağlar. Frey kurumların uyum sağlayıp sağlamadığını, Acemoglu ve Johnson güç sahiplerinin kararlarını inceler."
+          }
+        ]
+      },
+      "anxioustriumph": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "slouchingtowardsutopia",
+            "reason": "İki kitap da kapitalizmin 1870'ler civarında başlayan büyük yükselişini anlatır. Sassoon 1860'tan 1914'e kadar olan dönemi, DeLong 1870'ten başlayan uzun yirminci yüzyılı inceler."
+          }
+        ]
+      },
+      "bigbusiness": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "acapitalismforthepeople",
+            "reason": "İki kitap da Amerikan şirketlerini ve devletle kurulan kayırma ilişkilerini tartışır. Cowen büyük şirketleri savunur, Zingales şirket yanlısı değil piyasa yanlısı bir düzen ister."
+          }
+        ]
+      },
+      "acapitalismforthepeople": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "bigbusiness",
+            "reason": "İki kitap da Amerikan şirketlerini ve devletle kurulan kayırma ilişkilerini tartışır. Cowen büyük şirketleri savunur, Zingales şirket yanlısı değil piyasa yanlısı bir düzen ister."
+          }
+        ]
+      },
+      "profiteers": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "privateempire",
+            "reason": "İki kitap da hükümetle iç içe büyüyen dev bir Amerikan şirketini anlatır. Denton inşaat şirketi Bechtel'i, Coll petrol şirketi ExxonMobil'i inceler."
+          }
+        ]
+      },
+      "octopus": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "wizardoflies",
+            "reason": "İki kitap da yatırımcılarını kandıran bir fon yöneticisini anlatır. Lawson zararlarını gizleyen Sam Israel'i, Henriques saadet zinciri kuran Bernie Madoff'u inceler."
+          }
+        ]
+      },
+      "wizardoflies": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "octopus",
+            "reason": "İki kitap da yatırımcılarını kandıran bir fon yöneticisini anlatır. Lawson zararlarını gizleyen Sam Israel'i, Henriques saadet zinciri kuran Bernie Madoff'u inceler."
+          }
+        ]
+      },
+      "restart": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "imaginingindia",
+            "reason": "İki kitap da Hindistan ekonomisinin nasıl büyüyeceğini tartışır. Nilekani 1991 reformlarının açtığı yola umutla bakar, Sharma devlet politikalarında köklü değişiklik ister."
+          }
+        ]
+      },
+      "imaginingindia": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "restart",
+            "reason": "İki kitap da Hindistan ekonomisinin nasıl büyüyeceğini tartışır. Nilekani 1991 reformlarının açtığı yola umutla bakar, Sharma devlet politikalarında köklü değişiklik ister."
+          }
+        ]
+      },
+      "gravenewworld": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whyyourworldisabouttogetawholelotsmaller",
+            "reason": "İki kitap da küreselleşmenin sona erebileceğini savunur. Rubin bunu pahalı petrole, King siyasete ve tarihin tekrarına bağlar."
+          },
+          {
+            "id": "ageofdiscovery",
+            "reason": "İki kitap da bugünkü küreselleşmeyi tarihten derslerle yorumlar. Goldin ve Kutarna bugünü Rönesans'a benzetir, King küreselleşmenin geleceği için tarihten ders çıkarır."
+          }
+        ]
+      },
+      "whyyourworldisabouttogetawholelotsmaller": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gravenewworld",
+            "reason": "İki kitap da küreselleşmenin sona erebileceğini savunur. Rubin bunu pahalı petrole, King siyasete ve tarihin tekrarına bağlar."
+          }
+        ]
+      },
+      "climateshock": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "commonwealth",
+            "reason": "İki kitap da iklim değişikliğini bir ekonomi sorunu olarak ele alır. Sachs iklimi nüfus ve yoksullukla birlikte, Wagner ve Weitzman düşük olasılıklı felaket riskini inceler."
+          }
+        ]
+      },
+      "commonwealth": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "climateshock",
+            "reason": "İki kitap da iklim değişikliğini bir ekonomi sorunu olarak ele alır. Sachs iklimi nüfus ve yoksullukla birlikte, Wagner ve Weitzman düşük olasılıklı felaket riskini inceler."
+          }
+        ]
+      },
+      "endoffood": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "waste",
+            "reason": "İki kitap da dünyanın gıda sistemini inceler. Roberts gıdanın üretimini ve ticaretini, Stuart her aşamada çöpe giden gıdayı anlatır."
+          }
+        ]
+      },
+      "waste": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "endoffood",
+            "reason": "İki kitap da dünyanın gıda sistemini inceler. Roberts gıdanın üretimini ve ticaretini, Stuart her aşamada çöpe giden gıdayı anlatır."
+          }
+        ]
+      },
+      "immigrants": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "nomadcentury",
+            "reason": "İki kitap da göçü önlenemez bir gerçek olarak görür. Legrain göçmenlerin ülkelere katkısını, Vince iklim yüzünden gelecek büyük göçü anlatır."
+          }
+        ]
+      },
+      "nomadcentury": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "immigrants",
+            "reason": "İki kitap da göçü önlenemez bir gerçek olarak görür. Legrain göçmenlerin ülkelere katkısını, Vince iklim yüzünden gelecek büyük göçü anlatır."
+          }
+        ]
+      },
+      "boom-russellgold": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "quest",
+            "reason": "İki kitap da kayayı suyla çatlatarak gaz çıkarma yöntemiyle gelen kaya gazı devrimini anlatır. Gold bu yöntemin tarihini, Yergin devrimin dünya enerjisine etkisini inceler."
+          }
+        ]
+      },
+      "consumed": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "unraveled",
+            "reason": "İki kitap da kullanıp atma alışkanlığının doğaya bedelini anlatır. Chaudhuri büyük markaların plastiğini, Bédat bir kot pantolonun tarladan çöpe yolculuğunu izler."
+          }
+        ]
+      },
+      "landtrap": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "houseofdebt",
+            "reason": "İki kitap da konut ve arsaya dayalı borcun ekonomik krizlere yol açtığını anlatır. Bird yüzyıllar boyunca arsa kredisini, Mian ve Sufi 2008 krizindeki hane borcunu inceler."
+          }
+        ]
+      },
+      "bourgeoisequality": {
+        "before": [
+          {
+            "id": "whynationsfail",
+            "reason": "Acemoglu ve Robinson ülkelerin zenginliğini kurumlara bağlar. McCloskey bu açıklamayı yetersiz bulur ve büyük zenginleşmeyi fikirlere bağlar."
+          }
+        ],
+        "after": []
+      },
+      "curseofcash": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "digitalgold",
+            "reason": "İki kitap da paranın geleceğini tartışır. Rogoff büyük banknotların kaldırılmasını önerir, Popper devlete bağlı olmayan dijital para Bitcoin'in doğuşunu anlatır."
+          }
+        ]
+      },
+      "ageofdiscovery": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gravenewworld",
+            "reason": "İki kitap da bugünkü küreselleşmeyi tarihten derslerle yorumlar. Goldin ve Kutarna bugünü Rönesans'a benzetir, King küreselleşmenin geleceği için tarihten ders çıkarır."
+          }
+        ]
+      },
+      "standingonthesun": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emergingmarketscentury",
+            "reason": "İki kitap da yükselen ekonomilerin dünya iş hayatını değiştireceğini savunur. Van Agtmael bu ülkelerin dev şirketlerini, Meyer ve Kirby orada doğacak yeni kapitalizmi anlatır."
+          }
+        ]
+      },
+      "extremeeconomies": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "frontierlands",
+            "reason": "İki kitap da zor durumdaki yerlerde insanların nasıl ayakta kaldığını yerinde anlatır. Davies Kinşasa ve mülteci kampları gibi yerleri, Sheffield İngiltere'nin unutulmuş yerlerini gezer."
+          }
+        ]
+      },
+      "monetizinginnovation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "1windfall",
+            "reason": "İki kitap da fiyatı kârın ve büyümenin ana aracı olarak görür. Ramanujam ve Tacke ürünü fiyata göre tasarlamayı, Mohammed küçük zammın kâra etkisini anlatır."
+          }
+        ]
+      },
+      "1windfall": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "monetizinginnovation",
+            "reason": "İki kitap da fiyatı kârın ve büyümenin ana aracı olarak görür. Ramanujam ve Tacke ürünü fiyata göre tasarlamayı, Mohammed küçük zammın kâra etkisini anlatır."
+          }
+        ]
+      },
+      "greatceowithin": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "highgrowthhandbook",
+            "reason": "İki kitap da hızla büyüyen girişimlerin yöneticileri için el kitabıdır. Mochary şirket kurmanın taktiklerini, Gil yönetici ekibi kurmayı ve yönetim kurulunu anlatır."
+          }
+        ]
+      },
+      "profitfirst": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "simplenumbersstraighttalkbigprofits",
+            "reason": "İki kitap da küçük işletmenin kârlı kalmasını öğretir. Michalowicz her gelirden önce kâr payını ayırmayı, Crabtree sahibin maaşını ve gerçek kârı hesaplamayı anlatır."
+          }
+        ]
+      },
+      "artofthestart20": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "presentationzen",
+            "reason": "İki kitap da sunumda az ve büyük yazılı slayt kullanmayı önerir. Kawasaki on slayt, yirmi dakika ve otuz punto kuralını verir, Reynolds sade sunumu anlatır."
+          }
+        ]
+      },
+      "republicoftea": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "growingabusiness",
+            "reason": "İki kitap da yeni bir iş kurmayı kurucuların deneyimiyle anlatır. Hawken kendi şirketlerinden, Ziegler'ler ve Rosenzweig çay şirketi mektuplarından ders çıkarır."
+          }
+        ]
+      },
+      "growingabusiness": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "republicoftea",
+            "reason": "İki kitap da yeni bir iş kurmayı kurucuların deneyimiyle anlatır. Hawken kendi şirketlerinden, Ziegler'ler ve Rosenzweig çay şirketi mektuplarından ders çıkarır."
+          }
+        ]
+      },
+      "monkandtheriddle": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whatshouldidowithmylife",
+            "reason": "İki kitap da insanın geçimini sağlarken anlamlı bir iş bulmasını sorgular. Komisar işi hayatın asıl uğraşına çevirmeyi, Bronson işini değiştiren insanların öykülerini anlatır."
+          }
+        ]
+      },
+      "whatshouldidowithmylife": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "monkandtheriddle",
+            "reason": "İki kitap da insanın geçimini sağlarken anlamlı bir iş bulmasını sorgular. Komisar işi hayatın asıl uğraşına çevirmeyi, Bronson işini değiştiren insanların öykülerini anlatır."
+          }
+        ]
+      },
+      "futureshop": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "longtail",
+            "reason": "İki kitap da 2006'da internetin alışverişi nasıl değiştirdiğini anlatır. Nissanoff eBay'deki ikinci el açık artırmaları, Anderson az satan çok sayıda ürünün gücünü anlatır."
+          }
+        ]
+      },
+      "sellingtheinvisible": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "discoveringthesoulofservice",
+            "reason": "İki kitap da hizmet işletmelerini anlatır. Beckwith görünmeyen hizmetin pazarlanmasını, Berry on dört hizmet şirketini ayakta tutan değerleri inceler."
+          }
+        ]
+      },
+      "littleredbookofselling": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howtobecomearainmaker",
+            "reason": "İki kitap da satışı kısa ve kolay okunan bölümlerle öğretir. Gitomer insanların neden satın aldığını, Fox müşteri kazanıp tutmanın kurallarını anlatır."
+          }
+        ]
+      },
+      "howtobecomearainmaker": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "littleredbookofselling",
+            "reason": "İki kitap da satışı kısa ve kolay okunan bölümlerle öğretir. Gitomer insanların neden satın aldığını, Fox müşteri kazanıp tutmanın kurallarını anlatır."
+          }
+        ]
+      },
+      "marketingmanagement": {
+        "before": [],
+        "after": [
+          {
+            "id": "howbrandsgrow",
+            "reason": "Ders kitabındaki hedefleme anlayışından sonra Sharp'ın ona karşı çıkan veri temelli yasaları okunabilir."
+          }
+        ]
+      },
+      "anewbrandworld": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howbrandsgrow",
+            "reason": "İki kitap da markaların nasıl büyüdüğünü anlatır. Bedbury Nike ve Starbucks deneyiminden sekiz ilke çıkarır, Sharp satın alma verilerinden yasalar çıkarır."
+          }
+        ]
+      },
+      "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment": {
+        "before": [
+          {
+            "id": "leanthinking",
+            "reason": "Womack ve Jones yalın düşüncenin beş ilkesini üretim için anlatır. Reinertsen bu ilkelerden hangisinin ürün geliştirmeye uyup hangisinin uymadığını gösterir."
+          }
+        ],
+        "after": []
       }
     },
     "sources": {
@@ -47930,7 +49302,7 @@
     {
       "id": "chinainc",
       "title": "China Inc",
-      "titleTr": "",
+      "titleTr": "Çin, Inc. : Dünyanın yeni süper gücünün yükselişi ve hem Dünyaya hem de Amerika'ya meydan okuyuşu",
       "author": "Ted Fishman",
       "aliases": [],
       "years": [
@@ -47967,6 +49339,56 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=Ted+Fishman&tokat_search_field=3&language%5b%5d=tur&order=0&detailed=1&page=5",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Ted%20Fishman&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/cin-inc-dunyanin-yeni-super-gucunun-yukselisi-ve-hem-dunya-ya-hem-de-amerika-ya-meydan-okuyusu-ted-c-fishman-kitap15766062.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/cin-inc-uykudaki-kizil-dev-nasil-uyandi-ve-kendini-akil-almaz-bir-hizla-yakin-gelecegin-super-gucune-nasil-donusturdu-ted-c-fishman-kitap46963172.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=%C3%A7in+inc+fishman",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/search?q=9789756388525",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Çin, Inc. : Dünyanın yeni süper gücünün yükselişi ve hem Dünyaya hem de Amerika'ya meydan okuyuşu",
+          "publisher": "Klan Yayınları",
+          "isbn": "9789756388525",
+          "translators": [
+            "Güneş Tokcan",
+            "Nalan Başkal Ünver"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Scribner",
