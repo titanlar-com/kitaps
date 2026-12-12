@@ -873,7 +873,46 @@
     "shopmanagement": "Bir atölyede yüksek ücretle düşük işçilik maliyetini birlikte sağlamayı anlamak için okuyun. Taylor, üretimde verimi ve işçi ilişkilerini bilimsel yöntemlerle düzenlemeyi önerir.",
     "wirtschaftundgesellschaft": "Toplumdaki ekonomi, siyaset, din ve kamu yönetimini tek bir çerçevede anlamak için okuyun. Weber, sosyolojiyi insanların davranışlarına verdikleri anlamı yorumlayan bir bilim olarak tanımlar.",
     "burokrasiveotorite": "Örgütlerde otoritenin ve bürokrasinin nasıl işlediğini anlamak için okuyun. Weber, geleneğe, yasaya ve liderin kişisel çekiciliğine dayanan üç otorite türünü inceler.",
-    "decisive": "Kişisel ve iş kararlarınızı düşünce tuzaklarına düşmeden vermek için okuyun. Heath kardeşler, bu tuzakları dengeleyen dört adımlı bir karar süreci önerir."
+    "decisive": "Kişisel ve iş kararlarınızı düşünce tuzaklarına düşmeden vermek için okuyun. Heath kardeşler, bu tuzakları dengeleyen dört adımlı bir karar süreci önerir.",
+    "enchiridion": "Elinizde olanla olmayanı birbirinden ayırmak için okuyun. Epiktetos, özgürlüğü yalnız kendi elimizdeki şeyleri istemek olarak anlatır.",
+    "epistulaemoralesadlucilium": "Hayatın kısalığını ve zamanın değerini düşünmek için okuyun. Seneca, mektuplarında erdemi, yani iyi ahlakı tek gerçek iyi sayar.",
+    "dialecticalimagination": "Frankfurt Okulu adlı düşünür grubunun ilk yıllarını tanımak için okuyun. Kitap, Horkheimer ve Adorno'nun enstitüsünü 1923'ten 1950'ye Almanya ve Amerika'da izler.",
+    "littlehistoryoftheworld": "Dünya tarihini ad ve tarih ezberlemeden rahatça izlemek için okuyun. Gombrich kitabı genç okurlar için yazdı ve tarihi kısa bölümlerle anlatır.",
+    "sapiensabriefhistoryofhumankind": "İnsan türünün dünyaya nasıl hâkim olduğunu düşünmek için okuyun. Harari'ye göre insanlar para ve ulus gibi ortak inançlarla büyük gruplar halinde iş birliği yapar.",
+    "byzantiumthesurprisinglifeofamedievalempire": "Bizans'ı Batı merkezli tarih sırasının dışında kendi gelişimiyle anlamak için okuyun. Herrin, Bizans sanatına ve yönetimdeki kadınlara da geniş yer verir.",
+    "genghiskhanandthemakingofthemodernworld": "Cengiz Han'ı ve Moğolların Avrupa üzerindeki etkisini farklı bir gözle görmek için okuyun. Weatherford, Batı anlatılarının çoğundan ayrılır ve Moğol yönetiminin olumlu etkilerini öne çıkarır.",
+    "ottomanempiretheclassicalage13001600": "Osmanlı'nın bir sınır beyliğinden büyük bir imparatorluğa dönüşmesini anlamak için okuyun. İnalcık, 1300 ile 1600 yılları arasındaki siyaseti, devlet yönetimini ve ekonomiyi anlatır.",
+    "superintelligence": "Süper zekânın, yani insandan çok daha zeki bir makinenin risklerini anlamak için okuyun. Bostrom'a göre böyle bir zekâyı denetlemek zordur ve kitap bunun için yollar önerir.",
+    "artificialintelligenceaguideforthinkinghumans": "Yapay zekânın bugün neyi yapıp neyi yapamadığını ayırmak için okuyun. Mitchell'e göre insanlar yapay zekâyı abartır ve makinelerde sağduyu, yani gündelik akıl yürütme eksiktir.",
+    "lecturesonrussianliterature": "19. yüzyıl Rus edebiyatının büyük eserlerini yakından incelemek için okuyun. Nabokov'un üniversite dersleri, Anna Karenina ve Suç ve Ceza gibi eserleri tek tek ele alır.",
+    "шинель": "Kimsenin fark etmediği sıradan insanın yalnızlığını düşünmek için okuyun. Gogol, alay edilen yoksul bir memurun yeni bir palto için verdiği çabayı anlatır.",
+    "нос": "Rütbe ve görünüş tutkusunun ne kadar gülünç olabileceğini görmek için okuyun. Gogol, burnunu kaybeden bir memurun tuhaf öyküsüyle Rus rütbe düzenini alaya alır.",
+    "отцыидети": "İki kuşak arasındaki fikir ayrılığını anlamak için okuyun. Turgenyev, her şeyi reddeden genç nihilist Bazarov ile yaşlı kuşağın çatışmasını anlatır.",
+    "kopegiyledolasankadinotuzyedisecmeoyku": "Çehov'un öykücülüğünü farklı dönemleriyle tanımak için okuyun. Otuz yedi öykü, gündelik hayattaki insan ilişkilerini ve ruh hallerini yazılış sırasıyla sunar.",
+    "bushidothesoulofjapan": "Nitobe'nin anlattığı biçimiyle samuray ahlakını, yani Buşido'yu tanımak için okuyun. Kitap yedi erdem sayar, ama eleştirmenlere göre samurayı Batı şövalyesine benzetir.",
+    "wayofzen": "Zen Budizmi'nin kökenini ve temel fikirlerini anlamak için okuyun. Watts, Zen'i Çin Taoculuğu ile Budizm'in Mahayana kolunun birleşimi olarak anlatır.",
+    "pippilangstrump": "Çocuğunuzla gücü kötüye kullanmamak ve özgür olmak üzerine konuşmak için okuyun. Dünyanın en güçlü kızı Pippi, sorunları çoğu zaman zekâsıyla ve şiddetsiz çözer.",
+    "sandvargen": "Çocuğunuzla ölüm ve evren gibi büyük sorular üzerine konuşmak için okuyun. Kitapta küçük Zackarina, kumsalda tanıştığı Kumkurdu ile bu soruları düşünür.",
+    "frindle": "Çocuğunuzla kelimelerin anlamını kimin belirlediği üzerine konuşmak için okuyun. Nick, kaleme “findel” adını verir ve öğretmeni bu yeni kelimeyi sevmez.",
+    "lepetitnicolas": "Çocuğunuzla dünyaya bir çocuğun gözünden bakıp birlikte gülmek için okuyun. Kitabı küçük Nicolas anlatır ve mizahın çoğu onun büyükleri yanlış anlamasından doğar.",
+    "yasasincharfikardesligi": "Çocuğunuzla sosyal medya ve hızlı tüketim üzerine konuşmak için okuyun. Soyadına yanlışlıkla Ç harfi eklenen Ali, okulda “Bay Ç” olarak ün kazanır.",
+    "simdikicocuklarharika": "Çocuğunuzla büyüklerin değer yargılarını ve çocuk haklarını konuşmak için okuyun. On yaşındaki Ahmet ile Zeynep, evde ve okulda yaşadıklarını mektuplarla anlatır.",
+    "veryhungrycaterpillar": "Çocuğunuzla sayıları, haftanın günlerini ve tırtılın kelebeğe dönüşmesini öğrenmek için okuyun. Aç tırtıl her gün farklı yiyecekler yer ve kitap bunları sayarak ilerler.",
+    "gruffalo": "Çocuğunuzla küçük olanın zekâsıyla güçlüleri nasıl alt edebildiğini konuşmak için okuyun. Küçük fare, onu yemek isteyen hayvanları uydurduğu bir canavarla korkutur.",
+    "frederick": "Çocuğunuzla herkesin katkısının farklı olabileceğini konuşmak için okuyun. Fare Frederick, kış için yiyecek yerine güneş ışığı, renkler ve kelimeler toplar.",
+    "pezzettino": "Çocuğunuzla kendini tanımak ve kendi başına bir bütün olmak üzerine konuşmak için okuyun. Küçük Pezzettino, başka birinin parçası olduğunu sanır ve gerçeği aramaya çıkar.",
+    "guesshowmuchiloveyou": "Çocuğunuzla sevginin nasıl anlatılabileceği üzerine konuşmak için okuyun. İki tavşan, birbirini ne kadar sevdiğini giderek büyüyen ölçülerle anlatmaya çalışır.",
+    "elmer": "Çocuğunuzla farklı olmanın değerini konuşmak için okuyun. Yamalı yorgan gibi rengârenk fil Elmer, arkadaşlarının onu olduğu gibi sevdiğini görür.",
+    "derregenbogenfisch": "Çocuğunuzla paylaşmak ve kibir üzerine konuşmak için okuyun. Balık pullarını paylaşınca mutlu olur, ama bazı eleştirmenler kitabın arkadaş baskısını onayladığını söyler.",
+    "storyofthethreelittlepigsenglishfolktale": "Çocuğunuzla önceden hazırlanmanın ve sağlam iş yapmanın değerini konuşmak için okuyun. Kurt samandan ve çubuktan yapılan evleri yıkar, ama tuğla evi yıkamaz.",
+    "frogandtoadarefriends": "Çocuğunuzla dostluk ve birbirine destek olmak üzerine konuşmak için okuyun. Kurbağa ile Murbağa'nın beş kısa öyküsü, okumayı yeni sökenler için kolaydır.",
+    "happyprince": "Çocuğunuzla iyilik ve başkalarının acısını görmek üzerine konuşmak için okuyun. Mutlu Prens heykeli, bir kırlangıçtan değerli taşlarını yoksullara götürmesini ister.",
+    "windinthewillows": "Çocuğunuzla dostluk ve birbirine sadık kalmak üzerine konuşmak için okuyun. Köstebek, Su Faresi, Kurbağa ve Porsuk nehir kıyısında birlikte maceralar yaşar.",
+    "karlssonpataket": "Çocuğunuzla arkadaşlık ve yaramazlığın sonuçları üzerine konuşmak için okuyun. Yedi yaşındaki bir çocuk, kendini her işte en iyi sanan uçan Karlsson ile arkadaş olur.",
+    "halimekaptan": "Çocuğunuzla Kurtuluş Savaşı yıllarında köyde kalanların zor hayatını konuşmak için okuyun. Halime, ailesinin geçimi için erkek kılığına girer ve Karadeniz'de kaptanlık yapar.",
+    "momo": "Çocuğunuzla zamanın değeri ve birbirini dinlemek üzerine konuşmak için okuyun. Küçük Momo, insanların zamanını çalan gri beylere karşı çıkar.",
+    "zikkiminkoku": "Çocuğunuzla yoksulluk içinde geçen bir çocukluğu konuşmak için okuyun. Muzaffer İzgü kendi çocukluk ve gençlik yıllarını hem güldürerek hem üzerek anlatır.",
+    "vapurlarisevencocuk": "Çocuğunuzla şehirdeki betonlaşma ve insanın çevresiyle ilişkisi üzerine konuşmak için okuyun. Boğaziçi'nde geçen öyküde cesur bir çocuk, şehrin değişimine karşı koyar."
   },
   "routes": [
     {
@@ -6395,6 +6434,240 @@
       {
         "label": "Kitap tanıtımı · Heath Brothers",
         "url": "https://heathbrothers.com/books/decisive/"
+      }
+    ],
+    "enchiridion": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus"
+      }
+    ],
+    "epistulaemoralesadlucilium": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium"
+      }
+    ],
+    "dialecticalimagination": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2721249W"
+      }
+    ],
+    "littlehistoryoftheworld": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A_Little_History_of_the_World"
+      }
+    ],
+    "sapiensabriefhistoryofhumankind": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind"
+      }
+    ],
+    "byzantiumthesurprisinglifeofamedievalempire": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Judith_Herrin"
+      }
+    ],
+    "genghiskhanandthemakingofthemodernworld": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Genghis_Khan_and_the_Making_of_the_Modern_World"
+      }
+    ],
+    "ottomanempiretheclassicalage13001600": [
+      {
+        "label": "Kitap tanıtımı · Kitapyurdu",
+        "url": "https://www.kitapyurdu.com/kitap/osmanli-imparatorlugu-klasik-cag-13001600/501208.html"
+      }
+    ],
+    "superintelligence": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies"
+      }
+    ],
+    "artificialintelligenceaguideforthinkinghumans": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence:_A_Guide_for_Thinking_Humans"
+      }
+    ],
+    "lecturesonrussianliterature": [
+      {
+        "label": "Kitap tanıtımı · Hoopla",
+        "url": "https://www.hoopladigital.com/ebook/lectures-on-russian-literature-vladimir-nabokov/13892430"
+      }
+    ],
+    "шинель": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Overcoat"
+      }
+    ],
+    "нос": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Nose_(Gogol_short_story)"
+      }
+    ],
+    "отцыидети": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fathers_and_Sons_(novel)"
+      }
+    ],
+    "kopegiyledolasankadinotuzyedisecmeoyku": [
+      {
+        "label": "Kitap tanıtımı · 1000Kitap",
+        "url": "https://1000kitap.com/kitap/kopegiyle-dolasan-kadin--232116"
+      }
+    ],
+    "bushidothesoulofjapan": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bushido:_The_Soul_of_Japan"
+      }
+    ],
+    "wayofzen": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Way_of_Zen"
+      }
+    ],
+    "pippilangstrump": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pippi_Longstocking"
+      }
+    ],
+    "sandvargen": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://sv.wikipedia.org/wiki/Sandvargen"
+      }
+    ],
+    "frindle": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frindle"
+      }
+    ],
+    "lepetitnicolas": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Le_Petit_Nicolas"
+      }
+    ],
+    "yasasincharfikardesligi": [
+      {
+        "label": "Kitap tanıtımı · Günışığı Kitaplığı",
+        "url": "https://gunisigikitapligi.com/kitaplar/yasasin-c-harfi-kardesligi/"
+      }
+    ],
+    "simdikicocuklarharika": [
+      {
+        "label": "Kitap tanıtımı · İdefix",
+        "url": "https://www.idefix.com/simdiki-cocuklar-harika-p-196817"
+      }
+    ],
+    "veryhungrycaterpillar": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Very_Hungry_Caterpillar"
+      }
+    ],
+    "gruffalo": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Gruffalo"
+      }
+    ],
+    "frederick": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frederick_(book)"
+      }
+    ],
+    "pezzettino": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2162562W"
+      }
+    ],
+    "guesshowmuchiloveyou": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guess_How_Much_I_Love_You"
+      }
+    ],
+    "elmer": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elmer_the_Patchwork_Elephant"
+      }
+    ],
+    "derregenbogenfisch": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Rainbow_Fish"
+      }
+    ],
+    "storyofthethreelittlepigsenglishfolktale": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs"
+      }
+    ],
+    "frogandtoadarefriends": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frog_and_Toad_Are_Friends"
+      }
+    ],
+    "happyprince": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Happy_Prince_and_Other_Tales"
+      }
+    ],
+    "windinthewillows": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows"
+      }
+    ],
+    "karlssonpataket": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karlsson-on-the-Roof"
+      }
+    ],
+    "halimekaptan": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://tr.wikipedia.org/wiki/Halime_Kaptan"
+      }
+    ],
+    "momo": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Momo_(novel)"
+      }
+    ],
+    "zikkiminkoku": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://tr.wikipedia.org/wiki/Z%C4%B1kk%C4%B1m%C4%B1n_K%C3%B6k%C3%BC"
+      }
+    ],
+    "vapurlarisevencocuk": [
+      {
+        "label": "Kitap tanıtımı · Günışığı Kitaplığı",
+        "url": "https://gunisigikitapligi.com/kitaplar/gulumseten-oykuler-dizisi/vapurlari-seven-cocuk/"
       }
     ]
   }
