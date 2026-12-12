@@ -1797,6 +1797,10 @@
           {
             "id": "innovatorssolution",
             "reason": "Sorunun açıklamasından, yeni büyüme alanlarını oluşturma ve yönetme sorularına geçebilirsiniz."
+          },
+          {
+            "id": "seeingwhatsnext",
+            "reason": "Seeing What's Next, Christensen'in yenilik kuramlarını sektör değişimini okuyan üç parçalı bir modele çevirir."
           }
         ],
         "companions": [
@@ -1851,6 +1855,12 @@
           {
             "id": "innovatorsdilemma",
             "reason": "Bu temelden sonra geçilecek yönetim klasiği: Christensen’in yenilik, rekabet ve dönüşüm üzerine eseri."
+          }
+        ],
+        "companions": [
+          {
+            "id": "unaccountabilitymachine",
+            "reason": "Davies, Stafford Beer'in sistem fikirleriyle kurallara bağlanan kararlarda kimsenin sorumlu tutulamadığını anlatır. Meadows stok, akış ve geri besleme döngüleriyle sistem düşüncesini öğretir."
           }
         ]
       },
@@ -1993,6 +2003,10 @@
           {
             "id": "superforecasting",
             "reason": "Yanılgıları fark etmenin ardından tahminlerinizi ölçme ve güncelleme pratiğine geçebilirsiniz."
+          },
+          {
+            "id": "howbigthingsgetdone",
+            "reason": "Flyvbjerg, Kahneman'ın planlama yanılgısı fikrini büyük projelere uygular. Tahmin için benzer geçmiş projelerin sonuçlarına bakmayı önerir."
           }
         ],
         "companions": [
@@ -2784,7 +2798,13 @@
             "reason": "Wall Street kurum kültürünü tanıtarak sonraki piyasa anlatılarının bağlamını kurar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "streetwise",
+            "reason": "Blankfein, 2008 krizini o dönem yönettiği Goldman Sachs'ın içinden anlatır. Lewis aynı krizi, çöküşe bahse giren dışarıdaki yatırımcıların gözünden anlatır."
+          }
+        ]
       },
       "flashboys": {
         "before": [
@@ -2938,7 +2958,13 @@
             "reason": "Sayısal akıl yürütmeyi gündelik örneklerle derinleştirir; tahmin ve veri kitaplarına hazırlık sağlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "economistnumbersguide",
+            "reason": "İki kitap da sayılarla iş sorunlarını çözmeyi yöneticilere ve çözümleyicilere öğretir. Stutely sık yapılan hataları ve karar tekniklerini, Koomey sorun çözmenin yazılı olmayan kurallarını anlatır."
+          }
+        ]
       },
       "showmethenumbers": {
         "before": [
@@ -3352,7 +3378,13 @@
             "reason": "Başlıca adalet yaklaşımlarını örneklerle karşılaştırır; ahlaki ekonomi tartışmalarını çerçeveler."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "corporationinthetwentyfirstcentury",
+            "reason": "Kay, yalnız hissedar değerine odaklanmanın şirketlere güven bunalımı getirdiğini savunur. Henderson şirketlerin kârın ötesinde bir amaç benimsemesini önerir."
+          }
+        ]
       },
       "givepeoplemoney": {
         "before": [
@@ -4367,6 +4399,10 @@
           {
             "id": "experimentationmatters",
             "reason": "Experimentation Matters, yenilikte deneylerin ve yeni teknolojilerin gücünü inceler. Yalın Startup, ürünü hızlı prototip ve doğrulanmış öğrenmeyle geliştirmeyi önerir."
+          },
+          {
+            "id": "readyfireaim",
+            "reason": "Masterson mükemmeli beklemeden hızla harekete geçmeyi savunur. Ries ürünü erken çıkarıp müşterinin tepkisinden öğrenmeyi önerir."
           }
         ]
       },
@@ -4817,7 +4853,12 @@
             "reason": "Ekonomi ve istatistik kitaplarına geçmeden önce temel sayısal kavramları görsel bir kaynaktan çalışmak."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "financialintelligenceforentrepreneurs",
+            "reason": "Aynı yazarlar mali tablo bilgisini bu kez girişimciler ve işletme sahipleri için anlatır."
+          }
+        ]
       },
       "orneklerlekolayekonomi": {
         "before": [],
@@ -5017,7 +5058,13 @@
             "reason": "Ortalama, olasılık, örneklem ve birlikte değişim gibi kavramlarla araştırma sonuçlarını yorumlamaya hazırlanmak."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "thinkingstatistically",
+            "reason": "Bram seçim yanlılığı, içsellik ve Bayes kuralını meslek dışı okura sade anlatır. Huff istatistiğin dürüst ve yanıltıcı kullanımlarını örneklerle gösterir."
+          }
+        ]
       },
       "blackswan": {
         "before": [
@@ -5250,6 +5297,10 @@
           {
             "id": "nevereatalone",
             "reason": "Ferrazzi kitabında Carnegie’ye ayrı bir bölüm ayırır ve onu sohbeti bir iş becerisi olarak öğreten ilk kişi sayar. İkisi de ilişki kurmayı ele alır: Carnegie gündelik ilişkilerde, Ferrazzi karşılıklı yardıma dayalı bir iş ağında."
+          },
+          {
+            "id": "7habitsofhighlyeffectivepeople",
+            "reason": "Covey, yüzeysel kişilik tekniklerine dayanan başarı anlayışına karşı karakter etiğini savunur. Carnegie'nin kitabı insanlarla ilişki kurma tekniklerini öğretir."
           }
         ]
       },
@@ -5372,7 +5423,12 @@
             "reason": "Teaming, psikolojik güvenliği takım çalışmasının bir parçası olarak işler. Bu kitap, liderlerin bu güveni kurması için somut yollar önerir."
           }
         ],
-        "after": [],
+        "after": [
+          {
+            "id": "rightkindofwrong",
+            "reason": "Edmondson sonraki kitabında başarısızlığı üç türe ayırır. Önlenebilir hataları azaltmak için yine psikolojik güvenliğe dayanır."
+          }
+        ],
         "companions": [
           {
             "id": "psychologicalsafetyandlearningbehaviorinworkteams",
@@ -5696,6 +5752,12 @@
             "id": "administrationindustrielleetgenerale",
             "reason": "Bu temelden sonra geçilecek yönetim klasiği: Drucker ve Fayol’un yönetim işlevleri."
           }
+        ],
+        "companions": [
+          {
+            "id": "newleaders100dayactionplan",
+            "reason": "İki kitap da yeni bir liderlik rolünün ilk aylarını planlamayı anlatır. Watkins ilk üç aya, Bradt ve arkadaşları ilk 100 güne odaklanır."
+          }
         ]
       },
       "finansciolmayanlaricinfinans": {
@@ -5731,6 +5793,10 @@
           {
             "id": "builttolast",
             "reason": "Collins bu kitabı Kalıcı Olmak'ın öncesi sayar. Kalıcı Olmak, büyük şirketlerin başarıyı uzun yıllar nasıl koruduğunu inceler."
+          },
+          {
+            "id": "haloeffect",
+            "reason": "Rosenzweig, Good to Great gibi çalışmaların başarılı şirkete geriye dönük övgü yüklediğini gösterir. Bu yanılgıya hale etkisi der."
           }
         ],
         "companions": [
@@ -5750,6 +5816,12 @@
           {
             "id": "insearchofexcellence",
             "reason": "Bu temelden sonra geçilecek yönetim klasiği: Collins ve Peters’ın liderlik ve kurum kültürü üzerine eserleri."
+          }
+        ],
+        "companions": [
+          {
+            "id": "whatgotyouherewontgetyouthere",
+            "reason": "Goldsmith başarılı yöneticileri geri tutan, dinlememek gibi alışkanlıkları ve ileriye dönük öneri almayı anlatır. Scott yöneticilerin eleştiriyi beklemeyip kendilerinin istemesini önerir."
           }
         ]
       },
@@ -5794,6 +5866,12 @@
           {
             "id": "innovatorsdilemma",
             "reason": "Bu temelden sonra geçilecek yönetim klasiği: Christensen’in yenilik, rekabet ve dönüşüm üzerine eseri."
+          }
+        ],
+        "companions": [
+          {
+            "id": "smartchoices",
+            "reason": "Smart Choices kararı sorun, hedef, seçenek, sonuç ve ödünleşim adımlarıyla kurar. Decisive seçenekleri genişletme ve varsayımları sınama gibi dört adım önerir."
           }
         ]
       },
@@ -6355,6 +6433,12 @@
             "id": "visiblehandthemanagerialrevolutioninamericanbusiness",
             "reason": "Modern şirketin tarihini bütünüyle görmek için."
           }
+        ],
+        "companions": [
+          {
+            "id": "myyearswithgeneralmotors",
+            "reason": "Chandler, GM'nin 1920'lerdeki çok bölümlü yapısını tarihçi olarak inceler. Sloan aynı yapıyı kuran yönetici olarak içeriden anlatır."
+          }
         ]
       },
       "armsandinfluence": {
@@ -6422,6 +6506,16 @@
             "id": "difficultconversationshowtodiscusswhatmattersmost",
             "reason": "Müzakere yöntemini günlük zor konuşmalara uygulamak için."
           }
+        ],
+        "companions": [
+          {
+            "id": "bargainingforadvantage",
+            "reason": "Fisher ve Ury çıkarlara ve nesnel ölçütlere dayalı ilkeli müzakereyi anlatır. Shell her duruma uyan tek strateji olmadığını, tarz ve pazarlık gücünün de önemli olduğunu savunur."
+          },
+          {
+            "id": "3dnegotiation",
+            "reason": "Getting to Yes çıkarlara ve nesnel ölçütlere dayalı müzakereyi anlatır. Lax ve Sebenius masadaki taktiğe anlaşma tasarımını ve masa dışı hazırlığı ekler."
+          }
         ]
       },
       "difficultconversationshowtodiscusswhatmattersmost": {
@@ -6431,7 +6525,13 @@
             "reason": "İki kitap da Harvard Müzakere Projesi’nden çıktı. İkincisi pazarlık yerine zor konuşmalara odaklanır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "crucialconversations",
+            "reason": "İki kitap da duyguların yükseldiği ve görüşlerin ayrıştığı zor konuşmaları anlatır. Difficult Conversations her zor konuşmada olay, duygu ve kimlik katmanlarını ayırır."
+          }
+        ]
       },
       "presuasionarevolutionarywaytoinfluenceandpersuade": {
         "before": [
@@ -6440,7 +6540,13 @@
             "reason": "Cialdini ilk kitapta ikna ilkelerini anlattı. İkinci kitap ikna etmeden önceki anı ve yedinci ilkeyi ekler."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "pitchanything",
+            "reason": "Klaff, sunumun başında karşı tarafın bakış çerçevesini ele geçirmeyi öğretir. Cialdini, iknanın mesajdan hemen önceki anda hazırlandığını gösterir."
+          }
+        ]
       },
       "switchhowtochangethingswhenchangeishard": {
         "before": [
@@ -6449,7 +6555,13 @@
             "reason": "Heath kardeşler ilk kitapta akılda kalan fikirleri anlattı. İkinci kitapta değişimi başlatmayı anlatırlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "whomovedmycheese",
+            "reason": "Peynirimi Kim Kaptı, değişime uyumu labirentte peynir arayan karakterlerle anlatır. Switch, değişimin neden zor olduğunu akıl, duygu ve çevreyle açıklar."
+          }
+        ]
       },
       "madetostick": {
         "before": [
@@ -6502,6 +6614,10 @@
           {
             "id": "outofthecrisis",
             "reason": "Kalite kontrolünü yönetim anlayışına taşımak için."
+          },
+          {
+            "id": "sixsigmaway",
+            "reason": "Shewhart'ın istatistiksel çerçevesi, Motorola'da doğan Six Sigma yönteminin temelidir. Six Sigma Yolu bu yöntemin şirketlerde uygulanışını anlatır."
           }
         ]
       },
@@ -6559,6 +6675,10 @@
           {
             "id": "obviouslyawesome",
             "reason": "Ries ile Trout'un konumlandırma fikri Obviously Awesome'da uygulanabilir bir yönteme dönüşür. Dunford, şablon doldurmanın yöntem olmadığını söyler."
+          },
+          {
+            "id": "22immutablelawsofmarketing",
+            "reason": "Pazarlamanın 22 Kuralı, Konumlandırma'daki zihin fikrini kısa kurallar hâlinde özetler. Zihinde ilk olmayı temel kurallardan biri sayar."
           }
         ],
         "companions": [
@@ -6575,6 +6695,10 @@
           {
             "id": "positioning",
             "reason": "Ries ve Trout önce zihindeki yeri anlattı. Pazarlama Savaşı aynı fikri rakiplere karşı saldırı ve savunma stratejisine çevirir."
+          },
+          {
+            "id": "guerrillamarketing",
+            "reason": "Levinson küçük işletmelere düşük bütçeli ve alışılmadık tanıtım yolları önerir. Ries ve Trout gerilla savaşını lidere saldıramayacak küçük firmalara önerir."
           }
         ]
       },
@@ -6639,6 +6763,10 @@
           {
             "id": "howbrandsgrow",
             "reason": "İki kitap da reklamın etkisini verilerle ölçer. Biri marka büyümesini, diğeri uzun ve kısa vadeli reklamın dengesini anlatır."
+          },
+          {
+            "id": "marketingmetrics",
+            "reason": "Farris ve arkadaşları pazarlama harcamasını hesap verebilir kılan 50'den çok ölçüyü anlatır. Binet ve Field 996 kampanyayı inceleyip kısa ve uzun vadeli etkileri karşılaştırır."
           }
         ]
       },
@@ -6649,6 +6777,10 @@
           {
             "id": "toyotaway14managementprinciplesfromtheworldsgreatestmanufacturer",
             "reason": "İki kitap da Japon yönetiminin sürekli iyileştirme fikrini anlatır. Biri Toyota’ya, diğeri pek çok şirkete bakar."
+          },
+          {
+            "id": "reengineeringthecorporation",
+            "reason": "Hammer ve Champy süreçleri sıfırdan ve köklü biçimde yeniden tasarlamayı savunur. Imai ise herkesin katıldığı küçük ve sürekli iyileştirmeyi anlatır."
           }
         ]
       },
@@ -6695,12 +6827,20 @@
           {
             "id": "greatbychoice",
             "reason": "Collins bu karşılaştırma yöntemini Mükemmeli Seçmek'te yeniden kullanır. Belirsizlik ve kaos içinde öne çıkan şirketleri rakipleriyle karşılaştırır."
+          },
+          {
+            "id": "haloeffect",
+            "reason": "Rosenzweig, Built to Last'teki şirketlerin kültürünün başarılı oldukları için parlak göründüğünü savunur."
           }
         ],
         "companions": [
           {
             "id": "creativedestruction",
             "reason": "Kalıcı Olmak, uzun yaşayan vizyoner şirketleri yakın rakipleriyle karşılaştırır. Creative Destruction ise kalıcı olmak için kurulmuş şirketlerin piyasanın gerisinde kaldığını savunur."
+          },
+          {
+            "id": "purpose",
+            "reason": "Mourkogiannis şirketi taşıyan şeyin amaç olduğunu savunur ve dört amaç türü sayar. Built to Last kalıcı şirketlerin paradan öte bir amaç ve temel değerlerle yönetildiğini bulur."
           }
         ]
       },
@@ -6786,6 +6926,12 @@
           {
             "id": "nowdiscoveryourstrengths",
             "reason": "Buckingham iki yıl sonra kişinin güçlü yönlerine odaklandı. Now, Discover Your Strengths 34 güçlü yön teması ve bir test sunar."
+          }
+        ],
+        "companions": [
+          {
+            "id": "growinggreatemployees",
+            "reason": "Andersen, yöneticinin çalışanını bir bahçıvan gibi yetiştirmesi gerektiğini anlatır. Buckingham ve Coffman iyi yöneticilerin ne yaptığını Gallup araştırmasıyla gösterir."
           }
         ]
       },
@@ -7555,6 +7701,12 @@
             "id": "makers",
             "reason": "Anderson aynı fikri sonra 3B yazıcı gibi araçlarla fiziksel üretime uygular."
           }
+        ],
+        "companions": [
+          {
+            "id": "8020principle",
+            "reason": "Koch, emeğin küçük bir bölümünün sonuçların çoğunu getirdiğini savunur. Anderson internette az satan ürünlerin toplamının çok satanlara yetişebileceğini gösterir."
+          }
         ]
       },
       "powerofintuition": {
@@ -7742,6 +7894,10 @@
           {
             "id": "orbitingthegianthairball",
             "reason": "MacKenzie büyük şirketteki kural yumağının yaratıcılığı boğduğunu anlatır. Sutton ve Rao doğru işi zorlaştıran kural ve süreçleri azaltmayı önerir."
+          },
+          {
+            "id": "simplicitysurvivalhandbook",
+            "reason": "Jensen işte önemsiz olanı daha az yapmanın 32 yolunu önerir. Sutton ve Rao işleri yavaşlatan gereksiz sürtünmeyi azaltmayı anlatır."
           }
         ]
       },
@@ -7786,6 +7942,10 @@
           {
             "id": "thinkertoys",
             "reason": "İki kitap da alışılmış düşünceden çıkıp yeni fikir bulmayı öğretir. Von Oech düşünceyi kilitleyen alışkanlıkları, Michalko fikir üretme tekniklerini anlatır."
+          },
+          {
+            "id": "accidentalgenius",
+            "reason": "Levy, düşünceleri yazmadan önce sansürleyen iç eleştirmeni serbest yazmayla susturmayı önerir. Von Oech yaratıcılığı engelleyen, kendi koyduğumuz zihinsel kilitleri anlatır."
           }
         ]
       },
@@ -9004,6 +9164,1021 @@
           {
             "id": "33strategiesofwar",
             "reason": "İktidar, tarihteki güçlü kişilerden güç kazanma kuralları çıkarır. 33 Stratejide Savaş, Greene'in aynı öne geçme konusunu savaş dersleriyle ele alır."
+          }
+        ]
+      },
+      "myselfandothermoreimportantmatters": {
+        "before": [
+          {
+            "id": "ageofunreason",
+            "reason": "Mantıksızlık Çağı, kesintili değişim ve portföy yaşam fikirlerini ortaya koyar. Handy anısında bu fikirlere kendi hayatından bakar."
+          }
+        ],
+        "after": []
+      },
+      "ageofunreason": {
+        "before": [],
+        "after": [
+          {
+            "id": "myselfandothermoreimportantmatters",
+            "reason": "Handy, anı kitabında tek ve düz kariyer fikrini çürütür. Portföy yaşamı kendi yaşadıklarıyla örnekler."
+          }
+        ]
+      },
+      "futureofmanagement": {
+        "before": [
+          {
+            "id": "competingforthefuture",
+            "reason": "Hamel, Geleceği Kazanmak'ta şirketin geleceğin pazarlarına çekirdek yetkinliklerle hazırlanmasını anlatır. Bu kitapta değişime uyumu yönetim modelinin kendisinde arar."
+          }
+        ],
+        "after": []
+      },
+      "competingforthefuture": {
+        "before": [],
+        "after": [
+          {
+            "id": "futureofmanagement",
+            "reason": "Hamel sonraki kitabında kontrol ve verimliliğe dayalı yönetimin artık yetmediğini savunur. Çözüm olarak yönetim yeniliğini önerir."
+          }
+        ]
+      },
+      "workthesystem": {
+        "before": [
+          {
+            "id": "emythrevisited",
+            "reason": "Gerber, işletmenin sahibinin ustalığına değil tekrar edilebilir bir sisteme dayanmasını savunur. Carpenter bu fikri işletmedeki her sistemi iyileştirme yöntemine çevirir."
+          }
+        ],
+        "after": []
+      },
+      "emythrevisited": {
+        "before": [],
+        "after": [
+          {
+            "id": "workthesystem",
+            "reason": "Work the System, işletmeyi birbirinden bağımsız sistemlerin toplamı olarak görmeyi öğretir. Her sistemin tek tek iyileştirilmesini önerir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "ultimatesalesmachine",
+            "reason": "Holmes'un kitabının önsözünü Gerber yazdı. Holmes satışı on iki stratejili bir makine gibi kurmayı, Gerber işi sisteme bağlamayı anlatır."
+          }
+        ]
+      },
+      "guerrillamarketing": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "marketingwarfare",
+            "reason": "Levinson küçük işletmelere düşük bütçeli ve alışılmadık tanıtım yolları önerir. Ries ve Trout gerilla savaşını lidere saldıramayacak küçük firmalara önerir."
+          }
+        ]
+      },
+      "drive": {
+        "before": [
+          {
+            "id": "humansideofenterprise",
+            "reason": "McGregor, X ve Y kuramıyla çalışanın denetimle mi güvenle mi yönetileceğini sordu. Pink güdü tarihini bu kuramla bitirir ve kendi X ve I tiplerini kurar."
+          }
+        ],
+        "after": []
+      },
+      "humansideofenterprise": {
+        "before": [],
+        "after": [
+          {
+            "id": "drive",
+            "reason": "Pink, McGregor'un X ve Y kuramından yola çıkar. Dış ödülle güdülenmeyi içten gelen güdüyle karşılaştırır."
+          }
+        ]
+      },
+      "onbecomingaleader": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whyshouldanyonebeledbyyou",
+            "reason": "Bennis liderliğin doğuştan gelmediğini, kendini tanımakla başladığını söyler. Goffee ve Jones etkili liderin kendi gerçek güçlü yanlarını kullandığını savunur."
+          }
+        ]
+      },
+      "whyshouldanyonebeledbyyou": {
+        "before": [],
+        "after": [
+          {
+            "id": "clever",
+            "reason": "Aynı yazarlar Clever'da bağımsız ve parlak çalışanların nasıl yönetileceğini anlatır. Kitap liderlik fikrini bu zor gruba uygular."
+          }
+        ],
+        "companions": [
+          {
+            "id": "onbecomingaleader",
+            "reason": "Bennis liderliğin doğuştan gelmediğini, kendini tanımakla başladığını söyler. Goffee ve Jones etkili liderin kendi gerçek güçlü yanlarını kullandığını savunur."
+          }
+        ]
+      },
+      "clever": {
+        "before": [
+          {
+            "id": "whyshouldanyonebeledbyyou",
+            "reason": "Goffee ve Jones önce sahici liderliği anlattı. Clever'da yönetilmek istemeyen çok yetenekli çalışanlara liderliği ele alırlar."
+          }
+        ],
+        "after": []
+      },
+      "carguysvsbeancounters": {
+        "before": [
+          {
+            "id": "myyearswithgeneralmotors",
+            "reason": "Sloan, GM'nin yönetim düzenini kuran yönetici olarak kendi dönemini anlatır. Lutz aynı şirketin rakamcı yöneticiler yüzünden nasıl gerilediğini yazar."
+          }
+        ],
+        "after": []
+      },
+      "myyearswithgeneralmotors": {
+        "before": [],
+        "after": [
+          {
+            "id": "carguysvsbeancounters",
+            "reason": "Lutz, GM'nin ürün yerine rakama bakan yöneticilerle nasıl gerilediğini anlatır. Sloan'ın düzen verdiği şirketin sonraki hâlini gösterir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "strategyandstructurechaptersinthehistoryoftheindustrialenterprise",
+            "reason": "Chandler, GM'nin 1920'lerdeki çok bölümlü yapısını tarihçi olarak inceler. Sloan aynı yapıyı kuran yönetici olarak içeriden anlatır."
+          }
+        ]
+      },
+      "oneminutemanager": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whomovedmycheese",
+            "reason": "İki kitap da Spencer Johnson'ın kısa masal biçiminde yazdığı iş kitaplarıdır. Biri içten övgü ve uyarıyı, öbürü değişime uyumu anlatır."
+          }
+        ]
+      },
+      "whomovedmycheese": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "oneminutemanager",
+            "reason": "İki kitap da Spencer Johnson'ın kısa masal biçiminde yazdığı iş kitaplarıdır. Biri içten övgü ve uyarıyı, öbürü değişime uyumu anlatır."
+          },
+          {
+            "id": "switchhowtochangethingswhenchangeishard",
+            "reason": "Peynirimi Kim Kaptı, değişime uyumu labirentte peynir arayan karakterlerle anlatır. Switch, değişimin neden zor olduğunu akıl, duygu ve çevreyle açıklar."
+          }
+        ]
+      },
+      "reengineeringthecorporation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "kaizenthekeytojapanscompetitivesuccess",
+            "reason": "Hammer ve Champy süreçleri sıfırdan ve köklü biçimde yeniden tasarlamayı savunur. Imai ise herkesin katıldığı küçük ve sürekli iyileştirmeyi anlatır."
+          }
+        ]
+      },
+      "7habitsofhighlyeffectivepeople": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howtowinfriendsandinfluencepeople",
+            "reason": "Covey, yüzeysel kişilik tekniklerine dayanan başarı anlayışına karşı karakter etiğini savunur. Carnegie'nin kitabı insanlarla ilişki kurma tekniklerini öğretir."
+          }
+        ]
+      },
+      "sixsigmaway": {
+        "before": [
+          {
+            "id": "economiccontrolofqualityofmanufacturedproduct",
+            "reason": "Six Sigma, Shewhart'ın kurduğu istatistiksel kalite denetimine dayanır. Bu kitap yöntemin GE ve Motorola'daki kullanımını anlatır."
+          }
+        ],
+        "after": []
+      },
+      "goitalone": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "escapefromcubiclenation",
+            "reason": "İki kitap da maaşlı işten kendi işine geçişi anlatır. Judson işi dışarıya yaptırarak tek başına büyümeyi, Slim kurumsal işten ayrılma kararını ele alır."
+          }
+        ]
+      },
+      "escapefromcubiclenation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "goitalone",
+            "reason": "İki kitap da maaşlı işten kendi işine geçişi anlatır. Judson işi dışarıya yaptırarak tek başına büyümeyi, Slim kurumsal işten ayrılma kararını ele alır."
+          }
+        ]
+      },
+      "streetsmarts": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "smallgiants",
+            "reason": "İki kitabın yazarları arasında Bo Burlingham vardır. Street Smarts satış yerine brüt kâr marjına bakmayı, Small Giants büyük değil iyi olmayı anlatır."
+          }
+        ]
+      },
+      "smallgiants": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "streetsmarts",
+            "reason": "İki kitabın yazarları arasında Bo Burlingham vardır. Street Smarts satış yerine brüt kâr marjına bakmayı, Small Giants büyük değil iyi olmayı anlatır."
+          },
+          {
+            "id": "rework",
+            "reason": "Rework büyümenin zorunlu olmadığını, küçük kalan şirketin çevik olduğunu savunur. Small Giants büyümek yerine iyi olmayı seçen şirketleri inceler."
+          }
+        ]
+      },
+      "rework": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "smallgiants",
+            "reason": "Rework büyümenin zorunlu olmadığını, küçük kalan şirketin çevik olduğunu savunur. Small Giants büyümek yerine iyi olmayı seçen şirketleri inceler."
+          }
+        ]
+      },
+      "bankablebusinessplans": {
+        "before": [
+          {
+            "id": "newbusinessroadtest",
+            "reason": "Mullins, iş planı yazılmadan önce fikrin yedi alanda sınanmasını önerir. Fikir bu sınavdan geçince yatırımcıya yönelik plan yazılabilir."
+          }
+        ],
+        "after": []
+      },
+      "newbusinessroadtest": {
+        "before": [],
+        "after": [
+          {
+            "id": "bankablebusinessplans",
+            "reason": "Fikir sınandıktan sonra sıra plana gelir. Rogoff, bankaların ve yatırımcıların baktığı mali konuları anlatır."
+          }
+        ]
+      },
+      "readyfireaim": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leanstartup",
+            "reason": "Masterson mükemmeli beklemeden hızla harekete geçmeyi savunur. Ries ürünü erken çıkarıp müşterinin tepkisinden öğrenmeyi önerir."
+          }
+        ]
+      },
+      "22immutablelawsofmarketing": {
+        "before": [
+          {
+            "id": "positioning",
+            "reason": "Ries ve Trout önce Konumlandırma'da fikirlerin müşterinin zihninde nasıl yer tuttuğunu anlattı. 22 Kural bu fikri zihinde ilk olmak gibi kurallara çevirir."
+          }
+        ],
+        "after": []
+      },
+      "challengersale": {
+        "before": [
+          {
+            "id": "spinselling",
+            "reason": "Rackham, SPIN Selling'i 35 bin satış görüşmesini inceleyerek yazdı. Challenger Sale'in önsözünü de Rackham yazdı ve kitabı satışta yeni bir atılım saydı."
+          }
+        ],
+        "after": []
+      },
+      "spinselling": {
+        "before": [],
+        "after": [
+          {
+            "id": "challengersale",
+            "reason": "SPIN'in yazarı Rackham, Challenger Sale'i satışta önemli bir ilerleme olarak över. Kitap satın alma biçimindeki değişime yeni bir satış yaklaşımı önerir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "psychologyofselling",
+            "reason": "Tracy satışı kapatmayı satıcının temel işlerinden biri sayar. Rackham'ın araştırması, büyük satışlarda kapanış tekniklerinin başarıyı düşürdüğünü bulur."
+          }
+        ]
+      },
+      "psychologyofselling": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "spinselling",
+            "reason": "Tracy satışı kapatmayı satıcının temel işlerinden biri sayar. Rackham'ın araştırması, büyük satışlarda kapanış tekniklerinin başarıyı düşürdüğünü bulur."
+          }
+        ]
+      },
+      "ultimatesalesmachine": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emythrevisited",
+            "reason": "Holmes'un kitabının önsözünü Gerber yazdı. Holmes satışı on iki stratejili bir makine gibi kurmayı, Gerber işi sisteme bağlamayı anlatır."
+          }
+        ]
+      },
+      "indispensable": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "zag",
+            "reason": "Calloway sıradan bir ürünü müşterinin vazgeçemeyeceği hâle getirmeyi anlatır. Neumeier kalabalık pazarda kökten farklılaşmayı önerir."
+          }
+        ]
+      },
+      "zag": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "indispensable",
+            "reason": "Calloway sıradan bir ürünü müşterinin vazgeçemeyeceği hâle getirmeyi anlatır. Neumeier kalabalık pazarda kökten farklılaşmayı önerir."
+          }
+        ]
+      },
+      "financialintelligenceforentrepreneurs": {
+        "before": [
+          {
+            "id": "financialintelligence",
+            "reason": "Berman ve Knight ilk kitabı 2006'da şirket yöneticileri için yazdı. Bu kitap aynı içeriği girişimcilere ve şirket sahiplerine uyarlar."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "simplenumbersstraighttalkbigprofits",
+            "reason": "İki kitap da küçük işletme sahibine rakamları okumayı öğretir. Crabtree en az yüzde 10 vergi öncesi kâr ve işgücü verimliliği oranı önerir."
+          }
+        ]
+      },
+      "simplenumbersstraighttalkbigprofits": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "financialintelligenceforentrepreneurs",
+            "reason": "İki kitap da küçük işletme sahibine rakamları okumayı öğretir. Crabtree en az yüzde 10 vergi öncesi kâr ve işgücü verimliliği oranı önerir."
+          }
+        ]
+      },
+      "8020principle": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "longtail",
+            "reason": "Koch, emeğin küçük bir bölümünün sonuçların çoğunu getirdiğini savunur. Anderson internette az satan ürünlerin toplamının çok satanlara yetişebileceğini gösterir."
+          }
+        ]
+      },
+      "copywritershandbook": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ogilvyonadvertising",
+            "reason": "Bly satan reklam metnini adım adım yazmayı öğretir ve kitabı Ogilvy övmüştür. Ogilvy başlık ve gövde metni dâhil reklamcılığın temellerini anlatır."
+          }
+        ]
+      },
+      "ogilvyonadvertising": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "copywritershandbook",
+            "reason": "Bly satan reklam metnini adım adım yazmayı öğretir ve kitabı Ogilvy övmüştür. Ogilvy başlık ve gövde metni dâhil reklamcılığın temellerini anlatır."
+          },
+          {
+            "id": "permissionmarketing",
+            "reason": "Godin, insanların dikkatini reklamla bölmek yerine izinlerini almayı savunur. Ogilvy ise klasik reklamın başlığını ve metnini nasıl yazacağını anlatır."
+          }
+        ]
+      },
+      "permissionmarketing": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ogilvyonadvertising",
+            "reason": "Godin, insanların dikkatini reklamla bölmek yerine izinlerini almayı savunur. Ogilvy ise klasik reklamın başlığını ve metnini nasıl yazacağını anlatır."
+          }
+        ]
+      },
+      "allmarketersareliars": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "storyfactor",
+            "reason": "Godin, pazarlamacıların müşterinin inanmak istediği hikâyeyi anlattığını söyler. Simmons insanları etkilemenin en iyi yolunun hikâye anlatmak olduğunu savunur."
+          }
+        ]
+      },
+      "storyfactor": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "allmarketersareliars",
+            "reason": "Godin, pazarlamacıların müşterinin inanmak istediği hikâyeyi anlattığını söyler. Simmons insanları etkilemenin en iyi yolunun hikâye anlatmak olduğunu savunur."
+          }
+        ]
+      },
+      "pitchanything": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "presuasionarevolutionarywaytoinfluenceandpersuade",
+            "reason": "Klaff, sunumun başında karşı tarafın bakış çerçevesini ele geçirmeyi öğretir. Cialdini, iknanın mesajdan hemen önceki anda hazırlandığını gösterir."
+          }
+        ]
+      },
+      "accidentalgenius": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "awhackonthesideofthehead",
+            "reason": "Levy, düşünceleri yazmadan önce sansürleyen iç eleştirmeni serbest yazmayla susturmayı önerir. Von Oech yaratıcılığı engelleyen, kendi koyduğumuz zihinsel kilitleri anlatır."
+          }
+        ]
+      },
+      "learningfromthefuture": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "uncharted",
+            "reason": "Fahey ve Randall pazar ve rakip senaryoları kurup bunları stratejiye bağlamayı öğretir. Heffernan geleceği kesinlik değil olasılıklar olarak gören senaryo çalışmasını savunur."
+          }
+        ]
+      },
+      "uncharted": {
+        "before": [
+          {
+            "id": "wilfulblindness",
+            "reason": "Heffernan, Wilful Blindness'ta insanların ve kurumların apaçık sorunları neden görmezden geldiğini anlattı. Uncharted'da geleceğe kesin tahminle değil olasılıklarla hazırlanmayı önerir."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "learningfromthefuture",
+            "reason": "Fahey ve Randall pazar ve rakip senaryoları kurup bunları stratejiye bağlamayı öğretir. Heffernan geleceği kesinlik değil olasılıklar olarak gören senaryo çalışmasını savunur."
+          }
+        ]
+      },
+      "smartchoices": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "decisive",
+            "reason": "Smart Choices kararı sorun, hedef, seçenek, sonuç ve ödünleşim adımlarıyla kurar. Decisive seçenekleri genişletme ve varsayımları sınama gibi dört adım önerir."
+          },
+          {
+            "id": "ethicsfortherealworld",
+            "reason": "Howard ve Korver etik seçimleri önceden yazılmış kişisel bir kod ve seçenek üretmeyle ele alır. Smart Choices genel kararları seçenek üretme ve ödünleşim tartma adımlarıyla kurar."
+          }
+        ]
+      },
+      "ethicsfortherealworld": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "smartchoices",
+            "reason": "Howard ve Korver etik seçimleri önceden yazılmış kişisel bir kod ve seçenek üretmeyle ele alır. Smart Choices genel kararları seçenek üretme ve ödünleşim tartma adımlarıyla kurar."
+          }
+        ]
+      },
+      "crucialconversations": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "difficultconversationshowtodiscusswhatmattersmost",
+            "reason": "İki kitap da duyguların yükseldiği ve görüşlerin ayrıştığı zor konuşmaları anlatır. Difficult Conversations her zor konuşmada olay, duygu ve kimlik katmanlarını ayırır."
+          }
+        ]
+      },
+      "bargainingforadvantage": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gettingtoyes",
+            "reason": "Fisher ve Ury çıkarlara ve nesnel ölçütlere dayalı ilkeli müzakereyi anlatır. Shell her duruma uyan tek strateji olmadığını, tarz ve pazarlık gücünün de önemli olduğunu savunur."
+          }
+        ]
+      },
+      "3dnegotiation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gettingtoyes",
+            "reason": "Getting to Yes çıkarlara ve nesnel ölçütlere dayalı müzakereyi anlatır. Lax ve Sebenius masadaki taktiğe anlaşma tasarımını ve masa dışı hazırlığı ekler."
+          }
+        ]
+      },
+      "partnershipcharter": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "foundersdilemmas",
+            "reason": "Gage, ortakların işe başlamadan rol, pay ve yönetim konusunda anlaşmasını önerir. Wasserman kurucuların ortak seçme ve pay bölme kararlarını araştırmayla inceler."
+          }
+        ]
+      },
+      "foundersdilemmas": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "partnershipcharter",
+            "reason": "Gage, ortakların işe başlamadan rol, pay ve yönetim konusunda anlaşmasını önerir. Wasserman kurucuların ortak seçme ve pay bölme kararlarını araştırmayla inceler."
+          }
+        ]
+      },
+      "growinggreatemployees": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "firstbreakalltherules",
+            "reason": "Andersen, yöneticinin çalışanını bir bahçıvan gibi yetiştirmesi gerektiğini anlatır. Buckingham ve Coffman iyi yöneticilerin ne yaptığını Gallup araştırmasıyla gösterir."
+          }
+        ]
+      },
+      "haloeffect": {
+        "before": [
+          {
+            "id": "goodtogreat",
+            "reason": "Collins başarılı şirketleri geriye dönük görüşmelerle inceleyip büyüklük ilkeleri çıkardı. Rosenzweig bu yöntemin başarının parıltısıyla bozulduğunu savunur."
+          },
+          {
+            "id": "builttolast",
+            "reason": "Built to Last kalıcı şirketlerin güçlü kültürünü ve temel değerlerini başarılarının kaynağı sayar. Rosenzweig bu kültürün başarının sonucu olarak öyle göründüğünü savunur."
+          }
+        ],
+        "after": []
+      },
+      "tribes": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "newpower",
+            "reason": "Godin bir lidere ve bir fikre bağlı insan topluluğuna kabile der. Heimans ve Timms bağlantılı dünyada katılıma dayanan yeni gücü anlatır."
+          }
+        ]
+      },
+      "newpower": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "tribes",
+            "reason": "Godin bir lidere ve bir fikre bağlı insan topluluğuna kabile der. Heimans ve Timms bağlantılı dünyada katılıma dayanan yeni gücü anlatır."
+          }
+        ]
+      },
+      "totalleadership": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "unfinishedbusiness",
+            "reason": "Friedman iş, ev, toplum ve benlik alanlarının dördünde birden kazanç arar. Slaughter bakım işinin değer görmesini ve kurumların değişmesini savunur."
+          }
+        ]
+      },
+      "unfinishedbusiness": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "totalleadership",
+            "reason": "Friedman iş, ev, toplum ve benlik alanlarının dördünde birden kazanç arar. Slaughter bakım işinin değer görmesini ve kurumların değişmesini savunur."
+          },
+          {
+            "id": "leanin",
+            "reason": "Sandberg kadınların işte daha çok öne çıkmasını savunur. Slaughter ise değişmesi gerekenin kadınlar değil kurumlar olduğunu söyler."
+          }
+        ]
+      },
+      "leanin": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "unfinishedbusiness",
+            "reason": "Sandberg kadınların işte daha çok öne çıkmasını savunur. Slaughter ise değişmesi gerekenin kadınlar değil kurumlar olduğunu söyler."
+          }
+        ]
+      },
+      "newleaders100dayactionplan": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "first90days",
+            "reason": "İki kitap da yeni bir liderlik rolünün ilk aylarını planlamayı anlatır. Watkins ilk üç aya, Bradt ve arkadaşları ilk 100 güne odaklanır."
+          }
+        ]
+      },
+      "makingthingshappen": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "resultswithoutauthority",
+            "reason": "Berkun, Microsoft deneyimiyle proje liderliğini karar, güven ve aksilikler üzerinden anlatır. Kendrick ekip yöneticiye bağlı değilken projeyi süreç, etki ve ölçüyle yönetmeyi öğretir."
+          }
+        ]
+      },
+      "resultswithoutauthority": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "makingthingshappen",
+            "reason": "Berkun, Microsoft deneyimiyle proje liderliğini karar, güven ve aksilikler üzerinden anlatır. Kendrick ekip yöneticiye bağlı değilken projeyi süreç, etki ve ölçüyle yönetmeyi öğretir."
+          }
+        ]
+      },
+      "thinkingstatistically": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howtoliewithstatistics",
+            "reason": "Bram seçim yanlılığı, içsellik ve Bayes kuralını meslek dışı okura sade anlatır. Huff istatistiğin dürüst ve yanıltıcı kullanımlarını örneklerle gösterir."
+          }
+        ]
+      },
+      "marketingmetrics": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "longandtheshortofitbalancingshortandlongtermmarketingstrategies",
+            "reason": "Farris ve arkadaşları pazarlama harcamasını hesap verebilir kılan 50'den çok ölçüyü anlatır. Binet ve Field 996 kampanyayı inceleyip kısa ve uzun vadeli etkileri karşılaştırır."
+          }
+        ]
+      },
+      "economistnumbersguide": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "turningnumbersintoknowledge",
+            "reason": "İki kitap da sayılarla iş sorunlarını çözmeyi yöneticilere ve çözümleyicilere öğretir. Stutely sık yapılan hataları ve karar tekniklerini, Koomey sorun çözmenin yazılı olmayan kurallarını anlatır."
+          }
+        ]
+      },
+      "simplicitysurvivalhandbook": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "frictionproject",
+            "reason": "Jensen işte önemsiz olanı daha az yapmanın 32 yolunu önerir. Sutton ve Rao işleri yavaşlatan gereksiz sürtünmeyi azaltmayı anlatır."
+          }
+        ]
+      },
+      "hirewithyourhead": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whotheamethodforhiring",
+            "reason": "Adler işi beceri listesiyle değil beklenen performansla tanımlamayı önerir. Smart ve Street işe almayı rolün sonuçlarını yazan bir puan kartıyla başlatır."
+          }
+        ]
+      },
+      "whotheamethodforhiring": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "hirewithyourhead",
+            "reason": "Adler işi beceri listesiyle değil beklenen performansla tanımlamayı önerir. Smart ve Street işe almayı rolün sonuçlarını yazan bir puan kartıyla başlatır."
+          },
+          {
+            "id": "talent",
+            "reason": "Cowen ve Gross yetenekli insanı görüşmede sorulan sıra dışı sorularla bulmayı anlatır. Smart ve Street işe almayı rolün beklenen sonuçlarını yazan bir puan kartıyla başlatır."
+          }
+        ]
+      },
+      "purpose": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "builttolast",
+            "reason": "Mourkogiannis şirketi taşıyan şeyin amaç olduğunu savunur ve dört amaç türü sayar. Built to Last kalıcı şirketlerin paradan öte bir amaç ve temel değerlerle yönetildiğini bulur."
+          }
+        ]
+      },
+      "seeingwhatsnext": {
+        "before": [
+          {
+            "id": "innovatorsdilemma",
+            "reason": "Christensen yıkıcı yenilik kuramını Yenilikçinin İkilemi'nde kurdu. Bu kitap aynı kuramı sektördeki değişimi önceden görmek için kullanır."
+          }
+        ],
+        "after": []
+      },
+      "whatgotyouherewontgetyouthere": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "radicalcandor",
+            "reason": "Goldsmith başarılı yöneticileri geri tutan, dinlememek gibi alışkanlıkları ve ileriye dönük öneri almayı anlatır. Scott yöneticilerin eleştiriyi beklemeyip kendilerinin istemesini önerir."
+          }
+        ]
+      },
+      "upsman": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "box",
+            "reason": "İki kitap da Marc Levinson'ın yazdığı taşımacılık tarihi kitaplarıdır. The Box konteynerin dünya ekonomisine etkisini, UPS Man UPS'in kurucusu Jim Casey'yi anlatır."
+          }
+        ]
+      },
+      "box": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "upsman",
+            "reason": "İki kitap da Marc Levinson'ın yazdığı taşımacılık tarihi kitaplarıdır. The Box konteynerin dünya ekonomisine etkisini, UPS Man UPS'in kurucusu Jim Casey'yi anlatır."
+          }
+        ]
+      },
+      "streetwise": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "bigshort",
+            "reason": "Blankfein, 2008 krizini o dönem yönettiği Goldman Sachs'ın içinden anlatır. Lewis aynı krizi, çöküşe bahse giren dışarıdaki yatırımcıların gözünden anlatır."
+          }
+        ]
+      },
+      "dirtbagbillionaire": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "netpositive",
+            "reason": "Gelles, Chouinard'ın Patagonia'yı kurup servetini bağışlamasını anlatır. Polman ve Winston şirketlerin dünyaya aldığından çok vermesini savunur ve Patagonia'yı öncü sayar."
+          }
+        ]
+      },
+      "netpositive": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "dirtbagbillionaire",
+            "reason": "Gelles, Chouinard'ın Patagonia'yı kurup servetini bağışlamasını anlatır. Polman ve Winston şirketlerin dünyaya aldığından çok vermesini savunur ve Patagonia'yı öncü sayar."
+          }
+        ]
+      },
+      "conversation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whatworks-irisbohnet",
+            "reason": "İki yazar da Harvard Kennedy Okulu'nda işyerindeki önyargıyı inceler. Livingston ırkçılığa karşı beş adımlı bir yol, Bohnet cinsiyet eşitliği için kurum tasarımı önerir."
+          }
+        ]
+      },
+      "whatworks-irisbohnet": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "conversation",
+            "reason": "İki yazar da Harvard Kennedy Okulu'nda işyerindeki önyargıyı inceler. Livingston ırkçılığa karşı beş adımlı bir yol, Bohnet cinsiyet eşitliği için kurum tasarımı önerir."
+          }
+        ]
+      },
+      "unraveled": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "travelsofatshirtintheglobaleconomy",
+            "reason": "İki kitap da tek bir giysiyi Teksas'taki pamuk tarlasından başlayarak izler. Bédat bir kotu Gana'daki çöplüğe, Rivoli bir tişörtü ikinci el pazarına kadar izler."
+          }
+        ]
+      },
+      "travelsofatshirtintheglobaleconomy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "unraveled",
+            "reason": "İki kitap da tek bir giysiyi Teksas'taki pamuk tarlasından başlayarak izler. Bédat bir kotu Gana'daki çöplüğe, Rivoli bir tişörtü ikinci el pazarına kadar izler."
+          },
+          {
+            "id": "yourlifeismanufactured",
+            "reason": "Minshall gündelik eşyaların fabrikadan limana, oradan evimize uzanan yolunu izler. Rivoli bir tişörtün pamuk tarlasından Çin'deki fabrikaya yolculuğunu anlatır."
+          }
+        ]
+      },
+      "yourlifeismanufactured": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "travelsofatshirtintheglobaleconomy",
+            "reason": "Minshall gündelik eşyaların fabrikadan limana, oradan evimize uzanan yolunu izler. Rivoli bir tişörtün pamuk tarlasından Çin'deki fabrikaya yolculuğunu anlatır."
+          }
+        ]
+      },
+      "corporationinthetwentyfirstcentury": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "reimaginingcapitalism",
+            "reason": "Kay, yalnız hissedar değerine odaklanmanın şirketlere güven bunalımı getirdiğini savunur. Henderson şirketlerin kârın ötesinde bir amaç benimsemesini önerir."
+          }
+        ]
+      },
+      "unaccountabilitymachine": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thinkinginsystems",
+            "reason": "Davies, Stafford Beer'in sistem fikirleriyle kurallara bağlanan kararlarda kimsenin sorumlu tutulamadığını anlatır. Meadows stok, akış ve geri besleme döngüleriyle sistem düşüncesini öğretir."
+          }
+        ]
+      },
+      "rightkindofwrong": {
+        "before": [
+          {
+            "id": "fearlessorganization",
+            "reason": "Edmondson önce çalışanın korkmadan konuşabildiği psikolojik güvenliği anlattı. Bu kitapta başarısızlığı basit, karmaşık ve akıllı başarısızlık diye üçe ayırır."
+          }
+        ],
+        "after": []
+      },
+      "howbigthingsgetdone": {
+        "before": [
+          {
+            "id": "thinkingfastandslow",
+            "reason": "Kahneman, insanların işin süresini iyimserlikle az tahmin ettiğini planlama yanılgısı diye anlattı. Flyvbjerg büyük projelerde bu yanılgıya karşı benzer geçmiş projelere bakmayı önerir."
+          }
+        ],
+        "after": []
+      },
+      "flyingblind": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "powerfailure",
+            "reason": "Robison, Boeing'in Jack Welch tarzı kâr odaklı yönetimle güvenliği geri plana attığını anlatır. Cohan, Welch'in yönettiği GE'nin yükselişini ve düşüşünü anlatır."
+          }
+        ]
+      },
+      "powerfailure": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "flyingblind",
+            "reason": "Robison, Boeing'in Jack Welch tarzı kâr odaklı yönetimle güvenliği geri plana attığını anlatır. Cohan, Welch'in yönettiği GE'nin yükselişini ve düşüşünü anlatır."
+          },
+          {
+            "id": "winningnowwinninglater",
+            "reason": "GE'de yetişen Cote, Honeywell'i kısa ve uzun vadeyi birlikte gözeterek nasıl düzelttiğini anlatır. Cohan, Cote'un ayrıldığı GE'nin Welch ve Immelt döneminde düşüşünü anlatır."
+          }
+        ]
+      },
+      "winningnowwinninglater": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "powerfailure",
+            "reason": "GE'de yetişen Cote, Honeywell'i kısa ve uzun vadeyi birlikte gözeterek nasıl düzelttiğini anlatır. Cohan, Cote'un ayrıldığı GE'nin Welch ve Immelt döneminde düşüşünü anlatır."
+          }
+        ]
+      },
+      "talent": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whotheamethodforhiring",
+            "reason": "Cowen ve Gross yetenekli insanı görüşmede sorulan sıra dışı sorularla bulmayı anlatır. Smart ve Street işe almayı rolün beklenen sonuçlarını yazan bir puan kartıyla başlatır."
+          }
+        ]
+      },
+      "cultofwe": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "badblood",
+            "reason": "Brown ve Farrell, WeWork'ün yatırımcı coşkusuyla büyüyüp çöküşünü anlatır. Yayıncı bu hikâyeyi Bad Blood'un anlattığı Theranos çöküşüyle karşılaştırır."
+          }
+        ]
+      },
+      "badblood": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "cultofwe",
+            "reason": "Brown ve Farrell, WeWork'ün yatırımcı coşkusuyla büyüyüp çöküşünü anlatır. Yayıncı bu hikâyeyi Bad Blood'un anlattığı Theranos çöküşüyle karşılaştırır."
+          }
+        ]
+      },
+      "norulesrules": {
+        "before": [
+          {
+            "id": "culturemap",
+            "reason": "Erin Meyer ilk kitabı The Culture Map'te kültürleri sekiz ölçekle karşılaştırdı. Sonra No Rules Rules'u Netflix'in kurucusu Reed Hastings ile birlikte yazdı."
+          }
+        ],
+        "after": []
+      },
+      "culturemap": {
+        "before": [],
+        "after": [
+          {
+            "id": "norulesrules",
+            "reason": "No Rules Rules, Netflix'in özgürlük ve sorumluluk kültürünü anlatır. Bu kültürde açık sözlü geri bildirim temel bir kuraldır."
+          }
+        ]
+      },
+      "wilfulblindness": {
+        "before": [],
+        "after": [
+          {
+            "id": "uncharted",
+            "reason": "Heffernan sonraki kitabında geleceğin öngörülemezliğini ele alır. Senaryo çalışmasıyla olasılıklara hazırlanmayı önerir."
+          }
+        ]
+      },
+      "leadershipbs": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "endofleadership",
+            "reason": "İki kitap da liderlik eğitimi sektörünü eleştirir. Pfeffer liderlik önerilerinin işe yaradığına dair kanıt olmadığını, Kellerman gücün liderlerden izleyenlere geçtiğini savunur."
+          }
+        ]
+      },
+      "endofleadership": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leadershipbs",
+            "reason": "İki kitap da liderlik eğitimi sektörünü eleştirir. Pfeffer liderlik önerilerinin işe yaradığına dair kanıt olmadığını, Kellerman gücün liderlerden izleyenlere geçtiğini savunur."
           }
         ]
       }
