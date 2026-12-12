@@ -40989,7 +40989,7 @@
     {
       "id": "whatmoneycantbuy",
       "title": "What Money Can't Buy",
-      "titleTr": "",
+      "titleTr": "Paranın Satın Alamayacağı Şeyler",
       "author": "Michael Sandel",
       "aliases": [],
       "years": [
@@ -41027,6 +41027,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/paranin-satin-alamayacagi-seyler/384333.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Paran%C4%B1n%20sat%C4%B1n%20alamayaca%C4%9F%C4%B1%20%C5%9Feyler&tokat_search_field=2&command=Tara",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/paranin-satin-alamayacagi-seyler/felsefe/felsefe-bilimi/urunno=0000000678068",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Paranın Satın Alamayacağı Şeyler",
+          "publisher": "EKSİ KİTAPLAR",
+          "isbn": "9786059305006",
+          "translators": [
+            "Mehmet Kocaoğlu"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Farrar, Straus and Giroux",
@@ -46799,7 +46836,7 @@
     {
       "id": "walmarteffect",
       "title": "The Wal-Mart Effect",
-      "titleTr": "",
+      "titleTr": "Wal-Mart Etkisi",
       "author": "Charles Fishman",
       "aliases": [],
       "years": [
@@ -46837,6 +46874,59 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/walmart-etkisi/98508.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Fishman%20Charles&tokat_search_field=3&command=Tara",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/wal-mart-etkisi-dunya-nin-en-buyuk-sirketinin-oykusu-charles-fishman-kitap45038373.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/wal-mart-etkisi-dunya-nin-en-buyuk-sirketinin-oykusu-charles-fishman-kitap43850709.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/wal-mart-etkisi-dunya-nin-en-buyuk-sirketinin-oykusu-charles-fishman-kitap24368332.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/wal-mart-etkisi-dunya-nin-en-buyuk-sirketinin-oykusu-charles-fishman-kitap50361837.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/search?q=9789758461714",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Wal-Mart Etkisi",
+          "publisher": "MARTI YAYINLARI",
+          "isbn": "9789758461714",
+          "translators": [
+            "Rüya Yazır"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Penguin Press",
@@ -51210,7 +51300,7 @@
     {
       "id": "zag",
       "title": "Zag",
-      "titleTr": "",
+      "titleTr": "Zak / Başarılı Markaların 1 Numaralı Stratejisi",
       "author": "Marty Neumeier",
       "aliases": [],
       "years": [
@@ -51247,6 +51337,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/zak-basarili-markalarin-1-numarali-stratejisi/103619.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Neumeier%20Marty&tokat_search_field=3&command=Tara",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/zak-basarili-markalarin-1-numarali-stratejisi/marty-neumeier/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000257310",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/zak-basarili-markalarin-1-numarali-stratejisi-marty-neumeier-kitap49792654.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Zak / Başarılı Markaların 1 Numaralı Stratejisi",
+          "publisher": "SİSTEM YAYINCILIK",
+          "isbn": "9789753224802",
+          "translators": [
+            "Zeynep Arhon"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "New Riders",
@@ -51514,7 +51645,7 @@
     {
       "id": "whywebuy",
       "title": "Why We Buy",
-      "titleTr": "",
+      "titleTr": "Neden Satın Alırız?",
       "author": "Paco Underhill",
       "aliases": [],
       "years": [
@@ -51551,6 +51682,55 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/neden-satin-aliriz/266723.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Underhill%20Paco&tokat_search_field=3&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/insanlar-neden-alisveris-yaparperakendiciligingurusu/30191.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/neden-satin-aliriz/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlamahalkla-iliskiler/urunno=0000000384324",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/neden-satin-aliriz-paco-underhill-kitap43080877.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=neden+sat%C4%B1n+al%C4%B1r%C4%B1z+underhill",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Neden Satın Alırız?",
+          "publisher": "OPTİMİST KİTAP",
+          "isbn": "9786054538171",
+          "translators": [
+            "Fezal Gülfidan"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Simon & Schuster",
