@@ -632,6 +632,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780761147480": {
+   "pages": 272,
+   "sourceUrl": "https://openlibrary.org/isbn/9780761147480",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780786148257": {
    "pages": 200,
    "sourceUrl": "https://openlibrary.org/isbn/9780786148257",
@@ -3331,6 +3337,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/siddetsiz-iletisim/253037.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9789751421111": {
+   "pages": 408,
+   "sourceUrl": "https://www.kitapsepeti.com/suyu-arayan-adam",
+   "sourceName": "kitapsepeti.com",
+   "checkedAt": "2026-12-12"
   },
   "9789752100831": {
    "pages": 622,

@@ -7,6 +7,8 @@ export interface ReadingLink {
   /** Why the link is suggested, written for the book page that shows it. */
   reason?: string;
   source: ReadingLinkSource;
+  /** Only on a before link: the book cannot be followed without this one. */
+  required?: boolean;
   route?: { category?: string; heading?: string };
 }
 
@@ -36,7 +38,7 @@ export class ReadingGraph {
 
     // Editorial links come first so their reasons outrank route defaults.
     for (const [bookId, links] of Object.entries(catalog.readingGuides?.overrides ?? {})) {
-      for (const link of links.before ?? []) this.addEdge(link.id, bookId, 'editorial', { before: link.reason });
+      for (const link of links.before ?? []) this.addEdge(link.id, bookId, 'editorial', { before: link.reason }, undefined, link.required);
       for (const link of links.after ?? []) this.addEdge(bookId, link.id, 'editorial', { after: link.reason });
       for (const link of links.companions ?? []) this.addCompanion(bookId, link.id, link.reason);
     }
@@ -61,6 +63,11 @@ export class ReadingGraph {
     return this.before.get(bookId)?.size ?? 0;
   }
 
+  /** Prerequisites without which the book cannot be followed; only these cost points. */
+  requiredCount(bookId: string): number {
+    return [...(this.before.get(bookId)?.values() ?? [])].filter((link) => link.required).length;
+  }
+
   unlockCount(bookId: string): number {
     return this.after.get(bookId)?.size ?? 0;
   }
@@ -75,6 +82,7 @@ export class ReadingGraph {
     source: ReadingLinkSource,
     reasons: { before?: string; after?: string },
     route?: ReadingGuideRoute,
+    required = false,
   ): void {
     if (from === to || !this.after.has(from) || !this.before.has(to)) return;
     // Keep the graph acyclic: a later, weaker link never closes a loop through
@@ -83,6 +91,7 @@ export class ReadingGraph {
     const routeInfo = route ? { category: route.category, heading: route.heading } : undefined;
     this.upsert(this.before.get(to)!, from, source, reasons.before, routeInfo);
     this.upsert(this.after.get(from)!, to, source, reasons.after, routeInfo);
+    if (required) this.before.get(to)!.get(from)!.required = true;
   }
 
   /** True when `target` can already be read after `start` along existing links. */

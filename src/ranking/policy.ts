@@ -6,14 +6,19 @@ import type { CriterionId, ReadingRankingPolicy } from './types.ts';
 // keep their v1 proportions, rounded to two decimals.
 // v2.1 ranks children's books among themselves (see readingAudience); weights
 // and thresholds are unchanged.
+// v3 (owner's decision, 12 December 2026): consensus counts independent
+// recommending sources; only a required prerequisite costs points, so the
+// preparation weight shrinks and the rest keep their proportions; difficulty
+// reads the page count; durability tells a lasting classic from a recent book.
 export const DEFAULT_READING_POLICY: ReadingRankingPolicy = {
-  version: 'reading-priority-v2.1.1',
+  version: 'reading-priority-v3.0.0',
+  referenceYear: 2026,
   weights: {
-    editorialConsensus: 0.17,
-    learningLeverage: 0.29,
-    preparationFit: 0.20,
-    difficultyFit: 0.16,
-    durability: 0.18,
+    editorialConsensus: 0.20,
+    learningLeverage: 0.34,
+    preparationFit: 0.05,
+    difficultyFit: 0.19,
+    durability: 0.22,
   },
   // The v1 thresholds (72/58/43/28) expressed on the rescaled v2 score.
   maturity: [

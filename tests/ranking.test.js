@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { ReadingPriorityEngine, ReadingRankingViewModel } from '../src/ranking/ReadingPriorityEngine.ts';
 import { DEFAULT_READING_POLICY } from '../src/ranking/policy.ts';
-import { ReadingGraph } from '../src/ranking/readingGraph.ts';
+import { ReadingGraph, readingGraphFor } from '../src/ranking/readingGraph.ts';
 import { readingGuide } from '../src/recommendations.js';
 
 const catalog=JSON.parse(fs.readFileSync(new URL('../src/catalog.json',import.meta.url)));
@@ -50,7 +50,7 @@ test('a year before the common era is a known year, so a classic is not scored a
  const engine=new ReadingPriorityEngine(fixtureCatalog(books));
  const byBook=Object.fromEntries(engine.rank().map(item=>[item.bookId,item]));
  const durability=id=>byBook[id].criteria.find(criterion=>criterion.id==='durability');
- assert.equal(durability('ancient').raw,durability('modern').raw);
+ assert.ok(durability('ancient').raw>durability('modern').raw,'a classic outlasts a recent book (v3)');
  assert.ok(durability('ancient').raw>durability('undated').raw);
  assert.doesNotMatch(durability('ancient').evidence,/katalogda yok/);
  assert.equal(durability('ancient').confidence,durability('modern').confidence);
@@ -111,8 +111,82 @@ test('preparation and companion relations affect distinct catalog factors',()=>{
  const criterion=(id,name)=>ranked[id].criteria.find(item=>item.id===name);
  assert.ok(criterion('prerequisite','learningLeverage').raw>0,'a prerequisite contributes learning leverage');
  assert.ok(criterion('target','learningLeverage').raw>0,'a companion contributes learning leverage');
- assert.ok(criterion('target','preparationFit').raw<criterion('companion','preparationFit').raw,'only an actual before relation creates preparation load');
+ assert.equal(criterion('target','preparationFit').raw,1,'an optional prerequisite never lowers a score (v3)');
  assert.equal(criterion('companion','preparationFit').raw,1,'a companion is not treated as a prerequisite');
+});
+
+test('only a required prerequisite creates preparation load',()=>{
+ const required=fixtureCatalog([fixtureBook('first'),fixtureBook('second'),fixtureBook('free')],{routes:[],overrides:{second:{before:[{id:'first',reason:'İkinci cilt birinciyi sürdürür.',required:true}]}}});
+ const ranked=byId(new ReadingPriorityEngine(required).rank());
+ const fit=id=>ranked[id].criteria.find(item=>item.id==='preparationFit');
+ assert.ok(fit('second').raw<fit('free').raw);
+ assert.match(fit('second').evidence,/1 zorunlu hazırlık/);
+ assert.equal(new ReadingGraph(required).requiredCount('second'),1);
+});
+
+test('editorial consensus counts independent recommending sources, not lists',()=>{
+ const membership=(collectionId,groupId)=>({collectionId,groupId,source:'https://example.com/list'});
+ const book=(id,entries)=>fixtureBook(id,{collectionIds:[...new Set(entries.map(([c])=>c))],groupIds:entries.map(([,g])=>g),memberships:entries.map(([c,g])=>membership(c,g))});
+ const catalogWith=books=>({...fixtureCatalog(books),
+  collections:[{id:'list-a'},{id:'list-b'},{id:'owner-1',selectionSource:'owner'},{id:'owner-2',selectionSource:'owner'},{id:'shelf',countsAsSelection:false},{id:'videos'}],
+  groups:[{id:'list-a:0',collectionId:'list-a'},{id:'list-b:0',collectionId:'list-b'},{id:'owner-1:0',collectionId:'owner-1'},{id:'owner-2:0',collectionId:'owner-2'},{id:'shelf:0',collectionId:'shelf'},{id:'videos:advice',collectionId:'videos'},{id:'videos:desk',collectionId:'videos',recommendation:false}]});
+ const books=[
+  book('two-lists',[['list-a','list-a:0'],['list-b','list-b:0']]),
+  book('one-owner',[['owner-1','owner-1:0'],['owner-2','owner-2:0']]),
+  book('on-shelf',[['shelf','shelf:0'],['list-a','list-a:0']]),
+  book('on-desk',[['videos','videos:desk'],['list-a','list-a:0']]),
+  book('advised',[['videos','videos:advice'],['list-a','list-a:0']]),
+ ];
+ const ranked=byId(new ReadingPriorityEngine(catalogWith(books)).rank());
+ const raw=id=>ranked[id].criteria.find(item=>item.id==='editorialConsensus').raw;
+ assert.equal(raw('one-owner'),raw('on-shelf'),'two sections of one source count once, a shelf photo not at all');
+ assert.equal(raw('on-desk'),raw('on-shelf'),'a book seen on a desk is not a recommendation');
+ assert.equal(raw('advised'),raw('two-lists'),'an open recommendation counts');
+ assert.ok(raw('two-lists')>raw('one-owner'));
+ assert.match(ranked['two-lists'].criteria.find(item=>item.id==='editorialConsensus').evidence,/^2 bağımsız kaynak öneriyor/);
+});
+
+test('difficulty reads the page count too, and an easy book is not penalised',()=>{
+ const pages=count=>({'9780000000002':{pages:count,sourceUrl:'https://example.com/',sourceName:'test'}});
+ const books=[
+  fixtureBook('easy',{categories:['biography']}),
+  fixtureBook('plain',{categories:['strategy']}),
+  fixtureBook('hard-short',{categories:['economy'],pageCounts:pages(180)}),
+  fixtureBook('hard-long',{categories:['economy'],pageCounts:pages(900)}),
+  fixtureBook('plain-long',{categories:['strategy'],pageCounts:pages(700)}),
+ ];
+ const ranked=byId(new ReadingPriorityEngine(fixtureCatalog(books)).rank());
+ const fit=id=>ranked[id].criteria.find(item=>item.id==='difficultyFit').raw;
+ assert.equal(fit('easy'),1);
+ assert.equal(fit('plain'),1);
+ assert.equal(fit('hard-short'),1,'a short book in a hard field is still within reach');
+ assert.ok(fit('hard-long')<fit('plain-long'));
+ assert.ok(fit('plain-long')<1);
+ const distinct=new Set(new ReadingPriorityEngine(catalog).rank().filter(item=>item.audience==='general').map(item=>item.criteria.find(c=>c.id==='difficultyFit').raw));
+ assert.ok(distinct.size>3,`difficulty takes ${distinct.size} values`);
+});
+
+test('durability tells a lasting classic from a recent book, and a fast field keeps favouring the new',()=>{
+ const books=[
+  fixtureBook('classic',{years:[1937],categories:['psychology']}),
+  fixtureBook('recent',{years:[2023],categories:['psychology']}),
+  fixtureBook('ancient',{years:[-400],categories:['history']}),
+  fixtureBook('undated',{years:[],categories:['psychology']}),
+  fixtureBook('new-tech',{years:[2024],categories:['technology']}),
+  fixtureBook('old-tech',{years:[1995],categories:['technology']}),
+ ];
+ const ranked=byId(new ReadingPriorityEngine(fixtureCatalog(books)).rank());
+ const raw=id=>ranked[id].criteria.find(item=>item.id==='durability').raw;
+ assert.ok(raw('classic')>raw('recent'));
+ assert.equal(raw('ancient'),raw('classic'),'past fifty years every classic is equally lasting');
+ assert.ok(raw('recent')>raw('undated'));
+ assert.ok(raw('new-tech')>raw('old-tech'));
+});
+
+test('the v3 policy keeps five criteria whose weights total 1',()=>{
+ assert.equal(DEFAULT_READING_POLICY.version,'reading-priority-v3.0.0');
+ assert.equal(DEFAULT_READING_POLICY.referenceYear,2026);
+ assert.deepEqual(DEFAULT_READING_POLICY.weights,{editorialConsensus:0.20,learningLeverage:0.34,preparationFit:0.05,difficultyFit:0.19,durability:0.22});
 });
 
 test('routes contribute consecutive steps only, and one-sided links become reciprocal',()=>{
@@ -140,8 +214,10 @@ test('the book page lists exactly the prerequisites the engine scores',()=>{
  for(const book of catalog.books){
   const shown=readingGuide(book,catalog).before.length;
   const evidence=ranked[book.id].criteria.find(item=>item.id==='preparationFit').evidence;
+  const required=readingGraphFor(catalog).requiredCount(book.id);
   if(shown===0)assert.match(evidence,/önerilmiyor/,book.id);
-  else assert.match(evidence,new RegExp(`^${shown} isteğe bağlı`),book.id);
+  else if(required===0)assert.match(evidence,new RegExp(`^${shown} isteğe bağlı hazırlık okuması var; puanı düşürmez`),book.id);
+  else assert.match(evidence,new RegExp(`^${required} zorunlu hazırlık`),book.id);
  }
 });
 

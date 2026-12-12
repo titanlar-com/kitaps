@@ -11,10 +11,25 @@ export interface CatalogBook {
   author?: string;
   categories?: readonly string[];
   collectionIds?: readonly string[];
+  /** Where the book was listed: a collection and, when it has one, its group. */
+  memberships?: readonly { collectionId: string; groupId?: string }[];
+  /** Page counts by ISBN, read from a page of that same printing. */
+  pageCounts?: Readonly<Record<string, { pages: number }>>;
   years?: readonly number[];
 }
 
-export interface ReadingGuideLink { id: string; reason?: string }
+/** `required`: the book cannot be followed without this one, as a second volume needs the first. */
+export interface ReadingGuideLink { id: string; reason?: string; required?: boolean }
+
+/** A list as the consensus criterion reads it (ADR-001, v3). */
+export interface SelectionCollection {
+  id: string;
+  /** Sections of one source share it, so they count once. */
+  selectionSource?: string;
+  /** False when being on the list is not a recommendation, as on a shelf photo. */
+  countsAsSelection?: boolean;
+}
+export interface SelectionGroup { id: string; recommendation?: boolean }
 export interface ReadingGuideRoute {
   category?: string;
   heading?: string;
@@ -26,6 +41,8 @@ export interface ReadingGuideRoute {
 
 export interface Catalog {
   books: readonly CatalogBook[];
+  collections?: readonly SelectionCollection[];
+  groups?: readonly SelectionGroup[];
   readingGuides?: {
     routes?: readonly ReadingGuideRoute[];
     overrides?: Readonly<Record<string, {
@@ -80,6 +97,8 @@ export interface ReadingPriorityResult {
 
 export interface ReadingRankingPolicy {
   version: string;
+  /** The year a work's age is counted to; fixed so every device ranks alike. */
+  referenceYear: number;
   weights: Readonly<Record<CriterionId, number>>;
   /** Ordered from the highest level to the lowest. */
   maturity: readonly MaturityThreshold[];

@@ -14598,6 +14598,11 @@
         "pmba:24"
       ],
       "pageCounts": {
+        "9780761147480": {
+          "pages": 272,
+          "sourceUrl": "https://openlibrary.org/isbn/9780761147480",
+          "sourceName": "Open Library"
+        },
         "9786254145858": {
           "pages": 392,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/nasil-zengin-olunur/690201.html",
@@ -46972,7 +46977,14 @@
       ],
       "groupIds": [
         "kitaps-F:liste"
-      ]
+      ],
+      "pageCounts": {
+        "9789751421111": {
+          "pages": 408,
+          "sourceUrl": "https://www.kitapsepeti.com/suyu-arayan-adam",
+          "sourceName": "kitapsepeti.com"
+        }
+      }
     },
     {
       "id": "infographicworldwariilasecondeguerremondialeinfographie",
@@ -87187,7 +87199,8 @@
       "groupIds": [
         "core:0",
         "core:1"
-      ]
+      ],
+      "countsAsSelection": false
     },
     {
       "id": "next",
@@ -87218,7 +87231,8 @@
         "next:1",
         "next:2",
         "next:local"
-      ]
+      ],
+      "countsAsSelection": false
     },
     {
       "id": "kitaps-A",
@@ -87233,7 +87247,8 @@
       "count": 11,
       "groupIds": [
         "kitaps-A:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-B",
@@ -87248,7 +87263,8 @@
       "count": 9,
       "groupIds": [
         "kitaps-B:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-C",
@@ -87263,7 +87279,8 @@
       "count": 5,
       "groupIds": [
         "kitaps-C:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-D",
@@ -87278,7 +87295,8 @@
       "count": 3,
       "groupIds": [
         "kitaps-D:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-E",
@@ -87293,7 +87311,8 @@
       "count": 7,
       "groupIds": [
         "kitaps-E:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-F",
@@ -87308,7 +87327,8 @@
       "count": 10,
       "groupIds": [
         "kitaps-F:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-G",
@@ -87324,7 +87344,8 @@
       "groupIds": [
         "kitaps-G:Dostoyevski",
         "kitaps-G:Tolstoy"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-H",
@@ -87340,7 +87361,8 @@
       "groupIds": [
         "kitaps-H:liste",
         "kitaps-H:H.2 — Eklenmeliydi: eksik isimler ve başka yayınevlerinden alınabilecek karşılıkları"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-K",
@@ -87355,7 +87377,8 @@
       "count": 6,
       "groupIds": [
         "kitaps-K:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-M",
@@ -87371,7 +87394,8 @@
       "groupIds": [
         "kitaps-M:liste",
         "kitaps-M:cross"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-N",
@@ -87388,7 +87412,8 @@
         "kitaps-N:N.1 — Bireysel irade ve öz-strateji",
         "kitaps-N:N.3 — Çalışanlar ve üst yönetimle iletişim",
         "kitaps-N:cross"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-P",
@@ -87407,7 +87432,8 @@
         "kitaps-P:P.3 — Türk çocuk edebiyatı",
         "kitaps-P:P.4 — Duygusal gelişim ve hayat dersleri",
         "kitaps-P:P.5 — Masal ve mitoloji"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-R",
@@ -87422,7 +87448,8 @@
       "count": 6,
       "groupIds": [
         "kitaps-R:R.1 — Kitaplar"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-I",
@@ -87437,7 +87464,8 @@
       "count": 1,
       "groupIds": [
         "kitaps-I:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "kitaps-L",
@@ -87452,7 +87480,8 @@
       "count": 1,
       "groupIds": [
         "kitaps-L:liste"
-      ]
+      ],
+      "selectionSource": "kitaps"
     },
     {
       "id": "entrepreneurship-curriculum",
@@ -87714,7 +87743,8 @@
       "count": 14,
       "groupIds": [
         "raf-fotograflari:2026-10-22"
-      ]
+      ],
+      "countsAsSelection": false
     },
     {
       "id": "sedat-peker-videolari",
@@ -88977,19 +89007,22 @@
       "id": "sedat-peker-videolari:video-2021",
       "collectionId": "sedat-peker-videolari",
       "title": "2021 serisinde masada ve tahtada",
-      "count": 13
+      "count": 13,
+      "recommendation": false
     },
     {
       "id": "sedat-peker-videolari:video-2020",
       "collectionId": "sedat-peker-videolari",
       "title": "2020 videolarında masada",
-      "count": 2
+      "count": 2,
+      "recommendation": false
     },
     {
       "id": "sedat-peker-videolari:sozlu",
       "collectionId": "sedat-peker-videolari",
       "title": "Konuşmasında andığı eserler",
-      "count": 5
+      "count": 5,
+      "recommendation": false
     },
     {
       "id": "sedat-peker-videolari:trevanian",

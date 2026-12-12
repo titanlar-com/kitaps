@@ -10,6 +10,8 @@ import type {
   ReadingRankingPolicy,
   ReadingRankingSnapshot,
   ReadinessLevel,
+  SelectionCollection,
+  SelectionGroup,
 } from './types.ts';
 
 const clamp = (value: number, min = 0, max = 1) =>
@@ -36,15 +38,18 @@ interface RawAssessment {
  * records kept for the reader and never change a score, rank or maturity. */
 export class CatalogReadingProfile {
   private readonly graph: ReadingGraph;
-  private readonly maxCollections: number;
+  private readonly maxSources: number;
   private readonly maxLeverage: number;
+  private readonly referenceYear: number;
+  private readonly collections: ReadonlyMap<string, SelectionCollection>;
+  private readonly groups: ReadonlyMap<string, SelectionGroup>;
 
-  constructor(catalog: Catalog) {
+  constructor(catalog: Catalog, referenceYear = DEFAULT_READING_POLICY.referenceYear) {
     this.graph = readingGraphFor(catalog);
-    this.maxCollections = Math.max(
-      1,
-      ...catalog.books.map((book) => book.collectionIds?.length ?? 0),
-    );
+    this.referenceYear = referenceYear;
+    this.collections = new Map((catalog.collections ?? []).map((item) => [item.id, item]));
+    this.groups = new Map((catalog.groups ?? []).map((item) => [item.id, item]));
+    this.maxSources = Math.max(1, ...catalog.books.map((book) => this.sources(book).size));
     this.maxLeverage = Math.max(1, ...catalog.books.map((book) => this.leverage(book.id)));
   }
 
@@ -73,19 +78,21 @@ export class CatalogReadingProfile {
 
     switch (id) {
       case 'editorialConsensus':
-        return `${book.collectionIds?.length ?? 0} bağımsız seçkide yer alıyor; ${children ? 'çocuk kitapları arasında' : 'güncel kataloğa göre'} %${percent}.`;
+        return `${this.sources(book).size} bağımsız kaynak öneriyor; ${children ? 'çocuk kitapları arasında' : 'güncel kataloğa göre'} %${percent}.`;
       case 'learningLeverage':
         return `${this.graph.unlockCount(book.id)} devam kitabı ve ${this.graph.companionCount(book.id)} eşlikçiyle bağlantılı; ${children ? 'çocuk kitapları arasında' : 'güncel ilişki ağına göre'} %${percent}.`;
       case 'preparationFit': {
-        const count = this.graph.prerequisiteCount(book.id);
-        return count === 0
+        const required = this.graph.requiredCount(book.id);
+        const optional = this.graph.prerequisiteCount(book.id);
+        if (required) return `${required} zorunlu hazırlık okuması var; hazırlık yükü puana yansıtıldı.`;
+        return optional === 0
           ? 'Bu kitap için ayrıca bir hazırlık okuması önerilmiyor.'
-          : `${count} isteğe bağlı hazırlık okuması var; hazırlık yükü puana statik olarak yansıtıldı.`;
+          : `${optional} isteğe bağlı hazırlık okuması var; puanı düşürmez.`;
       }
       case 'difficultyFit':
         return children
           ? `Çocuk kitabı; genç okurun eşiğine göre değerlendirildi, uyum %${percent}.`
-          : `Türetilmiş zorluk ${this.difficulty(book)}/5; sürdürülebilir okuma eşiğine uyum %${percent}.`;
+          : `Konudan ve sayfa sayısından türetilmiş zorluk ${String(this.difficulty(book)).replace('.', ',')}/5; sürdürülebilir okuma eşiğine uyum %${percent}.`;
       case 'durability':
         return (book.years?.length ?? 0) > 0
           ? `Güncellik ve kalıcı ilke dengesi %${percent}.`
@@ -97,40 +104,67 @@ export class CatalogReadingProfile {
     return this.graph.unlockCount(bookId) + this.graph.companionCount(bookId);
   }
 
+  /** The independent sources that recommend the book. Sections of one source
+   * count once; a list on which a book merely appears, such as a shelf photo
+   * or a desk seen in a video, is not a recommendation. Without collection
+   * records (a bare catalog) every list is its own source. */
+  private sources(book: CatalogBook): Set<string> {
+    if (!this.collections.size) return new Set(book.collectionIds ?? []);
+    const sources = new Set<string>();
+    const entries = book.memberships?.length
+      ? book.memberships
+      : (book.collectionIds ?? []).map((collectionId) => ({ collectionId, groupId: undefined }));
+    for (const entry of entries) {
+      const collection = this.collections.get(entry.collectionId);
+      if (!collection || collection.countsAsSelection === false) continue;
+      if (entry.groupId && this.groups.get(entry.groupId)?.recommendation === false) continue;
+      sources.add(collection.selectionSource ?? collection.id);
+    }
+    return sources;
+  }
+
   private editorialConsensus(book: CatalogBook): number {
-    return Math.log2(1 + (book.collectionIds?.length ?? 0))
-      / Math.log2(1 + this.maxCollections);
+    return Math.log2(1 + this.sources(book).size) / Math.log2(1 + this.maxSources);
   }
 
+  /** Only a required prerequisite is a load; a suggested one costs nothing. */
   private preparationFit(book: CatalogBook): number {
-    return 1 / (1 + this.graph.prerequisiteCount(book.id) * 0.35);
+    return 1 / (1 + this.graph.requiredCount(book.id) * 0.35);
   }
 
+  /** 1 (easy) to 5 (hard): the field, and the length when a page count is known. */
   private difficulty(book: CatalogBook): number {
     const hard = new Set(['finance', 'economy', 'science', 'technology', 'philosophy', 'systems']);
     const easy = new Set(['children', 'literature', 'biography', 'productivity']);
-    let value = 3;
-    if ((book.categories ?? []).some((id) => hard.has(id))) value += 1;
-    if ((book.categories ?? []).some((id) => easy.has(id))) value -= 1;
-    if ((book.collectionIds ?? []).includes('mit')) value += 1;
-    return Math.max(1, Math.min(5, value));
+    let field = 3;
+    if ((book.categories ?? []).some((id) => hard.has(id))) field += 1;
+    if ((book.categories ?? []).some((id) => easy.has(id))) field -= 1;
+    if ((book.collectionIds ?? []).includes('mit')) field += 1;
+    field = Math.max(1, Math.min(5, field));
+    const counts = Object.values(book.pageCounts ?? {}).map((record) => record.pages).filter((pages) => pages > 0);
+    if (!counts.length) return field;
+    const pages = counts.reduce((sum, value) => sum + value, 0) / counts.length;
+    const length = pages <= 200 ? 2 : pages <= 400 ? 3 : pages <= 650 ? 4 : 5;
+    return (field + length) / 2;
   }
 
+  /** An easy book is within reach; only a book harder than the sustainable threshold loses fit. */
   private difficultyFit(book: CatalogBook): number {
     // Children's books are measured against a young reader, not an adult one.
     if ((book.categories ?? []).includes('children')) return 1;
-    return 1 - Math.abs(this.difficulty(book) - 3) / 4;
+    return 1 - Math.max(0, this.difficulty(book) - 3) / 4;
   }
 
+  /** A work still read long after it first appeared has proved it lasts (fifty years and more count fully).
+   * In a fast-moving field a newer book is the more current one. A year before the common era is negative. */
   private durability(book: CatalogBook): number {
-    // A year before the common era is negative, and still a known year.
     const years = book.years ?? [];
+    if (!years.length) return 0.55;
     const tactical = (book.categories ?? [])
       .some((id) => ['technology', 'marketing'].includes(id));
-    if (!years.length) return 0.55;
-    const latest = Math.max(...years);
-    if (!tactical) return 0.85;
-    return clamp(0.35 + (latest - 1990) / 60);
+    if (tactical) return clamp(0.35 + (Math.max(...years) - 1990) / 60);
+    const age = Math.max(0, this.referenceYear - Math.min(...years));
+    return clamp(0.6 + 0.4 * Math.min(1, age / 50));
   }
 
   private criterionConfidence(book: CatalogBook): Record<CriterionId, number> {
@@ -182,7 +216,7 @@ export class ReadingPriorityEngine {
     assertReadingPolicy(policy);
     this.catalog = catalog;
     this.policy = policy;
-    this.profile = new CatalogReadingProfile(catalog);
+    this.profile = new CatalogReadingProfile(catalog, policy.referenceYear);
   }
 
   /** Ranks the catalog. There is deliberately no user context parameter.

@@ -10,17 +10,26 @@ Uygulama mevcut React görünüm katmanını korur. İş kuralları TypeScript s
 - **Repository:** `GitHubStateRepository`, `kitaps-state/state.json` dosyasını okur ve yazar.
 - **Batcher:** `GitHubStateBatcher`, her değişikliği önce kalıcı yerel kuyruğa alır; uzak yazımı ilk değişiklikten en az 30 saniye sonra yapar.
 
-## Okuma önceliği politikası (reading-priority-v2.1.1)
+## Okuma önceliği politikası (reading-priority-v3.0.0)
 
 Varsayılan sıralama okuma önceliğidir. Motor beş katalog ölçütü kullanır:
 
 | Ölçüt | Ağırlık | Kaynak |
 |---|---:|---|
-| Editoryal kesişim | %17 | Kitabın yer aldığı bağımsız seçki sayısı |
-| Öğrenme kaldıracı | %29 | Kitabın açtığı devam kitapları ve eşlikçileri |
-| Hazırlık uygunluğu | %20 | Kitaptan önce önerilen hazırlık okumalarının yükü |
-| Okuma eşiği | %16 | Kategoriden türetilen zorluk; çocuk kitapları genç okura göre |
-| Kalıcılık | %18 | Yayın yılı ile taktik ve kalıcı konu dengesi |
+| Editoryal kesişim | %20 | Kitabı öneren bağımsız kaynak sayısı |
+| Öğrenme kaldıracı | %34 | Kitabın açtığı devam kitapları ve eşlikçileri |
+| Hazırlık uygunluğu | %5 | Yalnız zorunlu önkoşulların yükü |
+| Okuma eşiği | %19 | Konudan ve sayfa sayısından türetilen zorluk; çocuk kitapları genç okura göre |
+| Kalıcılık | %22 | Eserin ilk yayınından bu yana geçen süre; hızla eskiyen konularda güncellik |
+
+### v3 değişiklikleri (proje sahibinin 12 Aralık 2026 Cumartesi günkü kararı)
+
+Puan ve ilişki ölçümü 12 Aralık 2026 günü katalogdaki 878 genel kitabın çoğunun ayırt edilemediğini gösterdi. Sahip bulguların uygulanmasını istedi.
+
+- **Editoryal kesişim bağımsız kaynakları sayar.** Aynı kaynağın bölümleri tek kaynaktır. Örneğin Kitaps listesinin bölümleri tek kaynaktır. Bir kitabın yalnız görüldüğü ya da anıldığı liste öneri sayılmaz. Örneğin raf fotoğrafı ve videoda masada görülen kitaplar öneri değildir. Kurallar ve gerekçeleri `data/selection-sources.json` dosyasındadır.
+- **İsteğe bağlı "önce oku" önerisi puanı düşürmez.** Eski kural her önerilen hazırlık okumasını yük sayıyordu. Bu yüzden iyi bağlanmış kitaplar puan kaybediyordu. Artık yalnız zorunlu önkoşul yük sayılır. Zorunlu önkoşul veride `required` ile işaretlenir. Örneğin ikinci cilt birinci cildi zorunlu kılar. Ölçütün ağırlığı %20'den %5'e indi. Kalan %15 öteki dört ölçüte eski oranlarıyla dağıtıldı.
+- **Okuma eşiği sayfa sayısını da okur.** Zorluk konudan ve sayfa sayısından birlikte hesaplanır. Sayfa sayısı bilinmiyorsa yalnız konu kullanılır. Kolay kitap artık puan kaybetmez. Yalnız sürdürülebilir eşiğin, yani 3'ün üstündeki zorluk puan düşürür.
+- **Kalıcılık klasiği yeni kitaptan ayırır.** Eserin ilk yayınından bu yana geçen süre sayılır. Elli yıl ve üstü tam puan alır. Teknoloji ve pazarlama gibi hızla eskiyen konularda yeni kitap öne geçer. Süre her cihazda aynı olsun diye 2026 yılına göre sayılır.
 
 **Kişisel eylemler puanı değiştirmez.** Satın alma, alınacaklar, favori, okuma durumları (`okunuyor`, `okundu`, `ara verildi`, `bırakıldı`), okuma tarihleri, sayfa ilerlemesi, notlar ve kişisel sıra; puanı, olgunluk düzeyini, kriter değerlerini veya sıralamayı değiştirmez. v1'deki "erişim hazırlığı" ve "kitaplık kapsamı" ölçütleri satın alma bilgisine dayandığı için v2'de kaldırıldı. Kalan ölçütler v1 oranlarıyla yeniden ölçeklendi.
 
