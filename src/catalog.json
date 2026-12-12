@@ -62389,8 +62389,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "The Mom Test",
+        "author": "Rob Fitzpatrick",
+        "publisher": "CreateSpace",
+        "isbn": "9781492180746",
+        "imageUrl": "https://covers.openlibrary.org/b/id/10660557-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL31683609M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/98c4de2d62a7cea1.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalTitle": "The Mom Test",
       "addedAt": "2026-09-28",
@@ -62399,7 +62410,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:customer"
-      ]
+      ],
+      "pageCounts": {
+        "9781492180746": {
+          "pages": 135,
+          "sourceUrl": "https://openlibrary.org/isbn/9781492180746",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "competingagainstluck",
@@ -62570,8 +62588,19 @@
         "sourceUrl": "https://www.scalakitapci.com/is-modeli-uretimi",
         "sourceType": "retailer"
       },
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "src": "covers/tr-businessmodelgeneration.jpg",
+        "imageUrl": "https://scalakitapci.tsoftstatic.com/is-modeli-uretimi-is-dunyasi-alexander-osterwalder-yves-pigneur-optimist-yayin-dagitim-5426-26-O.jpg",
+        "sourceUrl": "https://www.scalakitapci.com/is-modeli-uretimi",
+        "sourceName": "scalakitapci.com",
+        "title": "İş Modeli Üretimi",
+        "author": "Alexander Osterwalder, Yves Pigneur",
+        "publisher": "Optimist Yayın Dağıtım",
+        "isbn": "9786052202814",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "manual-source-review"
       },
       "originalLanguage": "en",
       "originalPublisher": "John Wiley & Sons",
@@ -62628,8 +62657,19 @@
         "sourceUrl": "https://timas.com.tr/musteriniz-ne-ister",
         "sourceType": "publisher"
       },
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "src": "covers/tr-valuepropositiondesign.jpg",
+        "imageUrl": "https://timas.com.tr/musteriniz-ne-ister-is-kitaplari-timas-yayinlari-alexander-osterwalder-41138-84-K.jpg",
+        "sourceUrl": "https://timas.com.tr/musteriniz-ne-ister",
+        "sourceName": "timas.com.tr",
+        "title": "Müşteriniz Ne İster?",
+        "author": "Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, Alan Smith",
+        "publisher": "Timaş",
+        "isbn": "9786050822649",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "manual-source-review"
       },
       "originalLanguage": "en",
       "originalPublisher": "John Wiley & Sons",
@@ -62681,8 +62721,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "Testing Business Ideas",
+        "author": "David J. Bland, Alexander Osterwalder",
+        "publisher": "Wiley",
+        "isbn": "9781119551447",
+        "imageUrl": "https://covers.openlibrary.org/b/id/9388387-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL28004111M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/1a402e058127dd48.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalTitle": "Testing Business Ideas",
       "originalLanguage": "en",
@@ -62693,7 +62744,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:customer"
-      ]
+      ],
+      "pageCounts": {
+        "9781119551447": {
+          "pages": 368,
+          "sourceUrl": "https://openlibrary.org/isbn/9781119551447",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "foundingsales",
@@ -62772,8 +62830,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "Obviously Awesome",
+        "author": "April Dunford",
+        "publisher": "Ambient Press",
+        "isbn": "9781999023003",
+        "imageUrl": "https://covers.openlibrary.org/b/id/10194369-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL28266221M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/fb1479c25c7d1a08.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "Ambient Press",
@@ -62784,7 +62853,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:sales"
-      ]
+      ],
+      "pageCounts": {
+        "9781999023003": {
+          "pages": 202,
+          "sourceUrl": "https://openlibrary.org/isbn/9781999023003",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "monetizinginnovation",
@@ -62818,8 +62894,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "Monetizing Innovation",
+        "author": "Madhavan Ramanujam, Georg Tacke",
+        "publisher": "Wiley",
+        "isbn": "9781119240860",
+        "imageUrl": "https://covers.openlibrary.org/b/id/13744862-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL27213013M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/ffc93834ee4e425d.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "John Wiley & Sons",
@@ -62830,7 +62917,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:sales"
-      ]
+      ],
+      "pageCounts": {
+        "9781119240860": {
+          "pages": 241,
+          "sourceUrl": "https://openlibrary.org/isbn/9781119240860",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "negotiationgenius",
@@ -62922,8 +63016,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "7 Powers: The Foundations of Business Strategy",
+        "author": "Hamilton Helmer",
+        "publisher": "Deep Strategy",
+        "isbn": "9780998116303",
+        "imageUrl": "https://covers.openlibrary.org/b/id/10470287-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL30547694M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/bdf966d80fbd0047.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "Deep Strategy",
@@ -62934,7 +63039,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:strategy"
-      ]
+      ],
+      "pageCounts": {
+        "9780998116303": {
+          "pages": 210,
+          "sourceUrl": "https://openlibrary.org/isbn/9780998116303",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "traction",
@@ -62968,8 +63080,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "Traction",
+        "author": "Gabriel Weinberg, Justin Mares",
+        "publisher": "Portfolio",
+        "isbn": "9781591848363",
+        "imageUrl": "https://covers.openlibrary.org/b/id/9364675-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL27195742M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/5745a990d1ae1761.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "S-Curve Publishing",
@@ -62980,7 +63103,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:strategy"
-      ]
+      ],
+      "pageCounts": {
+        "9781591848363": {
+          "pages": 222,
+          "sourceUrl": "https://openlibrary.org/isbn/9781591848363",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "coldstartproblem",
@@ -63014,8 +63144,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "The Cold Start Problem",
+        "author": "Andrew Chen",
+        "publisher": "Penguin Random House",
+        "isbn": "9781847942777",
+        "imageUrl": "https://covers.openlibrary.org/b/id/12589136-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL34688593M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/1dd8c2dec7c027f5.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "Harper Business",
@@ -63060,8 +63201,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "title": "The Great CEO Within",
+        "author": "Matt Mochary",
+        "publisher": "Mochary Films",
+        "isbn": "9780578599281",
+        "imageUrl": "https://covers.openlibrary.org/b/id/10085060-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/books/OL28143345M",
+        "sourceName": "Open Library",
+        "verification": "Title, author and English edition cover matched",
+        "src": "covers/a8be35b7363f47e4.jpg",
+        "language": "en",
+        "checkedAt": "2026-12-12",
+        "turkishStatus": "unverified"
       },
       "originalLanguage": "en",
       "originalPublisher": "Mochary Films",
@@ -63072,7 +63224,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:operations"
-      ]
+      ],
+      "pageCounts": {
+        "9780578599281": {
+          "pages": 202,
+          "sourceUrl": "https://openlibrary.org/isbn/9780578599281",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "whotheamethodforhiring",
@@ -63164,8 +63323,19 @@
         "sourceUrl": "https://www.kitapyurdu.com/kitap/once-kar/612937.html?publisher_id=10230",
         "sourceType": "retailer"
       },
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "src": "covers/tr-profitfirst.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11548312",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/once-kar/612937.html?publisher_id=10230",
+        "sourceName": "kitapyurdu.com",
+        "title": "Önce Kar",
+        "author": "Mike Michalowicz",
+        "publisher": "Peta Kitap Yayıncılık",
+        "isbn": "9786257232296",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "manual-source-review"
       },
       "originalTitle": "Profit First",
       "addedAt": "2026-09-28",
@@ -63278,8 +63448,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "src": "covers/tr-thinkinginbets.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:7753948",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/bahse-var-misin/488467.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Bahse Var mısın?",
+        "author": "Annie Duke",
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9786052314142",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "manual-source-review"
       },
       "translationResearch": {
         "status": "available",
@@ -89154,7 +89335,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:strateji"
-      ]
+      ],
+      "pageCounts": {
+        "9780313231506": {
+          "pages": 278,
+          "sourceUrl": "https://openlibrary.org/isbn/9780313231506",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "precisdelartdelaguerre",
@@ -89423,7 +89611,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:strateji"
-      ]
+      ],
+      "pageCounts": {
+        "9780801818639": {
+          "pages": 255,
+          "sourceUrl": "https://openlibrary.org/isbn/9780801818639",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "grandstrategyofthebyzantineempire",
@@ -89563,7 +89758,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:strateji"
-      ]
+      ],
+      "pageCounts": {
+        "9780300008821": {
+          "pages": 293,
+          "sourceUrl": "https://openlibrary.org/isbn/9780300008821",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "三十六计",
@@ -90145,7 +90347,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9780029216057": {
+          "pages": 458,
+          "sourceUrl": "https://openlibrary.org/isbn/9780029216057",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "strategyandstructurechaptersinthehistoryoftheindustrialenterprise",
@@ -90203,7 +90412,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9780262530095": {
+          "pages": 463,
+          "sourceUrl": "https://openlibrary.org/isbn/9780262530095",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "theoryofthegrowthofthefirm",
@@ -90306,7 +90522,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9781578512300": {
+          "pages": 194,
+          "sourceUrl": "https://openlibrary.org/isbn/9781578512300",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "strategyfocusedorganization",
@@ -90363,7 +90586,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9781578512508": {
+          "pages": 416,
+          "sourceUrl": "https://openlibrary.org/isbn/9781578512508",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "executionpremium",
@@ -90420,7 +90650,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9781422121160": {
+          "pages": 320,
+          "sourceUrl": "https://openlibrary.org/isbn/9781422121160",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "marketingwarfare",
@@ -90557,7 +90794,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9780062896322": {
+          "pages": 320,
+          "sourceUrl": "https://openlibrary.org/isbn/9780062896322",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "platformrevolution",
@@ -90680,7 +90924,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9781633691728": {
+          "pages": 260,
+          "sourceUrl": "https://openlibrary.org/isbn/9781633691728",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "platformdelusionwhowinsandwholosesintheageoftechtitans",
@@ -90924,7 +91175,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kurumsal"
-      ]
+      ],
+      "pageCounts": {
+        "9781422102831": {
+          "pages": 227,
+          "sourceUrl": "https://openlibrary.org/isbn/9781422102831",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization",
@@ -91063,7 +91321,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kuram"
-      ]
+      ],
+      "pageCounts": {
+        "9780674328037": {
+          "pages": 376,
+          "sourceUrl": "https://openlibrary.org/isbn/9780674328037",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "visiblehandthemanagerialrevolutioninamericanbusiness",
@@ -91121,7 +91386,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kuram"
-      ]
+      ],
+      "pageCounts": {
+        "9780674940529": {
+          "pages": 624,
+          "sourceUrl": "https://openlibrary.org/isbn/9780674940529",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "organizations",
@@ -91253,7 +91525,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kuram"
-      ]
+      ],
+      "pageCounts": {
+        "9780631174516": {
+          "pages": 252,
+          "sourceUrl": "https://openlibrary.org/isbn/9780631174516",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "marketsandhierarchiesanalysisandantitrustimplications",
@@ -91310,7 +91589,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:kuram"
-      ]
+      ],
+      "pageCounts": {
+        "9780029347805": {
+          "pages": 286,
+          "sourceUrl": "https://openlibrary.org/isbn/9780029347805",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "exitvoiceandloyaltyresponsestodeclineinfirmsorganizationsandstates",
@@ -91623,7 +91909,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:operasyon"
-      ]
+      ],
+      "pageCounts": {
+        "9780884271536": {
+          "pages": 246,
+          "sourceUrl": "https://openlibrary.org/isbn/9780884271536",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment",
@@ -91821,7 +92114,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:operasyon"
-      ]
+      ],
+      "pageCounts": {
+        "9781942788331": {
+          "pages": 288,
+          "sourceUrl": "https://openlibrary.org/isbn/9781942788331",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "factoryphysicsfoundationsofmanufacturingmanagement",
@@ -91877,7 +92177,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:operasyon"
-      ]
+      ],
+      "pageCounts": {
+        "9780256154641": {
+          "pages": 600,
+          "sourceUrl": "https://openlibrary.org/isbn/9780256154641",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "economiccontrolofqualityofmanufacturedproduct",
@@ -91933,7 +92240,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:operasyon"
-      ]
+      ],
+      "pageCounts": {
+        "9780873890762": {
+          "pages": 501,
+          "sourceUrl": "https://openlibrary.org/isbn/9780873890762",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "mythicalmanmonthessaysonsoftwareengineering",
@@ -91990,7 +92304,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:operasyon"
-      ]
+      ],
+      "pageCounts": {
+        "9780201006506": {
+          "pages": 195,
+          "sourceUrl": "https://openlibrary.org/isbn/9780201006506",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "generalsystemantics",
@@ -92093,7 +92414,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9780932633057": {
+          "pages": 188,
+          "sourceUrl": "https://openlibrary.org/isbn/9780932633057",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "virandoapropriamesa",
@@ -92168,7 +92496,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9789753220378": {
+          "pages": 390,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/maverick/13407.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "reinventingorganizations",
@@ -92227,7 +92562,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9782960133509": {
+          "pages": 360,
+          "sourceUrl": "https://openlibrary.org/isbn/9782960133509",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "rideofalifetime",
@@ -92530,7 +92872,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9781732265103": {
+          "pages": 344,
+          "sourceUrl": "https://openlibrary.org/isbn/9781732265103",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "ampitup",
@@ -92587,7 +92936,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9781119836117": {
+          "pages": 224,
+          "sourceUrl": "https://openlibrary.org/isbn/9781119836117",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "inspiredhowtocreateproductscustomerslove",
@@ -92890,7 +93246,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:pratik"
-      ]
+      ],
+      "pageCounts": {
+        "9781633697102": {
+          "pages": 288,
+          "sourceUrl": "https://openlibrary.org/isbn/9781633697102",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "difficultconversationshowtodiscusswhatmattersmost",
@@ -92964,7 +93327,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:iletisim"
-      ]
+      ],
+      "pageCounts": {
+        "9786057409249": {
+          "pages": 312,
+          "sourceUrl": "https://www.dr.com.tr/kitap/zorlu-konusmalar-onemli-konular-nasil-tartisilmali/bruce-patton/egitim-basvuru/kisisel-gelisim/urunno=0001945495001",
+          "sourceName": "dr.com.tr"
+        }
+      }
     },
     {
       "id": "gettingpastno",
@@ -93023,7 +93393,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:iletisim"
-      ]
+      ],
+      "pageCounts": {
+        "9780553072747": {
+          "pages": 161,
+          "sourceUrl": "https://openlibrary.org/isbn/9780553072747",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "presuasionarevolutionarywaytoinfluenceandpersuade",
@@ -93326,7 +93703,14 @@
       ],
       "groupIds": [
         "eksik-temel-eserler:iletisim"
-      ]
+      ],
+      "pageCounts": {
+        "9781591844358": {
+          "pages": 221,
+          "sourceUrl": "https://openlibrary.org/isbn/9781591844358",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "switchhowtochangethingswhenchangeishard",

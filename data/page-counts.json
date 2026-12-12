@@ -2,6 +2,12 @@
  "schemaVersion": 1,
  "policy": "Sayfa sayısı baskıya aittir ve ISBN ile tutulur. Yalnız aynı ISBN’i gösteren bir sayfadan ya da o ISBN’in kaydından alınır: kataloğun zaten kaynak gösterdiği baskı sayfası, Open Library, Google Books ya da ISBN ile bulunan kitapyurdu.com ürünü.",
  "records": {
+  "9780029216057": {
+   "pages": 458,
+   "sourceUrl": "https://openlibrary.org/isbn/9780029216057",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780029250907": {
    "pages": 557,
    "sourceUrl": "https://openlibrary.org/isbn/9780029250907",
@@ -13,6 +19,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780029253618",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780029347805": {
+   "pages": 286,
+   "sourceUrl": "https://openlibrary.org/isbn/9780029347805",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780060110925": {
    "pages": 839,
@@ -85,6 +97,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780061766084",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780062896322": {
+   "pages": 320,
+   "sourceUrl": "https://openlibrary.org/isbn/9780062896322",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780071359160": {
    "pages": 246,
@@ -164,6 +182,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780201006506": {
+   "pages": 195,
+   "sourceUrl": "https://openlibrary.org/isbn/9780201006506",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780201483406": {
    "pages": 521,
    "sourceUrl": "https://openlibrary.org/isbn/9780201483406",
@@ -176,6 +200,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780256154641": {
+   "pages": 600,
+   "sourceUrl": "https://openlibrary.org/isbn/9780256154641",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780256178944": {
    "pages": 764,
    "sourceUrl": "https://openlibrary.org/isbn/9780256178944",
@@ -187,6 +217,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780262002745",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780262530095": {
+   "pages": 463,
+   "sourceUrl": "https://openlibrary.org/isbn/9780262530095",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780262611466": {
    "pages": 348,
@@ -212,6 +248,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780300008821": {
+   "pages": 293,
+   "sourceUrl": "https://openlibrary.org/isbn/9780300008821",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780307720740": {
    "pages": 588,
    "sourceUrl": "https://openlibrary.org/isbn/9780307720740",
@@ -235,6 +277,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780312284541",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780313231506": {
+   "pages": 278,
+   "sourceUrl": "https://openlibrary.org/isbn/9780313231506",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780316178310": {
    "pages": 173,
@@ -476,11 +524,23 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780553072747": {
+   "pages": 161,
+   "sourceUrl": "https://openlibrary.org/isbn/9780553072747",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780553562835": {
    "pages": 272,
    "sourceUrl": "https://openlibrary.org/isbn/9780553562835",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780578599281": {
+   "pages": 202,
+   "sourceUrl": "https://openlibrary.org/isbn/9780578599281",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780596517717": {
    "pages": 400,
@@ -506,6 +566,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780631174516": {
+   "pages": 252,
+   "sourceUrl": "https://openlibrary.org/isbn/9780631174516",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780670881116": {
    "pages": 179,
    "sourceUrl": "https://openlibrary.org/isbn/9780670881116",
@@ -524,11 +590,23 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780674328037": {
+   "pages": 376,
+   "sourceUrl": "https://openlibrary.org/isbn/9780674328037",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780674840317": {
    "pages": 309,
    "sourceUrl": "https://openlibrary.org/isbn/9780674840317",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780674940529": {
+   "pages": 624,
+   "sourceUrl": "https://openlibrary.org/isbn/9780674940529",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780679734161": {
    "pages": 251,
@@ -710,6 +788,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780801818639": {
+   "pages": 255,
+   "sourceUrl": "https://openlibrary.org/isbn/9780801818639",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780805011944": {
    "pages": 351,
    "sourceUrl": "https://openlibrary.org/isbn/9780805011944",
@@ -739,6 +823,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780836221671",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780873890762": {
+   "pages": 501,
+   "sourceUrl": "https://openlibrary.org/isbn/9780873890762",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780875843018": {
    "pages": 278,
@@ -782,6 +872,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780884271536": {
+   "pages": 246,
+   "sourceUrl": "https://openlibrary.org/isbn/9780884271536",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9780911379051": {
    "pages": 240,
    "sourceUrl": "https://openlibrary.org/isbn/9780911379051",
@@ -805,6 +901,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9780932633019",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9780932633057": {
+   "pages": 188,
+   "sourceUrl": "https://openlibrary.org/isbn/9780932633057",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9780964712157": {
    "pages": 180,
@@ -842,11 +944,23 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9780998116303": {
+   "pages": 210,
+   "sourceUrl": "https://openlibrary.org/isbn/9780998116303",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9781118443613": {
    "pages": 236,
    "sourceUrl": "https://openlibrary.org/isbn/9781118443613",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781119240860": {
+   "pages": 241,
+   "sourceUrl": "https://openlibrary.org/isbn/9781119240860",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9781119477242": {
    "pages": 256,
@@ -859,6 +973,18 @@
    "sourceUrl": "https://openlibrary.org/isbn/9781119550099",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781119551447": {
+   "pages": 368,
+   "sourceUrl": "https://openlibrary.org/isbn/9781119551447",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9781119836117": {
+   "pages": 224,
+   "sourceUrl": "https://openlibrary.org/isbn/9781119836117",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9781250185969": {
    "pages": 368,
@@ -908,6 +1034,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9781422102831": {
+   "pages": 227,
+   "sourceUrl": "https://openlibrary.org/isbn/9781422102831",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9781422103289": {
    "pages": 272,
    "sourceUrl": "https://openlibrary.org/isbn/9781422103289",
@@ -926,6 +1058,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9781422121160": {
+   "pages": 320,
+   "sourceUrl": "https://openlibrary.org/isbn/9781422121160",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9781422144114": {
    "pages": 284,
    "sourceUrl": "https://openlibrary.org/isbn/9781422144114",
@@ -943,6 +1081,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9781481173506",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781492180746": {
+   "pages": 135,
+   "sourceUrl": "https://openlibrary.org/isbn/9781492180746",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9781500619213": {
    "pages": 108,
@@ -967,6 +1111,18 @@
    "sourceUrl": "https://openlibrary.org/isbn/9781578511242",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781578512300": {
+   "pages": 194,
+   "sourceUrl": "https://openlibrary.org/isbn/9781578512300",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9781578512508": {
+   "pages": 416,
+   "sourceUrl": "https://openlibrary.org/isbn/9781578512508",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9781578516445": {
    "pages": 208,
@@ -1064,6 +1220,12 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9781591844358": {
+   "pages": 221,
+   "sourceUrl": "https://openlibrary.org/isbn/9781591844358",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9781591846604": {
    "pages": 480,
    "sourceUrl": "https://openlibrary.org/isbn/9781591846604",
@@ -1075,6 +1237,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9781591847847",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781591848363": {
+   "pages": 222,
+   "sourceUrl": "https://openlibrary.org/isbn/9781591848363",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9781592535873": {
    "pages": 272,
@@ -1112,6 +1280,24 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
+  "9781633691728": {
+   "pages": 260,
+   "sourceUrl": "https://openlibrary.org/isbn/9781633691728",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9781633697102": {
+   "pages": 288,
+   "sourceUrl": "https://openlibrary.org/isbn/9781633697102",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9781732265103": {
+   "pages": 344,
+   "sourceUrl": "https://openlibrary.org/isbn/9781732265103",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
   "9781884731266": {
    "pages": 400,
    "sourceUrl": "https://openlibrary.org/isbn/9781884731266",
@@ -1129,6 +1315,24 @@
    "sourceUrl": "https://openlibrary.org/isbn/9781912248315",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9781942788331": {
+   "pages": 288,
+   "sourceUrl": "https://openlibrary.org/isbn/9781942788331",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9781999023003": {
+   "pages": 202,
+   "sourceUrl": "https://openlibrary.org/isbn/9781999023003",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
+  },
+  "9782960133509": {
+   "pages": 360,
+   "sourceUrl": "https://openlibrary.org/isbn/9782960133509",
+   "sourceName": "Open Library",
+   "checkedAt": "2026-12-12"
   },
   "9784805316160": {
    "pages": 240,
@@ -1189,6 +1393,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9786050822649",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9786050824223": {
+   "pages": 512,
+   "sourceUrl": "https://www.amazon.com.tr/dp/6050824223",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9786050845938": {
    "pages": 288,
@@ -1471,6 +1681,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/ciddi-ciddi-mizah/642604.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786052314937": {
+   "pages": 268,
+   "sourceUrl": "https://www.bkmkitap.com/pazarlama-savasi",
+   "sourceName": "bkmkitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9786052856864": {
    "pages": 112,
@@ -1868,6 +2084,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9786054584987": {
+   "pages": 424,
+   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786054584987",
+   "sourceName": "bkmkitap.com",
+   "checkedAt": "2026-12-12"
+  },
   "9786054603619": {
    "pages": 104,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/yasasin-c-harfi-kardesligi/316413.html",
@@ -1897,6 +2119,12 @@
    "sourceUrl": "https://www.kitapsepeti.com/gelecegi-kesfedenler",
    "sourceName": "kitapsepeti.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786054789115": {
+   "pages": 260,
+   "sourceUrl": "https://1000kitap.com/kitap/the-culture-map--51018",
+   "sourceName": "1000kitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9786055029357": {
    "pages": 412,
@@ -1952,6 +2180,12 @@
    "sourceName": "kitapsepeti.com",
    "checkedAt": "2026-10-22"
   },
+  "9786055655389": {
+   "pages": 302,
+   "sourceUrl": "https://www.dr.com.tr/kitap/switch-degistir/egitim-basvuru/kisisel-gelisim/urunno=0000000338757",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9786055655433": {
    "pages": 568,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/rekabet-uzerine/243854.html",
@@ -1969,6 +2203,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/ben-kalender-mesrebim/243855.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786055655754": {
+   "pages": 382,
+   "sourceUrl": "https://1000kitap.com/kitap/toyota-tarzi--119610",
+   "sourceName": "1000kitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9786055655808": {
    "pages": 344,
@@ -2054,6 +2294,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9786056902475": {
+   "pages": 256,
+   "sourceUrl": "https://www.dr.com.tr/kitap/kulturun-sifresi-cok-basarili-ekiplerin-sirlari/daniel-coyle/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001874750001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9786056902499": {
    "pages": 416,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/kotu-kan-bir-silikon-vadisi-girisimindeki-sirlar-ve-yalanlar/541559.html",
@@ -2113,6 +2359,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/planetarium/638403.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786057409249": {
+   "pages": 312,
+   "sourceUrl": "https://www.dr.com.tr/kitap/zorlu-konusmalar-onemli-konular-nasil-tartisilmali/bruce-patton/egitim-basvuru/kisisel-gelisim/urunno=0001945495001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9786057454089": {
    "pages": 432,
@@ -2197,6 +2449,12 @@
    "sourceUrl": "https://openlibrary.org/isbn/9786058060609",
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
+  },
+  "9786058213227": {
+   "pages": 336,
+   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786058213227",
+   "sourceName": "bkmkitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9786058213258": {
    "pages": 400,
@@ -2300,6 +2558,12 @@
    "sourceName": "kitapsepeti.com",
    "checkedAt": "2026-10-22"
   },
+  "9786253845216": {
+   "pages": 328,
+   "sourceUrl": "https://www.amazon.com.tr/dp/6253845217",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9786254059384": {
    "pages": 296,
    "sourceUrl": "https://www.dr.com.tr/kitap/guzel-yasam-kilavuzu-antik-stoaci-sevinc-sanati/william-b-irvine/felsefe/felsefe-bilimi/urunno=0001969189001",
@@ -2311,6 +2575,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/theodora/613855.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786254100680": {
+   "pages": 592,
+   "sourceUrl": "https://www.dr.com.tr/kitap/ilkeler/basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002104842001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9786254101229": {
    "pages": 424,
@@ -2335,6 +2605,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/telafi-projesi-secimlerimizin-sinirlarini-ve-dusunce-seklimizi-degistiren-bir-dostluk-hikayesi/617378.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786254141614": {
+   "pages": 312,
+   "sourceUrl": "https://www.dr.com.tr/kitap/mavi-okyanusa-dogru-rekabetin-otesinde/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001983941001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9786254143137": {
    "pages": 392,
@@ -2786,6 +3062,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9786256989290": {
+   "pages": 296,
+   "sourceUrl": "https://www.dr.com.tr/kitap/dusler-nasil-gerceklesti/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002032002001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9786256999985": {
    "pages": 80,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/yurekdede-ile-padisah/645895.html",
@@ -2906,6 +3188,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9786258431728": {
+   "pages": 352,
+   "sourceUrl": "https://www.dr.com.tr/kitap/amazon-nasil-calisiyor-basarili-bir-sirketin-stratejileri/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001998127001",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9786258475937": {
    "pages": 168,
    "sourceUrl": "https://www.kitapsepeti.com/hagakure-sakli-yapraklar",
@@ -2923,6 +3211,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/samsungun-yukselisis/628276.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786258489606": {
+   "pages": 352,
+   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786258489606",
+   "sourceName": "bkmkitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9786258489972": {
    "pages": 264,
@@ -2983,6 +3277,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/sapkami-geri-istiyorum/741066.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9786259675237": {
+   "pages": 406,
+   "sourceUrl": "https://www.amazon.com.tr/dp/6259675232",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9786259890166": {
    "pages": 112,
@@ -3362,6 +3662,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789752311350": {
+   "pages": 511,
+   "sourceUrl": "https://www.dr.com.tr/kitap/girisimcinin-el-kitabi/bob-dorf/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000612033",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9789752430303": {
    "pages": 240,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/kutul-amarenin-muzaffer-komutani-halil-kut-pasa/449270.html",
@@ -3428,11 +3734,23 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789753220378": {
+   "pages": 390,
+   "sourceUrl": "https://www.kitapyurdu.com/kitap/maverick/13407.html",
+   "sourceName": "kitapyurdu.com",
+   "checkedAt": "2026-12-12"
+  },
   "9789753221085": {
    "pages": 438,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/kalici-olmak/13404.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9789753225144": {
+   "pages": 488,
+   "sourceUrl": "https://www.dr.com.tr/kitap/pramidin-altindaki-servet-cd-rom-eki/ckprahalad/egitim-ve-sinav-kitaplari/akademik-kitaplar/iktisat-ekonomi/urunno=0000000283504",
+   "sourceName": "dr.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9789753310079": {
    "pages": 248,
@@ -3638,6 +3956,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789754688009": {
+   "pages": 520,
+   "sourceUrl": "https://www.amazon.com.tr/dp/9754688001",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9789754760583": {
    "pages": 112,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/okkes-otoparkta/118584.html",
@@ -3709,6 +4033,18 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/diyalektik-imgelem-frankfurt-okulunun-tarihi-ve-calismalari-19231950/350168.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9789755534626": {
+   "pages": 304,
+   "sourceUrl": "https://www.amazon.com.tr/dp/9755534628",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
+  },
+  "9789755536392": {
+   "pages": 1046,
+   "sourceUrl": "https://www.amazon.com.tr/dp/9755536396",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
   },
   "9789755539164": {
    "pages": 584,
@@ -3794,6 +4130,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789756769287": {
+   "pages": 445,
+   "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-stratejinin-yaraticilari/53189.html",
+   "sourceName": "kitapyurdu.com",
+   "checkedAt": "2026-12-12"
+  },
   "9789756902165": {
    "pages": 272,
    "sourceUrl": "https://www.kitapsepeti.com/cesur-yeni-dunya",
@@ -3848,6 +4190,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789758420407": {
+   "pages": 544,
+   "sourceUrl": "https://www.amazon.com.tr/dp/9758420402",
+   "sourceName": "amazon.com.tr",
+   "checkedAt": "2026-12-12"
+  },
   "9789758535538": {
    "pages": 384,
    "sourceUrl": "https://www.kitapyurdu.com/kitap/yalancinin-pokeri/100241.html",
@@ -3865,6 +4213,12 @@
    "sourceUrl": "https://www.kitapyurdu.com/kitap/simdiki-cocuklar-harika/73558.html",
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
+  },
+  "9789759850265": {
+   "pages": 266,
+   "sourceUrl": "https://nobelkitap.com/kitap/kaizen-japonyanin-rekabetteki-basarisinin-anahtari",
+   "sourceName": "nobelkitap.com",
+   "checkedAt": "2026-12-12"
   },
   "9789759850272": {
    "pages": 419,
@@ -3938,6 +4292,12 @@
    "sourceName": "kitapyurdu.com",
    "checkedAt": "2026-10-22"
   },
+  "9789944825771": {
+   "pages": 647,
+   "sourceUrl": "https://www.nadirkitap.com/bizans-imparatorlugu-nun-buyuk-stratejisi-edward-n-luttwak-kitap35624657.html",
+   "sourceName": "nadirkitap.com",
+   "checkedAt": "2026-12-12"
+  },
   "9789944827287": {
    "pages": 231,
    "sourceUrl": "https://www.kitapsepeti.com/andersen-masallari-97153",
@@ -3986,154 +4346,10 @@
    "sourceName": "Open Library",
    "checkedAt": "2026-10-22"
   },
-  "9789756769287": {
-   "pages": 445,
-   "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-stratejinin-yaraticilari/53189.html",
-   "sourceName": "kitapyurdu.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9789755536392": {
-   "pages": 1046,
-   "sourceUrl": "https://www.amazon.com.tr/dp/9755536396",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9789754688009": {
-   "pages": 520,
-   "sourceUrl": "https://www.amazon.com.tr/dp/9754688001",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9789755534626": {
-   "pages": 304,
-   "sourceUrl": "https://www.amazon.com.tr/dp/9755534628",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9789944825771": {
-   "pages": 647,
-   "sourceUrl": "https://www.nadirkitap.com/bizans-imparatorlugu-nun-buyuk-stratejisi-edward-n-luttwak-kitap35624657.html",
-   "sourceName": "nadirkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9789758420407": {
-   "pages": 544,
-   "sourceUrl": "https://www.amazon.com.tr/dp/9758420402",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786253845216": {
-   "pages": 328,
-   "sourceUrl": "https://www.amazon.com.tr/dp/6253845217",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
   "9789944887427": {
    "pages": 392,
    "sourceUrl": "https://www.amazon.com.tr/dp/9944887420",
    "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786254141614": {
-   "pages": 312,
-   "sourceUrl": "https://www.dr.com.tr/kitap/mavi-okyanusa-dogru-rekabetin-otesinde/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001983941001",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786052314937": {
-   "pages": 268,
-   "sourceUrl": "https://www.bkmkitap.com/pazarlama-savasi",
-   "sourceName": "bkmkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9789753225144": {
-   "pages": 488,
-   "sourceUrl": "https://www.dr.com.tr/kitap/pramidin-altindaki-servet-cd-rom-eki/ckprahalad/egitim-ve-sinav-kitaplari/akademik-kitaplar/iktisat-ekonomi/urunno=0000000283504",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786259675237": {
-   "pages": 406,
-   "sourceUrl": "https://www.amazon.com.tr/dp/6259675232",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786055655754": {
-   "pages": 382,
-   "sourceUrl": "https://1000kitap.com/kitap/toyota-tarzi--119610",
-   "sourceName": "1000kitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9789759850265": {
-   "pages": 266,
-   "sourceUrl": "https://nobelkitap.com/kitap/kaizen-japonyanin-rekabetteki-basarisinin-anahtari",
-   "sourceName": "nobelkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9786050824223": {
-   "pages": 512,
-   "sourceUrl": "https://www.amazon.com.tr/dp/6050824223",
-   "sourceName": "amazon.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786256989290": {
-   "pages": 296,
-   "sourceUrl": "https://www.dr.com.tr/kitap/dusler-nasil-gerceklesti/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002032002001",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786258431728": {
-   "pages": 352,
-   "sourceUrl": "https://www.dr.com.tr/kitap/amazon-nasil-calisiyor-basarili-bir-sirketin-stratejileri/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001998127001",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786254100680": {
-   "pages": 592,
-   "sourceUrl": "https://www.dr.com.tr/kitap/ilkeler/basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002104842001",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786258489606": {
-   "pages": 352,
-   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786258489606",
-   "sourceName": "bkmkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9786058213227": {
-   "pages": 336,
-   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786058213227",
-   "sourceName": "bkmkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9789752311350": {
-   "pages": 511,
-   "sourceUrl": "https://www.dr.com.tr/kitap/girisimcinin-el-kitabi/bob-dorf/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000612033",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786054584987": {
-   "pages": 424,
-   "sourceUrl": "https://www.bkmkitap.com/arama?q=9786054584987",
-   "sourceName": "bkmkitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9786054789115": {
-   "pages": 260,
-   "sourceUrl": "https://1000kitap.com/kitap/the-culture-map--51018",
-   "sourceName": "1000kitap.com",
-   "checkedAt": "2026-12-12"
-  },
-  "9786056902475": {
-   "pages": 256,
-   "sourceUrl": "https://www.dr.com.tr/kitap/kulturun-sifresi-cok-basarili-ekiplerin-sirlari/daniel-coyle/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001874750001",
-   "sourceName": "dr.com.tr",
-   "checkedAt": "2026-12-12"
-  },
-  "9786055655389": {
-   "pages": 302,
-   "sourceUrl": "https://www.dr.com.tr/kitap/switch-degistir/egitim-basvuru/kisisel-gelisim/urunno=0000000338757",
-   "sourceName": "dr.com.tr",
    "checkedAt": "2026-12-12"
   }
  }

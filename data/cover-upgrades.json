@@ -843,6 +843,14 @@
     "hashDistance": 2
    }
   },
+  "covers/1a402e058127dd48.jpg": {
+   "bookId": "testingbusinessideas",
+   "from": {
+    "width": 500,
+    "effective": 500
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/1b6733f3725dfd0b.jpg": {
    "bookId": "infographicworldwariilasecondeguerremondialeinfographie",
    "from": {
@@ -969,6 +977,14 @@
    "from": {
     "width": 400,
     "effective": 400
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/1dd8c2dec7c027f5.jpg": {
+   "bookId": "coldstartproblem",
+   "from": {
+    "width": 265,
+    "effective": 265
    },
    "status": "kept-no-larger-copy"
   },
@@ -2898,6 +2914,14 @@
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Rise_Of_Robots.jpg",
     "hashDistance": 1
    }
+  },
+  "covers/5745a990d1ae1761.jpg": {
+   "bookId": "traction",
+   "from": {
+    "width": 331,
+    "effective": 331
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/57c4991869b96345.jpg": {
    "bookId": "prophet",
@@ -4927,6 +4951,14 @@
     "hashDistance": 0
    }
   },
+  "covers/98c4de2d62a7cea1.jpg": {
+   "bookId": "momtest",
+   "from": {
+    "width": 324,
+    "effective": 324
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/996d3ea97fe14665.jpg": {
    "bookId": "suyuarayanadam",
    "from": {
@@ -5448,6 +5480,14 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:11913646/wi:1600",
     "hashDistance": 0
    }
+  },
+  "covers/a8be35b7363f47e4.jpg": {
+   "bookId": "greatceowithin",
+   "from": {
+    "width": 333,
+    "effective": 333
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/a918347f6c9045b2.jpg": {
    "bookId": "supercorp",
@@ -6216,6 +6256,14 @@
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Brazillionaires.jpg",
     "hashDistance": 1
    }
+  },
+  "covers/bdf966d80fbd0047.jpg": {
+   "bookId": "7powersthefoundationsofbusinessstrategy",
+   "from": {
+    "width": 348,
+    "effective": 348
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/be082bcd68475384.jpg": {
    "bookId": "restart",
@@ -9397,6 +9445,14 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/fb1479c25c7d1a08.jpg": {
+   "bookId": "obviouslyawesome",
+   "from": {
+    "width": 324,
+    "effective": 324
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/fb469c0dc89a90f3.jpg": {
    "bookId": "first90days",
    "from": {
@@ -9638,6 +9694,14 @@
    "from": {
     "width": 400,
     "effective": 400
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/ffc93834ee4e425d.jpg": {
+   "bookId": "monetizinginnovation",
+   "from": {
+    "width": 331,
+    "effective": 331
    },
    "status": "kept-no-larger-copy"
   },
@@ -11825,6 +11889,21 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/tr-businessmodelgeneration.jpg": {
+   "bookId": "businessmodelgeneration",
+   "from": {
+    "width": 400,
+    "effective": 400
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 500,
+    "effective": 500,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://scalakitapci.tsoftstatic.com/is-modeli-uretimi-is-dunyasi-alexander-osterwalder-yves-pigneur-optimist-yayin-dagitim-5426-26-B.jpg",
+    "hashDistance": 1
+   }
+  },
   "covers/tr-enchiridion.jpg": {
    "bookId": "enchiridion",
    "from": {
@@ -11857,6 +11936,32 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:67165/wi:1600",
     "hashDistance": 2
    }
+  },
+  "covers/tr-profitfirst.jpg": {
+   "bookId": "profitfirst",
+   "from": {
+    "width": 720,
+    "effective": 720,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/tr-thinkinginbets.jpg": {
+   "bookId": "thinkinginbets",
+   "from": {
+    "width": 659,
+    "effective": 659,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/tr-valuepropositiondesign.jpg": {
+   "bookId": "valuepropositiondesign",
+   "from": {
+    "width": 400,
+    "effective": 400
+   },
+   "status": "kept-no-larger-copy"
   }
  }
 }

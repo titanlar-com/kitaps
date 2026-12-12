@@ -72,3 +72,19 @@ test('every sharper cover is a larger copy of the same image from its own source
   assert.equal(entry.to.source, 'kaynağın büyük kopyası', src);
  }
 });
+
+test('the entrepreneurship route shows an English edition cover where Open Library has one', () => {
+ // Researched on 12 December 2026. Who, Disciplined Entrepreneurship and Founding Sales had no usable image.
+ const english = ['momtest', 'obviouslyawesome', 'monetizinginnovation', 'testingbusinessideas', 'traction', 'coldstartproblem', 'greatceowithin', '7powersthefoundationsofbusinessstrategy'];
+ // A book with a verified Turkish edition shows that edition's cover, never an English one.
+ const turkish = ['businessmodelgeneration', 'valuepropositiondesign', 'profitfirst', 'thinkinginbets'];
+ const byId = new Map(catalog.books.map(book => [book.id, book]));
+ for (const id of [...english, ...turkish]) {
+  const book = byId.get(id);
+  assert.ok(book?.cover?.src, `${id}: no cover`);
+  assert.equal(book.cover.language, english.includes(id) ? 'en' : 'tr', id);
+  assert.match(book.cover.isbn, /^97[89]\d{10}$/, id);
+  if (book.verifiedEdition) assert.equal(book.cover.isbn, book.verifiedEdition.isbn, id);
+  assert.equal(book.sourceIssue, undefined, `${id}: still says the cover is missing`);
+ }
+});

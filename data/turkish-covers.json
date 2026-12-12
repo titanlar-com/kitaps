@@ -2512,5 +2512,61 @@
     "checkedAt": "2026-10-22",
     "scope": "Türkçe baskı kapağı",
     "matchMethod": "manual-source-review"
+  },
+  "businessmodelgeneration": {
+    "src": "covers/tr-businessmodelgeneration.jpg",
+    "imageUrl": "https://scalakitapci.tsoftstatic.com/is-modeli-uretimi-is-dunyasi-alexander-osterwalder-yves-pigneur-optimist-yayin-dagitim-5426-26-O.jpg",
+    "sourceUrl": "https://www.scalakitapci.com/is-modeli-uretimi",
+    "sourceName": "scalakitapci.com",
+    "title": "İş Modeli Üretimi",
+    "author": "Alexander Osterwalder, Yves Pigneur",
+    "publisher": "Optimist Yayın Dağıtım",
+    "isbn": "9786052202814",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı",
+    "matchMethod": "manual-source-review"
+  },
+  "valuepropositiondesign": {
+    "src": "covers/tr-valuepropositiondesign.jpg",
+    "imageUrl": "https://timas.com.tr/musteriniz-ne-ister-is-kitaplari-timas-yayinlari-alexander-osterwalder-41138-84-K.jpg",
+    "sourceUrl": "https://timas.com.tr/musteriniz-ne-ister",
+    "sourceName": "timas.com.tr",
+    "title": "Müşteriniz Ne İster?",
+    "author": "Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, Alan Smith",
+    "publisher": "Timaş",
+    "isbn": "9786050822649",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı",
+    "matchMethod": "manual-source-review"
+  },
+  "profitfirst": {
+    "src": "covers/tr-profitfirst.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11548312",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/once-kar/612937.html?publisher_id=10230",
+    "sourceName": "kitapyurdu.com",
+    "title": "Önce Kar",
+    "author": "Mike Michalowicz",
+    "publisher": "Peta Kitap Yayıncılık",
+    "isbn": "9786257232296",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı",
+    "matchMethod": "manual-source-review"
+  },
+  "thinkinginbets": {
+    "src": "covers/tr-thinkinginbets.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:7753948",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bahse-var-misin/488467.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Bahse Var mısın?",
+    "author": "Annie Duke",
+    "publisher": "MediaCat Kitapları",
+    "isbn": "9786052314142",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı",
+    "matchMethod": "manual-source-review"
   }
 }
