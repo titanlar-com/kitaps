@@ -2066,6 +2066,14 @@
           {
             "id": "unaccountabilitymachine",
             "reason": "Davies, Stafford Beer'in sistem fikirleriyle kurallara bağlanan kararlarda kimsenin sorumlu tutulamadığını anlatır. Meadows stok, akış ve geri besleme döngüleriyle sistem düşüncesini öğretir."
+          },
+          {
+            "id": "makingsenseofbehavior",
+            "reason": "Powers, insan davranışını kendini düzenleyen sistemlerin kontrol kuramıyla açıklar. Meadows, sistemlerin davranışını geri besleme döngüleriyle anlatır."
+          },
+          {
+            "id": "pathofleastresistance",
+            "reason": "Fritz, sonuçları değiştirmek için işin altındaki yapıyı değiştirmeyi önerir. Meadows, bir sistemin davranışının kendi yapısından doğduğunu anlatır."
           }
         ]
       },
@@ -2509,7 +2517,13 @@
             "reason": "Ekonomi diline, daha kapsamlı ekonomi ve işletme okumalarından önce örnekler üzerinden giriş yapmak."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "tradinggame",
+            "reason": "Piketty, sermaye getirisi büyümeyi aşınca servetin az kişide toplandığını savunur. Stevenson, insanların yoksullaşacağına ve faizlerin düşük kalacağına bahse girerek kazandığını anlatır."
+          }
+        ]
       },
       "worldlyphilosophers": {
         "before": [],
@@ -2525,6 +2539,12 @@
           {
             "id": "capitalismsocialismanddemocracy",
             "reason": "Heilbroner'ın Schumpeter bölümünden sonra yazarın kendi kitabı okunabilir. Schumpeter burada kapitalizmin ayakta kalıp kalamayacağını tartışır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "johnstuartmill",
+            "reason": "Capaldi, 19. yüzyılın önemli düşünürü John Stuart Mill'in hayatını anlatır. Heilbroner'ın iktisatçılar tarihi de bir bölümünde Mill'i ele alır."
           }
         ]
       },
@@ -2578,6 +2598,10 @@
           {
             "id": "infedwetrust",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          },
+          {
+            "id": "popwhybubblesaregreatfortheeconomy",
+            "reason": "Gross, balonların Amerika'da büyüme ve yeniliğin ana motoru olduğunu savunur. Bu görüş, Kindleberger'in anlattığı çöküşlere farklı bir açıdan bakmayı sağlar."
           }
         ]
       },
@@ -2588,7 +2612,12 @@
             "reason": "Finansal krizlerin ortak mekaniklerini açıklar; tekil kriz anlatılarını karşılaştırmayı kolaylaştırır."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "firefighting",
+            "reason": "Bernanke, Geithner ve Paulson on yıl sonra krizdeki kararlarını değerlendirir. Gelecek krizler için bir yol haritası da önerirler."
+          }
+        ]
       },
       "crashed": {
         "before": [
@@ -2610,7 +2639,13 @@
             "reason": "Finansal krizlerin ortak mekaniklerini açıklar; tekil kriz anlatılarını karşılaştırmayı kolaylaştırır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "fragilebydesign",
+            "reason": "Reinhart ve Rogoff, mali krizlerin yüzyıllardır benzer sıklıkla tekrarlandığını verilerle gösterir. Calomiris ve Haber, bankacılık krizlerinin siyasi pazarlıklardan doğduğunu savunur."
+          }
+        ]
       },
       "houseofdebt": {
         "before": [
@@ -2642,7 +2677,12 @@
             "reason": "1873, Rothschild'leri ve ilk büyük bunalımı anlatır. Lords of Finance tarihte sonra gelen Büyük Bunalım'a giden yolu anlatır."
           }
         ],
-        "after": [],
+        "after": [
+          {
+            "id": "hallofmirrors",
+            "reason": "Eichengreen, Büyük Buhran ile 2008 sonrası Büyük Durgunluk'u karşılaştırır. Tarihin bu krizde nasıl doğru ve yanlış kullanıldığını inceler."
+          }
+        ],
         "companions": [
           {
             "id": "alchemists",
@@ -2687,7 +2727,13 @@
             "reason": "Tahvil, hisse, sigorta ve bankacılığın tarihini ortak bir çerçevede toplar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "wizardoflies",
+            "reason": "Henriques, Madoff'un 65 milyar dolarlık saadet zincirini anlatır. Partnoy, sahte tahvillerle çöken Ivar Kreuger imparatorluğunu anlatır."
+          }
+        ]
       },
       "priceoftime": {
         "before": [
@@ -2963,6 +3009,12 @@
             "id": "manwhosolvedthemarket",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
           }
+        ],
+        "companions": [
+          {
+            "id": "failsafeinvesting",
+            "reason": "Browne, parayı hisse, tahvil, nakit ve altına eşit bölmeyi önerir. Malkiel ise piyasayı sürekli yenmenin zor olduğunu ve pasif yatırımı savunur."
+          }
         ]
       },
       "misbehaving": {
@@ -2985,7 +3037,13 @@
             "reason": "Etkin piyasa yaklaşımını kurar; yatırım istisnalarını anlatan kitaplar için karşılaştırma zemini verir."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "hourbetweendogandwolf",
+            "reason": "Coates, riskin işlemcinin vücudunda kaç ya da savaş tepkisi doğurduğunu anlatır. Lo, piyasaları psikoloji, evrimsel biyoloji ve sinirbilimle açıklar."
+          }
+        ]
       },
       "morethanyouknow": {
         "before": [
@@ -3054,6 +3112,16 @@
           {
             "id": "greedmerchants",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          },
+          {
+            "id": "whengeniusfailed",
+            "reason": "Meriwether, Salomon'daki ekibinin bir bölümüyle LTCM fonunu kurdu. Lowenstein bu fonun çöküşünü ve kurtarılmasını anlatır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "tradinggame",
+            "reason": "Lewis, 1980'lerde Salomon Brothers'ta tahvil satıcısı olarak yaşadıklarını anlatır. Stevenson da Citibank'ın Londra'daki işlem salonunda yaşadıklarını anlatır."
           }
         ]
       },
@@ -3129,7 +3197,13 @@
             "reason": "Davranışsal iktisada kolay bir giriş sağlayarak daha yoğun karar bilimi kitaplarına geçişi kolaylaştırır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "artofchoosing",
+            "reason": "Iyengar, bir adın oy pusulasındaki yeri gibi küçük ayrıntıların seçimi etkilediğini gösterir. Thaler ve Sunstein, seçeneklerin sunuluş biçimiyle kararları yönlendirmeyi anlatır."
+          }
+        ]
       },
       "undoingproject": {
         "before": [
@@ -3220,7 +3294,17 @@
             "reason": "Ortalama, olasılık, örneklem ve birlikte değişim gibi kavramlarla araştırma sonuçlarını yorumlamaya hazırlanmak."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "sameasever",
+            "reason": "Tetlock, iyi tahmincilerin özelliklerini büyük bir tahmin projesinin verileriyle inceler. Housel ise geleceği tahmin etmek yerine hiç değişmeyen şeylere bakmayı önerir."
+          },
+          {
+            "id": "prophecy",
+            "reason": "Tetlock ve Gardner, geleceği iyi tahmin eden sıradan insanları inceler. Véliz ise tahminin asıl amacının başkaları üzerinde güç kurmak olduğunu savunur."
+          }
+        ]
       },
       "turningnumbersintoknowledge": {
         "before": [
@@ -3361,6 +3445,12 @@
             "id": "caesar",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
           }
+        ],
+        "companions": [
+          {
+            "id": "mithradates",
+            "reason": "Mayor, Roma Cumhuriyeti'ni yıkmaya çalışan Pontus kralı Mithridates'i anlatır. Beard'ın kitabı Roma'nın tarihini ve Cumhuriyet'in çöküşünü anlatır."
+          }
         ]
       },
       "ilprincipe": {
@@ -3413,7 +3503,12 @@
         "after": []
       },
       "littlehistoryofphilosophy": {
-        "before": [],
+        "before": [
+          {
+            "id": "bigideasforcuriousminds",
+            "reason": "Big Ideas for Curious Minds, 25 filozofun ana fikrini çocuklara basit bir dille tanıtır. Bu kolay giriş, sonraki kitabı izlemeyi kolaylaştırır."
+          }
+        ],
         "after": [
           {
             "id": "immanuelkant",
@@ -3530,6 +3625,12 @@
             "id": "thomashobbes",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
           }
+        ],
+        "companions": [
+          {
+            "id": "leibniz",
+            "reason": "Antognazza, Leibniz'in düşünce hayatını anlatır. Russell'ın felsefe tarihi Leibniz'i Descartes ve Spinoza ile birlikte ele alır."
+          }
         ]
       },
       "thomashobbes": {
@@ -3616,6 +3717,10 @@
           {
             "id": "devitabeatadebrevitatevitae",
             "reason": "İkisi de Seneca’nın: diyaloglar zaman ve mutluluğu kısa bir tartışmada, mektuplar aynı konuları uzun bir düşünme pratiğinde işler."
+          },
+          {
+            "id": "deira",
+            "reason": "Öfke Üzerine, Seneca'nın öfkeyi Stoacı bakışla ele aldığı erken kitabıdır. Seneca, Mektuplar'ı yıllar sonra siyasetten çekilince yazar."
           }
         ]
       },
@@ -3651,6 +3756,16 @@
           {
             "id": "economicsforthecommongood",
             "reason": "Sandel'in sorusundan sonra Tirole'un piyasanın ahlaki sınırları bölümü okunabilir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "babybusiness",
+            "reason": "Spar, tüp bebek, taşıyıcı annelik ve evlat edinmedeki para alışverişini inceler. Sandel ise organ gibi bazı şeylerin parayla satılmaması gerektiğini savunur."
+          },
+          {
+            "id": "goodvalue",
+            "reason": "Green, piyasa ekonomisini en iyi düzen sayar ama sorumluluğu öne çıkarır. Sandel ise piyasanın hayatın bazı alanlarına girmemesi gerektiğini savunur."
           }
         ]
       },
@@ -4007,7 +4122,13 @@
             "reason": "Yirminci yüzyılın siyasi ve ekonomik olaylarını ortak bir zaman çizgisinde toplar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "shockdoctrine",
+            "reason": "Klein, serbest piyasa politikalarının felaket anlarında zorla kabul ettirildiğini savunur. Gerstle ise bu serbest piyasa düzeninin sağda ve solda geniş destekle yükseldiğini anlatır."
+          }
+        ]
       },
       "olofpalme": {
         "before": [
@@ -4083,7 +4204,17 @@
             "reason": "Geç Osmanlı ve Cumhuriyet dönemini bağlayarak modern Türkiye biyografilerine zemin sağlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "soncuret",
+            "reason": "Özdil, Mustafa Kemal'in Kurtuluş Savaşı'nı başlattığı yılları anlatır. Mango, Atatürk'ün bu yılları da içine alan bütün hayatını anlatır."
+          },
+          {
+            "id": "greywolfmustafakemalanintimatestudyofadictator",
+            "reason": "Armstrong, Atatürk'ün hayatını 1932'de romana yakın bir dille yazdı. Mango, Atatürk'ün doğumundan ölümüne kadar bütün hayatını anlatır."
+          }
+        ]
       },
       "suyuarayanadam": {
         "before": [
@@ -4215,7 +4346,13 @@
             "reason": "Moğol tarihine erişilebilir giriş sunarak daha ayrıntılı hükümdar biyografilerine hazırlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "marcopolo",
+            "reason": "Bergreen, Marco Polo'nun Kubilay Han'ın sarayına uzanan yolculuğunu anlatır. Rossabi, Kubilay Han'ın hayatını ve dönemini anlatır."
+          }
+        ]
       },
       "十个词汇里的中国": {
         "before": [],
@@ -4612,6 +4749,12 @@
           {
             "id": "ageofsurveillancecapitalism",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          }
+        ],
+        "companions": [
+          {
+            "id": "geniusmyth",
+            "reason": "Lewis, büyük işleri tek başına yapan yalnız dâhi efsanesini sorgular. Isaacson, dijital devrimin tek kişinin değil ekiplerin ortak işi olduğunu anlatır."
           }
         ]
       },
@@ -5056,7 +5199,12 @@
         ]
       },
       "wayofzen": {
-        "before": [],
+        "before": [
+          {
+            "id": "budha",
+            "reason": "Nakamura, Budizmi kuran Gotama Budha'nın hayatını ve aydınlanmasını anlatır. Bu bilgi, Zen'in Budizmden nasıl doğduğunu anlamayı kolaylaştırır."
+          }
+        ],
         "after": [
           {
             "id": "五輪書gorinnosho",
@@ -5071,6 +5219,10 @@
           {
             "id": "musashiroman",
             "reason": "Zen düşüncesine giriş sağlayarak Musashi'nin boşluk ve zihin kavramlarını yorumlamayı kolaylaştırır."
+          },
+          {
+            "id": "catwhotaughtzen",
+            "reason": "Norbury, bir kedinin yolculuğunda eski Zen öykülerine dayanan kısa dersler anlatır. Watts, Zen Budizminin kökenini ve temel fikirlerini anlatır."
           }
         ]
       },
@@ -5231,7 +5383,13 @@
             "reason": "Düşünürlerin hangi sorulara yanıt aradığını ve birbirleriyle ilişkilerini kavramak için giriş."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "kierkegaard",
+            "reason": "Hannay, Kierkegaard'ın hayatını, Pinkard da Hegel'in hayatını anlatır. Kierkegaard, Hegelci düşünürlerin her şeyi kapsayan bir sistem kurma çabasına karşı çıktı."
+          }
+        ]
       },
       "psych101": {
         "before": [],
@@ -5330,7 +5488,13 @@
             "reason": "Bilim insanlarının hangi sorunlarla uğraştığını ve bilgilerin nasıl geliştiğini tarih içinde konumlandırmak."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "benjaminfranklin",
+            "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Einstein'ın hayatını da yazdı."
+          }
+        ]
       },
       "charlesdarwin": {
         "before": [
@@ -5343,7 +5507,13 @@
       },
       "makeitstickthescienceofsuccessfullearning": {
         "before": [],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "brainrules",
+            "reason": "Medina, bir bilgiyi kalıcı hatırlamak için belli aralıklarla tekrarlamayı önerir. Make It Stick, aralıklı hatırlama alıştırmasının unutmayı yavaşlattığını anlatır."
+          }
+        ]
       },
       "nakedstatisticsstrippingthedreadfromthedata": {
         "before": [],
@@ -5396,7 +5566,12 @@
             "reason": "Ortalama, olasılık, örneklem ve birlikte değişim gibi kavramlarla araştırma sonuçlarını yorumlamaya hazırlanmak."
           }
         ],
-        "after": []
+        "after": [
+          {
+            "id": "antifragile",
+            "reason": "Taleb bu kitapta düzensizlikten güç kazanan şeyleri anlatır. Kara Kuğu'daki fikirleri bir adım ileri taşır."
+          }
+        ]
       },
       "effectiveexecutiveinaction": {
         "before": [
@@ -5487,6 +5662,10 @@
           {
             "id": "tinyhabits",
             "reason": "İkisi de büyük değişimi küçük ve tekrarlanabilir adımlarla kurmayı önerir: Clear alışkanlık sistemini, Fogg davranış tasarımını anlatır."
+          },
+          {
+            "id": "selfdirectedbehavior",
+            "reason": "Watson ve Tharp, davranışı kalıcı biçimde değiştirmenin bilimsel adımlarını özetler. Clear, küçük alışkanlıklar ve kimlik değişimiyle davranışı değiştirmeyi anlatır."
           }
         ]
       },
@@ -5711,6 +5890,10 @@
           {
             "id": "grit",
             "reason": "Dweck, yeteneğin çabayla gelişebileceği inancını anlatır. Duckworth, bu inancın azmi beslediğini söyler."
+          },
+          {
+            "id": "recreateyourlife",
+            "reason": "Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir. Dweck, yeteneğe dair sabit ya da gelişen inancın başarıyı nasıl etkilediğini anlatır."
           }
         ]
       },
@@ -5925,6 +6108,10 @@
           {
             "id": "mcmindfulness",
             "reason": "Biri yöntemi kaynağından anlatır; diğeri yöntemin kurumlarda nasıl kullanıldığını eleştirir."
+          },
+          {
+            "id": "lavieinterieure",
+            "reason": "Christophe André, Fransa'da farkındalık meditasyonunu terapiye ilk taşıyanlardandır. Kabat-Zinn, stresle baş etmek için geliştirdiği farkındalık programını anlatır."
           }
         ]
       },
@@ -6446,6 +6633,12 @@
             "id": "enchiridion",
             "reason": "Açıklayıcı girişten sonra Stoacılığın kısa temel metni."
           }
+        ],
+        "companions": [
+          {
+            "id": "deira",
+            "reason": "Seneca, Stoacı bakışla öfkeyi önlemenin ve dizginlemenin yollarını anlatır. Pigliucci, öfkeyle baş etmek için Seneca'nın önerilerini bugüne taşır."
+          }
         ]
       },
       "devitabeatadebrevitatevitae": {
@@ -6553,6 +6746,12 @@
           {
             "id": "grandchessboardamericanprimacyanditsgeostrategicimperatives",
             "reason": "Soğuk Savaş’tan sonraki jeostratejiyi okumak için."
+          }
+        ],
+        "companions": [
+          {
+            "id": "bismarck",
+            "reason": "Steinberg, Almanya'yı birleştiren Bismarck'ın hayatını anlatır. Kissinger'ın Diplomasi kitabında Bismarck'a ayrılmış bir bölüm vardır."
           }
         ]
       },
@@ -7483,7 +7682,12 @@
         "after": []
       },
       "worldisflat": {
-        "before": [],
+        "before": [
+          {
+            "id": "lexusandtheolivetree",
+            "reason": "Friedman, 1999'da küreselleşmeyi Soğuk Savaş sonrasının ana fikri olarak anlatır. Bu kitap, yazarın sonraki kitabının temelidir."
+          }
+        ],
         "after": [
           {
             "id": "thatusedtobeus",
@@ -7634,6 +7838,10 @@
           {
             "id": "standingonthesun",
             "reason": "İki kitap da yükselen ekonomilerin dünya iş hayatını değiştireceğini savunur. Van Agtmael bu ülkelerin dev şirketlerini, Meyer ve Kirby orada doğacak yeni kapitalizmi anlatır."
+          },
+          {
+            "id": "whenmarketscollide",
+            "reason": "El-Erian, yükselen ekonomilerin ABD'nin ekonomik üstünlüğünü sarstığını anlatır. Van Agtmael da bu ülkelerden çıkan güçlü şirketleri inceler."
           }
         ]
       },
@@ -7644,6 +7852,10 @@
           {
             "id": "millionairenextdoor",
             "reason": "İki kitap da gelirden az harcamayı ve parasal bağımsızlığı öne çıkarır. Millionaire Next Door bunu servet biriktirenlerin alışkanlıklarıyla gösterir."
+          },
+          {
+            "id": "5typesofwealth",
+            "reason": "Bloom, zenginliğin yalnız para olmadığını savunur ve beş tür zenginlik tanımlar. Robin de para ile ilişkimizi değiştirip mali bağımsızlığa ulaşmayı anlatır."
           }
         ]
       },
@@ -7654,6 +7866,10 @@
           {
             "id": "yourmoneyoryourlife",
             "reason": "İki kitap da gelirden az harcamayı ve parasal bağımsızlığı öne çıkarır. Millionaire Next Door bunu servet biriktirenlerin alışkanlıklarıyla gösterir."
+          },
+          {
+            "id": "richistan",
+            "reason": "Frank, yeni zenginlerin uşaklı ve dev tekneli gösterişli yaşamını anlatır. Stanley ve Danko ise çoğu milyonerin gelirinin altında yaşadığını gösterir."
           }
         ]
       },
@@ -7752,12 +7968,21 @@
         ]
       },
       "allthedevilsarehere": {
-        "before": [],
+        "before": [
+          {
+            "id": "smartestguysintheroom",
+            "reason": "McLean, Enron'un çöküşünü Peter Elkind ile birlikte yazdı. Bu kitap, büyük bir şirket skandalını baştan sona izler."
+          }
+        ],
         "after": [],
         "companions": [
           {
             "id": "afterthemusicstopped",
             "reason": "İki kitap da 2008 finans krizini anlatır. McLean ve Nocera krizin gizli tarihine, Blinder krize verilen yanıta odaklanır."
+          },
+          {
+            "id": "fatalrisk",
+            "reason": "Boyd, AIG'nin aldığı riskler yüzünden çöküşünü içeriden anlatır. McLean ve Nocera, AIG'nin 2008 krizindeki gizli rolünü de inceler."
           }
         ]
       },
@@ -7768,6 +7993,10 @@
           {
             "id": "flashboys",
             "reason": "Flash Crash, hızlı alım satım yapan bilgisayarlara karşı savaşan bir borsacıyı anlatır. Flash Boys bu hızlı alım satımın piyasayı nasıl hileli hale getirdiğini inceler."
+          },
+          {
+            "id": "spidernetwork",
+            "reason": "Enrich, Libor faizine hile karıştırıp hapse giren Tom Hayes'i anlatır. Vaughan, 2010'daki ani çöküşe katkıyla suçlanan, evden çalışan bir işlemciyi anlatır."
           }
         ]
       },
@@ -7778,6 +8007,10 @@
           {
             "id": "bankthatlivedalittle",
             "reason": "Making It Happen, Fred Goodwin'in RBS'ini ve İngiliz ekonomisini sarsan çöküşü anlatır. Augar, Barclays'in serbest piyasa çağındaki öyküsünü anlatır."
+          },
+          {
+            "id": "shredded",
+            "reason": "İki kitap da RBS bankasının 2008'deki çöküşünü anlatır. İki yazar da Fred Goodwin'in yönetimini ve bankanın hızlı büyümesini inceler."
           }
         ]
       },
@@ -7788,6 +8021,10 @@
           {
             "id": "makingithappen",
             "reason": "Making It Happen, Fred Goodwin'in RBS'ini ve İngiliz ekonomisini sarsan çöküşü anlatır. Augar, Barclays'in serbest piyasa çağındaki öyküsünü anlatır."
+          },
+          {
+            "id": "blackhorseride",
+            "reason": "Fallon, 2008 krizinde Lloyds'un HBOS'u devlet desteğiyle kurtarmasını anlatır. Augar ise aynı krizde devletten kurtarma parası almayan Barclays'i anlatır."
           }
         ]
       },
@@ -7961,6 +8198,10 @@
           {
             "id": "ageofsurveillancecapitalism",
             "reason": "If Then, Google ve Facebook'tan önce seçmen verisi toplayan Simulmatics şirketini anlatır. Zuboff bugün şirketlerin insan davranışını tahmin edip yönlendirmesini inceler."
+          },
+          {
+            "id": "riseandfalloftheartificialstate",
+            "reason": "Lepore, If Then'de insan davranışını bilgisayarla tahmin etmeye çalışan bir şirketi anlatır. Lepore, yeni kitabında dijital düzenin demokrasiyi nasıl zayıflattığını anlatır."
           }
         ]
       },
@@ -8212,6 +8453,12 @@
           {
             "id": "grit",
             "reason": "Duckworth, Azim kitabında Seligman'ın çaresizlik deneylerini umut konusuna bağlar. Kitap pes etmeyen insanın inancını inceler."
+          }
+        ],
+        "companions": [
+          {
+            "id": "herseyseninlebaslar",
+            "reason": "Sekman, çaresizliğin öğrenildiğini ve başarının da öğrenilebileceğini söyler. Seligman, öğrenilmiş çaresizlik kavramını deneylerle ortaya koyan psikologdur."
           }
         ]
       },
@@ -8706,6 +8953,10 @@
           {
             "id": "savasati",
             "reason": "Beyaz Diş, yarı kurt bir köpeğin insanlar arasındaki sert yaşamını çoğunlukla onun gözünden anlatır. Savaş Atı da savaşa götürülen Joey'nin öyküsünü atın kendi ağzından anlatır."
+          },
+          {
+            "id": "jacklondon",
+            "reason": "Haley, Jack London'ın hayatını ve Beyaz Diş gibi kitaplarını nasıl yazdığını anlatır. Beyaz Diş, London'ın vahşi bir kurt köpeğinin evcilleşmesini anlatan romanıdır."
           }
         ]
       },
@@ -8768,6 +9019,10 @@
           {
             "id": "lionthewitchandthewardrobe",
             "reason": "Aslan, Cadı ve Dolap'ta dört kardeş bir dolaptan geçip büyülü Narnia ülkesine girer."
+          },
+          {
+            "id": "tolkien",
+            "reason": "Carpenter, Tolkien'in hayatını anlatır. Kitap, Hobbit'in ilk cümlesinin nasıl yazıldığını da anlatır."
           }
         ]
       },
@@ -9317,6 +9572,10 @@
           {
             "id": "curseofcash",
             "reason": "İki kitap da paranın geleceğini tartışır. Rogoff büyük banknotların kaldırılmasını önerir, Popper devlete bağlı olmayan dijital para Bitcoin'in doğuşunu anlatır."
+          },
+          {
+            "id": "tokens",
+            "reason": "Popper, Bitcoin'i ve parayı yeniden icat etmeye çalışan insanları anlatır. O'Dwyer ise kripto paralara ve para benzeri jetonlara şüpheyle bakar."
           }
         ]
       },
@@ -9773,7 +10032,13 @@
             "reason": "Örgütsel Davranış, motivasyon kuramlarını öz belirleme kuramıyla birlikte tanıtır. Drive, ödüllerin iç motivasyonu zayıflatabildiğini iş yeri örnekleriyle anlatır."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "driven",
+            "reason": "Lawrence ve Nohria, insan seçimlerinin ardındaki dört temel dürtüyü anlatır. Pink, motivasyonun özerklik, ustalık ve amaçtan beslendiğini savunur."
+          }
+        ]
       },
       "humansideofenterprise": {
         "before": [],
@@ -10118,6 +10383,10 @@
           {
             "id": "longtail",
             "reason": "Koch, emeğin küçük bir bölümünün sonuçların çoğunu getirdiğini savunur. Anderson internette az satan ürünlerin toplamının çok satanlara yetişebileceğini gösterir."
+          },
+          {
+            "id": "powerofless",
+            "reason": "Babauta, iş ve hayatta yalnız gerekli olana odaklanmayı önerir. Koch, en önemli yüzde 20'ye odaklanıp daha azla daha çok başarmayı anlatır."
           }
         ]
       },
@@ -10351,6 +10620,10 @@
           {
             "id": "tribes",
             "reason": "Godin bir lidere ve bir fikre bağlı insan topluluğuna kabile der. Heimans ve Timms bağlantılı dünyada katılıma dayanan yeni gücü anlatır."
+          },
+          {
+            "id": "endofpower",
+            "reason": "Naím, gücü elde etmenin kolaylaştığını ama korumanın zorlaştığını savunur. Heimans ve Timms, katılıma dayanan yeni gücü eski güçle karşılaştırır."
           }
         ]
       },
@@ -12314,6 +12587,10 @@
           {
             "id": "howprogressends",
             "reason": "İki kitap da teknolojinin getirdiği ilerlemeyi toplumun kurumlarına ve seçimlerine bağlar. Frey kurumların uyum sağlayıp sağlamadığını, Acemoglu ve Johnson güç sahiplerinin kararlarını inceler."
+          },
+          {
+            "id": "bloodinthemachine",
+            "reason": "Merchant, makineler işlerini elinden alınca ayaklanan İngiliz işçileri, yani Ludditleri anlatır. Acemoğlu ve Johnson, Ludditlerin geçimleri için korkmakta haklı olduğunu savunur."
           }
         ]
       },
@@ -12374,6 +12651,10 @@
           {
             "id": "octopus",
             "reason": "İki kitap da yatırımcılarını kandıran bir fon yöneticisini anlatır. Lawson zararlarını gizleyen Sam Israel'i, Henriques saadet zinciri kuran Bernie Madoff'u inceler."
+          },
+          {
+            "id": "matchking",
+            "reason": "Henriques, Madoff'un 65 milyar dolarlık saadet zincirini anlatır. Partnoy, sahte tahvillerle çöken Ivar Kreuger imparatorluğunu anlatır."
           }
         ]
       },
@@ -12527,6 +12808,10 @@
           {
             "id": "digitalgold",
             "reason": "İki kitap da paranın geleceğini tartışır. Rogoff büyük banknotların kaldırılmasını önerir, Popper devlete bağlı olmayan dijital para Bitcoin'in doğuşunu anlatır."
+          },
+          {
+            "id": "tokens",
+            "reason": "Rogoff, kâğıt paranın büyük kısmının kaldırılmasını savunur. O'Dwyer ise dijital platformların paranın yerine jeton koymasını sorgular."
           }
         ]
       },
@@ -12717,6 +13002,813 @@
           }
         ],
         "after": []
+      },
+      "popwhybubblesaregreatfortheeconomy": {
+        "before": [
+          {
+            "id": "maniaspanicsandcrashes",
+            "reason": "Kindleberger, mali çılgınlıkların ve çöküşlerin tarihini anlatır. Bu tarihi bilmek, Gross'un balon savunmasını değerlendirmeyi kolaylaştırır."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "moneyfornothing",
+            "reason": "Levenson, 1720'deki Güney Denizi balonunun yatırımcıları batırdığını ama ilk modern tahvil piyasasını doğurduğunu anlatır. Gross da balonların sonunda büyüme ve yenilik bıraktığını savunur."
+          }
+        ]
+      },
+      "moneyfornothing": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "popwhybubblesaregreatfortheeconomy",
+            "reason": "Levenson, 1720'deki Güney Denizi balonunun yatırımcıları batırdığını ama ilk modern tahvil piyasasını doğurduğunu anlatır. Gross da balonların sonunda büyüme ve yenilik bıraktığını savunur."
+          }
+        ]
+      },
+      "richistan": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "millionairenextdoor",
+            "reason": "Frank, yeni zenginlerin uşaklı ve dev tekneli gösterişli yaşamını anlatır. Stanley ve Danko ise çoğu milyonerin gelirinin altında yaşadığını gösterir."
+          }
+        ]
+      },
+      "babybusiness": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whatmoneycantbuy",
+            "reason": "Spar, tüp bebek, taşıyıcı annelik ve evlat edinmedeki para alışverişini inceler. Sandel ise organ gibi bazı şeylerin parayla satılmaması gerektiğini savunur."
+          }
+        ]
+      },
+      "smartestguysintheroom": {
+        "before": [],
+        "after": [
+          {
+            "id": "allthedevilsarehere",
+            "reason": "McLean sonra Joe Nocera ile 2008 krizinin gizli tarihini yazdı. Kitap, krizi yöneticilerden borçlulara kadar birçok kişinin davranışıyla açıklar."
+          },
+          {
+            "id": "circleofgreed",
+            "reason": "Lerach, Enron'a dava açan ünlü toplu dava avukatıydı. Bu kitap onun yükselişini ve hapse girişini anlatır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "conspiracyoffools",
+            "reason": "İki kitap da Enron skandalını anlatır. Birini olayı izleyen Fortune yazarları, ötekini New York Times muhabiri yazdı."
+          }
+        ]
+      },
+      "conspiracyoffools": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "smartestguysintheroom",
+            "reason": "İki kitap da Enron skandalını anlatır. Birini olayı izleyen Fortune yazarları, ötekini New York Times muhabiri yazdı."
+          }
+        ]
+      },
+      "circleofgreed": {
+        "before": [
+          {
+            "id": "smartestguysintheroom",
+            "reason": "Enron'un çöküşü, Lerach'ın en ünlü davasının arka planıdır. Enron hikâyesini önce bilmek bu kitabı anlamayı kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "whengeniusfailed": {
+        "before": [
+          {
+            "id": "liarspoker",
+            "reason": "Liar's Poker, 1980'lerde Salomon Brothers'taki tahvil işlemcilerinin dünyasını anlatır. LTCM fonunu kuran ekip de bu bankadan çıktı."
+          }
+        ],
+        "after": []
+      },
+      "lexusandtheolivetree": {
+        "before": [],
+        "after": [
+          {
+            "id": "worldisflat",
+            "reason": "Friedman, The World Is Flat'te küreselleşmenin sonraki evresini anlatır. Bu evrede tek tek insanların da dünyayla iş yapma gücü artar."
+          }
+        ],
+        "companions": [
+          {
+            "id": "clashofcivilizationsandtheremakingofworldorder",
+            "reason": "Friedman, Soğuk Savaş sonrasını refah isteği ile kimliği koruma isteği arasındaki çekişme olarak görür. Huntington ise kültür ve din kimliklerinin çatışmaların ana kaynağı olacağını savunur."
+          },
+          {
+            "id": "shockdoctrine",
+            "reason": "Friedman, küreselleşmeyi kendi kuralları olan yeni bir dünya sistemi olarak anlatır. Klein ise serbest piyasa politikalarının krizler fırsat bilinerek dayatıldığını savunur."
+          }
+        ]
+      },
+      "clashofcivilizationsandtheremakingofworldorder": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lexusandtheolivetree",
+            "reason": "Friedman, Soğuk Savaş sonrasını refah isteği ile kimliği koruma isteği arasındaki çekişme olarak görür. Huntington ise kültür ve din kimliklerinin çatışmaların ana kaynağı olacağını savunur."
+          }
+        ]
+      },
+      "shockdoctrine": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lexusandtheolivetree",
+            "reason": "Friedman, küreselleşmeyi kendi kuralları olan yeni bir dünya sistemi olarak anlatır. Klein ise serbest piyasa politikalarının krizler fırsat bilinerek dayatıldığını savunur."
+          },
+          {
+            "id": "riseandfalloftheneoliberalorder",
+            "reason": "Klein, serbest piyasa politikalarının felaket anlarında zorla kabul ettirildiğini savunur. Gerstle ise bu serbest piyasa düzeninin sağda ve solda geniş destekle yükseldiğini anlatır."
+          }
+        ]
+      },
+      "sameasever": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "superforecasting",
+            "reason": "Tetlock, iyi tahmincilerin özelliklerini büyük bir tahmin projesinin verileriyle inceler. Housel ise geleceği tahmin etmek yerine hiç değişmeyen şeylere bakmayı önerir."
+          }
+        ]
+      },
+      "howtoreadafinancialreport": {
+        "before": [
+          {
+            "id": "accountingmadesimple",
+            "reason": "Piper, bilanço ve nakit akışı gibi muhasebe temellerini yüz sayfada anlatır. Bu temel, Tracy'nin rapor okuma rehberini kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "accountingmadesimple": {
+        "before": [],
+        "after": [
+          {
+            "id": "howtoreadafinancialreport",
+            "reason": "Tracy, gelir tablosu, bilanço ve nakit akışının birbirine nasıl bağlandığını anlatır. Her tablonun şirketin sağlığı hakkında ne söylediğini gösterir."
+          }
+        ]
+      },
+      "failsafeinvesting": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "randomwalkdownwallstreet",
+            "reason": "Browne, parayı hisse, tahvil, nakit ve altına eşit bölmeyi önerir. Malkiel ise piyasayı sürekli yenmenin zor olduğunu ve pasif yatırımı savunur."
+          }
+        ]
+      },
+      "moneytoburn": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lasttycoons",
+            "reason": "Cohan ilk kitabında Lazard yatırım bankasının tarihini yazdı. Money to Burn'de ise Apollo adlı özel sermaye şirketini inceler."
+          }
+        ]
+      },
+      "lasttycoons": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "moneytoburn",
+            "reason": "Cohan ilk kitabında Lazard yatırım bankasının tarihini yazdı. Money to Burn'de ise Apollo adlı özel sermaye şirketini inceler."
+          }
+        ]
+      },
+      "tradinggame": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "liarspoker",
+            "reason": "Lewis, 1980'lerde Salomon Brothers'ta tahvil satıcısı olarak yaşadıklarını anlatır. Stevenson da Citibank'ın Londra'daki işlem salonunda yaşadıklarını anlatır."
+          },
+          {
+            "id": "capitalinthetwentyfirstcentury",
+            "reason": "Piketty, sermaye getirisi büyümeyi aşınca servetin az kişide toplandığını savunur. Stevenson, insanların yoksullaşacağına ve faizlerin düşük kalacağına bahse girerek kazandığını anlatır."
+          }
+        ]
+      },
+      "tokens": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "curseofcash",
+            "reason": "Rogoff, kâğıt paranın büyük kısmının kaldırılmasını savunur. O'Dwyer ise dijital platformların paranın yerine jeton koymasını sorgular."
+          },
+          {
+            "id": "digitalgold",
+            "reason": "Popper, Bitcoin'i ve parayı yeniden icat etmeye çalışan insanları anlatır. O'Dwyer ise kripto paralara ve para benzeri jetonlara şüpheyle bakar."
+          }
+        ]
+      },
+      "keyman": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "billiondollarwhale",
+            "reason": "Wright ve Hope, Jho Low'un Malezya devlet fonundan milyarları çekmesini anlatır. Clark ve Louch da yatırımcıların parasını kendi harcamalarına akıtan Arif Naqvi'yi anlatır."
+          }
+        ]
+      },
+      "billiondollarwhale": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "keyman",
+            "reason": "Wright ve Hope, Jho Low'un Malezya devlet fonundan milyarları çekmesini anlatır. Clark ve Louch da yatırımcıların parasını kendi harcamalarına akıtan Arif Naqvi'yi anlatır."
+          }
+        ]
+      },
+      "firefighting": {
+        "before": [
+          {
+            "id": "toobigtofail",
+            "reason": "Sorkin, 2008 krizini ve Lehman'ın çöküşünü banka yöneticileri ile yetkililerin gözünden anlatır. Olayları önce bu kitaptan öğrenmek, üç yetkilinin değerlendirmesini izlemeyi kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "spidernetwork": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "flashcrash",
+            "reason": "Enrich, Libor faizine hile karıştırıp hapse giren Tom Hayes'i anlatır. Vaughan, 2010'daki ani çöküşe katkıyla suçlanan, evden çalışan bir işlemciyi anlatır."
+          }
+        ]
+      },
+      "blackhorseride": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "shredded",
+            "reason": "Fallon, Lehman'ın çöküşünden sonra HBOS'un kurtarılışını anlatır. Fraser, RBS'yi çöküşün eşiğine getiren hataları ve Goodwin'in rolünü anlatır."
+          },
+          {
+            "id": "bankthatlivedalittle",
+            "reason": "Fallon, 2008 krizinde Lloyds'un HBOS'u devlet desteğiyle kurtarmasını anlatır. Augar ise aynı krizde devletten kurtarma parası almayan Barclays'i anlatır."
+          }
+        ]
+      },
+      "shredded": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "blackhorseride",
+            "reason": "Fallon, Lehman'ın çöküşünden sonra HBOS'un kurtarılışını anlatır. Fraser, RBS'yi çöküşün eşiğine getiren hataları ve Goodwin'in rolünü anlatır."
+          },
+          {
+            "id": "makingithappen",
+            "reason": "İki kitap da RBS bankasının 2008'deki çöküşünü anlatır. İki yazar da Fred Goodwin'in yönetimini ve bankanın hızlı büyümesini inceler."
+          }
+        ]
+      },
+      "hallofmirrors": {
+        "before": [
+          {
+            "id": "lordsoffinance",
+            "reason": "Ahamed, Büyük Buhran'a giden yolu dört merkez bankası başkanı üzerinden anlatır. Bu tarih, Eichengreen'in iki krizi karşılaştırmasını anlamayı kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "fragilebydesign": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thistimeisdifferent",
+            "reason": "Reinhart ve Rogoff, mali krizlerin yüzyıllardır benzer sıklıkla tekrarlandığını verilerle gösterir. Calomiris ve Haber, bankacılık krizlerinin siyasi pazarlıklardan doğduğunu savunur."
+          }
+        ]
+      },
+      "hourbetweendogandwolf": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "adaptivemarkets",
+            "reason": "Coates, riskin işlemcinin vücudunda kaç ya da savaş tepkisi doğurduğunu anlatır. Lo, piyasaları psikoloji, evrimsel biyoloji ve sinirbilimle açıklar."
+          }
+        ]
+      },
+      "fatalrisk": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "allthedevilsarehere",
+            "reason": "Boyd, AIG'nin aldığı riskler yüzünden çöküşünü içeriden anlatır. McLean ve Nocera, AIG'nin 2008 krizindeki gizli rolünü de inceler."
+          }
+        ]
+      },
+      "goodvalue": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whatmoneycantbuy",
+            "reason": "Green, piyasa ekonomisini en iyi düzen sayar ama sorumluluğu öne çıkarır. Sandel ise piyasanın hayatın bazı alanlarına girmemesi gerektiğini savunur."
+          }
+        ]
+      },
+      "whenmarketscollide": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emergingmarketscentury",
+            "reason": "El-Erian, yükselen ekonomilerin ABD'nin ekonomik üstünlüğünü sarstığını anlatır. Van Agtmael da bu ülkelerden çıkan güçlü şirketleri inceler."
+          }
+        ]
+      },
+      "antifragile": {
+        "before": [
+          {
+            "id": "blackswan",
+            "reason": "Kara Kuğu, nadir ve öngörülemeyen olayların büyük etkisini anlatır. Antikırılganlık bu fikrin üzerine kurulur."
+          }
+        ],
+        "after": []
+      },
+      "5typesofwealth": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yourmoneyoryourlife",
+            "reason": "Bloom, zenginliğin yalnız para olmadığını savunur ve beş tür zenginlik tanımlar. Robin de para ile ilişkimizi değiştirip mali bağımsızlığa ulaşmayı anlatır."
+          }
+        ]
+      },
+      "riseandfalloftheartificialstate": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ifthen",
+            "reason": "Lepore, If Then'de insan davranışını bilgisayarla tahmin etmeye çalışan bir şirketi anlatır. Lepore, yeni kitabında dijital düzenin demokrasiyi nasıl zayıflattığını anlatır."
+          }
+        ]
+      },
+      "endofpower": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "newpower",
+            "reason": "Naím, gücü elde etmenin kolaylaştığını ama korumanın zorlaştığını savunur. Heimans ve Timms, katılıma dayanan yeni gücü eski güçle karşılaştırır."
+          }
+        ]
+      },
+      "lenin": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "prophetoutcasttrotsky19291940",
+            "reason": "Service, Rus Devrimi'nin önderi Lenin'in hayatını anlatır. Deutscher, Lenin'den sonra Stalin'le çatışıp sürgüne giden Troçki'nin son yıllarını anlatır."
+          }
+        ]
+      },
+      "prophetoutcasttrotsky19291940": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lenin",
+            "reason": "Service, Rus Devrimi'nin önderi Lenin'in hayatını anlatır. Deutscher, Lenin'den sonra Stalin'le çatışıp sürgüne giden Troçki'nin son yıllarını anlatır."
+          }
+        ]
+      },
+      "josephfouchebildniseinespolitischenmenschen": {
+        "before": [
+          {
+            "id": "robespierre",
+            "reason": "McPhee, Robespierre'in hayatını ve Fransız Devrimi'ndeki yerini anlatır. Bu kitap, Fouché'nin yükseldiği yılları tanımayı kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "robespierre": {
+        "before": [],
+        "after": [
+          {
+            "id": "josephfouchebildniseinespolitischenmenschen",
+            "reason": "Zweig, Robespierre'i devirenlerden biri olan Fouché'yi anlatır. Fouché, Napolyon döneminde de güçlü kalmayı başarır."
+          }
+        ]
+      },
+      "brainrules": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "makeitstickthescienceofsuccessfullearning",
+            "reason": "Medina, bir bilgiyi kalıcı hatırlamak için belli aralıklarla tekrarlamayı önerir. Make It Stick, aralıklı hatırlama alıştırmasının unutmayı yavaşlattığını anlatır."
+          }
+        ]
+      },
+      "makingsenseofbehavior": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thinkinginsystems",
+            "reason": "Powers, insan davranışını kendini düzenleyen sistemlerin kontrol kuramıyla açıklar. Meadows, sistemlerin davranışını geri besleme döngüleriyle anlatır."
+          }
+        ]
+      },
+      "driven": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "drive",
+            "reason": "Lawrence ve Nohria, insan seçimlerinin ardındaki dört temel dürtüyü anlatır. Pink, motivasyonun özerklik, ustalık ve amaçtan beslendiğini savunur."
+          }
+        ]
+      },
+      "powerofless": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "8020principle",
+            "reason": "Babauta, iş ve hayatta yalnız gerekli olana odaklanmayı önerir. Koch, en önemli yüzde 20'ye odaklanıp daha azla daha çok başarmayı anlatır."
+          }
+        ]
+      },
+      "pathofleastresistance": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thinkinginsystems",
+            "reason": "Fritz, sonuçları değiştirmek için işin altındaki yapıyı değiştirmeyi önerir. Meadows, bir sistemin davranışının kendi yapısından doğduğunu anlatır."
+          }
+        ]
+      },
+      "recreateyourlife": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "mindset",
+            "reason": "Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir. Dweck, yeteneğe dair sabit ya da gelişen inancın başarıyı nasıl etkilediğini anlatır."
+          },
+          {
+            "id": "powerofpositivethinking1952",
+            "reason": "Peale, olumsuz düşünceyi olumlu bir düşünceyle bastırmayı öğütler. Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir."
+          }
+        ]
+      },
+      "selfdirectedbehavior": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "atomichabits",
+            "reason": "Watson ve Tharp, davranışı kalıcı biçimde değiştirmenin bilimsel adımlarını özetler. Clear, küçük alışkanlıklar ve kimlik değişimiyle davranışı değiştirmeyi anlatır."
+          }
+        ]
+      },
+      "prophecy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "superforecasting",
+            "reason": "Tetlock ve Gardner, geleceği iyi tahmin eden sıradan insanları inceler. Véliz ise tahminin asıl amacının başkaları üzerinde güç kurmak olduğunu savunur."
+          }
+        ]
+      },
+      "geniusmyth": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "innovators",
+            "reason": "Lewis, büyük işleri tek başına yapan yalnız dâhi efsanesini sorgular. Isaacson, dijital devrimin tek kişinin değil ekiplerin ortak işi olduğunu anlatır."
+          }
+        ]
+      },
+      "artofchoosing": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "nudge",
+            "reason": "Iyengar, bir adın oy pusulasındaki yeri gibi küçük ayrıntıların seçimi etkilediğini gösterir. Thaler ve Sunstein, seçeneklerin sunuluş biçimiyle kararları yönlendirmeyi anlatır."
+          }
+        ]
+      },
+      "powerofpositivethinking1952": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "recreateyourlife",
+            "reason": "Peale, olumsuz düşünceyi olumlu bir düşünceyle bastırmayı öğütler. Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir."
+          }
+        ]
+      },
+      "lavieinterieure": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "fullcatastropheliving",
+            "reason": "Christophe André, Fransa'da farkındalık meditasyonunu terapiye ilk taşıyanlardandır. Kabat-Zinn, stresle baş etmek için geliştirdiği farkındalık programını anlatır."
+          }
+        ]
+      },
+      "herseyseninlebaslar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "helplessness",
+            "reason": "Sekman, çaresizliğin öğrenildiğini ve başarının da öğrenilebileceğini söyler. Seligman, öğrenilmiş çaresizlik kavramını deneylerle ortaya koyan psikologdur."
+          }
+        ]
+      },
+      "deira": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howtobeastoic",
+            "reason": "Seneca, Stoacı bakışla öfkeyi önlemenin ve dizginlemenin yollarını anlatır. Pigliucci, öfkeyle baş etmek için Seneca'nın önerilerini bugüne taşır."
+          },
+          {
+            "id": "epistulaemoralesadlucilium",
+            "reason": "Öfke Üzerine, Seneca'nın öfkeyi Stoacı bakışla ele aldığı erken kitabıdır. Seneca, Mektuplar'ı yıllar sonra siyasetten çekilince yazar."
+          }
+        ]
+      },
+      "bloodinthemachine": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "powerandprogress",
+            "reason": "Merchant, makineler işlerini elinden alınca ayaklanan İngiliz işçileri, yani Ludditleri anlatır. Acemoğlu ve Johnson, Ludditlerin geçimleri için korkmakta haklı olduğunu savunur."
+          }
+        ]
+      },
+      "johnstuartmill": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "worldlyphilosophers",
+            "reason": "Capaldi, 19. yüzyılın önemli düşünürü John Stuart Mill'in hayatını anlatır. Heilbroner'ın iktisatçılar tarihi de bir bölümünde Mill'i ele alır."
+          }
+        ]
+      },
+      "simonbolivar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gabrielgarciamarquez",
+            "reason": "Lynch, Güney Amerika'nın kurtarıcısı Bolívar'ın hayatını anlatır. Martin'in biyografisini yazdığı García Márquez de Bolívar'ın son aylarını bir romanda anlatmıştır."
+          }
+        ]
+      },
+      "gabrielgarciamarquez": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "simonbolivar",
+            "reason": "Lynch, Güney Amerika'nın kurtarıcısı Bolívar'ın hayatını anlatır. Martin'in biyografisini yazdığı García Márquez de Bolívar'ın son aylarını bir romanda anlatmıştır."
+          }
+        ]
+      },
+      "jacklondon": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whitefang",
+            "reason": "Haley, Jack London'ın hayatını ve Beyaz Diş gibi kitaplarını nasıl yazdığını anlatır. Beyaz Diş, London'ın vahşi bir kurt köpeğinin evcilleşmesini anlatan romanıdır."
+          }
+        ]
+      },
+      "budha": {
+        "before": [],
+        "after": [
+          {
+            "id": "wayofzen",
+            "reason": "Watts, Zen Budizminin Çin Taoculuğu ile Mahayana Budizminin birleşmesinden doğduğunu anlatır."
+          }
+        ]
+      },
+      "leibniz": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "historyofwesternphilosophy",
+            "reason": "Antognazza, Leibniz'in düşünce hayatını anlatır. Russell'ın felsefe tarihi Leibniz'i Descartes ve Spinoza ile birlikte ele alır."
+          }
+        ]
+      },
+      "mithradates": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "spqr",
+            "reason": "Mayor, Roma Cumhuriyeti'ni yıkmaya çalışan Pontus kralı Mithridates'i anlatır. Beard'ın kitabı Roma'nın tarihini ve Cumhuriyet'in çöküşünü anlatır."
+          }
+        ]
+      },
+      "kierkegaard": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "hegel",
+            "reason": "Hannay, Kierkegaard'ın hayatını, Pinkard da Hegel'in hayatını anlatır. Kierkegaard, Hegelci düşünürlerin her şeyi kapsayan bir sistem kurma çabasına karşı çıktı."
+          }
+        ]
+      },
+      "mozart": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "beethoven",
+            "reason": "Solomon, Mozart'ın hayatını ve müziğini anlatır. Lockwood, Mozart gibi eski ustaların Beethoven'ın müziğini nasıl etkilediğini de anlatır."
+          }
+        ]
+      },
+      "beethoven": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "mozart",
+            "reason": "Solomon, Mozart'ın hayatını ve müziğini anlatır. Lockwood, Mozart gibi eski ustaların Beethoven'ın müziğini nasıl etkilediğini de anlatır."
+          }
+        ]
+      },
+      "benjaminfranklin": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "einsteinyasamiveevreni",
+            "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Einstein'ın hayatını da yazdı."
+          },
+          {
+            "id": "leonardodavinci",
+            "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Leonardo'nun hayatını onun defterlerinden yola çıkarak anlattı."
+          }
+        ]
+      },
+      "leonardodavinci": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "benjaminfranklin",
+            "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Leonardo'nun hayatını onun defterlerinden yola çıkarak anlattı."
+          }
+        ]
+      },
+      "bismarck": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "diplomacy",
+            "reason": "Steinberg, Almanya'yı birleştiren Bismarck'ın hayatını anlatır. Kissinger'ın Diplomasi kitabında Bismarck'a ayrılmış bir bölüm vardır."
+          }
+        ]
+      },
+      "irakkraliifaysal": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "halilkutpasakutulamareninmuzafferkomutani",
+            "reason": "Halil Paşa, 1916'da Irak cephesinde Kut'ta İngiliz ordusunu teslim aldı. Savaştan sonra İngilizler, Osmanlı'dan alınan Irak'ta Faysal'ı kral yaptı."
+          }
+        ]
+      },
+      "halilkutpasakutulamareninmuzafferkomutani": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "irakkraliifaysal",
+            "reason": "Halil Paşa, 1916'da Irak cephesinde Kut'ta İngiliz ordusunu teslim aldı. Savaştan sonra İngilizler, Osmanlı'dan alınan Irak'ta Faysal'ı kral yaptı."
+          }
+        ]
+      },
+      "tolkien": {
+        "before": [
+          {
+            "id": "hobbitorthereandbackagain",
+            "reason": "Hobbit, Tolkien'in ünlü olmasını sağlayan romandır. Romanı önce okumak, biyografideki yazım öyküsünü izlemeyi kolaylaştırır."
+          }
+        ],
+        "after": []
+      },
+      "marcopolo": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "kubilayhan",
+            "reason": "Bergreen, Marco Polo'nun Kubilay Han'ın sarayına uzanan yolculuğunu anlatır. Rossabi, Kubilay Han'ın hayatını ve dönemini anlatır."
+          },
+          {
+            "id": "macellan",
+            "reason": "Laurence Bergreen, Macellan'ın dünyanın çevresini dolaşan yolculuğunu yazdı. Bergreen, sonra Marco Polo'nun Çin yolculuğunu da yazdı."
+          }
+        ]
+      },
+      "macellan": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "marcopolo",
+            "reason": "Laurence Bergreen, Macellan'ın dünyanın çevresini dolaşan yolculuğunu yazdı. Bergreen, sonra Marco Polo'nun Çin yolculuğunu da yazdı."
+          }
+        ]
+      },
+      "soncuret": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ataturkmodernturkiyeninkurucusu",
+            "reason": "Özdil, Mustafa Kemal'in Kurtuluş Savaşı'nı başlattığı yılları anlatır. Mango, Atatürk'ün bu yılları da içine alan bütün hayatını anlatır."
+          }
+        ]
+      },
+      "greywolfmustafakemalanintimatestudyofadictator": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ataturkmodernturkiyeninkurucusu",
+            "reason": "Armstrong, Atatürk'ün hayatını 1932'de romana yakın bir dille yazdı. Mango, Atatürk'ün doğumundan ölümüne kadar bütün hayatını anlatır."
+          }
+        ]
+      },
+      "bigideasforcuriousminds": {
+        "before": [],
+        "after": [
+          {
+            "id": "littlehistoryofphilosophy",
+            "reason": "Warburton, Batı felsefesinin büyük adlarını Sokrates'ten Peter Singer'a kadar sırayla anlatır."
+          }
+        ]
+      },
+      "catwhotaughtzen": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "wayofzen",
+            "reason": "Norbury, bir kedinin yolculuğunda eski Zen öykülerine dayanan kısa dersler anlatır. Watts, Zen Budizminin kökenini ve temel fikirlerini anlatır."
+          }
+        ]
       }
     },
     "sources": {

@@ -9678,6 +9678,1900 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "maniaspanicsandcrashes",
+   "then": "popwhybubblesaregreatfortheeconomy",
+   "why": "Kindleberger, mali çılgınlıkların ve çöküşlerin tarihini anlatır. Bu tarihi bilmek, Gross'un balon savunmasını değerlendirmeyi kolaylaştırır.",
+   "next": "Gross, balonların Amerika'da büyüme ve yeniliğin ana motoru olduğunu savunur. Bu görüş, Kindleberger'in anlattığı çöküşlere farklı bir açıdan bakmayı sağlar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL1831957W",
+     "https://openlibrary.org/isbn/0061151548"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Charles_P._Kindleberger",
+     "https://www.publishersweekly.com/9780061151545"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "popwhybubblesaregreatfortheeconomy",
+    "moneyfornothing"
+   ],
+   "reason": "Levenson, 1720'deki Güney Denizi balonunun yatırımcıları batırdığını ama ilk modern tahvil piyasasını doğurduğunu anlatır. Gross da balonların sonunda büyüme ve yenilik bıraktığını savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2020/longlist/money-for-nothing-by-thomas-levenson/",
+     "https://openlibrary.org/isbn/0061151548"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://news.mit.edu/2020/money-for-nothing-levenson-0904",
+     "https://www.publishersweekly.com/9780061151545"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "richistan",
+    "millionairenextdoor"
+   ],
+   "reason": "Frank, yeni zenginlerin uşaklı ve dev tekneli gösterişli yaşamını anlatır. Stanley ve Danko ise çoğu milyonerin gelirinin altında yaşadığını gösterir.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL283869W",
+     "https://en.wikipedia.org/wiki/The_Millionaire_Next_Door"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://knowledge.wpcarey.asu.edu/20070926-richistan-all-millionaires-are-not-equal",
+     "https://personalmba.com/review/millionaire-next-door/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "babybusiness",
+    "whatmoneycantbuy"
+   ],
+   "reason": "Spar, tüp bebek, taşıyıcı annelik ve evlat edinmedeki para alışverişini inceler. Sandel ise organ gibi bazı şeylerin parayla satılmaması gerektiğini savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL1649363W",
+     "https://en.wikipedia.org/wiki/Michael_Sandel"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9781591396208",
+     "https://us.macmillan.com/books/9780374533656/whatmoneycantbuy/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "smartestguysintheroom",
+    "conspiracyoffools"
+   ],
+   "reason": "İki kitap da Enron skandalını anlatır. Birini olayı izleyen Fortune yazarları, ötekini New York Times muhabiri yazdı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Smartest_Guys_in_the_Room_(book)",
+     "https://en.wikipedia.org/wiki/Conspiracy_of_Fools"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.salon.com/2005/03/15/eichenwald/",
+     "https://www.penguinrandomhouse.com/books/291133/the-smartest-guys-in-the-room-by-bethany-mclean-and-peter-elkind/9781591846604/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "smartestguysintheroom",
+   "then": "allthedevilsarehere",
+   "why": "McLean, Enron'un çöküşünü Peter Elkind ile birlikte yazdı. Bu kitap, büyük bir şirket skandalını baştan sona izler.",
+   "next": "McLean sonra Joe Nocera ile 2008 krizinin gizli tarihini yazdı. Kitap, krizi yöneticilerden borçlulara kadar birçok kişinin davranışıyla açıklar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Smartest_Guys_in_the_Room_(book)",
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/all-the-devils-are-here-by-bethany-mclean-and-joe-nocera/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/authors/229011/bethany-mclean/",
+     "https://www.penguinrandomhouse.com/books/305354/all-the-devils-are-here-by-bethany-mclean-and-joe-nocera/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "smartestguysintheroom",
+   "then": "circleofgreed",
+   "why": "Enron'un çöküşü, Lerach'ın en ünlü davasının arka planıdır. Enron hikâyesini önce bilmek bu kitabı anlamayı kolaylaştırır.",
+   "next": "Lerach, Enron'a dava açan ünlü toplu dava avukatıydı. Bu kitap onun yükselişini ve hapse girişini anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Smartest_Guys_in_the_Room_(book)",
+     "https://openlibrary.org/works/OL1824450W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/40968/circle-of-greed-by-patrick-dillon-and-carl-m-cannon/",
+     "https://www.salon.com/2005/03/15/eichenwald/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "liarspoker",
+   "then": "whengeniusfailed",
+   "why": "Liar's Poker, 1980'lerde Salomon Brothers'taki tahvil işlemcilerinin dünyasını anlatır. LTCM fonunu kuran ekip de bu bankadan çıktı.",
+   "next": "Meriwether, Salomon'daki ekibinin bir bölümüyle LTCM fonunu kurdu. Lowenstein bu fonun çöküşünü ve kurtarılmasını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Liar%27s_Poker",
+     "https://en.wikipedia.org/wiki/When_Genius_Failed"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/roger-lowenstein/when-genius-failed/",
+     "https://www.nbr.co.nz/book-review/smartest-guy-in-the-room/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "lexusandtheolivetree",
+   "then": "worldisflat",
+   "why": "Friedman, 1999'da küreselleşmeyi Soğuk Savaş sonrasının ana fikri olarak anlatır. Bu kitap, yazarın sonraki kitabının temelidir.",
+   "next": "Friedman, The World Is Flat'te küreselleşmenin sonraki evresini anlatır. Bu evrede tek tek insanların da dünyayla iş yapma gücü artar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Lexus_and_the_Olive_Tree",
+     "https://en.wikipedia.org/wiki/The_World_Is_Flat"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fee.org/articles/the-lexus-and-the-olive-tree-understanding-globalization/",
+     "https://us.macmillan.com/books/9780312425074/theworldisflat30/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lexusandtheolivetree",
+    "clashofcivilizationsandtheremakingofworldorder"
+   ],
+   "reason": "Friedman, Soğuk Savaş sonrasını refah isteği ile kimliği koruma isteği arasındaki çekişme olarak görür. Huntington ise kültür ve din kimliklerinin çatışmaların ana kaynağı olacağını savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Lexus_and_the_Olive_Tree",
+     "https://en.wikipedia.org/wiki/The_Clash_of_Civilizations"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tsd.naomiklein.org/shock-doctrine/reviews/doing-well-by-doing-ill.html",
+     "https://de.wikipedia.org/wiki/Kampf_der_Kulturen"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "shockdoctrine",
+    "lexusandtheolivetree"
+   ],
+   "reason": "Friedman, küreselleşmeyi kendi kuralları olan yeni bir dünya sistemi olarak anlatır. Klein ise serbest piyasa politikalarının krizler fırsat bilinerek dayatıldığını savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Lexus_and_the_Olive_Tree",
+     "https://en.wikipedia.org/wiki/The_Shock_Doctrine"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tsd.naomiklein.org/shock-doctrine/reviews/doing-well-by-doing-ill.html",
+     "https://fee.org/articles/the-lexus-and-the-olive-tree-understanding-globalization/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "shockdoctrine",
+    "riseandfalloftheneoliberalorder"
+   ],
+   "reason": "Klein, serbest piyasa politikalarının felaket anlarında zorla kabul ettirildiğini savunur. Gerstle ise bu serbest piyasa düzeninin sağda ve solda geniş destekle yükseldiğini anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Shock_Doctrine",
+     "https://ig.ft.com/sites/business-book-award/books/2022/shortlist/the-rise-and-fall-of-the-neoliberal-order-by-gary-gerstle/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tsd.naomiklein.org/shock-doctrine/reviews/doing-well-by-doing-ill.html",
+     "https://www.wilsoncenter.org/event/rise-and-fall-neoliberal-order-america-and-world-free-market-era"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "sameasever",
+    "superforecasting"
+   ],
+   "reason": "Tetlock, iyi tahmincilerin özelliklerini büyük bir tahmin projesinin verileriyle inceler. Housel ise geleceği tahmin etmek yerine hiç değişmeyen şeylere bakmayı önerir.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/isbn/9780593332702",
+     "https://en.wikipedia.org/wiki/Superforecasting:_The_Art_and_Science_of_Prediction"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/672339/same-as-ever-by-morgan-housel/",
+     "https://ig.ft.com/sites/business-book-award/books/2015/longlist/superforecasting-by-philip-tetlock-and-dan-gardner/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "accountingmadesimple",
+   "then": "howtoreadafinancialreport",
+   "why": "Piper, bilanço ve nakit akışı gibi muhasebe temellerini yüz sayfada anlatır. Bu temel, Tracy'nin rapor okuma rehberini kolaylaştırır.",
+   "next": "Tracy, gelir tablosu, bilanço ve nakit akışının birbirine nasıl bağlandığını anlatır. Her tablonun şirketin sağlığı hakkında ne söylediğini gösterir.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/accounting-made-simple/",
+     "https://personalmba.com/review/how-to-read-a-financial-report/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.barnesandnoble.com/w/accounting-made-simple-mike-piper/1113103744"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "failsafeinvesting",
+    "randomwalkdownwallstreet"
+   ],
+   "reason": "Browne, parayı hisse, tahvil, nakit ve altına eşit bölmeyi önerir. Malkiel ise piyasayı sürekli yenmenin zor olduğunu ve pasif yatırımı savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fail-Safe_Investing",
+     "https://en.wikipedia.org/wiki/A_Random_Walk_Down_Wall_Street"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/fail-safe-investing/",
+     "https://mitpressbookstore.mit.edu/book/9781324035435"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "moneytoburn",
+    "lasttycoons"
+   ],
+   "reason": "Cohan ilk kitabında Lazard yatırım bankasının tarihini yazdı. Money to Burn'de ise Apollo adlı özel sermaye şirketini inceler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Last_Tycoons",
+     "https://ig.ft.com/sites/business-book-award/books/2026/longlist/money-to-burn-by-william-cohan/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/739893/money-to-burn-by-william-d-cohan/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tradinggame",
+    "liarspoker"
+   ],
+   "reason": "Lewis, 1980'lerde Salomon Brothers'ta tahvil satıcısı olarak yaşadıklarını anlatır. Stevenson da Citibank'ın Londra'daki işlem salonunda yaşadıklarını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Liar%27s_Poker",
+     "https://en.wikipedia.org/wiki/Gary_Stevenson_(economist)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nbr.co.nz/book-review/smartest-guy-in-the-room/",
+     "https://www.penguinrandomhouse.com/books/727417/the-trading-game-by-gary-stevenson/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tradinggame",
+    "capitalinthetwentyfirstcentury"
+   ],
+   "reason": "Piketty, sermaye getirisi büyümeyi aşınca servetin az kişide toplandığını savunur. Stevenson, insanların yoksullaşacağına ve faizlerin düşük kalacağına bahse girerek kazandığını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century",
+     "https://en.wikipedia.org/wiki/Gary_Stevenson_(economist)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Das_Kapital_im_21._Jahrhundert",
+     "https://www.penguinrandomhouse.com/books/727417/the-trading-game-by-gary-stevenson/",
+     "https://www.nbr.co.nz/book-review/smartest-guy-in-the-room/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tokens",
+    "curseofcash"
+   ],
+   "reason": "Rogoff, kâğıt paranın büyük kısmının kaldırılmasını savunur. O'Dwyer ise dijital platformların paranın yerine jeton koymasını sorgular.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2016/longlist/the-curse-of-cash-by-kenneth-rogoff/",
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/tokens-by-rachel-odwyer/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kenneth_Rogoff",
+     "https://www.penguinrandomhouse.com/books/721301/tokens-by-rachel-odwyer/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tokens",
+    "digitalgold"
+   ],
+   "reason": "Popper, Bitcoin'i ve parayı yeniden icat etmeye çalışan insanları anlatır. O'Dwyer ise kripto paralara ve para benzeri jetonlara şüpheyle bakar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2015/shortlist/digital-gold-by-nathaniel-popper/",
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/tokens-by-rachel-odwyer/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.harpercollins.com/products/digital-gold-nathaniel-popper",
+     "https://www.penguinrandomhouse.com/books/721301/tokens-by-rachel-odwyer/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "keyman",
+    "billiondollarwhale"
+   ],
+   "reason": "Wright ve Hope, Jho Low'un Malezya devlet fonundan milyarları çekmesini anlatır. Clark ve Louch da yatırımcıların parasını kendi harcamalarına akıtan Arif Naqvi'yi anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Billion_Dollar_Whale",
+     "https://ig.ft.com/sites/business-book-award/books/2021/longlist/the-key-man-by-simon-clark-and-will-louch/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Jho_Low",
+     "https://www.dawn.com/news/1633062"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "toobigtofail",
+   "then": "firefighting",
+   "why": "Sorkin, 2008 krizini ve Lehman'ın çöküşünü banka yöneticileri ile yetkililerin gözünden anlatır. Olayları önce bu kitaptan öğrenmek, üç yetkilinin değerlendirmesini izlemeyi kolaylaştırır.",
+   "next": "Bernanke, Geithner ve Paulson on yıl sonra krizdeki kararlarını değerlendirir. Gelecek krizler için bir yol haritası da önerirler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Too_Big_to_Fail_(book)",
+     "https://ig.ft.com/sites/business-book-award/books/2019/longlist/firefighting-by-ben-bernanke-and-timothy-geithner-and-henry-paulson-jr/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/608388/firefighting-by-ben-s-bernanke-timothy-f-geithner-and-henry-m-paulson-jr/9780143134480/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "spidernetwork",
+    "flashcrash"
+   ],
+   "reason": "Enrich, Libor faizine hile karıştırıp hapse giren Tom Hayes'i anlatır. Vaughan, 2010'daki ani çöküşe katkıyla suçlanan, evden çalışan bir işlemciyi anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2017/shortlist/the-spider-network-by-david-enrich/",
+     "https://ig.ft.com/sites/business-book-award/books/2020/longlist/flash-crash-by-liam-vaughan/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.harpercollins.com/products/the-spider-network-david-enrich",
+     "https://www.spectator.com.au/2020/05/beating-the-cheats/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "blackhorseride",
+    "shredded"
+   ],
+   "reason": "Fallon, Lehman'ın çöküşünden sonra HBOS'un kurtarılışını anlatır. Fraser, RBS'yi çöküşün eşiğine getiren hataları ve Goodwin'in rolünü anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2015/longlist/black-horse-ride-by-ivan-fallon/",
+     "https://ig.ft.com/sites/business-book-award/books/2014/longlist/shredded-by-ian-fraser/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.thenationalnews.com/business/the-inside-story-of-lloyds-and-the-banking-crisis-book-excerpt-1.610770",
+     "https://birlinn.co.uk/product/shredded/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "shredded",
+    "makingithappen"
+   ],
+   "reason": "İki kitap da RBS bankasının 2008'deki çöküşünü anlatır. İki yazar da Fred Goodwin'in yönetimini ve bankanın hızlı büyümesini inceler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2014/longlist/shredded-by-ian-fraser/",
+     "https://ig.ft.com/sites/business-book-award/books/2013/shortlist/making-it-happen-by-iain-martin/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://birlinn.co.uk/product/shredded/",
+     "https://www.spectator.co.uk/article/making-it-happen-by-iain-martin-review/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "blackhorseride",
+    "bankthatlivedalittle"
+   ],
+   "reason": "Fallon, 2008 krizinde Lloyds'un HBOS'u devlet desteğiyle kurtarmasını anlatır. Augar ise aynı krizde devletten kurtarma parası almayan Barclays'i anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2015/longlist/black-horse-ride-by-ivan-fallon/",
+     "https://ig.ft.com/sites/business-book-award/books/2018/longlist/the-bank-that-lived-a-little-by-philip-augar/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.thenationalnews.com/business/the-inside-story-of-lloyds-and-the-banking-crisis-book-excerpt-1.610770",
+     "https://literaryreview.co.uk/when-greed-was-good"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "lordsoffinance",
+   "then": "hallofmirrors",
+   "why": "Ahamed, Büyük Buhran'a giden yolu dört merkez bankası başkanı üzerinden anlatır. Bu tarih, Eichengreen'in iki krizi karşılaştırmasını anlamayı kolaylaştırır.",
+   "next": "Eichengreen, Büyük Buhran ile 2008 sonrası Büyük Durgunluk'u karşılaştırır. Tarihin bu krizde nasıl doğru ve yanlış kullanıldığını inceler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lords_of_Finance",
+     "https://openlibrary.org/works/OL17100371W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/liaquat-ahamed/lords-of-finance/",
+     "https://blogs.lse.ac.uk/usappblog/2015/07/12/book-review-hall-of-mirrors-the-great-depression-the-great-recession-and-the-uses-and-misuses-of-history/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fragilebydesign",
+    "thistimeisdifferent"
+   ],
+   "reason": "Reinhart ve Rogoff, mali krizlerin yüzyıllardır benzer sıklıkla tekrarlandığını verilerle gösterir. Calomiris ve Haber, bankacılık krizlerinin siyasi pazarlıklardan doğduğunu savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2009/longlist/this-time-is-different-by-carmen-reinhart-and-kenneth-rogoff/",
+     "https://ig.ft.com/sites/business-book-award/books/2014/longlist/fragile-by-design-by-charles-calomiris-and-stephen-haber/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Carmen_Reinhart",
+     "https://www.timeshighereducation.com/books/fragile-by-design-the-political-origins-of-banking-crises-and-scarce-credit-by-charles-calomiris-and-stephen-haber/2011343.article"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hourbetweendogandwolf",
+    "adaptivemarkets"
+   ],
+   "reason": "Coates, riskin işlemcinin vücudunda kaç ya da savaş tepkisi doğurduğunu anlatır. Lo, piyasaları psikoloji, evrimsel biyoloji ve sinirbilimle açıklar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2012/shortlist/the-hour-between-dog-and-wolf-by-john-coates/",
+     "https://openlibrary.org/works/OL20054738W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.jbs.cam.ac.uk/insight/2012/the-hour-between-dog-and-wolf/",
+     "https://en.wikipedia.org/wiki/Adaptive_market_hypothesis"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fatalrisk",
+    "allthedevilsarehere"
+   ],
+   "reason": "Boyd, AIG'nin aldığı riskler yüzünden çöküşünü içeriden anlatır. McLean ve Nocera, AIG'nin 2008 krizindeki gizli rolünü de inceler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2011/longlist/fatal-risk-by-roddy-boyd/",
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/all-the-devils-are-here-by-bethany-mclean-and-joe-nocera/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.econlib.org/archives/2010/11/meet_the_suits.html",
+     "https://johnhempton.substack.com/p/fatal-risk-must-read-book-on-aigs"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "wizardoflies",
+    "matchking"
+   ],
+   "reason": "Henriques, Madoff'un 65 milyar dolarlık saadet zincirini anlatır. Partnoy, sahte tahvillerle çöken Ivar Kreuger imparatorluğunu anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2011/longlist/wizard-of-lies-by-diana-henriques/",
+     "https://ig.ft.com/sites/business-book-award/books/2009/shortlist/the-match-king-by-frank-partnoy/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Diana_B._Henriques",
+     "https://www.hachettebookgroup.com/titles/frank-partnoy/the-match-king/9781586488123/?lens=perseus"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "goodvalue",
+    "whatmoneycantbuy"
+   ],
+   "reason": "Green, piyasa ekonomisini en iyi düzen sayar ama sorumluluğu öne çıkarır. Sandel ise piyasanın hayatın bazı alanlarına girmemesi gerektiğini savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2009/shortlist/good-value-by-stephen-green/",
+     "https://en.wikipedia.org/wiki/Michael_Sandel"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://publishersweekly.com/978-0-8021-1917-9",
+     "https://us.macmillan.com/books/9780374533656/whatmoneycantbuy/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whenmarketscollide",
+    "emergingmarketscentury"
+   ],
+   "reason": "El-Erian, yükselen ekonomilerin ABD'nin ekonomik üstünlüğünü sarstığını anlatır. Van Agtmael da bu ülkelerden çıkan güçlü şirketleri inceler.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.archive.org/web/20110711104808/http://www2.goldmansachs.com/our-firm/press/press-releases/archived/2008/business-book-award-winner-announcement.html",
+     "https://ig.ft.com/sites/business-book-award/books/2007/longlist/the-emerging-markets-century-by-antoine-van-agtmael/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.irishtimes.com/business/plotting-a-path-from-global-economic-turmoil-to-transformation-1.733925",
+     "https://en.wikipedia.org/wiki/Antoine_van_Agtmael"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "blackswan",
+   "then": "antifragile",
+   "why": "Kara Kuğu, nadir ve öngörülemeyen olayların büyük etkisini anlatır. Antikırılganlık bu fikrin üzerine kurulur.",
+   "next": "Taleb bu kitapta düzensizlikten güç kazanan şeyleri anlatır. Kara Kuğu'daki fikirleri bir adım ileri taşır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Black_Swan:_The_Impact_of_the_Highly_Improbable",
+     "https://en.wikipedia.org/wiki/Antifragile_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "5typesofwealth",
+    "yourmoneyoryourlife"
+   ],
+   "reason": "Bloom, zenginliğin yalnız para olmadığını savunur ve beş tür zenginlik tanımlar. Robin de para ile ilişkimizi değiştirip mali bağımsızlığa ulaşmayı anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/kitap/zenginligin-5-turu/740908.html",
+     "https://personalmba.com/review/your-money-or-your-life/",
+     "https://en.wikipedia.org/wiki/Vicki_Robin"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/731381/the-5-types-of-wealth-by-sahil-bloom/9780593723180/",
+     "https://vickirobin.com/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "riseandfalloftheartificialstate",
+    "ifthen"
+   ],
+   "reason": "Lepore, If Then'de insan davranışını bilgisayarla tahmin etmeye çalışan bir şirketi anlatır. Lepore, yeni kitabında dijital düzenin demokrasiyi nasıl zayıflattığını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/longlist/the-rise-and-fall-of-the-artificial-state-by-jill-lepore/",
+     "https://openlibrary.org/works/OL20979914W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://current.fas.harvard.edu/stories/jill-lepore-history-dangers-artificial-state",
+     "https://en.wikipedia.org/wiki/Jill_Lepore"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "endofpower",
+    "newpower"
+   ],
+   "reason": "Naím, gücü elde etmenin kolaylaştığını ama korumanın zorlaştığını savunur. Heimans ve Timms, katılıma dayanan yeni gücü eski güçle karşılaştırır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_End_of_Power",
+     "https://www.penguinrandomhouse.com/books/534179/new-power-by-jeremy-heimans-and-henry-timms/9781101971109/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hachettebookgroup.com/titles/moises-naim/the-end-of-power/9780465065691/",
+     "https://publishersweekly.com/978-0-385-54111-4"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lenin",
+    "prophetoutcasttrotsky19291940"
+   ],
+   "reason": "Service, Rus Devrimi'nin önderi Lenin'in hayatını anlatır. Deutscher, Lenin'den sonra Stalin'le çatışıp sürgüne giden Troçki'nin son yıllarını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lenin:_A_Biography",
+     "https://en.wikipedia.org/wiki/The_Prophet_Outcast:_Trotsky,_1929%E2%80%931940"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.versobooks.com/products/1882-the-prophet-outcast",
+     "https://de.wikipedia.org/wiki/Robert_Service_(Historiker)"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "robespierre",
+   "then": "josephfouchebildniseinespolitischenmenschen",
+   "why": "McPhee, Robespierre'in hayatını ve Fransız Devrimi'ndeki yerini anlatır. Bu kitap, Fouché'nin yükseldiği yılları tanımayı kolaylaştırır.",
+   "next": "Zweig, Robespierre'i devirenlerden biri olan Fouché'yi anlatır. Fouché, Napolyon döneminde de güçlü kalmayı başarır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL16014714W",
+     "https://de.wikipedia.org/wiki/Joseph_Fouch%C3%A9._Bildnis_eines_politischen_Menschen"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "brainrules",
+    "makeitstickthescienceofsuccessfullearning"
+   ],
+   "reason": "Medina, bir bilgiyi kalıcı hatırlamak için belli aralıklarla tekrarlamayı önerir. Make It Stick, aralıklı hatırlama alıştırmasının unutmayı yavaşlattığını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Brain_Rules",
+     "https://openlibrary.org/isbn/9780674729018"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://brainrules.net/article/long-term-memory/",
+     "https://source.washu.edu/2014/04/science-of-learning-book-offers-tips-to-make-it-stick/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "makingsenseofbehavior",
+    "thinkinginsystems"
+   ],
+   "reason": "Powers, insan davranışını kendini düzenleyen sistemlerin kontrol kuramıyla açıklar. Meadows, sistemlerin davranışını geri besleme döngüleriyle anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/making-sense-of-behavior/",
+     "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://donellameadows.org/systems-thinking-book-sale/",
+     "https://en.wikipedia.org/wiki/William_T._Powers"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "driven",
+    "drive"
+   ],
+   "reason": "Lawrence ve Nohria, insan seçimlerinin ardındaki dört temel dürtüyü anlatır. Pink, motivasyonun özerklik, ustalık ve amaçtan beslendiğini savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/books/OL18166778M",
+     "https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.harvardmagazine.com/2011/08/from-human-nature-to-human-resources?page=all"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "powerofless",
+    "8020principle"
+   ],
+   "reason": "Babauta, iş ve hayatta yalnız gerekli olana odaklanmayı önerir. Koch, en önemli yüzde 20'ye odaklanıp daha azla daha çok başarmayı anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL17786017W",
+     "https://openlibrary.org/works/OL2722133W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://publishersweekly.com/978-1-4013-0970-1",
+     "https://www.penguinrandomhouse.com/books/94579/the-8020-principle-expanded-and-updated-by-richard-koch/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "pathofleastresistance",
+    "thinkinginsystems"
+   ],
+   "reason": "Fritz, sonuçları değiştirmek için işin altındaki yapıyı değiştirmeyi önerir. Meadows, bir sistemin davranışının kendi yapısından doğduğunu anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/path-of-least-resistance/",
+     "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://thesystemsthinker.com/%EF%BB%BFnew-insights-on-the-path-of-least-resistance/",
+     "https://donellameadows.org/systems-thinking-book-sale/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "recreateyourlife",
+    "mindset"
+   ],
+   "reason": "Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir. Dweck, yeteneğe dair sabit ya da gelişen inancın başarıyı nasıl etkilediğini anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/recreate-your-life/",
+     "https://en.wikipedia.org/wiki/Mindset_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780836221671",
+     "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "selfdirectedbehavior",
+    "atomichabits"
+   ],
+   "reason": "Watson ve Tharp, davranışı kalıcı biçimde değiştirmenin bilimsel adımlarını özetler. Clear, küçük alışkanlıklar ve kimlik değişimiyle davranışı değiştirmeyi anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/self-directed-behavior/",
+     "https://en.wikipedia.org/wiki/Atomic_Habits"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.cengage.com/c/self-directed-behavior-self-modification-for-personal-adjustment-10e-watson-tharp/9781285077093"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "prophecy",
+    "superforecasting"
+   ],
+   "reason": "Tetlock ve Gardner, geleceği iyi tahmin eden sıradan insanları inceler. Véliz ise tahminin asıl amacının başkaları üzerinde güç kurmak olduğunu savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2015/longlist/superforecasting-by-philip-tetlock-and-dan-gardner/",
+     "https://ig.ft.com/sites/business-book-award/books/2026/shortlist/prophecy-by-carissa-veliz/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/759692/prophecy-by-carissa-veliz/",
+     "https://en.wikipedia.org/wiki/Superforecasting:_The_Art_and_Science_of_Prediction"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "geniusmyth",
+    "innovators"
+   ],
+   "reason": "Lewis, büyük işleri tek başına yapan yalnız dâhi efsanesini sorgular. Isaacson, dijital devrimin tek kişinin değil ekiplerin ortak işi olduğunu anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2025/longlist/the-genius-myth-by-helen-lewis/",
+     "https://en.wikipedia.org/wiki/The_Innovators_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/helen-lewis/the-genius-myth/",
+     "https://computerhistory.org/blog/insight-into-the-innovators/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "artofchoosing",
+    "nudge"
+   ],
+   "reason": "Iyengar, bir adın oy pusulasındaki yeri gibi küçük ayrıntıların seçimi etkilediğini gösterir. Thaler ve Sunstein, seçeneklerin sunuluş biçimiyle kararları yönlendirmeyi anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Art_of_Choosing",
+     "https://en.wikipedia.org/wiki/Nudge_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.bookpage.com/reviews/6346-sheena-iyengar-listening-to-what-our-choices-tell-us-about-ourselves-lifestyles/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "powerofpositivethinking1952",
+    "recreateyourlife"
+   ],
+   "reason": "Peale, olumsuz düşünceyi olumlu bir düşünceyle bastırmayı öğütler. Lefkoe, davranışı yönlendiren inançları bulup değiştirmeyi öğretir.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Power_of_Positive_Thinking",
+     "https://personalmba.com/review/recreate-your-life/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Norman_Vincent_Peale",
+     "https://www.publishersweekly.com/9780836221671"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lavieinterieure",
+    "fullcatastropheliving"
+   ],
+   "reason": "Christophe André, Fransa'da farkındalık meditasyonunu terapiye ilk taşıyanlardandır. Kabat-Zinn, stresle baş etmek için geliştirdiği farkındalık programını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://pegasusyayinlari.com/kitap_detay.php?kitapid=15797916188",
+     "https://en.wikipedia.org/wiki/Full_Catastrophe_Living"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Christophe_Andr%C3%A9"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "herseyseninlebaslar",
+    "helplessness"
+   ],
+   "reason": "Sekman, çaresizliğin öğrenildiğini ve başarının da öğrenilebileceğini söyler. Seligman, öğrenilmiş çaresizlik kavramını deneylerle ortaya koyan psikologdur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://1000kitap.com/kitap/her-sey-seninle-baslar--189",
+     "https://en.wikipedia.org/wiki/Learned_helplessness"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.biyografiler.com/kitap/her-sey-seninle-baslar-(ciltli)"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "deira",
+    "howtobeastoic"
+   ],
+   "reason": "Seneca, Stoacı bakışla öfkeyi önlemenin ve dizginlemenin yollarını anlatır. Pigliucci, öfkeyle baş etmek için Seneca'nın önerilerini bugüne taşır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/De_Ira",
+     "https://openlibrary.org/works/OL17756868W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://lareviewofbooks.org/article/the-repackaging-of-stoicism-in-the-21st-century/",
+     "https://philosophynow.org/issues/165/Seneca_On_Anger"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "deira",
+    "epistulaemoralesadlucilium"
+   ],
+   "reason": "Öfke Üzerine, Seneca'nın öfkeyi Stoacı bakışla ele aldığı erken kitabıdır. Seneca, Mektuplar'ı yıllar sonra siyasetten çekilince yazar.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/De_Ira",
+     "https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://philosophynow.org/issues/165/Seneca_On_Anger",
+     "https://de.wikipedia.org/wiki/Epistulae_morales_ad_Lucilium"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "bloodinthemachine",
+    "powerandprogress"
+   ],
+   "reason": "Merchant, makineler işlerini elinden alınca ayaklanan İngiliz işçileri, yani Ludditleri anlatır. Acemoğlu ve Johnson, Ludditlerin geçimleri için korkmakta haklı olduğunu savunur.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/blood-in-the-machine-by-brian-merchant/",
+     "https://shapingwork.mit.edu/power-and-progress/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hachettebookgroup.com/titles/brian-merchant/blood-in-the-machine/9780316487740/",
+     "https://www.noahpinion.blog/p/book-review-power-and-progress"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "johnstuartmill",
+    "worldlyphilosophers"
+   ],
+   "reason": "Capaldi, 19. yüzyılın önemli düşünürü John Stuart Mill'in hayatını anlatır. Heilbroner'ın iktisatçılar tarihi de bir bölümünde Mill'i ele alır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780521620246",
+     "https://en.wikipedia.org/wiki/The_Worldly_Philosophers"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.cse.iitk.ac.in/users/amit/books/heilbronner-1953-worldly-philosophers.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "simonbolivar",
+    "gabrielgarciamarquez"
+   ],
+   "reason": "Lynch, Güney Amerika'nın kurtarıcısı Bolívar'ın hayatını anlatır. Martin'in biyografisini yazdığı García Márquez de Bolívar'ın son aylarını bir romanda anlatmıştır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://yalebooks.yale.edu/book/9780300126044/simon-bolivar-simon-bolivar/",
+     "https://en.wikipedia.org/wiki/The_General_in_His_Labyrinth",
+     "https://openlibrary.org/works/OL12628272W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/58011/the-general-in-his-labyrinth-by-gabriel-garcia-marquez-translated-and-introduced-by-edith-grossman/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "jacklondon",
+    "whitefang"
+   ],
+   "reason": "Haley, Jack London'ın hayatını ve Beyaz Diş gibi kitaplarını nasıl yazdığını anlatır. Beyaz Diş, London'ın vahşi bir kurt köpeğinin evcilleşmesini anlatan romanıdır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hachettebookgroup.com/titles/james-l-haley/wolf/9780465025039/",
+     "https://en.wikipedia.org/wiki/White_Fang"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Wolfsblut"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "budha",
+   "then": "wayofzen",
+   "why": "Nakamura, Budizmi kuran Gotama Budha'nın hayatını ve aydınlanmasını anlatır. Bu bilgi, Zen'in Budizmden nasıl doğduğunu anlamayı kolaylaştırır.",
+   "next": "Watts, Zen Budizminin Çin Taoculuğu ile Mahayana Budizminin birleşmesinden doğduğunu anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.iskultur.com.tr/budha.aspx",
+     "https://en.wikipedia.org/wiki/The_Way_of_Zen"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguin.co.uk/books/443203/the-way-of-zen-by-watts-alan/9781846046902"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "leibniz",
+    "historyofwesternphilosophy"
+   ],
+   "reason": "Antognazza, Leibniz'in düşünce hayatını anlatır. Russell'ın felsefe tarihi Leibniz'i Descartes ve Spinoza ile birlikte ele alır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Maria_Rosa_Antognazza",
+     "https://en.wikipedia.org/wiki/A_History_of_Western_Philosophy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Philosophie_des_Abendlandes"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "mithradates",
+    "spqr"
+   ],
+   "reason": "Mayor, Roma Cumhuriyeti'ni yıkmaya çalışan Pontus kralı Mithridates'i anlatır. Beard'ın kitabı Roma'nın tarihini ve Cumhuriyet'in çöküşünü anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Poison_King",
+     "https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.timeshighereducation.com/books/the-poison-king-the-life-and-legend-of-mithradates-romes-deadliest-enemy/409625.article"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "kierkegaard",
+    "hegel"
+   ],
+   "reason": "Hannay, Kierkegaard'ın hayatını, Pinkard da Hegel'in hayatını anlatır. Kierkegaard, Hegelci düşünürlerin her şeyi kapsayan bir sistem kurma çabasına karşı çıktı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/978-0-521-56077-1",
+     "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
+     "https://openlibrary.org/works/OL471298W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://plato.stanford.edu/entries/kierkegaard/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "mozart",
+    "beethoven"
+   ],
+   "reason": "Solomon, Mozart'ın hayatını ve müziğini anlatır. Lockwood, Mozart gibi eski ustaların Beethoven'ın müziğini nasıl etkilediğini de anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL2752851W",
+     "https://openlibrary.org/works/OL4099839W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780393050813"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "benjaminfranklin",
+    "einsteinyasamiveevreni"
+   ],
+   "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Einstein'ın hayatını da yazdı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Benjamin_Franklin:_An_American_Life",
+     "https://en.wikipedia.org/wiki/Einstein:_His_Life_and_Universe"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://computerhistory.org/blog/insight-into-the-innovators/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "leonardodavinci",
+    "benjaminfranklin"
+   ],
+   "reason": "Walter Isaacson, Benjamin Franklin'in hayatını yazdı. Isaacson, sonra Leonardo'nun hayatını onun defterlerinden yola çıkarak anlattı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leonardo_da_Vinci_(Isaacson_book)",
+     "https://en.wikipedia.org/wiki/Benjamin_Franklin:_An_American_Life"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.bookpage.com/reviews/21930-walter-isaacson-original-renaissance-man-biography/",
+     "https://computerhistory.org/blog/insight-into-the-innovators/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "bismarck",
+    "diplomacy"
+   ],
+   "reason": "Steinberg, Almanya'yı birleştiren Bismarck'ın hayatını anlatır. Kissinger'ın Diplomasi kitabında Bismarck'a ayrılmış bir bölüm vardır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL15976495W",
+     "https://en.wikipedia.org/wiki/Diplomacy_(Kissinger_book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780671659912"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "irakkraliifaysal",
+    "halilkutpasakutulamareninmuzafferkomutani"
+   ],
+   "reason": "Halil Paşa, 1916'da Irak cephesinde Kut'ta İngiliz ordusunu teslim aldı. Savaştan sonra İngilizler, Osmanlı'dan alınan Irak'ta Faysal'ı kral yaptı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL16816602W",
+     "https://www.kitapyurdu.com/kitap/kutul-amarenin-muzaffer-komutani-halil-kut-pasa/449270.html",
+     "https://toplukatalog.tr/?cwid=2&keyword=Halil+Kut+Pa%C5%9Fa+Din%C3%A7&tokat_search_field=1&order=0"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Halil_Kut",
+     "https://de.wikipedia.org/wiki/Faisal_I._(Irak)"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "hobbitorthereandbackagain",
+   "then": "tolkien",
+   "why": "Hobbit, Tolkien'in ünlü olmasını sağlayan romandır. Romanı önce okumak, biyografideki yazım öyküsünü izlemeyi kolaylaştırır.",
+   "next": "Carpenter, Tolkien'in hayatını anlatır. Kitap, Hobbit'in ilk cümlesinin nasıl yazıldığını da anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/J._R._R._Tolkien:_A_Biography",
+     "https://en.wikipedia.org/wiki/The_Hobbit"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.abebooks.co.uk/9780007132843/J-R-R-Tolkien-Biography-0007132840/plp"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "marcopolo",
+    "kubilayhan"
+   ],
+   "reason": "Bergreen, Marco Polo'nun Kubilay Han'ın sarayına uzanan yolculuğunu anlatır. Rossabi, Kubilay Han'ın hayatını ve dönemini anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL24852982W",
+     "https://www.kirkusreviews.com/book-reviews/a/morris-rossabi-2/khubilai-khan-his-life-and-times/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/12480/marco-polo-by-laurence-bergreen/",
+     "https://www.ucpress.edu/books/khubilai-khan-2/paper"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "macellan",
+    "marcopolo"
+   ],
+   "reason": "Laurence Bergreen, Macellan'ın dünyanın çevresini dolaşan yolculuğunu yazdı. Bergreen, sonra Marco Polo'nun Çin yolculuğunu da yazdı.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Over_the_Edge_of_the_World",
+     "https://openlibrary.org/works/OL24852982W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/12480/marco-polo-by-laurence-bergreen/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "soncuret",
+    "ataturkmodernturkiyeninkurucusu"
+   ],
+   "reason": "Özdil, Mustafa Kemal'in Kurtuluş Savaşı'nı başlattığı yılları anlatır. Mango, Atatürk'ün bu yılları da içine alan bütün hayatını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.idefix.com/sia-son-curet-p-286776",
+     "https://openlibrary.org/works/OL3470106W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.sabah.com.tr/yazarlar/ardic/2020/10/14/yilmazin-son-kitabi/amp",
+     "https://www.timeshighereducation.com/books/young-turk-autocrat-old-soak/157031.article"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "greywolfmustafakemalanintimatestudyofadictator",
+    "ataturkmodernturkiyeninkurucusu"
+   ],
+   "reason": "Armstrong, Atatürk'ün hayatını 1932'de romana yakın bir dille yazdı. Mango, Atatürk'ün doğumundan ölümüne kadar bütün hayatını anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Harold_Courtenay_Armstrong",
+     "https://openlibrary.org/works/OL3470106W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.timeshighereducation.com/books/young-turk-autocrat-old-soak/157031.article"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "bigideasforcuriousminds",
+   "then": "littlehistoryofphilosophy",
+   "why": "Big Ideas for Curious Minds, 25 filozofun ana fikrini çocuklara basit bir dille tanıtır. Bu kolay giriş, sonraki kitabı izlemeyi kolaylaştırır.",
+   "next": "Warburton, Batı felsefesinin büyük adlarını Sokrates'ten Peter Singer'a kadar sırayla anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.abebooks.com/9781999747145/Big-Ideas-Curious-Minds-Introduction-1999747143/plp",
+     "https://dauntbooks.co.uk/shop/books/big-ideas-for-curious-minds/",
+     "https://blogs.lse.ac.uk/lsereviewofbooks/2012/11/12/book-review-a-little-history-of-philosophy/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9781999747145",
+     "https://www.publishersweekly.com/9780300152081"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "catwhotaughtzen",
+    "wayofzen"
+   ],
+   "reason": "Norbury, bir kedinin yolculuğunda eski Zen öykülerine dayanan kısa dersler anlatır. Watts, Zen Budizminin kökenini ve temel fikirlerini anlatır.",
+   "batch": "bag-11",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/kitap/zen-ogreten-kedi/726768.html",
+     "https://en.wikipedia.org/wiki/The_Way_of_Zen"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-11",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://evewhite.co.uk/james-norburys-the-cat-who-taught-zen-to-be-published-by-pmj/",
+     "https://www.penguin.co.uk/books/443203/the-way-of-zen-by-watts-alan/9781846046902"
+    ],
+    "verdict": "rewritten"
+   }
   }
  ]
 }
