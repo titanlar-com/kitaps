@@ -51139,7 +51139,7 @@
     {
       "id": "worldisflat",
       "title": "The World is Flat",
-      "titleTr": "",
+      "titleTr": "Dünya Düzdür: Yirmi Birinci Yüzyılın Kısa Tarihi",
       "author": "Thomas Friedman",
       "aliases": [],
       "years": [
@@ -51177,6 +51177,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9789757004509&tokat_search_field=4&order=0&detailed=1",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/dunya-duzduryirmi-birinci-yuzyilin-kisa-tarihi/78433.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://katalog.btu.edu.tr/vufind/Record/94738/Details?lng=en",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.nadirkitap.com/dunya-duzdur-yirmi-birinci-yuzyilin-kisa-tarihi-thomas-l-friedman-kitap48372175.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Dünya Düzdür: Yirmi Birinci Yüzyılın Kısa Tarihi",
+          "publisher": "Boyner Yayınları",
+          "isbn": "9789757004509",
+          "translators": [
+            "Levent Cinemre"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Farrar, Straus and Giroux",
@@ -74821,7 +74862,7 @@
     {
       "id": "robinsoncrusoecocukuyarlamasi",
       "title": "Robinson Crusoe (çocuk uyarlaması)",
-      "titleTr": "",
+      "titleTr": "Robinson Crusoe",
       "author": "Daniel Defoe",
       "aliases": [],
       "years": [
@@ -74874,9 +74915,49 @@
       "sourceIssue": {
         "note": "Kaynak belirli bir çocuk uyarlamasını seçmiyor. Uyarlayan, çevirmen ve yaş grubu baskıya göre değiştiği için belirli bir kapağa bağlanmadı."
       },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Robinson%20Crusoe%20uyarlayan&tokat_search_field=1&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9786053329947",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/robinson-crusoe/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-klasik/urunno=0001699806001",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.amazon.com.tr/s?k=9786053329947",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Robinson Crusoe",
+          "publisher": "İş Bankası Kültür Yayınları",
+          "isbn": "9786053329947",
+          "translators": [
+            "Bülent O. Doğan"
+          ]
+        }
+      },
       "originalLanguage": "en",
       "originalPublisher": "William Taylor",
-      "originalTitle": "Robinson Crusoe",
       "addedAt": "2026-09-02",
       "collectionIds": [
         "kitaps-P"
@@ -85862,9 +85943,11 @@
     {
       "id": "marypoppins",
       "title": "Mary Poppins",
-      "titleTr": "Mary Poppins",
+      "titleTr": "Mary Poppins: Gökten İnen Dadı",
       "author": "P. L. Travers",
-      "aliases": [],
+      "aliases": [
+        "Mary Poppins"
+      ],
       "years": [
         1934
       ],
@@ -85896,6 +85979,48 @@
       "sourceIssue": {
         "note": "Dizinin ilk kitabının (1934) Nilgün Erzik çevirisi, Remzi Kitabevi baskısı (ISBN 9789751406934) yalnız bir kitabevinde görüldü; satın almadan önce künyeyi kontrol et. Kelime Yayınları'nın Mary Poppins ciltleri dizinin sonraki kitaplarıdır."
       },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786054435456&tokat_search_field=4&order=0&detailed=1",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/mary-poppins/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-klasik/urunno=0000000378258",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9786054435456",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Mary Poppins: Gökten İnen Dadı",
+          "publisher": "Kelime Yayınları",
+          "isbn": "9786054435456",
+          "translators": [
+            "Gamze Bozkurt"
+          ]
+        }
+      },
+      "originalTitle": "Mary Poppins",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "temel-kutuphane"
