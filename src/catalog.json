@@ -3025,7 +3025,12 @@
         ]
       },
       "randomwalkdownwallstreet": {
-        "before": [],
+        "before": [
+          {
+            "id": "iwillteachyoutoberich",
+            "reason": "Ramit Sethi bu kitabı okunmaya değer yedi para kitabı arasında sayar. Malkiel, Sethi'nin de önerdiği düşük maliyetli endeks fonlarını savunur."
+          }
+        ],
         "after": [
           {
             "id": "misbehaving",
@@ -7949,7 +7954,12 @@
         ]
       },
       "millionairenextdoor": {
-        "before": [],
+        "before": [
+          {
+            "id": "iwillteachyoutoberich",
+            "reason": "Ramit Sethi bu kitabı okunmaya değer yedi para kitabı arasında sayar. Kitap, gerçek zenginlerin tutumlu ve gelirinin altında yaşadığını gösterir."
+          }
+        ],
         "after": [],
         "companions": [
           {
@@ -14409,6 +14419,10 @@
           {
             "id": "drive",
             "reason": "Drive, akış kavramını iş yerindeki içsel motivasyon ve ustalık fikrine bağlar."
+          },
+          {
+            "id": "deepwork",
+            "reason": "Newport, akış fikrini iş hayatına taşır. Dikkati dağıtmadan derin çalışmanın kurallarını verir."
           }
         ]
       },
@@ -14670,6 +14684,28 @@
           {
             "id": "snowball",
             "reason": "Schroeder, Buffett'ın Katharine Graham'la uzun dostluğunu anlatır. Graham ise anılarında Buffett'ı güvendiği mali danışman olarak gösterir."
+          }
+        ]
+      },
+      "deepwork": {
+        "before": [
+          {
+            "id": "flow",
+            "reason": "Newport, derin çalışmanın değerini Csikszentmihalyi'nin akış araştırmasına dayandırır. Akış kavramını önce kaynağından okumak bu bağı açar."
+          }
+        ],
+        "after": []
+      },
+      "iwillteachyoutoberich": {
+        "before": [],
+        "after": [
+          {
+            "id": "randomwalkdownwallstreet",
+            "reason": "Sethi, endeks fonlarını savunan bu klasik yatırım kitabını önerir."
+          },
+          {
+            "id": "millionairenextdoor",
+            "reason": "Sethi, gerçek milyonerlerin tutumlu yaşamını anlatan bu kitabı önerir."
           }
         ]
       }

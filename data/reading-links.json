@@ -12998,6 +12998,77 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "flow",
+   "then": "deepwork",
+   "why": "Newport, derin çalışmanın değerini Csikszentmihalyi'nin akış araştırmasına dayandırır. Akış kavramını önce kaynağından okumak bu bağı açar.",
+   "next": "Newport, akış fikrini iş hayatına taşır. Dikkati dağıtmadan derin çalışmanın kurallarını verir.",
+   "batch": "bag-15",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.welcometothejungle.com/en/collections/welcome-for-pros-en/must-read-hr/articles/deep-work-rules-for-focused-success-in-a-distracted-world-by-cal-newport",
+     "https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.robinwieruch.de/lessons-learned-deep-work-flow/",
+     "https://blog.workflowy.com/the-promise-of-deep-work/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "iwillteachyoutoberich",
+   "then": "randomwalkdownwallstreet",
+   "why": "Ramit Sethi bu kitabı okunmaya değer yedi para kitabı arasında sayar. Malkiel, Sethi'nin de önerdiği düşük maliyetli endeks fonlarını savunur.",
+   "next": "Sethi, endeks fonlarını savunan bu klasik yatırım kitabını önerir.",
+   "batch": "bag-15",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.iwillteachyoutoberich.com/personal-finance-books/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.iwillteachyoutoberich.com/personal-finance-books/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "iwillteachyoutoberich",
+   "then": "millionairenextdoor",
+   "why": "Ramit Sethi bu kitabı okunmaya değer yedi para kitabı arasında sayar. Kitap, gerçek zenginlerin tutumlu ve gelirinin altında yaşadığını gösterir.",
+   "next": "Sethi, gerçek milyonerlerin tutumlu yaşamını anlatan bu kitabı önerir.",
+   "batch": "bag-15",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.iwillteachyoutoberich.com/personal-finance-books/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-15",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.iwillteachyoutoberich.com/personal-finance-books/"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }
