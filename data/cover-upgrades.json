@@ -10176,6 +10176,14 @@
    },
    "status": "kept"
   },
+  "covers/shelf-addingtondusuncegucu.jpg": {
+   "bookId": "100mindpower",
+   "from": {
+    "width": 268,
+    "effective": 268
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/shelf-asla-yalniz-yeme.jpg": {
    "bookId": "nevereatalone",
    "from": {
@@ -10226,6 +10234,65 @@
     "hashDistance": 2
    }
   },
+  "covers/shelf-bildigimizsatisinsonu.jpg": {
+   "bookId": "sellingisdead",
+   "from": {
+    "width": 271,
+    "effective": 271
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-bradburyfahrenheit451.jpg": {
+   "bookId": "fahrenheit451",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-buzanspeedreading.jpg": {
+   "bookId": "speedreading",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-carnegiedegisim.jpg": {
+   "bookId": "embracechangeforsuccess",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12013319/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/shelf-clasonbabylon.jpg": {
+   "bookId": "richestmaninbabylon",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-descartesdiscours.jpg": {
+   "bookId": "discoursdelamethode",
+   "from": {
+    "width": 500,
+    "effective": 500
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/shelf-dunyayi-degistiren-makine.jpg": {
    "bookId": "machinethatchangedtheworld",
    "from": {
@@ -10244,6 +10311,15 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/shelf-erenstratejikyonetim.jpg": {
+   "bookId": "stratejikyonetimveisletmepolitikasi",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/shelf-etkin-yonetici-rehber.jpg": {
    "bookId": "effectiveexecutiveinaction",
    "from": {
@@ -10252,6 +10328,30 @@
     "watermark": true
    },
    "status": "kept"
+  },
+  "covers/shelf-freudmassenpsychologie.jpg": {
+   "bookId": "massenpsychologieundichanalyse",
+   "from": {
+    "width": 500,
+    "effective": 500
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-gitomersalesbible.jpg": {
+   "bookId": "salesbible",
+   "from": {
+    "width": 269,
+    "effective": 269
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-golemansocialintelligence.jpg": {
+   "bookId": "socialintelligence",
+   "from": {
+    "width": 413,
+    "effective": 413
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/shelf-hayalini-yorganina-gore-uzat.jpg": {
    "bookId": "hayaliniyorganinagoreuzat",
@@ -10287,6 +10387,14 @@
     "hashDistance": 3
    }
   },
+  "covers/shelf-hbrauthenticleadership.jpg": {
+   "bookId": "authenticleadership",
+   "from": {
+    "width": 354,
+    "effective": 354
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/shelf-hbrstrategy.jpg": {
    "bookId": "hbrs10mustreadsonstrategy",
    "from": {
@@ -10311,6 +10419,15 @@
     "watermark": true
    },
    "status": "kept"
+  },
+  "covers/shelf-howgoogleworks.jpg": {
+   "bookId": "howgoogleworks",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/shelf-icsel-yasam.jpg": {
    "bookId": "lavieinterieure",
@@ -10382,6 +10499,30 @@
    },
    "status": "kept"
   },
+  "covers/shelf-nietzscheeccehomo.jpg": {
+   "bookId": "eccehomo",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11736918/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/shelf-orhanvelibutunsiirleri.jpg": {
+   "bookId": "butunsiirleri",
+   "from": {
+    "width": 320,
+    "effective": 320
+   },
+   "status": "kept-no-larger-copy"
+  },
   "covers/shelf-purdikkat.jpg": {
    "bookId": "deepwork",
    "from": {
@@ -10414,6 +10555,23 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:962937/wi:1600",
     "hashDistance": 2
    }
+  },
+  "covers/shelf-schopenhauerask.jpg": {
+   "bookId": "metaphysikdergeschlechtsliebe",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-senecaconstantiaotio.jpg": {
+   "bookId": "deconstantiasapientisdeotio",
+   "from": {
+    "width": 500,
+    "effective": 500
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/shelf-sihirli-kelimeler.jpg": {
    "bookId": "magicwords",
@@ -10497,6 +10655,22 @@
     "effective": 408
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-twainwhatisman.jpg": {
+   "bookId": "whatisman",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12208330/wi:1600",
+    "hashDistance": 0
+   }
   },
   "covers/shelf-zen-ogreten-kedi.jpg": {
    "bookId": "catwhotaughtzen",

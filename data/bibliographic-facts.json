@@ -28454,6 +28454,651 @@
           }
         ]
       }
+    },
+    "whatisman": {
+      "firstPublicationYear": 1906,
+      "firstPublisher": "De Vinne Press",
+      "originalLanguage": "en",
+      "originalTitle": "What Is Man?",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abaa.org/book/1738215194",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://freemansauction.com/auctions/6426-fine-printed-books-manuscripts-including-americana/lot/8",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL16477535M/What_is_man?mode=all",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.marktwainproject.org/writings/wim/texts/mtdp10037/",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.raptisrarebooks.com/product/what-is-man-mark-twain-first-edition/",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "discoursdelamethode": {
+      "firstPublicationYear": 1637,
+      "firstPublisher": "Jan Maire (Leiden)",
+      "originalLanguage": "fr",
+      "originalTitle": "Discours de la méthode",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://catalogue.bnf.fr/ark:/12148/cb30328384x",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.loc.gov/item/32034972",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.themorgan.org/node/350181",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.sothebys.com/en/auctions/ecatalogue/2004/the-library-of-the-earls-of-macclesfield-removed-from-shirburn-castle-part-iv-science-d-h-l04410/lot.617.html",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://nubis.bis-sorbonne.fr/web/expo/s/le-discours-de-la-methode/page/74_parution.html",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://fr.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.sophiararebooks.com/pages/books/5910/rene-descartes/discours-de-la-methode-pour-bien-conduire-sa-raison-chercher-la-verite-dans-les-sciences-plus-la",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "metaphysikdergeschlechtsliebe": {
+      "firstPublicationYear": 1844,
+      "firstPublisher": "F. A. Brockhaus (Leipzig)",
+      "originalLanguage": "de",
+      "originalTitle": "Metaphysik der Geschlechtsliebe",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://projekt-gutenberg.org/authors/arthur-schopenhauer/books/die-welt-als-wille-und-vorstellung-zweiter-band/chapter/44",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.deutsche-digitale-bibliothek.de/item/LKMJAJNDF3YO4AJPS7KJ5UI5VE3WILRP?lang=en",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://download.uni-mainz.de/fb05-philosophie-schopenhauer/files/2019/02/2001_Lütkehaus.pdf",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.deutsche-biographie.de/sfz79035.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://cambridge.org/core/books/schopenhauer-the-world-as-will-and-representation/introduction/1429E2F71F0364BE055CEA0DD8AE2F2C",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://books.google.de/books/about/Die_Welt_als_Wille_und_Vorstellung.html?hl=de&id=AbIJAAAAQAAJ",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://de.wikipedia.org/wiki/Die_Welt_als_Wille_und_Vorstellung",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.schopenhauer-online.de/werke/die-welt-als-wille-und-vorstellung",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The_World_as_Will_and_Representation",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "fahrenheit451": {
+      "firstPublicationYear": 1953,
+      "firstPublisher": "Ballantine Books",
+      "originalLanguage": "en",
+      "originalTitle": "Fahrenheit 451",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL26435664M/Fahrenheit_451",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://abaa.org/book/1639925574",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.co.uk/first-edition/Fahrenheit-451-Bradbury-Ray-Ballantine-Books/31694366891/bd",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fahrenheit_451",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://isfdb.org/cgi-bin/title.cgi?1972=",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://thefirstedition.com/product/fahrenheit-451-3/",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "howgoogleworks": {
+      "firstPublicationYear": 2014,
+      "firstPublisher": "Grand Central Publishing",
+      "originalLanguage": "en",
+      "originalTitle": "How Google Works",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/How_Google_Works",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.hachettebookgroup.com/titles/eric-schmidt/how-google-works/9781455582334/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://publishersweekly.com/9781455582341",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9781455582341/Google-Works-Schmidt-Eric-Rosenberg-1455582344/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.biblio.com/9781455582341",
+            "type": "retailer"
+          },
+          {
+            "url": "https://catalog.freelibrary.org/Record/1948246",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "salesbible": {
+      "firstPublicationYear": 1994,
+      "firstPublisher": "William Morrow & Company",
+      "originalLanguage": "en",
+      "originalTitle": "The Sales Bible",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://Www.Wikipedia.org/wiki/Jeffrey_Gitomer",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL3671968M/The_sales_bible",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://bookwire.com/book/USA/The-Sales-Bible-9780688133641-Gitomer-Jeffrey-H-1797264",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/first-edition/Sales-Bible-Ultimate-Resource-Jeffrey-Gitomer/20205961870/bd",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.com/9780688133641/Sales-Bible-Gitomer-Jeffrey-0688133649/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.strandbooks.com/the-sales-bible-the-ultimate-sales-resource-9780688133641.html",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "sellingisdead": {
+      "firstPublicationYear": 2005,
+      "firstPublisher": "John Wiley & Sons",
+      "originalLanguage": "en",
+      "originalTitle": "Selling Is Dead",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.eyrolles.com/Loisirs/Livre/selling-is-dead-9780471721116",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.schweitzer-online.de/en/buch/Miller/Selling-Dead/9780471721116/A2110180/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL39883008M/Selling_Is_Dead?mode=all",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/details/sellingisdeadmov0000mill",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.amazon.com/Selling-Dead-Traditional-Practices-Revitalize/dp/0471721115",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/work/editions/1020026-selling-is-dead-moving-beyond-traditional-sales-roles-and-practices-to",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "authenticleadership": {
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Harvard Business Review Press",
+      "originalLanguage": "en",
+      "originalTitle": "Authentic Leadership",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://store.hbr.org/product/authentic-leadership-hbr-emotional-intelligence-series/10164",
+            "type": "publisher"
+          },
+          {
+            "url": "https://ingramacademic.com/products/authentic-leadership-hbr-emotional-intelligence-series-9781633693913",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com/Authentic-Leadership-HBR-Emotional-Intelligence/dp/1633693910",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.vumc.org/surgical-sciences/sites/default/files/public_files/PDF/Authentic%20Leadership-10164-PDF-ENG.PDF",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://bookshop.org/p/books/authentic-leadership-bill-george/65e1a1fbd4421947?ean=9781633693913&next=t&aid=85959&listref=harvard-business-review-emotional-intelligence-series&next=t",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "eccehomo": {
+      "firstPublicationYear": 1908,
+      "firstPublisher": "Insel Verlag",
+      "originalLanguage": "de",
+      "originalTitle": "Ecce homo",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://Www.Wikipedia.org/wiki/Ecce_Homo_(book)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL3005121M/Ecce_homo",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.gutenberg.org/ebooks/52190",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/details/eccehomo00niet_0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://search.worldcat.org/title/ecce-homo/oclc/9422039",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.suhrkamp.de/buch/friedrich-nietzsche-ecce-homo-t-9783458343776",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "richestmaninbabylon": {
+      "firstPublicationYear": 1926,
+      "originalLanguage": "en",
+      "originalTitle": "The Richest Man in Babylon",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/294317/the-richest-man-in-babylon-by-george-s-clason/9780451205360/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.raptisrarebooks.com/?p=75659",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/details/richestmaninbaby0000clas_p1r8",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.ccsales.com/the_richest_man_in_babylon.pdf",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://www.amazon.com/Richest-Man-Babylon-George-Clason/dp/0451205367",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.wiley.com/en-us/the-richest-man-in-babylon-the-prosperity-classic-p-9781907326462",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "socialintelligence": {
+      "firstPublicationYear": 2006,
+      "firstPublisher": "Bantam Books",
+      "originalLanguage": "en",
+      "originalTitle": "Social Intelligence: The New Science of Human Relationships",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://biblio.co.uk/0553803522",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://lib.ecu.edu/catalog-preview/catalog/1073458",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/69110/social-intelligence-by-daniel-goleman/9780553384499",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com/Social-Intelligence-Science-Human-Relationships/dp/0553803522",
+            "type": "retailer"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7850538M/Social_Intelligence",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/first-edition/Social-Intelligence-New-Science-Human-Relationships/32125951534/bd",
+            "type": "retailer"
+          },
+          {
+            "url": "https://search.worldcat.org/title/Social-intelligence-:-the-new-science-of-human-relationships/oclc/441886955",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "butunsiirleri": {
+      "firstPublicationYear": 1951,
+      "firstPublisher": "Varlık Yayınları",
+      "originalLanguage": "tr",
+      "originalTitle": "Bütün Şiirleri",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://biyografya.com/biyografi/9285?lang=en",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.biyografiler.com/kitap/butun-siirleri--orhan-veli",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/butun-siirleri--265146",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCn_%C5%9Eiirleri_(Orhan_Veli_Kan%C4%B1k)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.worldcat.org/title/orhan-veli-butun-siirleri/oclc/46350427",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "speedreading": {
+      "firstPublicationYear": 1971,
+      "firstPublisher": "Sphere Books",
+      "originalLanguage": "en",
+      "originalTitle": "Speed Reading",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL1952758W",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Tony_Buzan",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.librarything.com/work/124373",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780722121191/Speed-Reading-Tony-Buzan-0722121199/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.it/Speed-Reading-Tony-Buzan/dp/0722121199",
+            "type": "retailer"
+          },
+          {
+            "url": "https://archive.org/details/speedreadingbook0000buza",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.abebooks.com/9780563383123/Speed-Reading-Book-Tony-Buzan-0563383127/plp",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "massenpsychologieundichanalyse": {
+      "firstPublicationYear": 1921,
+      "firstPublisher": "Internationaler Psychoanalytischer Verlag",
+      "originalLanguage": "de",
+      "originalTitle": "Massenpsychologie und Ich-Analyse",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://service.penguinrandomhouse.de/leseprobe/Massenpsychologie-und-Ich-Analyse/leseprobe_9783730611074.pdf",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://www.gutenberg.org/ebooks/30843",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Group_Psychology_and_the_Analysis_of_the_Ego",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.textlog.de/freud/abhandlungen/massenpsychologie/massenpsychologie-und-ich-analyse",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.worldcat.org/title/massenpsychologie-und-ich-analyse/oclc/2165477",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://freud-digital.github.io/frd-static/sfe-1921-001__1925.html",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "leducationdelavolonte": {
+      "firstPublicationYear": 1894,
+      "firstPublisher": "Félix Alcan",
+      "originalLanguage": "fr",
+      "originalTitle": "L'Éducation de la volonté",
+      "stage1": {
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://data.bnf.fr/temp-work/8aeacf522e57a25a3287c0ab6edbaf61/fr.pdf",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jules_Payot",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.livre-rare-book.com/book/5472837/016589",
+            "type": "retailer"
+          },
+          {
+            "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9946211/",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.samuelhuet.com/43-paid/melanges/750-payot-education-volonte.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/details/b28050101",
+            "type": "library-catalog"
+          }
+        ]
+      }
     }
   }
 }

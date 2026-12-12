@@ -46,11 +46,13 @@
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/page/44/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/page/45/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/page/46/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/page/47/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/page/2/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/page/3/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/page/4/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/page/5/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/strategy/page/6/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/management/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/management/page/2/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/category/management/page/3/</loc></url>
@@ -204,6 +206,8 @@
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/yoneticinin-okuma-alanlari/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/yoneticinin-okuma-alanlari/page/2/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/raf-fotograflari/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/raf-fotograflari/page/2/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/raf-fotograflari/page/3/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/sedat-peker-videolari/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/sedat-peker-videolari/page/2/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/collection/yonetici-icin-stoacilik/</loc></url>
@@ -401,6 +405,8 @@
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/yoneticinin-okuma-alanlari%3Ailk-oncelik/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/yoneticinin-okuma-alanlari%3Ailk-alti/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/raf-fotograflari%3A2026-10-22/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/raf-fotograflari%3A2026-12-12/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/raf-fotograflari%3A2026-12-12/page/2/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/sedat-peker-videolari%3Atavsiye/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/sedat-peker-videolari%3Avideo-2021/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/group/sedat-peker-videolari%3Avideo-2020/</loc></url>
@@ -1402,6 +1408,26 @@
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/retorik-by-aristoteles/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/sales-effectiveness-training-by-thomas-gordon-and-carl-d-zaiss/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/marketing-secrets-by-peter-spalton/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/what-is-man-by-mark-twain/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/discours-de-la-methode-by-rene-descartes/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/de-constantia-sapientis-de-otio-by-seneca/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/metaphysik-der-geschlechtsliebe-by-arthur-schopenhauer/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/fahrenheit-451-by-ray-bradbury/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/how-google-works-by-eric-schmidt-jonathan-rosenberg/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/the-sales-bible-by-jeffrey-gitomer/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/selling-is-dead-by-marc-t-miller-jason-m-sinkovitz/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/stratejik-yonetim-ve-isletme-politikasi-by-erol-eren/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/authentic-leadership-by-harvard-business-review/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/ecce-homo-by-friedrich-nietzsche/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/the-richest-man-in-babylon-by-george-s-clason/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/embrace-change-for-success-by-dale-carnegie/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/social-intelligence-by-daniel-goleman/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/butun-siirleri-by-orhan-veli-kanik/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/speed-reading-by-tony-buzan/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/100-mind-power-by-jack-ensign-addington/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/massenpsychologie-und-ich-analyse-by-sigmund-freud/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/l-education-de-la-volonte-by-jules-payot/</loc></url>
+  <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/skill-with-people-by-les-giblin/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/bir-gun-tek-basina-by-vedat-turkali/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/cyrano-de-bergerac-by-edmond-rostand/</loc></url>
   <url><loc>https://titanlar-com.github.io/kitaps/catalog/books/fifty-years-in-the-system-by-jimmy-laing/</loc></url>

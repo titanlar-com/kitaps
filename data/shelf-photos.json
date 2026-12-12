@@ -2,19 +2,23 @@
  "id": "raf-fotograflari",
  "title": "Raftaki kitaplar",
  "short": "Raftaki kitaplar",
- "description": "Kitaplığın sahibinin raflarından fotoğrafladığı kitaplar, fotoğrafın günüyle. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
+ "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı ya da adlarını bir listeye yazdı. Kitaplar fotoğrafın ya da listenin günüyle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
  "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
- "checkedAt": "2026-10-22",
+ "checkedAt": "2026-12-12",
  "context": {
   "purpose": "Rafta duran kitapları katalogda bulmak ve aynı konudaki öteki kitaplarla ilişkilendirmek.",
-  "criterion": "Fotoğrafta sırtı okunan her kitap alındı; adı okunmayan kitaplar alınmadı. Katalogda zaten olan bir eser yeni bir kayıt olmaz, bu kümeye katılır. Türkçe baskı yalnız iki ayrı sitede doğrulandığında gösterilir.",
+  "criterion": "Fotoğrafta sırtı okunan ve listede adı yazan her kitap alındı. Adı okunmayan kitaplar alınmadı. Katalogda zaten olan bir eser yeni bir kayıt olmaz, bu kümeye katılır. Türkçe baskı yalnız iki ayrı sitede doğrulandığında gösterilir.",
   "verdict": "Bu küme bir okuma önerisi değil, rafın kaydıdır; öncelikler öteki kümelerden ve okuma önceliğinden gelir."
  },
- "note": "Rafta bulunmak satın alındı işareti değildir; işaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı (Prens ve İş Bankası Kültür Yayınları’nın Hükümdar’ı) aynı eserdir, katalogda tek kayıttır.",
+ "note": "Rafta bulunmak satın alındı işareti değildir. İşaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı aynı eserdir. Biri Prens, öteki İş Bankası Kültür Yayınları’nın Hükümdar’ıdır. Eser katalogda tek kayıttır.",
  "groups": [
   {
    "id": "2026-10-22",
    "title": "22 Ekim 2026 fotoğrafları"
+  },
+  {
+   "id": "2026-12-12",
+   "title": "12 Aralık 2026 fotoğrafları ve listesi"
   }
  ],
  "books": [
@@ -397,6 +401,1006 @@
     "checkedAt": "2026-10-22",
     "scope": "Türkçe baskı kapağı"
    }
+  },
+  {
+   "key": "twainwhatisman",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "title": "What Is Man?",
+   "author": "Mark Twain",
+   "originalLanguage": "en",
+   "categories": [
+    "philosophy",
+    "literature"
+   ],
+   "reason": "Mark Twain’in insanın özgür iradesini sorguladığı, karşılıklı konuşma biçiminde yazılmış denemesi.",
+   "purpose": "İnsanın kararlarını neyin yönettiğini sorgulamak için okuyun. Twain insanı, dış etkilerle çalışan bir makineye benzetir.",
+   "year": 1906,
+   "titleTr": "İnsan Nedir?",
+   "edition": {
+    "title": "İnsan Nedir?",
+    "isbn": "9786059203043",
+    "publisher": "Dedalus Kitap",
+    "translators": [
+     "Esra Damla İpekçi"
+    ],
+    "sourceUrl": "https://www.kapiyayinlari.com/Kitap/insan-nedir/444852",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://dedalus.com.tr/kitap/insan-nedir/",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kapiyayinlari.com ve dedalus.com.tr aynı ISBN'i (9786059203043) ve Dedalus Kitap yayınevini gösteriyor. Çeviriyi Esra Damla İpekçi yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı."
+   },
+   "cover": {
+    "src": "covers/shelf-twainwhatisman.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12208330/wi:500/wh:66c6a26b2",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/insan-nedir/378092.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İnsan Nedir?",
+    "author": "Mark Twain",
+    "publisher": "Dedalus Kitap",
+    "isbn": "9786059203043",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "descartesdiscours",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "title": "Discours de la méthode",
+   "author": "René Descartes",
+   "originalLanguage": "fr",
+   "categories": [
+    "philosophy",
+    "science"
+   ],
+   "reason": "Descartes’ın doğru düşünmek için kendine koyduğu dört kuralı anlattığı kısa kitap.",
+   "purpose": "Bir sorunu parçalara ayırıp sırayla çözmeyi öğrenmek için okuyun. Descartes her bilgiyi önce kuşkuyla sınar.",
+   "year": 1637,
+   "titleTr": "Yöntem Üzerine Konuşma",
+   "edition": {
+    "title": "Yöntem Üzerine Konuşma",
+    "isbn": "9786257070188",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "translators": [
+     "Murat Erşen"
+    ],
+    "sourceUrl": "https://www.iskultur.com.tr/yontem-uzerine-konusma.aspx",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://www.kitapyurdu.com/kitap/yontem-uzerine-konusma-karton-kapak/539991.html",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "iskultur.com.tr ve kitapyurdu.com aynı ISBN'i (9786257070188) ve Türkiye İş Bankası Kültür Yayınları yayınevini gösteriyor. Çeviriyi Murat Erşen yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2020
+   },
+   "cover": {
+    "src": "covers/shelf-descartesdiscours.jpg",
+    "imageUrl": "https://www.iskultur.com.tr/dosyalar/2020/05/yontem-uzerine-konusma-3.jpg",
+    "sourceUrl": "https://www.iskultur.com.tr/yontem-uzerine-konusma.aspx",
+    "sourceName": "iskultur.com.tr",
+    "title": "Yöntem Üzerine Konuşma",
+    "author": "René Descartes",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "isbn": "9786257070188",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "senecaconstantiaotio",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "title": "De constantia sapientis; De otio",
+   "author": "Seneca",
+   "originalLanguage": "la",
+   "categories": [
+    "philosophy",
+    "ethics"
+   ],
+   "reason": "Seneca’nın iki kısa denemesi tek kitapta. Birincisi bilgenin hakarete karşı sarsılmazlığını anlatır. İkincisi kamusal işlerden çekilip düşünmeye vakit ayırmayı tartışır.",
+   "purpose": "Hakarete ve haksızlığa karşı sakin kalmayı öğrenmek için okuyun. İkinci deneme, düşünmeye ayrılan zamanın değerini anlatır.",
+   "titleTr": "Bilgenin Sarsılmazlığı Üzerine – İnziva Üzerine",
+   "edition": {
+    "title": "Bilgenin Sarsılmazlığı Üzerine - İnziva Üzerine",
+    "isbn": "9786052951705",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "translators": [
+     "C. Cengiz Çevik"
+    ],
+    "sourceUrl": "https://www.iskultur.com.tr/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine.aspx",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://www.babil.com/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine-kitabi-lucius-annaeus-seneca-is-bankasi-kultur-yayinlari",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "iskultur.com.tr ve babil.com aynı ISBN'i (9786052951705) ve Türkiye İş Bankası Kültür Yayınları yayınevini gösteriyor. Çeviriyi C. Cengiz Çevik yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2017
+   },
+   "cover": {
+    "src": "covers/shelf-senecaconstantiaotio.jpg",
+    "imageUrl": "https://www.iskultur.com.tr/dosyalar/2017/10/bilgenin-sarsilmazligi-uzerine-5.jpg",
+    "sourceUrl": "https://www.iskultur.com.tr/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine.aspx",
+    "sourceName": "iskultur.com.tr",
+    "title": "Bilgenin Sarsılmazlığı Üzerine - İnziva Üzerine",
+    "author": "Seneca",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "isbn": "9786052951705",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "schopenhauerask",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "title": "Metaphysik der Geschlechtsliebe",
+   "author": "Arthur Schopenhauer",
+   "originalLanguage": "de",
+   "categories": [
+    "philosophy",
+    "psychology"
+   ],
+   "reason": "Schopenhauer aşkı, türün sürmesini isteyen bir güç olarak açıklar. Metin, İstenç ve Tasarım Olarak Dünya’nın ikinci cildindeki bir bölümdür.",
+   "purpose": "Aşkın ardındaki güdüleri felsefenin gözüyle düşünmek için okuyun.",
+   "year": 1844,
+   "titleTr": "Aşkın Metafiziği",
+   "edition": {
+    "title": "Aşkın Metafiziği",
+    "isbn": "9789750845024",
+    "publisher": "Yapı Kredi Yayınları",
+    "translators": [
+     "Selahattin Hilav"
+    ],
+    "sourceUrl": "https://www.yapikrediyayinlari.com.tr/askin-metafizigi.aspx",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://www.okurkitap.com/urun/askin-metafizigi-arthur-schopenhauer-9789750845024",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "yapikrediyayinlari.com.tr ve okurkitap.com aynı ISBN'i (9789750845024) ve Yapı Kredi Yayınları yayınevini gösteriyor. Çeviriyi Selahattin Hilav yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2019
+   },
+   "cover": {
+    "src": "covers/shelf-schopenhauerask.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:8990979/wi:500/wh:4c2f2a29c",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/askin-metafizigi/506310.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Aşkın Metafiziği",
+    "author": "Arthur Schopenhauer",
+    "publisher": "Yapı Kredi Yayınları",
+    "isbn": "9789750845024",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "bradburyfahrenheit451",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "originalLanguage": "en",
+   "categories": [
+    "literature"
+   ],
+   "reason": "Kitapların yakıldığı bir gelecekte geçen roman. Rafta İthaki Yayınları baskısıyla.",
+   "purpose": "Düşünmeyi yasaklayan bir toplumun nasıl kurulduğunu görmek için okuyun.",
+   "year": 1953,
+   "titleTr": "Fahrenheit 451",
+   "edition": {
+    "title": "Fahrenheit 451",
+    "isbn": "9786053757818",
+    "publisher": "İthaki Yayınları",
+    "translators": [
+     "Dost Körpe"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/fahrenheit-451/455877.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.ithakiyayingrubu.com/fahrenheit-451.aspx",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve ithakiyayingrubu.com aynı ISBN'i (9786053757818) ve İthaki Yayınları yayınevini gösteriyor. Çeviriyi Dost Körpe yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2018
+   },
+   "cover": {
+    "src": "covers/shelf-bradburyfahrenheit451.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11643403/wi:500/wh:e04f56c36",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/fahrenheit-451/455877.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "publisher": "İthaki Yayınları",
+    "isbn": "9786053757818",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "howgoogleworks",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "How Google Works",
+   "author": "Eric Schmidt, Jonathan Rosenberg",
+   "originalLanguage": "en",
+   "categories": [
+    "management",
+    "technology",
+    "innovation"
+   ],
+   "reason": "Google’ın iki eski yöneticisi, yetenekli çalışanları nasıl yönettiklerini anlatır. Rafta Timaş Yayınları baskısıyla.",
+   "purpose": "Yaratıcı ve yetenekli çalışanlarla bir şirketi yönetmeyi öğrenmek için okuyun. Kitap işe alım, karar verme ve şirket kültürü üzerine örnekler verir.",
+   "year": 2014,
+   "titleTr": "Google Nasıl Yönetiliyor?",
+   "edition": {
+    "title": "Google Nasıl Yönetiliyor?",
+    "isbn": "9786050819250",
+    "publisher": "Timaş Yayınları",
+    "translators": [
+     "Cem Özdemir"
+    ],
+    "sourceUrl": "https://timas.com.tr/google-nasil-yonetiliyor-ciltli-9786050819250",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://www.amazon.com.tr/Google-Nas%C4%B1l-Y%C3%B6netiliyor-Eric-Schmidt/dp/6050819254",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "timas.com.tr ve amazon.com.tr aynı ISBN'i (9786050819250) ve Timaş Yayınları yayınevini gösteriyor. Çeviriyi Cem Özdemir yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2015
+   },
+   "cover": {
+    "src": "covers/shelf-howgoogleworks.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11619561/wi:500/wh:46fcc669d",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/google-nasil-yonetiliyor/375531.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Google Nasıl Yönetiliyor?",
+    "author": "Eric Schmidt, Jonathan Rosenberg",
+    "publisher": "Timaş Yayınları",
+    "isbn": "9786050819250",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "gitomersalesbible",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "The Sales Bible",
+   "author": "Jeffrey Gitomer",
+   "originalLanguage": "en",
+   "categories": [
+    "marketing",
+    "communication"
+   ],
+   "reason": "Satış başarısı için 39,5 kural toplayan uygulamalı bir kitap. Rafta MediaCat Kitapları baskısıyla.",
+   "purpose": "Satış görüşmesini hazırlamayı ve satışı kapatmayı öğrenmek için okuyun. Kitap itirazlara cevap vermeyi de anlatır.",
+   "year": 1994,
+   "titleTr": "Satışın Kutsal Kitabı",
+   "edition": {
+    "title": "Satışın Kutsal Kitabı: Satış Başarısı İçin 39,5 Kural",
+    "isbn": "9789756347379",
+    "publisher": "MediaCat Kitapları",
+    "translators": [
+     "Sibel Kaçamak"
+    ],
+    "sourceUrl": "https://www.nadirkitap.com/satisin-kutsal-kitabi-satis-basarisi-icin-39-5-kural-jeffrey-gitomer-kitap15523850.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/Sat%C4%B1%C5%9F%C4%B1n-Kutsal-Kitab%C4%B1-Sat%C4%B1%C5%9F-Ba%C5%9Far%C4%B1s%C4%B1/dp/B07D2TMYTY",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "nadirkitap.com ve amazon.com.tr aynı ISBN'i (9789756347379) ve MediaCat Kitapları yayınevini gösteriyor. Çeviriyi Sibel Kaçamak yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2004
+   },
+   "cover": {
+    "src": "covers/shelf-gitomersalesbible.jpg",
+    "imageUrl": "https://bkmkitap.tsoftcdn.com/satisin-kutsal-kitabi-satis-basarisi-icin-395-kural-14225043-78-O.jpg",
+    "sourceUrl": "https://www.bkmkitap.com/satisin-kutsal-kitabi-satis-basarisi-icin-395-kural",
+    "sourceName": "bkmkitap.com",
+    "title": "Satışın Kutsal Kitabı: Satış Başarısı İçin 39,5 Kural",
+    "author": "Jeffrey Gitomer",
+    "publisher": "MediaCat Kitapları",
+    "isbn": "9789756347379",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "bildigimizsatisinsonu",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Selling Is Dead",
+   "author": "Marc T. Miller, Jason M. Sinkovitz",
+   "originalLanguage": "en",
+   "categories": [
+    "marketing",
+    "enterprise"
+   ],
+   "reason": "Ürün anlatmak yerine müşterinin sorununu çözmeyi öneren bir satış kitabı. Rafta MediaCat Kitapları baskısıyla.",
+   "purpose": "Satış ekibini müşterinin ihtiyacına göre yeniden kurmak için okuyun.",
+   "year": 2005,
+   "titleTr": "Bildiğimiz Satışın Sonu",
+   "edition": {
+    "title": "Bildiğimiz Satışın Sonu",
+    "isbn": "9789944383059",
+    "publisher": "MediaCat Kitapları",
+    "translators": [],
+    "sourceUrl": "https://www.dr.com.tr/kitap/bildigimiz-satisin-sonu/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlamahalkla-iliskiler/urunno=0000000212839",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/B%C4%B0LD%C4%B0%C4%9E%C4%B0M%C4%B0Z-SATI%C5%9EIN-SONU-Kolektif/dp/B00A7HRQEE",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "dr.com.tr ve amazon.com.tr aynı ISBN'i (9789944383059) ve MediaCat Kitapları yayınevini gösteriyor. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. Çevirmenin soyadı kaynaklarda farklı yazıldığı için çevirmen gösterilmiyor.",
+    "year": 2006
+   },
+   "cover": {
+    "src": "covers/shelf-bildigimizsatisinsonu.jpg",
+    "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000212839-1.jpg",
+    "sourceUrl": "https://www.dr.com.tr/kitap/bildigimiz-satisin-sonu/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlamahalkla-iliskiler/urunno=0000000212839",
+    "sourceName": "dr.com.tr",
+    "title": "Bildiğimiz Satışın Sonu",
+    "author": "Marc T. Miller, Jason M. Sinkovitz",
+    "publisher": "MediaCat Kitapları",
+    "isbn": "9789944383059",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "erenstratejikyonetim",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Stratejik Yönetim ve İşletme Politikası",
+   "author": "Erol Eren",
+   "originalLanguage": "tr",
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Türkçe yazılmış bir stratejik yönetim ders kitabı. Rafta Beta Yayınları baskısıyla.",
+   "purpose": "Stratejik yönetimin kavramlarını ders kitabı düzeninde öğrenmek için okuyun. Kitap şirket politikasını da anlatır.",
+   "titleTr": "Stratejik Yönetim ve İşletme Politikası",
+   "edition": {
+    "title": "Stratejik Yönetim ve İşletme Politikası",
+    "isbn": "9786052421925",
+    "publisher": "Beta Basım Yayım",
+    "translators": [],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/stratejik-yonetim-ve-isletme-politikasi--prof-dr-erol-eren/11671.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://palmekitabevi.com/Stratejik-Y%C3%B6netim-ve-%C4%B0%C5%9Fletme-Politikas%C4%B1-3",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve palmekitabevi.com aynı ISBN'i (9786052421925) ve Beta Basım Yayım yayınevini gösteriyor. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2024
+   },
+   "cover": {
+    "src": "covers/shelf-erenstratejikyonetim.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11904373/wi:500/wh:57fd43b5f",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/stratejik-yonetim-ve-isletme-politikasi--prof-dr-erol-eren/11671.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Stratejik Yönetim ve İşletme Politikası",
+    "author": "Erol Eren",
+    "publisher": "Beta Basım Yayım",
+    "isbn": "9786052421925",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "hbrauthenticleadership",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Authentic Leadership",
+   "author": "Harvard Business Review",
+   "originalLanguage": "en",
+   "categories": [
+    "management",
+    "psychology"
+   ],
+   "reason": "Harvard Business Review’un Duygusal Zekâ dizisinden. Makaleler, liderin kendi değerleriyle yönetmesini anlatır. Rafta Optimist baskısıyla.",
+   "purpose": "Kendi değerlerinize sadık kalarak liderlik etmeyi öğrenmek için okuyun.",
+   "year": 2017,
+   "titleTr": "Özgün Liderlik",
+   "edition": {
+    "title": "Özgün Liderlik",
+    "isbn": "9786052261712",
+    "publisher": "Optimist Kitap",
+    "translators": [
+     "Levent Göktem"
+    ],
+    "sourceUrl": "https://www.pandora.com.tr/kitap/duygusal-zeka-ozgun-liderlik/675734",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://optimistkitap.com/kitap/ozgun-liderlik/",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "pandora.com.tr ve optimistkitap.com aynı ISBN'i (9786052261712) ve Optimist Kitap yayınevini gösteriyor. Çeviriyi Levent Göktem yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2019
+   },
+   "cover": {
+    "src": "covers/shelf-hbrauthenticleadership.jpg",
+    "imageUrl": "https://optimistkitap.com/wp-content/uploads/2023/02/ozgun-liderlik-242.jpg",
+    "sourceUrl": "https://optimistkitap.com/kitap/ozgun-liderlik/",
+    "sourceName": "optimistkitap.com",
+    "title": "Özgün Liderlik",
+    "author": "Harvard Business Review",
+    "publisher": "Optimist Kitap",
+    "isbn": "9786052261712",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "nietzscheeccehomo",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Ecce homo",
+   "author": "Friedrich Nietzsche",
+   "originalLanguage": "de",
+   "categories": [
+    "philosophy",
+    "biography"
+   ],
+   "reason": "Nietzsche’nin kendi hayatını ve kitaplarını anlattığı son eseri. Rafta Say Yayınları baskısıyla.",
+   "purpose": "Nietzsche’nin düşüncesini onun kendi anlatımından tanımak için okuyun.",
+   "year": 1908,
+   "titleTr": "Ecce Homo",
+   "edition": {
+    "title": "Ecce Homo: Kişi Nasıl Kendisi Olur",
+    "isbn": "9789754684162",
+    "publisher": "Say Yayınları",
+    "translators": [
+     "İsmet Zeki Eyüboğlu"
+    ],
+    "sourceUrl": "https://www.nadirkitap.com/ecco-homo-kisi-nasil-kendisi-olur-friedrich-nietzsche-kitap44305316.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://saykitap.com/urun/ecce-homo-kisi-nasil-kendisi-olur/",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "nadirkitap.com ve saykitap.com aynı ISBN'i (9789754684162) ve Say Yayınları yayınevini gösteriyor. Çeviriyi İsmet Zeki Eyüboğlu yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. İkinci aşama, birinci aşamanın bulduğu çevirmeni yayınevinin sayfasıyla düzeltti."
+   },
+   "cover": {
+    "src": "covers/shelf-nietzscheeccehomo.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11736918/wi:500/wh:9c82b6ef4",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ecce-homo-kisi-nasil-kendisi-olur/53182.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Ecce Homo: Kişi Nasıl Kendisi Olur",
+    "author": "Friedrich Nietzsche",
+    "publisher": "Say Yayınları",
+    "isbn": "9789754684162",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "clasonbabylon",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "The Richest Man in Babylon",
+   "author": "George S. Clason",
+   "originalLanguage": "en",
+   "categories": [
+    "finance"
+   ],
+   "reason": "Para biriktirmenin ve yatırım yapmanın temel kurallarını eski Babil’de geçen öykülerle anlatır. Rafta Epsilon Yayınevi baskısıyla.",
+   "purpose": "Gelirinizin bir kısmını biriktirmeyi alışkanlık haline getirmek için okuyun. Kitap, birikimi akıllıca çalıştırmayı da anlatır.",
+   "year": 1926,
+   "titleTr": "Babil’in En Zengin Adamı",
+   "edition": {
+    "title": "Babil'in En Zengin Adamı",
+    "isbn": "9789944823081",
+    "publisher": "Epsilon Yayınevi",
+    "translators": [
+     "A. Emir Örendil"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/babilin-en-zengin-adami/241595.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.nl/-/en/George-S-Clason/dp/9944823082",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.nl aynı ISBN'i (9789944823081) ve Epsilon Yayınevi yayınevini gösteriyor. Çeviriyi A. Emir Örendil yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2010
+   },
+   "cover": {
+    "src": "covers/shelf-clasonbabylon.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:139328/wi:500/wh:85dc6d5eb",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/babilin-en-zengin-adami/241595.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Babil'in En Zengin Adamı",
+    "author": "George S. Clason",
+    "publisher": "Epsilon Yayınevi",
+    "isbn": "9789944823081",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "carnegiedegisim",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Embrace Change for Success",
+   "author": "Dale Carnegie",
+   "originalLanguage": "en",
+   "categories": [
+    "productivity",
+    "psychology"
+   ],
+   "reason": "Dale Carnegie’nin yazılarından derlenen, değişime uyum sağlamayı anlatan bir kitap.",
+   "purpose": "Değişime direnmek yerine ona uyum sağlamak için okuyun.",
+   "titleTr": "Başarı İçin Değişimi Kucaklayın",
+   "edition": {
+    "title": "Başarı İçin Değişimi Kucaklayın",
+    "isbn": "9786257336239",
+    "publisher": "Salon Yayınları",
+    "translators": [
+     "İbrahim Şener"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/basari-icin-degisimi-kucaklayin/708778.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.salonyayinlari.com/dale-carnegie-basari-serisi",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve salonyayinlari.com aynı ISBN'i (9786257336239) ve Salon Yayınları yayınevini gösteriyor. Çeviriyi İbrahim Şener yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. Yayınevini ikinci aşama buldu. salonyayinlari.com da aynı ISBN ve çevirmeni gösteriyor.",
+    "year": 2022
+   },
+   "cover": {
+    "src": "covers/shelf-carnegiedegisim.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12013319/wi:500/wh:1124abf17",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/basari-icin-degisimi-kucaklayin/708778.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Başarı İçin Değişimi Kucaklayın",
+    "author": "Dale Carnegie",
+    "publisher": "Salon Yayınları",
+    "isbn": "9786257336239",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "golemansocialintelligence",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Social Intelligence",
+   "author": "Daniel Goleman",
+   "originalLanguage": "en",
+   "categories": [
+    "psychology",
+    "communication"
+   ],
+   "reason": "İnsan ilişkilerinin beyindeki temelini anlatır. Rafta Varlık Yayınları baskısıyla.",
+   "purpose": "Başkalarıyla ilişkilerinizin duygularınızı ve kararlarınızı nasıl etkilediğini anlamak için okuyun.",
+   "year": 2006,
+   "titleTr": "Sosyal Zekâ",
+   "edition": {
+    "title": "Sosyal Zeka",
+    "isbn": "9789754343304",
+    "publisher": "Varlık Yayınları",
+    "translators": [
+     "Osman Çetin Deniztekin"
+    ],
+    "sourceUrl": "https://www.idefix.com/sosyal-zeka-insan-iliskilerin-yeni-bilimi-p-203453",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/Sosyal-Zeka-%C4%B0nsan-%C4%B0li%C5%9Fkilerinin-Bilimi/dp/9754343306",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "idefix.com ve amazon.com.tr aynı ISBN'i (9789754343304) ve Varlık Yayınları yayınevini gösteriyor. Çeviriyi Osman Çetin Deniztekin yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. İkinci aşama ISBN’i düzeltti. Birinci aşamanın kaynağı idefix.com da düzeltilmiş ISBN’i gösteriyor.",
+    "year": 2007
+   },
+   "cover": {
+    "src": "covers/shelf-golemansocialintelligence.jpg",
+    "imageUrl": "https://image03.idefix.com/resize/413/0/product/203453/sosyal-zeka-insan-iliskilerin-yeni-bilimi-64369d8b8135d.jpg",
+    "sourceUrl": "https://www.idefix.com/sosyal-zeka-insan-iliskilerin-yeni-bilimi-p-203453",
+    "sourceName": "idefix.com",
+    "title": "Sosyal Zeka",
+    "author": "Daniel Goleman",
+    "publisher": "Varlık Yayınları",
+    "isbn": "9789754343304",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "orhanvelibutunsiirleri",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Bütün Şiirleri",
+   "author": "Orhan Veli Kanık",
+   "originalLanguage": "tr",
+   "categories": [
+    "literature"
+   ],
+   "reason": "Orhan Veli’nin bütün şiirleri tek kitapta. Rafta Yapı Kredi Yayınları baskısıyla.",
+   "purpose": "Günlük konuşma diliyle yazılmış Türk şiirini tanımak için okuyun.",
+   "year": 1951,
+   "titleTr": "Bütün Şiirleri",
+   "edition": {
+    "title": "Bütün Şiirleri",
+    "isbn": "9789750805288",
+    "publisher": "Yapı Kredi Yayınları",
+    "translators": [],
+    "sourceUrl": "https://www.dr.com.tr/ekitap/butun-siirleri-orhan-veli",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.yapikrediyayinlari.com.tr/butun-siirleri-orhan-veli-kanik.aspx",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "dr.com.tr ve yapikrediyayinlari.com.tr aynı ISBN'i (9789750805288) ve Yapı Kredi Yayınları yayınevini gösteriyor. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı."
+   },
+   "cover": {
+    "src": "covers/shelf-orhanvelibutunsiirleri.jpg",
+    "imageUrl": "https://bkmkitap.tsoftcdn.com/orhan-veli-butun-siirleri-13011936-56-O.jpg",
+    "sourceUrl": "https://www.bkmkitap.com/orhan-veli-butun-siirleri",
+    "sourceName": "bkmkitap.com",
+    "title": "Bütün Şiirleri",
+    "author": "Orhan Veli Kanık",
+    "publisher": "Yapı Kredi Yayınları",
+    "isbn": "9789750805288",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "buzanspeedreading",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Speed Reading",
+   "author": "Tony Buzan",
+   "originalLanguage": "en",
+   "categories": [
+    "productivity"
+   ],
+   "reason": "Okuma hızını ve anlamayı artırmak için alıştırmalar. Rafta Alfa Yayınları baskısıyla.",
+   "purpose": "Daha hızlı okumak ve okuduğunuzu daha iyi hatırlamak için okuyun.",
+   "year": 1971,
+   "titleTr": "Hızlı Okuma",
+   "edition": {
+    "title": "Hızlı Okuma",
+    "isbn": "9789753169783",
+    "publisher": "Alfa Yayınları",
+    "translators": [
+     "Hür Güldü"
+    ],
+    "sourceUrl": "https://www.nadirkitap.com/hizli-okuma-tony-buzan-kitap48364271.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/H%C4%B1zl%C4%B1-Okuma-Tony-Buzan/dp/9753169787",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "nadirkitap.com ve amazon.com.tr aynı ISBN'i (9789753169783) ve Alfa Yayınları yayınevini gösteriyor. Çeviriyi Hür Güldü yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı."
+   },
+   "cover": {
+    "src": "covers/shelf-buzanspeedreading.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11258968/wi:500/wh:c58a874c1",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/hizli-okuma/44290.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Hızlı Okuma",
+    "author": "Tony Buzan",
+    "publisher": "Alfa Yayınları",
+    "isbn": "9789753169783",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "addingtondusuncegucu",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "100% Mind Power",
+   "author": "Jack Ensign Addington",
+   "originalLanguage": "en",
+   "categories": [
+    "psychology"
+   ],
+   "reason": "Olumlu düşüncenin gücünü anlatan bir kişisel gelişim kitabı. Kitaptaki iddialar bilimsel araştırmalarla desteklenmez. Eleştirel okunmalı. Rafta Akaşa Yayınları baskısıyla.",
+   "purpose": "Düşüncenin davranışı yönettiğini savunan eski bir görüşü tanımak için okuyun.",
+   "titleTr": "%100 Düşünce Gücü",
+   "edition": {
+    "title": "%100 Düşünce Gücü: Düşünce Gücünüzü Kullanarak Hayatınızı Yönlendirmeyi Öğrenin",
+    "isbn": "9789756793916",
+    "publisher": "Akaşa Yayınları",
+    "translators": [
+     "Semra Ayanbaşı"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/yayinevi/akasa-yayinlari/8.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.pandora.com.tr/kitap/-100-dusunce-gucu-dusunce-gucunuzu-kullanarak-hayatinizi-yonlendirmeyi-ogrenin/7684",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve pandora.com.tr aynı ISBN'i (9789756793916) ve Akaşa Yayınları yayınevini gösteriyor. Çeviriyi Semra Ayanbaşı yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. İkinci aşama ISBN’i düzeltti. Birinci aşamanın kaynağı goodreads.com da düzeltilmiş ISBN’i gösteriyor."
+   },
+   "cover": {
+    "src": "covers/shelf-addingtondusuncegucu.jpg",
+    "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000020524-1.jpg",
+    "sourceUrl": "https://www.dr.com.tr/Kitap/100-Dusunce-Gucu/Egitim-Basvuru/Kisisel-Gelisim/urunno=0000000020524",
+    "sourceName": "dr.com.tr",
+    "title": "%100 Düşünce Gücü: Düşünce Gücünüzü Kullanarak Hayatınızı Yönlendirmeyi Öğrenin",
+    "author": "Jack Ensign Addington",
+    "publisher": "Akaşa Yayınları",
+    "isbn": "9789756793916",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "freudmassenpsychologie",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Massenpsychologie und Ich-Analyse",
+   "author": "Sigmund Freud",
+   "originalLanguage": "de",
+   "categories": [
+    "psychology",
+    "politics"
+   ],
+   "reason": "Freud’un kalabalıkların ve liderlerin psikolojisini incelediği kitap.",
+   "purpose": "Kalabalıkların bir lidere neden bağlandığını anlamak için okuyun.",
+   "year": 1921,
+   "titleTr": "Kitle Psikolojisi ve Benlik Analizi",
+   "edition": {
+    "title": "Kitle Psikolojisi ve Benlik Analizi",
+    "isbn": "9789750758652",
+    "publisher": "Can Yayınları",
+    "translators": [
+     "Saffet Emrem"
+    ],
+    "sourceUrl": "https://www.dr.com.tr/ekitap/kitle-psikolojisi-ve-benlik-analizi",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.canyayinlari.com/sigmund-freud",
+    "secondSourceType": "publisher",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "dr.com.tr ve canyayinlari.com aynı ISBN'i (9789750758652) ve Can Yayınları yayınevini gösteriyor. Çeviriyi Saffet Emrem yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı. Birinci aşama yalnız yayınevini buldu. Çevirmeni ve ISBN’i ikinci aşama buldu.",
+    "year": 2023
+   },
+   "cover": {
+    "src": "covers/shelf-freudmassenpsychologie.jpg",
+    "imageUrl": "https://cdn.kibo.com.tr/temp/2/2/4/661842_22f54c4d-4933-404f-bd82-10d8249a92f2.png",
+    "sourceUrl": "https://www.imge.com.tr/urun/kitle-psikolojisi-ve-benlik-analizi-sigmund-freud-9789750758652",
+    "sourceName": "imge.com.tr",
+    "title": "Kitle Psikolojisi ve Benlik Analizi",
+    "author": "Sigmund Freud",
+    "publisher": "Can Yayınları",
+    "isbn": "9789750758652",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "payotvolonte",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "L’Éducation de la volonté",
+   "author": "Jules Payot",
+   "originalLanguage": "fr",
+   "categories": [
+    "psychology",
+    "productivity"
+   ],
+   "reason": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Sırttaki küçük K işareti birkaç yayınevine uyduğu için Türkçe baskı gösterilmiyor.",
+   "purpose": "Dağınıklığı yenip düzenli çalışma alışkanlığı kazanmak için okuyun.",
+   "year": 1894,
+   "titleTr": "İrade Terbiyesi",
+   "issue": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+  },
+  {
+   "key": "giblinustalik",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "title": "Skill with People",
+   "author": "Les Giblin",
+   "originalLanguage": "en",
+   "categories": [
+    "communication",
+    "psychology"
+   ],
+   "reason": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Sırtında yayınevi okunmadığı için Türkçe baskı gösterilmiyor.",
+   "purpose": "Karşınızdakini dinlemeyi ve ikna etmeyi öğrenmek için okuyun. Kitap takdir etmenin önemini de anlatır.",
+   "year": 1968,
+   "titleTr": "İnsan İlişkilerinde Ustalık",
+   "issue": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+  },
+  {
+   "key": "arthasastra",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "existingId": "अरथशसतरarthasastra",
+   "reason": "Kitaplığın sahibinin 12 Aralık 2026 günü yazdığı listede."
+  },
+  {
+   "key": "scrum",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "existingId": "scrumtheartofdoingtwicetheworkinhalfthetime",
+   "reason": "Kitaplığın sahibinin 12 Aralık 2026 günü yazdığı listede."
+  },
+  {
+   "key": "personalmba",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "existingId": "personalmbamastertheartofbusiness",
+   "reason": "Kitaplığın sahibinin 12 Aralık 2026 günü yazdığı listede."
+  },
+  {
+   "key": "liddellhartstrategy",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "existingId": "strategytheindirectapproach",
+   "reason": "Kitaplığın sahibinin 12 Aralık 2026 günü yazdığı listede."
+  },
+  {
+   "key": "intelligentinvestor",
+   "group": "2026-12-12",
+   "role": "Liste",
+   "existingId": "intelligentinvestor",
+   "reason": "Kitaplığın sahibinin 12 Aralık 2026 günü yazdığı listede."
+  },
+  {
+   "key": "strategyahistory",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "strategyahistory",
+   "reason": "Rafta Alfa Yayınları baskısıyla."
+  },
+  {
+   "key": "vomkriege",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "vomkriege",
+   "reason": "Rafta Alfa Yayınları baskısıyla."
+  },
+  {
+   "key": "powerofhabit",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "powerofhabit",
+   "reason": "Rafta Boyner Yayınları baskısıyla."
+  },
+  {
+   "key": "influenceandpersuasion",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "influenceandpersuasion",
+   "reason": "Rafta Optimist baskısıyla."
+  },
+  {
+   "key": "sekerportakali",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "sekerportakali",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "designofeverydaythings",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "designofeverydaythings",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "whomovedmycheese",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "whomovedmycheese",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "prisonersofgeography",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "prisonersofgeography",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "swimwiththesharks",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "swimwiththesharkswithoutbeingeatenalive",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "howtobeastoic",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "howtobeastoic",
+   "reason": "Rafta Pegasus Yayınları baskısıyla."
+  },
+  {
+   "key": "deira",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "deira",
+   "reason": "Rafta Doğu Batı Yayınları baskısıyla."
+  },
+  {
+   "key": "fifthdiscipline",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "fifthdiscipline",
+   "reason": "Rafta Yapı Kredi Yayınları baskısıyla."
+  },
+  {
+   "key": "siyasatnama",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "siyasatnama",
+   "reason": "Rafta Türkiye İş Bankası Kültür Yayınları baskısıyla."
+  },
+  {
+   "key": "hagakure",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "葉隠hagakure",
+   "reason": "Rafta İthaki Yayınları baskısıyla."
+  },
+  {
+   "key": "effectiveexecutiveinaction",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "effectiveexecutiveinaction",
+   "reason": "Rafta Stabil Kitap baskısıyla."
+  },
+  {
+   "key": "zerotoone",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "zerotoone",
+   "reason": "Rafta Pegasus Yayınları baskısıyla."
+  },
+  {
+   "key": "firstbreakalltherules",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "firstbreakalltherules",
+   "reason": "Rafta Remzi Kitabevi baskısıyla."
+  },
+  {
+   "key": "howtowinfriends",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "howtowinfriendsandinfluencepeople",
+   "reason": "Rafta “Dost Kazanmak Sanatı” adlı bir baskıyla."
+  },
+  {
+   "key": "howtoreadabook",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "howtoreadabook",
+   "reason": "Kitaplığın sahibinin rafında."
+  },
+  {
+   "key": "thinkingfastandslow",
+   "group": "2026-12-12",
+   "role": "Raf",
+   "existingId": "thinkingfastandslow",
+   "reason": "Rafta Varlık Yayınları baskısıyla."
   }
  ],
  "links": [

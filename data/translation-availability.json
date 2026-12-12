@@ -11272,6 +11272,1036 @@
           "Bülent O. Doğan"
         ]
       }
+    },
+    "whatisman": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/insan-nedir/378092.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/dedalus-insan-nedir-p-225682",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.nl/Insan-Nedir/dp/6059203043",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pandora.com.tr/kitap/insan-nedir-/819763",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/yazar/emrah-serdan/188991.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kapiyayinlari.com/Kitap/insan-nedir/444852",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://dedalus.com.tr/kitap/insan-nedir/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://librarycatalog.isparta.edu.tr/vufind/Record/2566/Details",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Insan-Nedir/Mark-Twain/Edebiyat/Dunya-Oyku/urunno=0000000667279",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.biyografiler.com/kitap/insan-nedir",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.amazon.com/Insan-Nedir-Atbakan-Keskin-Yurdakurban/dp/6059203043",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "İnsan Nedir?",
+        "publisher": "Dedalus Kitap",
+        "isbn": "9786059203043",
+        "translators": [
+          "Esra Damla İpekçi"
+        ]
+      }
+    },
+    "discoursdelamethode": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.iskultur.com.tr/yontem-uzerine-konusma.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.com.tr/Y%C3%B6ntem-%C3%9Czerine-Konu%C5%9Fma-Rene-Descartes/dp/625707018X",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Yontem-Uzerine-Konusma-Hasan-Ali-Yucel-Klasikler/Felsefe/Felsefe-Bilimi/urunno=0001870520001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitabinabak.com/kitap/yontem-uzerine-konusma--renatus-descartes--turkiye-is-bankasi-kultur--kbk--9786257070188",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kademvakfi.org/kitap-kulubu/makaleler/yontem-uzerine-konusma-68",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yontem-uzerine-konusma-karton-kapak/539991.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yontem-uzerine-konusma-ciltli/539992.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapsec.com/Products/Yontem-Uzerine-Konusma-Rene-Descartes-Is-Bankasi-Kultur-Yayinlari-432834.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://tamadres.com/yontem-uzerine-konusma-rene-descartes-kitabi-220617-9786257070188",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pelikankitabevi.com.tr/edebiyat/is-bankasi-kultur-yayinlari/yontem-uzerine-konusma",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Yöntem Üzerine Konuşma",
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "isbn": "9786257070188",
+        "translators": [
+          "Murat Erşen"
+        ],
+        "year": 2020
+      }
+    },
+    "deconstantiasapientisdeotio": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.iskultur.com.tr/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/bilgeligin-sarsilmazligi-uzerine--inziva-uzerine-karton-kapak/436731.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.imge.com.tr/urun/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine-seneca-9786052951705",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/bilgeligin-sarsilmazligi-uzerine-in-p-238053",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/bilgenin-sarsilmazligi-uzerine-inziva-uzerine-seneca-kitap10326886.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.com.tr/Bilgeli%C4%9Fin-Sars%C4%B1lmazl%C4%B1%C4%9F%C4%B1-%C3%9Czerine-Inziva-%C3%9Czerine-Ciltli/dp/6052951710",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.babil.com/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine-kitabi-lucius-annaeus-seneca-is-bankasi-kultur-yayinlari",
+            "type": "retailer"
+          },
+          {
+            "url": "https://tamadres.com/bilgeligin-sarsilmazligi-uzerine-inziva-uzerine-lucius-annaeus-seneca-kitabi-191105-9786052951705",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.cimri.com/dunya-klasikleri/en-ucuz-bilgeligin-sarsilmazligi-uzerine-inziva-uzerine-hasan-ali-yucel-klasikler-dizisi-lucius-annaeus-seneca-fiyatlari,121203888",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitantik.com/product/Bilgenin-Sarsilmazligi-Uzerine-Inziva-Uzerine_1br9qfwlvdosxvb1rlm",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.angekitap.com/urun/bilgenin-sarsilmazligi-uzerine-inziva-uzerine-seneca/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.hepsiburada.com/hatira-kutusu-bilgenin-sarsilmazligi-uzerine-inziva-uzerine-hasan-ali-yucel-klasikleri-pm-HBC0000BMBAVW",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Bilgeligin-Sarsilmazligi-Uzerine-In-Clz/Felsefe/Bilgelik/urunno=0001723299001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Bilgenin Sarsılmazlığı Üzerine - İnziva Üzerine",
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "isbn": "9786052951705",
+        "translators": [
+          "C. Cengiz Çevik"
+        ],
+        "year": 2017
+      }
+    },
+    "metaphysikdergeschlechtsliebe": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.yapikrediyayinlari.com.tr/askin-metafizigi.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.com.tr/A%C5%9Fk%C4%B1n-Metafizi%C4%9Fi-Arthur-Schopenhauer/dp/9750845021",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/askin-metafizigi--168851",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/askin-metafizigi/506310.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pandora.com.tr/kitap/askin-metafizigi/170669",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.goodreads.com/work/editions/48686490-metaphysik-der-geschlechtsliebe",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.okurkitap.com/urun/askin-metafizigi-arthur-schopenhauer-9789750845024",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.imge.com.tr/kitap/askin-metafizigi-arthur-schopenhauer-9789750845024",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pelikankitabevi.com.tr/felsefe-kitaplari/yapi-kredi-yayinlari/askin-metafizigi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://isikkitabevi.com/kitap/store.php?id=234527",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/askin-metafizigi-395864",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Aşkın Metafiziği",
+        "publisher": "Yapı Kredi Yayınları",
+        "isbn": "9789750845024",
+        "translators": [
+          "Selahattin Hilav"
+        ],
+        "year": 2019
+      }
+    },
+    "fahrenheit451": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/fahrenheit-451/455877.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://katalog.btu.edu.tr/vufind/Record/120379/Description",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Fahrenheit-451/Ray-Bradbury/Edebiyat/Roman/Bilim-Kurgu/urunno=0001750151001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/fahrenheit-451-p-367120",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.ithakiyayingrubu.com/fahrenheit-451.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.ithakiyayingrubu.com/fahrenheit-451-70-yil-ozel-baskisi.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.co.uk/Fahrenheit-451-Ray-Bradbury/dp/6053757810",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.karahankitabevi.com/fahrenheit-451-9786053757818",
+            "type": "retailer"
+          },
+          {
+            "url": "https://catalog.koc.k12.tr/bib/61524",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Fahrenheit 451",
+        "publisher": "İthaki Yayınları",
+        "isbn": "9786053757818",
+        "translators": [
+          "Dost Körpe"
+        ],
+        "year": 2018
+      }
+    },
+    "howgoogleworks": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://timas.com.tr/google-nasil-yonetiliyor-ciltli-9786050819250",
+            "type": "publisher"
+          },
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/53739",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/google-nasil-yonetiliyor/375531.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/Google-Nas%C4%B1l-Y%C3%B6netiliyor-Eric-Schmidt/dp/6050819254",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Google-Nasil-Yonetiliyor/Eric-Schmidt/Egitim-Basvuru/Is-Ekonomi-Hukuk/Yonetim-Is-Gelistirme-Kalite/urunno=0000000664339",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.hepsiburada.com/google-nasil-yonetiliyor-eric-schmidt-pm-ktimas19250",
+            "type": "retailer"
+          },
+          {
+            "url": "https://webrazzi.com/2015/11/26/google-nasil-yonetiliyor-artik-turkce-10-kitap-hediye/",
+            "type": "official"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Google Nasıl Yönetiliyor?",
+        "publisher": "Timaş Yayınları",
+        "isbn": "9786050819250",
+        "translators": [
+          "Cem Özdemir"
+        ],
+        "year": 2015
+      }
+    },
+    "salesbible": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/satisin-kutsal-kitabi-satis-basarisi-icin-39-5-kural-jeffrey-gitomer-kitap15523850.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/satisin-kutsal-kitabi-jeffrey-gitomer-kitap18445170.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/satisin-kutsal-kitabi--23981",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.bkmkitap.com/satisin-kutsal-kitabi-satis-basarisi-icin-395-kural",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/Sat%C4%B1%C5%9F%C4%B1n-Kutsal-Kitab%C4%B1-Sat%C4%B1%C5%9F-Ba%C5%9Far%C4%B1s%C4%B1/dp/B07D2TMYTY",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.besirkitabevi.com.tr/kitap/satisin-kutsal-kitabi-satis-basarisi-icin-39-5-kural-jeffrey-gitomer-9799756347378",
+            "type": "retailer"
+          },
+          {
+            "url": "https://kidega.com/kitap/satisin-kutsal-kitabi-satis-basarisi-icin-39-5-kural-008082/detay",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pelikankitabevi.com.tr/ekonomi-pazarlama/mediacat-kitaplari/jeffrey-gitomer/satisin-kutsal-kitabi-satis-basarisi-icin-39-5-kural",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Satışın Kutsal Kitabı: Satış Başarısı İçin 39,5 Kural",
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9789756347379",
+        "translators": [
+          "Sibel Kaçamak"
+        ],
+        "year": 2004
+      }
+    },
+    "sellingisdead": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/bildigimiz-satisin-sonu/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlamahalkla-iliskiler/urunno=0000000212839",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/yazar/zeynep-yamanturk/36091.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/bildigimiz-satisin-sonu-yeni-pazar-kosullarinda-satis-kapatma-teknikleri-marc-t-miller-jason-m-sinkowitz-kitap40275685.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/B%C4%B0LD%C4%B0%C4%9E%C4%B0M%C4%B0Z-SATI%C5%9EIN-SONU-Kolektif/dp/B00A7HRQEE",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.com.be/Bildigimiz-Satisin-Sonu-Kosullarinda-Teknikleri/dp/B00A7HRQEE",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.hepsiburada.com/bildigimiz-satisin-sonu-pm-kmediacat161",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Bildiğimiz Satışın Sonu",
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9789944383059",
+        "translators": [],
+        "year": 2006
+      }
+    },
+    "stratejikyonetimveisletmepolitikasi": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/stratejik-yonetim-ve-isletme-politikasi--prof-dr-erol-eren/11671.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/Stratejik-Yonetim-Ve-Isletme-Politikasi/Egitim-Basvuru/Is-Ekonomi-Hukuk/Yonetim-Is-Gelistirme-Kalite/urunno=0000000444159",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/stratejik-yonetim-ve-isletme-politikasi-8-baski-erol-eren-kitap23687898.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.etu.edu.tr/files/dosyalar/2017/12/05/ae3d7eb4419e7a993b2d656bdd9041b2.pdf",
+            "type": "official"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://palmekitabevi.com/Stratejik-Y%C3%B6netim-ve-%C4%B0%C5%9Fletme-Politikas%C4%B1-3",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pelikankitabevi.com.tr/akademik/beta-yayincilik/erol-eren/stratejik-yonetim-ve-isletme-politikasi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.gazikitabevi.com.tr/stratejik-yonetim-ve-isletme-politikasi-4216",
+            "type": "retailer"
+          },
+          {
+            "url": "https://tamadres.com/stratejik-yonetim-ve-isletme-politikasi-erol-eren-ata-ozdemirci-kitabi-167431-9786052421925",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.researchgate.net/publication/327606150_Stratejik_Yonetim_ve_Isletme_Politikasi",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
+    },
+    "authenticleadership": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/ozgun-liderlik-duygusal-zeka--145299",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.pandora.com.tr/kitap/duygusal-zeka-ozgun-liderlik/675734",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://optimistkitap.com/kitap/ozgun-liderlik/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.com.tr/%C3%96zg%C3%BCn-Liderlik-Harvard-Business-Review/dp/6052261714",
+            "type": "retailer"
+          },
+          {
+            "url": "https://optimistkitap.com/kategori/kitaplarimiz/harvard-duygusal-zeka-serisi/",
+            "type": "publisher"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Özgün Liderlik",
+        "publisher": "Optimist Kitap",
+        "isbn": "9786052261712",
+        "translators": [
+          "Levent Göktem"
+        ],
+        "year": 2019
+      }
+    },
+    "eccehomo": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/28290",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/ecco-homo-kisi-nasil-kendisi-olur-friedrich-nietzsche-kitap44305316.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/ecce-homo-kisi-nasil-kendisi-olur/53182.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://katalog.hacettepe.edu.tr/client/en_US/default/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:98661/ada",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://saykitap.com/urun/ecce-homo-kisi-nasil-kendisi-olur/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.com.tr/Ecce-Homo-Ki%C5%9Fi-Nas%C4%B1l-Kendisi/dp/9754684162",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/ecce-homo--132279",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.trendyol.com/say-yayinlari/ecce-homo-kisi-nasil-kendisi-olur-p-3169313",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Ecce Homo: Kişi Nasıl Kendisi Olur",
+        "publisher": "Say Yayınları",
+        "isbn": "9789754684162",
+        "translators": [
+          "İsmet Zeki Eyüboğlu"
+        ]
+      }
+    },
+    "richestmaninbabylon": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/babilin-en-zengin-adami/241595.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/babilin-en-zengin-adami--4505",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.nl/-/en/George-S-Clason/dp/9944823082",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nobelkitap.com/babil-in-en-zengin-adami-32090.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://turkkitap.de/babil_in_en_zengin_adami/id/120/13661",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Babil'in En Zengin Adamı",
+        "publisher": "Epsilon Yayınevi",
+        "isbn": "9789944823081",
+        "translators": [
+          "A. Emir Örendil"
+        ],
+        "year": 2010
+      }
+    },
+    "embracechangeforsuccess": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/basari-icin-degisimi-kucaklayin/708778.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/dale-carnegie-basari-serisi-5-kitap-takim/707186.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hepsiburada.com/basari-icin-degisimi-kucaklayin-dale-carnegie-pm-HBC000023IJYN",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.babil.com/basari-icin-degisimi-kucaklayin-kitabi-dale-carnegie",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.salonyayinlari.com/dale-carnegie-basari-serisi",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.idefix.com/dale-carnegie-basari-serisi-seti-5-kitap-takim-p-5058788",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Başarı İçin Değişimi Kucaklayın",
+        "publisher": "Salon Yayınları",
+        "isbn": "9786257336239",
+        "translators": [
+          "İbrahim Şener"
+        ],
+        "year": 2022
+      }
+    },
+    "socialintelligence": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.idefix.com/sosyal-zeka-insan-iliskilerin-yeni-bilimi-p-203453",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/yazar/daniel-goleman/2741.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://catalog.tedu.edu.tr/client/rss/hitlist/defaulttr/qu=Goleman%2C+Daniel+author",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/Sosyal-Zeka-%C4%B0nsan-%C4%B0li%C5%9Fkilerinin-Bilimi/dp/9754343306",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.co.uk/Sosyal-Zeka-Daniel-Goleman/dp/9754343306",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.caglayan.com/urundetay/545350/Sosyal-Zeka-Daniel-Goleman-9789754343304",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.mardinlife.com/kitap/sosyal-zeka-daniel-goleman-kitap-ozeti-konusu-ve-incelemesi",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://turuz.com/storage/her_konu-2019-8/8315-Sosyal_Zeka-Insan_Ilishgilerin_Yeni_Bilimi-Daniel_Goleman-2006-409s.pdf",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Sosyal Zeka",
+        "publisher": "Varlık Yayınları",
+        "isbn": "9789754343304",
+        "translators": [
+          "Osman Çetin Deniztekin"
+        ],
+        "year": 2007
+      }
+    },
+    "butunsiirleri": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ci.nii.ac.jp/ncid/BA91772225",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/butun-siirleri--167658",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.dr.com.tr/ekitap/butun-siirleri-orhan-veli",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.yapikrediyayinlari.com.tr/butun-siirleri-orhan-veli-kanik.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.amazon.com.tr/B%C3%BCt%C3%BCn-%C5%9Eiirleri-Orhan-Veli-Kan%C4%B1k/dp/9750805283",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.co.uk/B%C3%BCt%C3%BCn-%C5%9Eiirleri-Orhan-Veli-Kan%C4%B1k/dp/9750805283",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/orhan-veli-butun-siirleri",
+            "type": "retailer"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
+    },
+    "speedreading": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/hizli-okuma--16330",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/53800",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/hizli-okuma-tony-buzan-kitap48364271.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/H%C4%B1zl%C4%B1-Okuma-Tony-Buzan/dp/9753169787",
+            "type": "retailer"
+          },
+          {
+            "url": "https://tarama.beykoz.edu.tr/cgi-bin/koha/opac-detail.pl?biblionumber=598&shelfbrowse_itemnumber=921",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapsec.com/Products/Hizli-Okuma-Tony-Buzan-Alfa-Yayinlari-378020.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/hizli-okuma-158576",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hızlı Okuma",
+        "publisher": "Alfa Yayınları",
+        "isbn": "9789753169783",
+        "translators": [
+          "Hür Güldü"
+        ]
+      }
+    },
+    "100mindpower": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.goodreads.com/work/editions/6989814-100-d-nce-g-c-d-nce-g-c-n-z-kullanarak-hayat-n-z-y-nlendirmeyi",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/yayinevi/akasa-yayinlari/8.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/author/show/6863200.Semra_Ayanba_",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.pandora.com.tr/kitap/-100-dusunce-gucu-dusunce-gucunuzu-kullanarak-hayatinizi-yonlendirmeyi-ogrenin/7684",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.com/D%C3%BCs%C3%BCnce-Ensign-Addington-Semra-Ayanbasi/dp/9756793910",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitantik.com/product/100-Dusunce-Gucu-Yazar-Jack-Ensign-Addington-Cevirmen-Semra-Ayanbasi-Yayinevi-Akasa-Yayin_1br9qfwlrq6agkp1dm0",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/Kitap/100-Dusunce-Gucu/Egitim-Basvuru/Kisisel-Gelisim/urunno=0000000020524",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapsec.com/Products/Yuzde-100-Dusunce-Gucu-Psikojenez-Yolu-Akasa-Yayinlari-252748.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "%100 Düşünce Gücü: Düşünce Gücünüzü Kullanarak Hayatınızı Yönlendirmeyi Öğrenin",
+        "publisher": "Akaşa Yayınları",
+        "isbn": "9789756793916",
+        "translators": [
+          "Semra Ayanbaşı"
+        ]
+      }
+    },
+    "massenpsychologieundichanalyse": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/ekitap/kitle-psikolojisi-ve-benlik-analizi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/kitle-psikolojisi-ve-ego-analizi-p-362764",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/kitle-psikolojisi--190189/digerBaskilar",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-raf-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.imge.com.tr/urun/kitle-psikolojisi-ve-benlik-analizi-sigmund-freud-9789750758652",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.pandora.com.tr/kitap/kitle-psikolojisi-ve-benlik-analizi/846997",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapsec.com/Products/Kitle-Psikolojisi-ve-Benlik-Analizi-Sigmund-Freud-Can-Yayinlari-800804.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.canyayinlari.com/sigmund-freud",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.kitantik.com/product/Kitle-Psikolojisi-ve-Benlik-Analizi_1br9qfwlfvuv9qh1um1",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Kitle Psikolojisi ve Benlik Analizi",
+        "publisher": "Can Yayınları",
+        "isbn": "9789750758652",
+        "translators": [
+          "Saffet Emrem"
+        ],
+        "year": 2023
+      }
     }
   }
 }
