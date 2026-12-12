@@ -24982,6 +24982,11 @@
           "pages": 302,
           "sourceUrl": "https://openlibrary.org/isbn/9780393052763",
           "sourceName": "Open Library"
+        },
+        "9786255634917": {
+          "pages": 380,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatta-kalmak-kim-yasar-kim-olur-neden/774088.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -30827,7 +30832,14 @@
       ],
       "groupIds": [
         "ft:1"
-      ]
+      ],
+      "pageCounts": {
+        "9786050849257": {
+          "pages": 368,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/huawei-cinin-en-guclu-sirketinin-gizli-tarihi/718366.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "howprogressends",
@@ -32607,7 +32619,14 @@
       ],
       "groupIds": [
         "ft:3"
-      ]
+      ],
+      "pageCounts": {
+        "9786255813107": {
+          "pages": 372,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hata-yap-dogru-yap/772288.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "cobaltred",
@@ -37425,6 +37444,11 @@
           "pages": 368,
           "sourceUrl": "https://openlibrary.org/isbn/9781250185969",
           "sourceName": "Open Library"
+        },
+        "9786057739452": {
+          "pages": 448,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/cilgin-fikirler-savaslar-kazandiran-hastaliklari-iyilestiren-ve-sektorleri-donusturen-cilginca-fikirleri-beslemenin-yollari/550343.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -37625,7 +37649,14 @@
       ],
       "groupIds": [
         "ft:7"
-      ]
+      ],
+      "pageCounts": {
+        "9786257631433": {
+          "pages": 336,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/dokuz-dunya-devi-teknoloji-devleri-ve-onlarin-dusunen-makineleri-insanligi-nasil-tahrip-edebilir/592714.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "badblood",
@@ -39436,7 +39467,14 @@
       ],
       "groupIds": [
         "ft:9"
-      ]
+      ],
+      "pageCounts": {
+        "9786050950236": {
+          "pages": 296,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/yenile/455326.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "movefastandbreakthings",
@@ -39583,7 +39621,14 @@
       ],
       "groupIds": [
         "ft:9"
-      ]
+      ],
+      "pageCounts": {
+        "9789757004769": {
+          "pages": 500,
+          "sourceUrl": "https://openlibrary.org/isbn/9789757004769",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "driverinthedriverlesscar",
@@ -39912,7 +39957,14 @@
       ],
       "groupIds": [
         "ft:10"
-      ]
+      ],
+      "pageCounts": {
+        "9786050942224": {
+          "pages": 312,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/alibaba-jack-manin-evi/425247.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "makersandtakers",
@@ -41475,7 +41527,14 @@
       ],
       "groupIds": [
         "ft:11"
-      ]
+      ],
+      "pageCounts": {
+        "9786257232333": {
+          "pages": 260,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/liderlik-efsaneler-ve-gercekler/622944.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "phishingforphools",
@@ -42469,7 +42528,14 @@
       ],
       "groupIds": [
         "ft:12"
-      ]
+      ],
+      "pageCounts": {
+        "9786052116302": {
+          "pages": 472,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kirilgan-tasarim-bankacilik-krizleri-ve-kredi-kitliginin-siyasi-kokenleri/457201.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "gdp",
@@ -42836,7 +42902,14 @@
       "groupIds": [
         "ft:12",
         "entrepreneurship-curriculum:operations"
-      ]
+      ],
+      "pageCounts": {
+        "9786050967296": {
+          "pages": 304,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/zor-seyler-hakkinda-her-sey/520008.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "innovators",
@@ -43147,7 +43220,14 @@
       ],
       "groupIds": [
         "ft:13"
-      ]
+      ],
+      "pageCounts": {
+        "9786058597013": {
+          "pages": 240,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-veri-yasama-calisma-ve-dusunme-seklimizi-donusturecek-bir-devrim/306144.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "leanin",
@@ -43553,7 +43633,14 @@
       ],
       "groupIds": [
         "ft:13"
-      ]
+      ],
+      "pageCounts": {
+        "9786058651876": {
+          "pages": 368,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/vermek-ve-almak/340857.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "howasiaworks",
@@ -43750,7 +43837,14 @@
       ],
       "groupIds": [
         "ft:13"
-      ]
+      ],
+      "pageCounts": {
+        "9786053123040": {
+          "pages": 293,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kitlik-cok-aza-sahip-olmanin-baska-anlamlari/525284.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "endofcompetitiveadvantage",
@@ -43835,7 +43929,14 @@
       ],
       "groupIds": [
         "ft:13"
-      ]
+      ],
+      "pageCounts": {
+        "9786055090333": {
+          "pages": 200,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/rekabet-avantajinin-sonu/333663.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "endofpower",
@@ -44407,7 +44508,14 @@
       ],
       "groupIds": [
         "ft:14"
-      ]
+      ],
+      "pageCounts": {
+        "9786059305006": {
+          "pages": 304,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/paranin-satin-alamayacagi-seyler/384333.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "whynationsfail",
@@ -44655,7 +44763,14 @@
       ],
       "groupIds": [
         "ft:14"
-      ]
+      ],
+      "pageCounts": {
+        "9786054538973": {
+          "pages": 397,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/bolluk-gelecek-cok-daha-guzel-olacak/307775.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "americanicon",
@@ -44853,7 +44968,14 @@
       ],
       "groupIds": [
         "ft:14"
-      ]
+      ],
+      "pageCounts": {
+        "9786055090371": {
+          "pages": 248,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/gelecegi-uretenler/341108.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "octopus",
@@ -45693,7 +45815,14 @@
       ],
       "groupIds": [
         "ft:15"
-      ]
+      ],
+      "pageCounts": {
+        "9786053221807": {
+          "pages": 830,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/enerjinin-gelecegi-2-cilt/352239.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "triumphofthecity",
@@ -46045,7 +46174,14 @@
       ],
       "groupIds": [
         "ft:15"
-      ]
+      ],
+      "pageCounts": {
+        "9789752116290": {
+          "pages": 656,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-dusunenler-ekonomi-dehalarinin-oykuleri/293372.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "noangel",
@@ -46542,7 +46678,14 @@
       ],
       "groupIds": [
         "ft:16"
-      ]
+      ],
+      "pageCounts": {
+        "9786257191142": {
+          "pages": 346,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-acik-kiyamet-carkinin-icinde/248395.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "facebookeffect",
@@ -47150,7 +47293,14 @@
       ],
       "groupIds": [
         "ft:16"
-      ]
+      ],
+      "pageCounts": {
+        "9786054787005": {
+          "pages": 400,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/akilci-iyimser-refahin-evrimi/315034.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "unionatlantic",
@@ -47292,7 +47442,14 @@
       ],
       "groupIds": [
         "ft:16"
-      ]
+      ],
+      "pageCounts": {
+        "9786055655792": {
+          "pages": 366,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/cozum-bulma-sanati/254157.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "lordsoffinance",
@@ -47436,7 +47593,14 @@
       ],
       "groupIds": [
         "ft:17"
-      ]
+      ],
+      "pageCounts": {
+        "9786059248464": {
+          "pages": 248,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hayvansal-guduler/143088.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "goodvalue",
@@ -48742,7 +48906,14 @@
       ],
       "groupIds": [
         "ft:18"
-      ]
+      ],
+      "pageCounts": {
+        "9786055655167": {
+          "pages": 282,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/herkes-orgut-internet-gruplarinin-gucu/144121.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "nudge",
@@ -49204,7 +49375,14 @@
       ],
       "groupIds": [
         "ft:18"
-      ]
+      ],
+      "pageCounts": {
+        "9786055655150": {
+          "pages": 296,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/harvard-business-schoolda-size-ne-ogretirler-kapitalizmin-mutfaginda-gecirdigim-iki-yil/142528.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "winnertakesall",
@@ -49547,7 +49725,14 @@
       ],
       "groupIds": [
         "ft:19"
-      ]
+      ],
+      "pageCounts": {
+        "9789754344141": {
+          "pages": 511,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/siyah-kugu-olasiliksiz-gorunenin-etkisi/114313.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "wikinomics",
@@ -49952,7 +50137,14 @@
       ],
       "groupIds": [
         "ft:19"
-      ]
+      ],
+      "pageCounts": {
+        "9786051110349": {
+          "pages": 208,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/zenginistan/123716.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "cultoftheamateur",
@@ -50147,7 +50339,14 @@
       ],
       "groupIds": [
         "ft:19"
-      ]
+      ],
+      "pageCounts": {
+        "9789756589953": {
+          "pages": 280,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/yonetimin-gelecegi-ciltli/108586.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "nwecametotheend",
@@ -50240,7 +50439,14 @@
       ],
       "groupIds": [
         "ft:19"
-      ]
+      ],
+      "pageCounts": {
+        "9786055903008": {
+          "pages": 416,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/ve-isimiz-bitti/112117.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "chinashakestheworld",
@@ -50378,7 +50584,14 @@
       ],
       "groupIds": [
         "ft:20"
-      ]
+      ],
+      "pageCounts": {
+        "9789756110140": {
+          "pages": 284,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kucuk-devler/104260.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "box",
@@ -50525,7 +50738,14 @@
       ],
       "groupIds": [
         "ft:20"
-      ]
+      ],
+      "pageCounts": {
+        "9789944186537": {
+          "pages": 248,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/uzun-kuyruk/104953.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "walmarteffect",
@@ -50631,7 +50851,14 @@
       ],
       "groupIds": [
         "ft:20"
-      ]
+      ],
+      "pageCounts": {
+        "9789758461714": {
+          "pages": 312,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/walmart-etkisi/98508.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "futureshop",
@@ -50777,7 +51004,14 @@
       ],
       "groupIds": [
         "ft:20"
-      ]
+      ],
+      "pageCounts": {
+        "9786257191081": {
+          "pages": 400,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hedge-cambazlari/561095.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "myselfandothermoreimportantmatters",
@@ -51228,7 +51462,14 @@
       ],
       "groupIds": [
         "ft:21"
-      ]
+      ],
+      "pageCounts": {
+        "9789757004509": {
+          "pages": 470,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/dunya-duzduryirmi-birinci-yuzyilin-kisa-tarihi/78433.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "disneywar",
@@ -51422,7 +51663,14 @@
       ],
       "groupIds": [
         "ft:21"
-      ]
+      ],
+      "pageCounts": {
+        "9789757004516": {
+          "pages": 244,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/gorunmeyen-ekonomi-dunya-gercekte-nasil-isliyor/83169.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "search",
@@ -51519,7 +51767,14 @@
       ],
       "groupIds": [
         "ft:21"
-      ]
+      ],
+      "pageCounts": {
+        "9789944326148": {
+          "pages": 320,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/googlein-buyulu-oykusu/85965.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "travelsofatshirtintheglobaleconomy",
@@ -51660,7 +51915,14 @@
       ],
       "groupIds": [
         "ft:21"
-      ]
+      ],
+      "pageCounts": {
+        "9789759174286": {
+          "pages": 116,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/merhaba-tembellik/79594.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "chinainc",
@@ -53952,6 +54214,11 @@
           "pages": 416,
           "sourceUrl": "https://openlibrary.org/isbn/9780787984915",
           "sourceName": "Open Library"
+        },
+        "9786054584451": {
+          "pages": 372,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/olaganustu-liderlik-sirketlerde-buyuk-isler-basarmak/337857.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -54161,6 +54428,11 @@
           "pages": 704,
           "sourceUrl": "https://openlibrary.org/isbn/9780060937386",
           "sourceName": "Open Library"
+        },
+        "9789757701415": {
+          "pages": 392,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/sirketinizin-kaderini-degistirin/31616.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -54327,6 +54599,11 @@
           "pages": 272,
           "sourceUrl": "https://openlibrary.org/isbn/9780738206714",
           "sourceName": "Open Library"
+        },
+        "9789944383707": {
+          "pages": 262,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hikayenin-gucu/106635.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -54691,6 +54968,11 @@
           "pages": 292,
           "sourceUrl": "https://openlibrary.org/isbn/9780060523800",
           "sourceName": "Open Library"
+        },
+        "9789752104419": {
+          "pages": 422,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kim-demis-filler-dans-edemez/58947.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -55008,6 +55290,11 @@
           "pages": 246,
           "sourceUrl": "https://openlibrary.org/isbn/9780071359160",
           "sourceName": "Open Library"
+        },
+        "9786054584376": {
+          "pages": 256,
+          "sourceUrl": "https://openlibrary.org/isbn/9786054584376",
+          "sourceName": "Open Library"
         }
       }
     },
@@ -55265,6 +55552,11 @@
           "pages": 178,
           "sourceUrl": "https://openlibrary.org/isbn/9780321426772",
           "sourceName": "Open Library"
+        },
+        "9789753224802": {
+          "pages": 192,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/zak-basarili-markalarin-1-numarali-stratejisi/103619.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -55510,6 +55802,11 @@
           "pages": 192,
           "sourceUrl": "https://openlibrary.org/isbn/9780786865956",
           "sourceName": "Open Library"
+        },
+        "9789758823376": {
+          "pages": 149,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/yagmurcu-olmaya-giden-yol/60240.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -55618,6 +55915,11 @@
           "pages": 320,
           "sourceUrl": "https://openlibrary.org/isbn/9781416595243",
           "sourceName": "Open Library"
+        },
+        "9786054538171": {
+          "pages": 357,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/neden-satin-aliriz/266723.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -56043,6 +56345,11 @@
           "pages": 220,
           "sourceUrl": "https://openlibrary.org/isbn/9781885167606",
           "sourceName": "Open Library"
+        },
+        "9789753224390": {
+          "pages": 216,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/satisin-kucuk-kirmizi-kitabi/84497.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -56380,6 +56687,11 @@
           "pages": 322,
           "sourceUrl": "https://openlibrary.org/isbn/9780875846514",
           "sourceName": "Open Library"
+        },
+        "9786051032863": {
+          "pages": 392,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/blanced-scorecard-sirket-stratejisini-eyleme-donusturmek/373845.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -56478,6 +56790,11 @@
           "pages": 141,
           "sourceUrl": "https://openlibrary.org/isbn/9780609608395",
           "sourceName": "Open Library"
+        },
+        "9789944326094": {
+          "pages": 160,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/ceo-sirlari/83096.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -57363,6 +57680,11 @@
           "pages": 588,
           "sourceUrl": "https://openlibrary.org/isbn/9780307720740",
           "sourceName": "Open Library"
+        },
+        "9789758651542": {
+          "pages": 447,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/richard-branson/68030.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -57872,6 +58194,11 @@
           "pages": 480,
           "sourceUrl": "https://openlibrary.org/isbn/9781591846604",
           "sourceName": "Open Library"
+        },
+        "9789758535392": {
+          "pages": 588,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/gumus-kursun-enronun-inanilmaz-yukselisi-ve-onlenemeyen-cokusu/65269.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -58354,6 +58681,11 @@
           "pages": 232,
           "sourceUrl": "https://openlibrary.org/isbn/9780446674553",
           "sourceName": "Open Library"
+        },
+        "9786054188208": {
+          "pages": 280,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/beyninizi-kamcilayin/136553.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -58450,6 +58782,11 @@
           "pages": 224,
           "sourceUrl": "https://openlibrary.org/isbn/9780142001103",
           "sourceName": "Open Library"
+        },
+        "9786054538706": {
+          "pages": 236,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/yasam-sanatinda-ustalasmak-donusum-icin-hayat-dersleri/290886.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -58554,6 +58891,11 @@
           "pages": 394,
           "sourceUrl": "https://openlibrary.org/isbn/9781580087735",
           "sourceName": "Open Library"
+        },
+        "9786059702102": {
+          "pages": 488,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/dahilerin-oynadigi-oyunlar/393850.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -58828,6 +59170,11 @@
           "pages": 320,
           "sourceUrl": "https://openlibrary.org/isbn/9780385503860",
           "sourceName": "Open Library"
+        },
+        "9789754343717": {
+          "pages": 304,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kitlelerin-bilgeligi/141969.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -62246,6 +62593,11 @@
           "pages": 260,
           "sourceUrl": "https://openlibrary.org/isbn/9781422187395",
           "sourceName": "Open Library"
+        },
+        "9786056825149": {
+          "pages": 320,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kazanmak-icin-oynamak-strateji-nasil-yaratilir-ve-uygulanir/580333.html",
+          "sourceName": "kitapyurdu.com"
         }
       }
     },
@@ -74964,7 +75316,14 @@
       ],
       "groupIds": [
         "kitaps-P:P.2 — Klasik çocuk edebiyatı"
-      ]
+      ],
+      "pageCounts": {
+        "9786053329947": {
+          "pages": 96,
+          "sourceUrl": "https://openlibrary.org/isbn/9786053329947",
+          "sourceName": "Open Library"
+        }
+      }
     },
     {
       "id": "defineadasicocukuyarlamasi",
@@ -77320,7 +77679,14 @@
       ],
       "groupIds": [
         "entrepreneurship-curriculum:customer"
-      ]
+      ],
+      "pageCounts": {
+        "9786052202029": {
+          "pages": 365,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/disciplined-entrepreneurship-basarili-startup-icin-24-adim/381887.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "businessmodelgeneration",
@@ -86027,7 +86393,14 @@
       ],
       "groupIds": [
         "temel-kutuphane:8-10"
-      ]
+      ],
+      "pageCounts": {
+        "9786054435456": {
+          "pages": 176,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "railwaychildren",
@@ -95145,7 +95518,14 @@
       ],
       "groupIds": [
         "ozgun-kaynaklar:farkindalik"
-      ]
+      ],
+      "pageCounts": {
+        "9786254434044": {
+          "pages": 592,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/mindfulnessin-iyilestirici-gucu/589169.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "mcmindfulness",
@@ -96458,7 +96838,14 @@
       ],
       "groupIds": [
         "yonetim-kuruculari:nasil-yonetilir"
-      ]
+      ],
+      "pageCounts": {
+        "9786253740016": {
+          "pages": 168,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/islik-yonetimi/680244.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "wirtschaftundgesellschaft",
@@ -96578,7 +96965,14 @@
       ],
       "groupIds": [
         "yonetim-kuruculari:otorite"
-      ]
+      ],
+      "pageCounts": {
+        "9786059931427": {
+          "pages": 1646,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "dieprotestantischeethikunddergeistdeskapitalismus",
@@ -97210,7 +97604,14 @@
       ],
       "groupIds": [
         "yonetim-kuruculari:kultur"
-      ]
+      ],
+      "pageCounts": {
+        "9789757004608": {
+          "pages": 520,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/kucuk-ama-onemli-seyler-mukemmele-ulasmanin-163-yolu/243321.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "finansciolmayanlaricinfinans",
@@ -98319,7 +98720,14 @@
       ],
       "groupIds": [
         "yoneticinin-okuma-alanlari:sosyoloji"
-      ]
+      ],
+      "pageCounts": {
+        "9786057017574": {
+          "pages": 306,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/sosyolojik-tahayyul/628637.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "interpretationofcultures",
@@ -102817,7 +103225,14 @@
       ],
       "groupIds": [
         "sedat-peker-videolari:trevanian"
-      ]
+      ],
+      "pageCounts": {
+        "9789753904155": {
+          "pages": 304,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hesaplasma/9295.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "incidentattwentymile",
@@ -103701,7 +104116,14 @@
       ],
       "groupIds": [
         "yonetici-icin-stoacilik:oncelik"
-      ]
+      ],
+      "pageCounts": {
+        "9786258123111": {
+          "pages": 138,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/ofke-uzerine/627064.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "howtobeastoic",
@@ -103812,7 +104234,14 @@
       ],
       "groupIds": [
         "yonetici-icin-stoacilik:aciklayici"
-      ]
+      ],
+      "pageCounts": {
+        "9786254106569": {
+          "pages": 256,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/755744.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "ongrandstrategy",
