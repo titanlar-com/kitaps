@@ -33472,7 +33472,7 @@
     {
       "id": "abundance-peterdiamandisstevenkotler",
       "title": "Abundance",
-      "titleTr": "",
+      "titleTr": "Bolluk: Gelecek Çok Daha Güzel Olacak",
       "author": "Peter Diamandis, Steven Kotler",
       "aliases": [],
       "years": [
@@ -33510,6 +33510,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=Diamandis%2C+Peter+H.&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/bolluk-gelecek-cok-daha-guzel-olacak/307775.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Bolluk+Diamandis",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Bolluk: Gelecek Çok Daha Güzel Olacak",
+          "publisher": "Optimist Kitap",
+          "isbn": "9786054538973",
+          "translators": [
+            "Ümit Şensoy"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Free Press",
@@ -35838,7 +35875,7 @@
     {
       "id": "whatworks-hamishmcrae",
       "title": "What Works",
-      "titleTr": "",
+      "titleTr": "Çözüm Bulma Sanatı: Dünyanın En İyi Kuruluş ve Topluluklarının Sırları",
       "author": "Hamish McRae",
       "aliases": [],
       "years": [
@@ -35876,6 +35913,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=McRae%2C+Hamish&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/cozum-bulma-sanati/254157.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=%C3%87%C3%B6z%C3%BCm+Bulma+Sanat%C4%B1+McRae",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Çözüm Bulma Sanatı: Dünyanın En İyi Kuruluş ve Topluluklarının Sırları",
+          "publisher": "Optimist Kitap",
+          "isbn": "9786055655792",
+          "translators": [
+            "Elif Özsayar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "HarperPress",
@@ -37635,7 +37709,7 @@
     {
       "id": "whattheyteachyouatharvardbusinessschool",
       "title": "What They Teach You at Harvard Business School",
-      "titleTr": "",
+      "titleTr": "Harvard Business School'da Size Ne Öğretirler? Kapitalizmin Mutfağında Geçirdiğim İki Yıl",
       "author": "Philip Delves Broughton",
       "aliases": [],
       "years": [
@@ -37672,6 +37746,44 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=Broughton%2C+Philip+Delves&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/harvard-business-schoolda-size-ne-ogretirler-kapitalizmin-mutfaginda-gecirdigim-iki-yil/142528.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/harvard-business-school-da-size-ne-ogretirler-philip-delves-broughton-kitap45134529.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Harvard Business School'da Size Ne Öğretirler? Kapitalizmin Mutfağında Geçirdiğim İki Yıl",
+          "publisher": "Optimist Kitap",
+          "isbn": "9786055655150",
+          "translators": [
+            "Pınar Şiraz",
+            "Ümit Şensoy"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Penguin Press",
@@ -42579,7 +42691,7 @@
     {
       "id": "whosayselephantscantdance",
       "title": "Who Says Elephants Can’t Dance?",
-      "titleTr": "",
+      "titleTr": "Kim Demiş Filler Dans Edemez",
       "author": "Louis V. Gerstner, Jr.",
       "aliases": [],
       "years": [
@@ -42629,6 +42741,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=Gerstner%2C+Louis+V.&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/kim-demis-filler-dans-edemez/58947.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Kim+Demi%C5%9F+Filler+Dans+Edemez",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Kim Demiş Filler Dans Edemez",
+          "publisher": "Altın Kitaplar",
+          "isbn": "9789752104419",
+          "translators": [
+            "Füsun Doruker"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "HarperBusiness",
@@ -44125,7 +44274,7 @@
     {
       "id": "whattheceowantsyoutoknow",
       "title": "What The CEO Wants You To Know",
-      "titleTr": "",
+      "titleTr": "CEO Sırları",
       "author": "Ram Charan",
       "aliases": [],
       "years": [
@@ -44164,6 +44313,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=What+the+CEO+wants+you+to+know&tokat_search_field=2&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/ceo-sirlari/83096.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/ceo-sirlari-en-iyi-ceo-larin-sizden-bilmenizi-istedikleri-temel-bilgiler-ram-charan-kitap39712191.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "CEO Sırları",
+          "publisher": "Pegasus Yayınları",
+          "isbn": "9789944326094",
+          "translators": [
+            "İlhan Kaya"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Crown Business",
@@ -46305,7 +46491,7 @@
     {
       "id": "wisdomofcrowds",
       "title": "The Wisdom of Crowds",
-      "titleTr": "",
+      "titleTr": "Kitlelerin Bilgeliği",
       "author": "James Surowiecki",
       "aliases": [],
       "years": [
@@ -46342,6 +46528,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=Surowiecki%2C+James&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/kitlelerin-bilgeligi/141969.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.bkmkitap.com/arama?q=Kitlelerin+Bilgeli%C4%9Fi",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Kitlelerin Bilgeliği",
+          "publisher": "Varlık Yayınları",
+          "isbn": "9789754343717",
+          "translators": [
+            "Osman Deniztekin"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Doubleday",
@@ -83798,9 +84021,11 @@
     {
       "id": "wirtschaftundgesellschaft",
       "title": "Wirtschaft und Gesellschaft",
-      "titleTr": "",
+      "titleTr": "Ekonomi ve Toplum",
       "author": "Max Weber",
-      "aliases": [],
+      "aliases": [
+        "Ekonomi ve Toplum"
+      ],
       "years": [
         1922
       ],
@@ -83830,8 +84055,78 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "de",
-      "sourceIssue": {
-        "note": "Türkçe baskı adayı: Ekonomi ve Toplum, 1. cilt (Runik Kitap, çeviren Latif Boyacı, ISBN 9786257513999). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı. Kısa bir giriş için aynı kümedeki Bürokrasi ve Otorite seçkisine bakılabilir."
+      "verifiedEdition": {
+        "title": "Ekonomi ve Toplum",
+        "isbn": "9786059931427",
+        "publisher": "Yarın Yayıncılık",
+        "translators": [
+          "Latif Boyacı"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.nadirkitap.com/ekonomi-ve-toplum-max-weber-kitap46148682.html",
+        "secondSourceType": "retailer",
+        "note": "kitapyurdu.com ve nadirkitap.com bu çeviriyi gösteriyor. ISBN 9786059931427. Yayınevi: Yarın Yayıncılık. Çevirmen: Latif Boyacı. Kitap iki cilttir.",
+        "checkedAt": "2026-12-12",
+        "basis": "two-stage check"
+      },
+      "cover": {
+        "src": "covers/founders-wirtschaftundgesellschaft-tr.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:178466",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Ekonomi ve Toplum",
+        "author": "Max Weber",
+        "publisher": "Yarın Yayıncılık",
+        "isbn": "9786059931427",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=9786059931427&tokat_search_field=4&language%5b%5d=&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/index.php?cwid=3&keyword=Ekonomi+ve+toplum+Weber&tokat_search_field=2&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/ekonomi-ve-toplum-max-weber-kitap46148682.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Ekonomi+ve+Toplum+Max+Weber",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Ekonomi ve Toplum",
+          "publisher": "Yarın Yayıncılık",
+          "isbn": "9786059931427",
+          "translators": [
+            "Latif Boyacı"
+          ]
+        }
       },
       "originalPublisher": "J. C. B. Mohr (Paul Siebeck)",
       "originalTitle": "Wirtschaft und Gesellschaft",

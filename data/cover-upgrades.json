@@ -10261,6 +10261,22 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/founders-wirtschaftundgesellschaft-tr.jpg": {
+   "bookId": "wirtschaftundgesellschaft",
+   "from": {
+    "width": 400,
+    "effective": 400,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:178466/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/manager-akillikararlaricinstratejikdusunmeyontemleri.jpg": {
    "bookId": "intelligentthinking",
    "from": {

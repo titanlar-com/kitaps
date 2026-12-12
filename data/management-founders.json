@@ -283,7 +283,35 @@
    ],
    "reason": "Modern bürokrasinin, meşru otoritenin, hiyerarşinin ve rasyonel örgütlenmenin toplumsal temellerini açıklar.",
    "year": 1922,
-   "issue": "Türkçe baskı adayı: Ekonomi ve Toplum, 1. cilt (Runik Kitap, çeviren Latif Boyacı, ISBN 9786257513999). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı. Kısa bir giriş için aynı kümedeki Bürokrasi ve Otorite seçkisine bakılabilir."
+   "titleTr": "Ekonomi ve Toplum",
+   "edition": {
+    "title": "Ekonomi ve Toplum",
+    "isbn": "9786059931427",
+    "publisher": "Yarın Yayıncılık",
+    "translators": [
+     "Latif Boyacı"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/ekonomi-ve-toplum-max-weber-kitap46148682.html",
+    "secondSourceType": "retailer",
+    "note": "kitapyurdu.com ve nadirkitap.com bu çeviriyi gösteriyor. ISBN 9786059931427. Yayınevi: Yarın Yayıncılık. Çevirmen: Latif Boyacı. Kitap iki cilttir.",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check"
+   },
+   "cover": {
+    "src": "covers/founders-wirtschaftundgesellschaft-tr.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:178466",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ekonomi-ve-toplum-2-cilt/285117.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Ekonomi ve Toplum",
+    "author": "Max Weber",
+    "publisher": "Yarın Yayıncılık",
+    "isbn": "9786059931427",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "dieprotestantischeethikunddergeistdeskapitalismus",
