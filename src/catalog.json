@@ -765,6 +765,14 @@
       "sincapsiirler": "Çocuğunuzla doğa, aile, dostluk ve toplum hayatı üzerine konuşmak için okuyun. Şiirler çocuğun çevresindeki her şeyi sorgular ve dil ile duygu dünyasını geliştirir.",
       "smatrollenochdenstoraoversvamningen": "Çocuğunuzla bir yakınını aramanın cesaretini ve yolda dost edinmeyi konuşmak için okuyun. Mumi Trol ile Mumi Anne, maceraya giden Mumi Baba'yı karanlık bir ormanda arar.",
       "storyofdoctordolittle": "Çocuğunuzla hayvanlara şefkat göstermeyi ve onlara iyi bakmayı konuşmak için okuyun. Doktor Dolittle papağanı Polynesia'dan hayvanların dilini öğrenir ve hayvan doktoru olur.",
+      "tokillamockingbird": "Irkçı önyargının adaleti nasıl bozduğunu bir çocuğun gözünden görmek için okuyun. Roman haksızlık karşısında cesareti, hoşgörüyü ve başkasını anlamayı anlatır.",
+      "ucansinif": "Çocuğunuzla arkadaşlık, cesaret ve haksızlığa karşı durmak üzerine konuşmak için okuyun. Kitap, Noel öncesi bir yatılı okulda birbirine destek olan beş arkadaşı anlatır.",
+      "vanilyakokulumektuplar": "Çocuğunuzla anne babanın ayrılığı ve hayal gücü üzerine konuşmak için okuyun. Anneannesinin yanına taşınan Kıymık, dedesine gelen masal mektuplarının sırrını çözmeye çalışır.",
+      "voyageaucentredelaterre": "Merakın ve bilimin peşinden giden bir keşif macerasını izlemek için okuyun. Bir profesör, yeğeni ve rehberleri yanardağdan inip yer altında tarih öncesi canlılarla karşılaşır.",
+      "weregoingonabearhunt": "Çocuğunuzla tekrar eden sözleri ve ses taklitlerini birlikte söylemek için okuyun. Kardeşler çimen, nehir, çamur, orman ve kar fırtınasından geçerek ayı aramaya gider.",
+      "winniethepooh": "Çocuğunuzla dostluk ve birbirine yardım etmek üzerine konuşmak için okuyun. Kitap, oyuncak ayı Pooh ile ormandaki arkadaşlarının küçük maceralarını anlatır.",
+      "yilankale": "Çocuğunuzun yılanların kraliçesi Şahmeran efsanesini heyecanlı bir macerayla tanıması için okuyun. Kitap, bu toprakların efsanelerinden yola çıkarak insanlarla yılanları buluşturur.",
+      "yurdumuozledim": "Çocuğunuzla göç, yurt özlemi ve bir yere ait olmak üzerine konuşmak için okuyun. Kitapta Atıl, ailesiyle Almanya'ya gider ve yeni çevresinde zorluklar yaşar.",
       "caseforgoodjobs": "Çalışanlara iyi işler sunmanın bir maliyet değil, operasyon kararlarıyla birlikte müşteriye ve kârlılığa yarayan bir strateji olabileceğini görmek için oku.",
       "purplecow": "Sıradan bir ürünü daha çok reklamla öne çıkarmaya çalışmak yerine, kendisi konuşulacak kadar dikkat çekici bir ürün tasarlamak için oku.",
       "buildingasecondbrain": "Okuduğunu, not aldığını ve düşündüğünü güvenilir bir dış sistemde toplayıp işine dönüştürmek için oku.",
@@ -12811,6 +12819,54 @@
         {
           "label": "Kitap tanıtımı · Wikipedia",
           "url": "https://en.wikipedia.org/wiki/The_Story_of_Doctor_Dolittle"
+        }
+      ],
+      "tokillamockingbird": [
+        {
+          "label": "Kitap tanıtımı · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird"
+        }
+      ],
+      "ucansinif": [
+        {
+          "label": "Kitap tanıtımı · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Flying_Classroom"
+        }
+      ],
+      "vanilyakokulumektuplar": [
+        {
+          "label": "Kitap tanıtımı · Goodreads",
+          "url": "https://www.goodreads.com/book/show/9705386"
+        }
+      ],
+      "voyageaucentredelaterre": [
+        {
+          "label": "Kitap tanıtımı · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth"
+        }
+      ],
+      "weregoingonabearhunt": [
+        {
+          "label": "Kitap tanıtımı · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/We%27re_Going_on_a_Bear_Hunt"
+        }
+      ],
+      "winniethepooh": [
+        {
+          "label": "Kitap tanıtımı · Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Winnie-the-Pooh_(book)"
+        }
+      ],
+      "yilankale": [
+        {
+          "label": "Kitap tanıtımı · Goodreads",
+          "url": "https://www.goodreads.com/book/show/90153261-y-lankale"
+        }
+      ],
+      "yurdumuozledim": [
+        {
+          "label": "Kitap tanıtımı · 1000Kitap",
+          "url": "https://1000kitap.com/kitap/yurdumu-ozledim--21210"
         }
       ],
       "howtoreadabook": [
