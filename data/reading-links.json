@@ -12105,6 +12105,698 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "pictureofdoriangray",
+   "then": "balladofreadinggaol",
+   "why": "Wilde'ın 1895 davasında Dorian Gray'den bölümler sorguda okundu. Wilde bu davadan sonra yattığı Reading hapishanesinden çıkınca bu şiiri yazdı.",
+   "next": "Bu romandan bölümler Wilde'ın 1895 davasında okundu. Wilde, davanın getirdiği hapisten çıkınca Reading Zindanı Baladı'nı yazdı.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+     "https://en.wikipedia.org/wiki/The_Ballad_of_Reading_Gaol"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://wilde.dhil.lib.sfu.ca/ieh_3775.html",
+     "https://www.poetryfoundation.org/poets/oscar-wilde"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "смертьиванаильича",
+   "then": "lecturesonrussianliterature",
+   "why": "Nabokov'un Rus edebiyatı dersleri İvan İlyiç'in Ölümü öyküsünü de inceler. Öyküyü önce okumak bu dersi izlemeyi kolaylaştırır.",
+   "next": "Nabokov'un Rus edebiyatı dersleri bu öyküyü de inceler. Öyküden sonra Nabokov'un yorumu okunabilir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Death_of_Ivan_Ilyich",
+     "https://www.hoopladigital.com/ebook/lectures-on-russian-literature-vladimir-nabokov/13892430"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.bu.edu/partisanreview/books/PR1983V50N1/HTML/files/assets/basic-html/page100.html",
+     "https://www.readings.com.au/product/9780156027762/9780156027762"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "смертьиванаильича",
+    "чемлюдиживы"
+   ],
+   "reason": "İki öykü de Tolstoy'un insan neyle yaşamalı sorusuna verdiği cevaptır. İvan İlyiç boşa geçmiş bir hayatı, öbür öykü sevgiyle yaşamayı anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Death_of_Ivan_Ilyich",
+     "https://en.wikipedia.org/wiki/What_Men_Live_By"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ru.wikipedia.org/wiki/Чем_люди_живы",
+     "https://sites.middlebury.edu/tolstoi21/?p=83",
+     "https://cambridge.org/core/journals/american-slavic-and-east-european-review/article/abs/theme-of-love-and-death-in-tolstoys-the-death-of-ivan-ilyich/52B2DBB17FC441854764295A96DE3B28"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "omerta",
+   "then": "family",
+   "why": "Omertà, Puzo'nun ölümünden sonra çıkan mafya romanıdır. The Family, Omertà'dan bir yıl sonra çıkan son romanıdır.",
+   "next": "Puzo son romanında Borgia ailesini anlatır. Puzo bu aileyi ilk büyük suç ailesi sayardı.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Omert%C3%A0_(novel)",
+     "https://en.wikipedia.org/wiki/The_Family_(Puzo_novel)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780060394455",
+     "https://kirkusreviews.com/book-reviews/mario-puzo/the-family/print",
+     "https://www.kirkusreviews.com/book-reviews/mario-puzo/omerta/print/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "cyranodebergerac",
+    "sarahbernhardt"
+   ],
+   "reason": "Sarah Bernhardt, 1900'de New York'ta Cyrano de Bergerac oyununda Roxane rolünü oynadı.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sarah_Bernhardt",
+     "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(play)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ibdb.com/broadway-production/cyrano-de-bergerac-5414"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "titan",
+   "then": "prize",
+   "why": "Titan, Standard Oil'i kuran Rockefeller'ın hayatını anlatır. The Prize, petrolün modern kapitalizm ve siyasetle ilişkisini Rockefeller'dan sonra da izler.",
+   "next": "Rockefeller'ın hayatından sonra The Prize, petrolün kapitalizm ve dünya siyasetindeki yerini bütün yüzyıl boyunca anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Titan:_The_Life_of_John_D._Rockefeller,_Sr.",
+     "https://en.wikipedia.org/wiki/The_Prize:_The_Epic_Quest_for_Oil,_Money,_and_Power"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/a/daniel-yergin-2/the-prize-the-epic-quest-for-oil-money-and-powe/",
+     "https://www-personal.umich.edu/~twod/oil-ns/articles/yergin_prize_outline.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "matchmakerstheneweconomicsofmultisidedplatforms",
+   "then": "divineeconomy",
+   "why": "Matchmakers, farklı kullanıcı gruplarını buluşturan platformların ekonomisini anlatır. Seabright bu platform fikrini dinlere uygular.",
+   "next": "Seabright, dinleri üyeleri buluşturan platformlar olarak inceler. Platform ekonomisinin dinlere nasıl uygulandığı bu kitapta görülür.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Richard_Schmalensee",
+     "https://ig.ft.com/sites/business-book-award/books/2024/longlist/the-divine-economy-by-paul-seabright/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.econlib.org/library/columns/y2024/klingreligionbusiness.html",
+     "https://www.publishersweekly.com/9780691133003"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "samsungrising",
+    "chipwar"
+   ],
+   "reason": "Samsung Rising, Samsung'un çip işine girişini anlatır. Chip War da Samsung'un bellek çipinde Japonya'nın üstünlüğünü kırmasını anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Samsung_Rising",
+     "https://ig.ft.com/sites/business-book-award/books/2022/winner/chip-war-by-chris-miller/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.supersummary.com/chip-war/part-4-summary/",
+     "https://eprints.soton.ac.uk/498015/1/Chip_War_Book_review_v11_final_JIBP.pdf"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fivetimesfaster",
+    "newclimatewar"
+   ],
+   "reason": "İki kitap iklim değişikliğiyle mücadelenin neden yavaş kaldığını sorar. Mann fosil yakıt şirketlerinin oyalamasını, Sharpe yanlış fikirleri ve kurumları suçlar.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/five-times-faster-by-simon-sharpe/",
+     "https://en.wikipedia.org/wiki/The_New_Climate_War"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.cambridge.org/core/books/five-times-faster/F10C95E61C3AB39EBC3BC7C8F4B1853F",
+     "https://www.kirkusreviews.com/book-reviews/michael-e-mann/the-new-climate-war/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "bitliteracy",
+    "gettingthingsdone"
+   ],
+   "reason": "Bit Literacy, Getting Things Done'a göre daha sade bir iş listesi düzeni önerir. Hurst, Allen'ın yöntemini internet öncesinden kalma bulur.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/bit-literacy/",
+     "https://en.wikipedia.org/wiki/Getting_Things_Done"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tim.blog/2008/05/28/time-management-guru-itis-mark-hurst-vs-david-allen-and-tim-ferriss/",
+     "https://tim.blog/2008/05/28/time-management-guru-itis-mark-hurst-vs-david-allen-and-tim-ferriss/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "flow",
+   "then": "drive",
+   "why": "Pink, ustalık arzusunu anlatırken Csikszentmihalyi'nin akış kavramını kullanır. Akışı önce kaynağından okumak Drive'ı anlamayı kolaylaştırır.",
+   "next": "Drive, akış kavramını iş yerindeki içsel motivasyon ve ustalık fikrine bağlar.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/works/OL278571W/Flow",
+     "https://www.runn.io/blog/drive-summary"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ted.com/ideas/7-must-read-books-on-work-and-productivity-from-dan-pink/",
+     "https://www.ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "longshot",
+    "ashottosavetheworld"
+   ],
+   "reason": "İki kitap da COVID aşısı yarışını anlatır. Bingham İngiltere'nin aşı ekibini, Zuckerman aşıyı bulan bilim insanlarını anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2022/longlist/the-long-shot-by-kate-bingham-and-tim-hames/",
+     "https://www.penguinrandomhouse.com/books/678673/a-shot-to-save-the-world-by-gregory-zuckerman/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kate_Bingham",
+     "https://www.kirkusreviews.com/book-reviews/gregory-zuckerman/a-shot-to-save-the-world/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "disneywar",
+   "then": "unscripted",
+   "why": "James B. Stewart, DisneyWar'da Disney yönetimindeki iktidar kavgasını anlattı. Unscripted'da aynı yazar CBS ve Viacom'daki kavgayı anlatır.",
+   "next": "Aynı yazar Unscripted'da Shari Redstone ile Les Moonves'in CBS üzerindeki kavgasını anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/DisneyWar",
+     "https://ig.ft.com/sites/business-book-award/books/2023/longlist/unscripted-by-james-b-stewart-and-rachel-abrams/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fortune.com/2023/02/21/sumner-shari-redstone-viacom-paramount-global-unscripted-book-jim-stewart",
+     "https://kirkusreviews.com/book-reviews/james-b-stewart/unscripted-stewart/print"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "poweroffullengagement",
+    "effectiveexecutive"
+   ],
+   "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/power-of-full-engagement/",
+     "https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://discover.library.unt.edu/catalog/b5510273",
+     "https://www.goodreads.com/book/show/48019.The_Effective_Executive"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "10daystofasterreading",
+   "then": "howtoreadabook",
+   "why": "10 Days to Faster Reading, bilgi kitaplarını daha hızlı okumayı öğretir. Adler hızlı göz atmayı okumanın yalnız bir basamağı sayar.",
+   "next": "Adler hızlı okumanın ötesine geçer. Adler kitabı derinlemesine anlamanın yolunu da öğretir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/10-days-to-faster-reading/",
+     "https://en.wikipedia.org/wiki/How_to_Read_a_Book"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fs.blog/how-to-read-a-book/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "mythsofinnovation",
+    "geniusmyth"
+   ],
+   "reason": "İki kitap da büyük buluşların tek bir dâhiden çıktığı inancına karşı çıkar. Berkun yeniliğin sıradan emekten, Lewis ortak çalışmadan doğduğunu gösterir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/myths-of-innovation/",
+     "https://ig.ft.com/sites/business-book-award/books/2025/longlist/the-genius-myth-by-helen-lewis/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.oreilly.com/library/view/the-myths-of/9780596527051/ch05.html",
+     "https://literaryreview.co.uk/?p=19095"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "artofinnovation",
+    "changebydesign"
+   ],
+   "reason": "İki kitap da IDEO tasarım şirketinin içinden yazıldı. Kelley IDEO'nun yaratıcılık derslerini, Brown tasarımcı gibi düşünerek sorun çözmeyi anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/IDEO"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/91121/the-art-of-innovation-by-kelley-tom/9780385499842",
+     "https://designthinking.ideo.com/resources/change-by-design"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "ourdailymeds",
+   "then": "nomoretears",
+   "why": "Our Daily Meds, ilaç şirketlerinde satışın bilimin önüne geçtiğini anlatır. No More Tears, Johnson & Johnson'ın on yıllarca süren tehlikeli uygulamalarını belgeler.",
+   "next": "Sektörün genel resminden sonra No More Tears tek bir şirketi, Johnson & Johnson'ı inceler.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2008/longlist/our-daily-meds-by-melody-petersen/",
+     "https://ig.ft.com/sites/business-book-award/books/2025/longlist/no-more-tears-by-gardiner-harris/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780374228279",
+     "https://www.npr.org/tags/150431033/risperdal/archive"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "empireofpain",
+    "deathsofdespair"
+   ],
+   "reason": "İki kitap da ABD'de opioid denen ağrı kesicilerin yol açtığı salgını ele alır. Keefe Sackler ailesinin payını, Case ile Deaton kapitalizmin kusurlarını öne çıkarır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Empire_of_Pain",
+     "https://en.wikipedia.org/wiki/Deaths-of-despair",
+     "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/deaths-of-despair-by-angus-deaton-and-anne-case/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/patrick-radden-keefe/empire-of-pain/",
+     "https://muse.jhu.edu/book/72589",
+     "https://christiancentury.org/print/pdf/node/37282"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "cobaltred",
+    "warbelow"
+   ],
+   "reason": "İki kitap da şarjlı pillerin ve yeşil enerjinin istediği madenlerin bedelini anlatır. Kara Kongo'daki kobalt madenlerini, Scheyder lityum ve bakır madenleri üzerindeki kavgaları anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2023/shortlist/cobalt-red-by-siddharth-kara/",
+     "https://www.publishersweekly.com/9781668011805"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/siddharth-kara/cobalt-red/",
+     "https://www.kirkusreviews.com/book-reviews/ernest-scheyder/the-war-below-scheyder/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "weknowyoucanpayamillion",
+    "thisishowtheytellmetheworldends"
+   ],
+   "reason": "İki kitap da bilgisayar korsanlığında dönen büyük parayı anlatır. Perlroth devletlerin satın aldığı siber silahları, Shortland fidye yazılımı çetelerini inceler.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/longlist/we-know-you-can-pay-a-million-by-anja-shortland/",
+     "https://ig.ft.com/sites/business-book-award/books/2021/winner/this-is-how-they-tell-me-the-world-ends-by-nicole-perlroth/",
+     "https://en.wikipedia.org/wiki/This_Is_How_They_Tell_Me_the_World_Ends"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/nicole-perlroth/this-is-how-they-tell-me-the-world-ends/",
+     "https://profilebooks.com/work/we-know-you-can-pay-a-million/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "algorithm",
+    "noise"
+   ],
+   "reason": "Noise, aynı adayı gören görüşmecilerin çok farklı karar verdiğini gösterir. Schellmann, işe alımda kullanılan yapay zekâ araçlarını dener ve kusurlarını gösterir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Noise:_A_Flaw_in_Human_Judgment",
+     "https://openlibrary.org/works/OL37578600W"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.npr.org/sections/money/2021/03/23/969022740/how-to-make-job-interviews-less-horrible",
+     "https://lareviewofbooks.org/article/keeping-humans-in-the-loop-on-hilke-schellmanns-the-algorithm"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "range",
+    "superforecasting"
+   ],
+   "reason": "Epstein, Range'de Tetlock'un uzmanların tahminleri üzerine araştırmasını kullanır. İki kitap da geniş bilgili kişilerin daha iyi tahmin yaptığını gösterir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2019/shortlist/range-by-david-epstein/",
+     "https://ig.ft.com/sites/business-book-award/books/2015/longlist/superforecasting-by-philip-tetlock-and-dan-gardner/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://unherd.com/2019/05/which-experts-should-we-trust/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "loonshots",
+    "innovatorsdilemma"
+   ],
+   "reason": "İki kitap da başarılı şirketlerin yeni fikirlerde neden geri kaldığını sorar. Christensen müşteriyi fazla dinlemeyi, Bahcall grup davranışını sorumlu tutar.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2019/longlist/loonshoots-by-safi-bahcall/",
+     "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fortune.com/2020/01/24/clayton-christensen-the-innovators-dilemma/",
+     "https://rationalwalk.com/heres-to-the-crazy-ones/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "innovators",
+   "then": "billionairenerdsaviourking",
+   "why": "Isaacson, Microsoft'un ilk yıllarını Gates ve Allen üzerinden anlatır. Das ise Gates'in sonraki hayatını, vakfını ve kamuoyundaki imajını inceler.",
+   "next": "Gates'in Microsoft yıllarından sonra Das, onun vakfını, ilişkilerini ve kamuoyundaki imajını inceler.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Innovators_(book)",
+     "https://ig.ft.com/sites/business-book-award/books/2024/longlist/billionaire-nerd-saviour-king-by-anupreeta-das/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/walter-isaacson/the-innovators/",
+     "https://www.kirkusreviews.com/book-reviews/anupreeta-das/billionaire-nerd-savior-king/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "униженныеиоскорбленные",
+   "then": "преступлениеинаказание",
+   "why": "Ezilenler, 1861'de Petersburg'un yoksullarını anlatan romandır. Suç ve Ceza beş yıl sonra aynı şehrin yoksullarını anlatır.",
+   "next": "Dostoyevski bu romanı 1866'da yayımladı. Roman yine Petersburg'un yoksullarını yakınlıkla anlatır.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Humiliated_and_Insulted",
+     "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://discovery.ucl.ac.uk/10028919/3/Young_OUP_C%26P_Editorial_material.pdf",
+     "https://www.gale.com/intl/databases-explored/literature/fyodor-dostoevsky"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "influenceempire",
+    "alibaba"
+   ],
+   "reason": "Influence Empire, Tencent'in en büyük rakibi Alibaba ile kavgasını da anlatır. Alibaba, Jack Ma'nın kurduğu bu rakip şirketin hikâyesidir.",
+   "batch": "bag-12",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hodder.co.uk/titles/lulu-chen/influence-empire/9781529346855/",
+     "https://toplukatalog.tr/?cwid=2&keyword=Clark%2C+Duncan&tokat_search_field=3&language%5b%5d=tur&order=0"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-12",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.spe.org.uk/reading-room/book-reviews/influence-empire/",
+     "https://www.barnesandnoble.com/w/influence-empire-lulu-chen/1141243541"
+    ],
+    "verdict": "rewritten"
+   }
   }
  ]
 }

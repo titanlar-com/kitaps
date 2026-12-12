@@ -2012,6 +2012,10 @@
           {
             "id": "onlytheparanoidsurvive",
             "reason": "Grove, Christensen'in kitabını on yılda okuduğu en önemli kitap saydı. İki kitap da şirketi yıkabilecek teknoloji değişimlerini inceler."
+          },
+          {
+            "id": "loonshots",
+            "reason": "İki kitap da başarılı şirketlerin yeni fikirlerde neden geri kaldığını sorar. Christensen müşteriyi fazla dinlemeyi, Bahcall grup davranışını sorumlu tutar."
           }
         ]
       },
@@ -2266,6 +2270,10 @@
           {
             "id": "kopegiyledolasankadinotuzyedisecmeoyku",
             "reason": "Rus edebiyatının en kolay ve en iyi kapısı: büyük romanlardan önce Çehov’un kısa öyküleriyle başlamak için. İş Bankası Hasan Âli Yücel Klasikleri’ndeki geniş öykü seçkisi."
+          },
+          {
+            "id": "униженныеиоскорбленные",
+            "reason": "Ezilenler, 1861'de Petersburg'un yoksullarını anlatan romandır. Suç ve Ceza beş yıl sonra aynı şehrin yoksullarını anlatır."
           }
         ],
         "after": [
@@ -2388,7 +2396,12 @@
         ]
       },
       "howtoreadabook": {
-        "before": [],
+        "before": [
+          {
+            "id": "10daystofasterreading",
+            "reason": "10 Days to Faster Reading, bilgi kitaplarını daha hızlı okumayı öğretir. Adler hızlı göz atmayı okumanın yalnız bir basamağı sayar."
+          }
+        ],
         "after": [
           {
             "id": "personalmbamastertheartofbusiness",
@@ -2763,7 +2776,12 @@
         "after": []
       },
       "prize": {
-        "before": [],
+        "before": [
+          {
+            "id": "titan",
+            "reason": "Titan, Standard Oil'i kuran Rockefeller'ın hayatını anlatır. The Prize, petrolün modern kapitalizm ve siyasetle ilişkisini Rockefeller'dan sonra da izler."
+          }
+        ],
         "after": [
           {
             "id": "quest",
@@ -2882,6 +2900,10 @@
           {
             "id": "powerhouse",
             "reason": "The Powerhouse, gelişmiş pillerin ülkeler arası rekabetini ve lityum iyon pilin gelişimini anlatır. Chip War, benzer bir rekabeti yarı iletken çipler için ABD ve Çin üzerinden anlatır."
+          },
+          {
+            "id": "samsungrising",
+            "reason": "Samsung Rising, Samsung'un çip işine girişini anlatır. Chip War da Samsung'un bellek çipinde Japonya'nın üstünlüğünü kırmasını anlatır."
           }
         ]
       },
@@ -2910,7 +2932,13 @@
             "reason": "Jeopolitik ve tedarik zinciri okumaları için temel fiziksel coğrafya çerçevesi sağlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "cobaltred",
+            "reason": "İki kitap da şarjlı pillerin ve yeşil enerjinin istediği madenlerin bedelini anlatır. Kara Kongo'daki kobalt madenlerini, Scheyder lityum ve bakır madenleri üzerindeki kavgaları anlatır."
+          }
+        ]
       },
       "disorder": {
         "before": [
@@ -2988,7 +3016,13 @@
             "reason": "Sayısal akıl yürütmeyi gündelik örneklerle derinleştirir; tahmin ve veri kitaplarına hazırlık sağlar."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "algorithm",
+            "reason": "Noise, aynı adayı gören görüşmecilerin çok farklı karar verdiğini gösterir. Schellmann, işe alımda kullanılan yapay zekâ araçlarını dener ve kusurlarını gösterir."
+          }
+        ]
       },
       "randomwalkdownwallstreet": {
         "before": [],
@@ -3303,6 +3337,10 @@
           {
             "id": "prophecy",
             "reason": "Tetlock ve Gardner, geleceği iyi tahmin eden sıradan insanları inceler. Véliz ise tahminin asıl amacının başkaları üzerinde güç kurmak olduğunu savunur."
+          },
+          {
+            "id": "range",
+            "reason": "Epstein, Range'de Tetlock'un uzmanların tahminleri üzerine araştırmasını kullanır. İki kitap da geniş bilgili kişilerin daha iyi tahmin yaptığını gösterir."
           }
         ]
       },
@@ -3906,6 +3944,10 @@
           {
             "id": "outclassed",
             "reason": "İki kitap da Amerika'daki işçi sınıfını anlatır. Case ve Deaton diploması olmayanlarda artan ölümleri, Williams işçilerin Demokratlardan kopuşunu inceler."
+          },
+          {
+            "id": "empireofpain",
+            "reason": "İki kitap da ABD'de opioid denen ağrı kesicilerin yol açtığı salgını ele alır. Keefe Sackler ailesinin payını, Case ile Deaton kapitalizmin kusurlarını öne çıkarır."
           }
         ]
       },
@@ -4464,7 +4506,13 @@
             "reason": "Katalogdaki Asya kitaplarının kendi içindeki en iyi girişi: Çin üzerine ekonomi-politik kitaplara geçmeden önce oku."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "influenceempire",
+            "reason": "Influence Empire, Tencent'in en büyük rakibi Alibaba ile kavgasını da anlatır. Alibaba, Jack Ma'nın kurduğu bu rakip şirketin hikâyesidir."
+          }
+        ]
       },
       "whatchinesewant": {
         "before": [
@@ -4749,6 +4797,10 @@
           {
             "id": "ageofsurveillancecapitalism",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          },
+          {
+            "id": "billionairenerdsaviourking",
+            "reason": "Gates'in Microsoft yıllarından sonra Das, onun vakfını, ilişkilerini ve kamuoyundaki imajını inceler."
           }
         ],
         "companions": [
@@ -4993,7 +5045,12 @@
         ]
       },
       "lecturesonrussianliterature": {
-        "before": [],
+        "before": [
+          {
+            "id": "смертьиванаильича",
+            "reason": "Nabokov'un Rus edebiyatı dersleri İvan İlyiç'in Ölümü öyküsünü de inceler. Öyküyü önce okumak bu dersi izlemeyi kolaylaştırır."
+          }
+        ],
         "after": [],
         "companions": [
           {
@@ -5594,6 +5651,10 @@
           {
             "id": "hbrs10mustreadsonmanagingyourself",
             "reason": "Seçkinin açılış yazısı Drucker’ın “Kendinizi Yönetmek” makalesi; Etkin Yöneticilik aynı yazarın insanın kendi etkinliğini yönetmesi üzerine ana eseri."
+          },
+          {
+            "id": "poweroffullengagement",
+            "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar."
           }
         ]
       },
@@ -5784,6 +5845,10 @@
           {
             "id": "buildingasecondbrain",
             "reason": "İkisi de aklındakini güvenilir bir dış sisteme aktarmayı önerir: Allen işleri ve taahhütleri, Forte notları ve bilgiyi düzenler. Forte, Allen’ın yönteminden yararlandığını kendisi anlatır."
+          },
+          {
+            "id": "bitliteracy",
+            "reason": "Bit Literacy, Getting Things Done'a göre daha sade bir iş listesi düzeni önerir. Hurst, Allen'ın yöntemini internet öncesinden kalma bulur."
           }
         ]
       },
@@ -6147,6 +6212,10 @@
           {
             "id": "dilemmasinageneraltheoryofplanning",
             "reason": "Biri tasarımın uğraştığı sorunların özgün tanımı, diğeri tasarım odaklı düşünmenin popüler sürümü; birlikte okununca popüler anlatıda neyin sadeleştiği görülür."
+          },
+          {
+            "id": "artofinnovation",
+            "reason": "İki kitap da IDEO tasarım şirketinin içinden yazıldı. Kelley IDEO'nun yaratıcılık derslerini, Brown tasarımcı gibi düşünerek sorun çözmeyi anlatır."
           }
         ]
       },
@@ -8169,6 +8238,10 @@
           {
             "id": "projectmaven",
             "reason": "İki kitap da Amerikan devletinin yeni teknolojiyi özel sektörden alıp silaha çevirmesini anlatır. Manson yapay zekâyı, Perlroth ise bilgisayar açıklarını inceler."
+          },
+          {
+            "id": "weknowyoucanpayamillion",
+            "reason": "İki kitap da bilgisayar korsanlığında dönen büyük parayı anlatır. Perlroth devletlerin satın aldığı siber silahları, Shortland fidye yazılımı çetelerini inceler."
           }
         ]
       },
@@ -8226,6 +8299,10 @@
           {
             "id": "rideofalifetime",
             "reason": "Eisner'den sonra Disney'in başına geçen Iger, kendi on beş yılını anılarında anlatır."
+          },
+          {
+            "id": "unscripted",
+            "reason": "Aynı yazar Unscripted'da Shari Redstone ile Les Moonves'in CBS üzerindeki kavgasını anlatır."
           }
         ],
         "companions": [
@@ -10066,6 +10143,10 @@
           {
             "id": "organizationalbehavior",
             "reason": "Örgütsel Davranış, motivasyon kuramlarını öz belirleme kuramıyla birlikte tanıtır. Drive, ödüllerin iç motivasyonu zayıflatabildiğini iş yeri örnekleriyle anlatır."
+          },
+          {
+            "id": "flow",
+            "reason": "Pink, ustalık arzusunu anlatırken Csikszentmihalyi'nin akış kavramını kullanır. Akışı önce kaynağından okumak Drive'ı anlamayı kolaylaştırır."
           }
         ],
         "after": [],
@@ -11730,7 +11811,12 @@
       },
       "matchmakerstheneweconomicsofmultisidedplatforms": {
         "before": [],
-        "after": [],
+        "after": [
+          {
+            "id": "divineeconomy",
+            "reason": "Seabright, dinleri üyeleri buluşturan platformlar olarak inceler. Platform ekonomisinin dinlere nasıl uygulandığı bu kitapta görülür."
+          }
+        ],
         "companions": [
           {
             "id": "platformrevolution",
@@ -12400,6 +12486,10 @@
           {
             "id": "offthescales",
             "reason": "İki kitap da bir ilaç yarışının iç yüzünü anlatır. Donnellan zayıflama ilacı Ozempic'i, Zuckerman Covid-19 aşısı yarışını inceler."
+          },
+          {
+            "id": "longshot",
+            "reason": "İki kitap da COVID aşısı yarışını anlatır. Bingham İngiltere'nin aşı ekibini, Zuckerman aşıyı bulan bilim insanlarını anlatır."
           }
         ]
       },
@@ -13554,6 +13644,10 @@
           {
             "id": "innovators",
             "reason": "Lewis, büyük işleri tek başına yapan yalnız dâhi efsanesini sorgular. Isaacson, dijital devrimin tek kişinin değil ekiplerin ortak işi olduğunu anlatır."
+          },
+          {
+            "id": "mythsofinnovation",
+            "reason": "İki kitap da büyük buluşların tek bir dâhiden çıktığı inancına karşı çıkar. Berkun yeniliğin sıradan emekten, Lewis ortak çalışmadan doğduğunu gösterir."
           }
         ]
       },
@@ -14143,6 +14237,318 @@
           {
             "id": "georgeveevreneacilangizlianahtarseri",
             "reason": "George ve Evren'e Açılan Gizli Anahtar, yıldızları, gezegenleri ve kara delikleri bir romanla anlatır. Planetarium aynı konuları resimli bir uzay müzesi gibi gezdirir."
+          }
+        ]
+      },
+      "balladofreadinggaol": {
+        "before": [
+          {
+            "id": "pictureofdoriangray",
+            "reason": "Wilde'ın 1895 davasında Dorian Gray'den bölümler sorguda okundu. Wilde bu davadan sonra yattığı Reading hapishanesinden çıkınca bu şiiri yazdı."
+          }
+        ],
+        "after": []
+      },
+      "pictureofdoriangray": {
+        "before": [],
+        "after": [
+          {
+            "id": "balladofreadinggaol",
+            "reason": "Bu romandan bölümler Wilde'ın 1895 davasında okundu. Wilde, davanın getirdiği hapisten çıkınca Reading Zindanı Baladı'nı yazdı."
+          }
+        ]
+      },
+      "смертьиванаильича": {
+        "before": [],
+        "after": [
+          {
+            "id": "lecturesonrussianliterature",
+            "reason": "Nabokov'un Rus edebiyatı dersleri bu öyküyü de inceler. Öyküden sonra Nabokov'un yorumu okunabilir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "чемлюдиживы",
+            "reason": "İki öykü de Tolstoy'un insan neyle yaşamalı sorusuna verdiği cevaptır. İvan İlyiç boşa geçmiş bir hayatı, öbür öykü sevgiyle yaşamayı anlatır."
+          }
+        ]
+      },
+      "чемлюдиживы": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "смертьиванаильича",
+            "reason": "İki öykü de Tolstoy'un insan neyle yaşamalı sorusuna verdiği cevaptır. İvan İlyiç boşa geçmiş bir hayatı, öbür öykü sevgiyle yaşamayı anlatır."
+          }
+        ]
+      },
+      "family": {
+        "before": [
+          {
+            "id": "omerta",
+            "reason": "Omertà, Puzo'nun ölümünden sonra çıkan mafya romanıdır. The Family, Omertà'dan bir yıl sonra çıkan son romanıdır."
+          }
+        ],
+        "after": []
+      },
+      "omerta": {
+        "before": [],
+        "after": [
+          {
+            "id": "family",
+            "reason": "Puzo son romanında Borgia ailesini anlatır. Puzo bu aileyi ilk büyük suç ailesi sayardı."
+          }
+        ]
+      },
+      "cyranodebergerac": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "sarahbernhardt",
+            "reason": "Sarah Bernhardt, 1900'de New York'ta Cyrano de Bergerac oyununda Roxane rolünü oynadı."
+          }
+        ]
+      },
+      "sarahbernhardt": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "cyranodebergerac",
+            "reason": "Sarah Bernhardt, 1900'de New York'ta Cyrano de Bergerac oyununda Roxane rolünü oynadı."
+          }
+        ]
+      },
+      "titan": {
+        "before": [],
+        "after": [
+          {
+            "id": "prize",
+            "reason": "Rockefeller'ın hayatından sonra The Prize, petrolün kapitalizm ve dünya siyasetindeki yerini bütün yüzyıl boyunca anlatır."
+          }
+        ]
+      },
+      "divineeconomy": {
+        "before": [
+          {
+            "id": "matchmakerstheneweconomicsofmultisidedplatforms",
+            "reason": "Matchmakers, farklı kullanıcı gruplarını buluşturan platformların ekonomisini anlatır. Seabright bu platform fikrini dinlere uygular."
+          }
+        ],
+        "after": []
+      },
+      "samsungrising": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "chipwar",
+            "reason": "Samsung Rising, Samsung'un çip işine girişini anlatır. Chip War da Samsung'un bellek çipinde Japonya'nın üstünlüğünü kırmasını anlatır."
+          }
+        ]
+      },
+      "fivetimesfaster": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "newclimatewar",
+            "reason": "İki kitap iklim değişikliğiyle mücadelenin neden yavaş kaldığını sorar. Mann fosil yakıt şirketlerinin oyalamasını, Sharpe yanlış fikirleri ve kurumları suçlar."
+          }
+        ]
+      },
+      "newclimatewar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "fivetimesfaster",
+            "reason": "İki kitap iklim değişikliğiyle mücadelenin neden yavaş kaldığını sorar. Mann fosil yakıt şirketlerinin oyalamasını, Sharpe yanlış fikirleri ve kurumları suçlar."
+          }
+        ]
+      },
+      "bitliteracy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gettingthingsdone",
+            "reason": "Bit Literacy, Getting Things Done'a göre daha sade bir iş listesi düzeni önerir. Hurst, Allen'ın yöntemini internet öncesinden kalma bulur."
+          }
+        ]
+      },
+      "flow": {
+        "before": [],
+        "after": [
+          {
+            "id": "drive",
+            "reason": "Drive, akış kavramını iş yerindeki içsel motivasyon ve ustalık fikrine bağlar."
+          }
+        ]
+      },
+      "longshot": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ashottosavetheworld",
+            "reason": "İki kitap da COVID aşısı yarışını anlatır. Bingham İngiltere'nin aşı ekibini, Zuckerman aşıyı bulan bilim insanlarını anlatır."
+          }
+        ]
+      },
+      "unscripted": {
+        "before": [
+          {
+            "id": "disneywar",
+            "reason": "James B. Stewart, DisneyWar'da Disney yönetimindeki iktidar kavgasını anlattı. Unscripted'da aynı yazar CBS ve Viacom'daki kavgayı anlatır."
+          }
+        ],
+        "after": []
+      },
+      "poweroffullengagement": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "effectiveexecutive",
+            "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar."
+          }
+        ]
+      },
+      "10daystofasterreading": {
+        "before": [],
+        "after": [
+          {
+            "id": "howtoreadabook",
+            "reason": "Adler hızlı okumanın ötesine geçer. Adler kitabı derinlemesine anlamanın yolunu da öğretir."
+          }
+        ]
+      },
+      "mythsofinnovation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "geniusmyth",
+            "reason": "İki kitap da büyük buluşların tek bir dâhiden çıktığı inancına karşı çıkar. Berkun yeniliğin sıradan emekten, Lewis ortak çalışmadan doğduğunu gösterir."
+          }
+        ]
+      },
+      "artofinnovation": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "changebydesign",
+            "reason": "İki kitap da IDEO tasarım şirketinin içinden yazıldı. Kelley IDEO'nun yaratıcılık derslerini, Brown tasarımcı gibi düşünerek sorun çözmeyi anlatır."
+          }
+        ]
+      },
+      "nomoretears": {
+        "before": [
+          {
+            "id": "ourdailymeds",
+            "reason": "Our Daily Meds, ilaç şirketlerinde satışın bilimin önüne geçtiğini anlatır. No More Tears, Johnson & Johnson'ın on yıllarca süren tehlikeli uygulamalarını belgeler."
+          }
+        ],
+        "after": []
+      },
+      "ourdailymeds": {
+        "before": [],
+        "after": [
+          {
+            "id": "nomoretears",
+            "reason": "Sektörün genel resminden sonra No More Tears tek bir şirketi, Johnson & Johnson'ı inceler."
+          }
+        ]
+      },
+      "empireofpain": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "deathsofdespair",
+            "reason": "İki kitap da ABD'de opioid denen ağrı kesicilerin yol açtığı salgını ele alır. Keefe Sackler ailesinin payını, Case ile Deaton kapitalizmin kusurlarını öne çıkarır."
+          }
+        ]
+      },
+      "cobaltred": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "warbelow",
+            "reason": "İki kitap da şarjlı pillerin ve yeşil enerjinin istediği madenlerin bedelini anlatır. Kara Kongo'daki kobalt madenlerini, Scheyder lityum ve bakır madenleri üzerindeki kavgaları anlatır."
+          }
+        ]
+      },
+      "weknowyoucanpayamillion": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "thisishowtheytellmetheworldends",
+            "reason": "İki kitap da bilgisayar korsanlığında dönen büyük parayı anlatır. Perlroth devletlerin satın aldığı siber silahları, Shortland fidye yazılımı çetelerini inceler."
+          }
+        ]
+      },
+      "algorithm": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "noise",
+            "reason": "Noise, aynı adayı gören görüşmecilerin çok farklı karar verdiğini gösterir. Schellmann, işe alımda kullanılan yapay zekâ araçlarını dener ve kusurlarını gösterir."
+          }
+        ]
+      },
+      "range": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "superforecasting",
+            "reason": "Epstein, Range'de Tetlock'un uzmanların tahminleri üzerine araştırmasını kullanır. İki kitap da geniş bilgili kişilerin daha iyi tahmin yaptığını gösterir."
+          }
+        ]
+      },
+      "loonshots": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "innovatorsdilemma",
+            "reason": "İki kitap da başarılı şirketlerin yeni fikirlerde neden geri kaldığını sorar. Christensen müşteriyi fazla dinlemeyi, Bahcall grup davranışını sorumlu tutar."
+          }
+        ]
+      },
+      "billionairenerdsaviourking": {
+        "before": [
+          {
+            "id": "innovators",
+            "reason": "Isaacson, Microsoft'un ilk yıllarını Gates ve Allen üzerinden anlatır. Das ise Gates'in sonraki hayatını, vakfını ve kamuoyundaki imajını inceler."
+          }
+        ],
+        "after": []
+      },
+      "униженныеиоскорбленные": {
+        "before": [],
+        "after": [
+          {
+            "id": "преступлениеинаказание",
+            "reason": "Dostoyevski bu romanı 1866'da yayımladı. Roman yine Petersburg'un yoksullarını yakınlıkla anlatır."
+          }
+        ]
+      },
+      "influenceempire": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "alibaba",
+            "reason": "Influence Empire, Tencent'in en büyük rakibi Alibaba ile kavgasını da anlatır. Alibaba, Jack Ma'nın kurduğu bu rakip şirketin hikâyesidir."
           }
         ]
       }
