@@ -819,25 +819,42 @@
       "firstPublisher": "Hyperion",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-o-003",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-003 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=Power+of+Less+Babauta&fields=title,first_publish_year,publisher,language,author_name",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://zenhabits.net/?p=1975",
+            "type": "author"
+          },
+          {
+            "url": "https://publishersweekly.com/978-1-4013-0970-1",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://biblio.co.uk/1401309704",
+            "type": "retailer"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-003",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-003 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=identifier%3A%28isbn_9781401309701%29",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28power+of+less%29+AND+creator%3A%28babauta%29&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2008
     },
     "onwritingwell": {
       "firstPublicationYear": 1976,
@@ -2319,8 +2336,8 @@
     "идиот": {
       "originalLanguage": "ru",
       "stage1": {
-        "reviewer": "claude-stage1-o-007",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-007 + claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky_bibliography",
@@ -2329,12 +2346,20 @@
           {
             "url": "https://en.wikipedia.org/wiki/The_Idiot_(novel)",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://en.Wikipedia.com/wiki/Fyodor_Dostoevsky_bibliography",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://community.middlebury.edu/~beyer/courses/previous/ru351/novels/idiot/making.shtml",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-007",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-007 + claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://ru.wikisource.org/wiki/Идиот_(Достоевский)",
@@ -2343,9 +2368,14 @@
           {
             "url": "https://openlibrary.org/search.json?q=title%3A%22Идиот%22+Dostoevsky",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://ast.ru/news/idiot-kratkoe-soderzhanie-istoriya-sozdaniya-kontekst/",
+            "type": "publisher"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1868
     },
     "воинаимир": {
       "firstPublicationYear": 1869,
@@ -2557,25 +2587,42 @@
       "firstPublisher": "Cambridge University Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-o-007",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-007 + claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Roger_Woolhouse",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.cambridge.org/core/journals/renaissance-quarterly/article/abs/roger-woolhouse-locke-a-biography-cambridge-cambridge-university-press-2007-xviii-528-pp-12-bw-pls-index-illus-map-bibl-3999-isbn-9780521817868/CB564081D56F8DD1AF54B79DF1DB97E6",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ndpr.nd.edu/reviews/locke-a-biography",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-007",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-007 + claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=title%3ALocke+author%3AWoolhouse",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=locke&author=woolhouse&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/john-locke/267826.html",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2007
     },
     "korkuncivan": {
       "firstPublicationYear": 2005,
@@ -2612,8 +2659,8 @@
       "originalLanguage": "en",
       "originalTitle": "King Hammurabi of Babylon",
       "stage1": {
-        "reviewer": "claude-stage1-o-008",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-008 + claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=Hammurabi+Van+De+Mieroop&fields=title,author_name,first_publish_year,publisher,language,edition_key",
@@ -2626,19 +2673,32 @@
           {
             "url": "https://www.kitapyurdu.com/kitap/hammurabi-karton-kapak/719758.html",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/marc-van-de-mieroop-king-hammurabi-of-babylon-a-biography-blackwell-ancient-lives-xii-171-pp-oxford-blackwell-publishing-2005-1499/FAFB1FED34C5C3A9039F9953991B77BC",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://lib.ecu.edu/catalog-preview/catalog/981375",
+            "type": "library-catalog"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-008",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-008 + claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28King+Hammurabi+of+Babylon%29&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&fl[]=language&output=json&rows=20",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/metadata/kinghammurabiofb00marc/metadata",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2005
     },
     "olofpalme": {
       "firstPublicationYear": 2010,
@@ -3729,8 +3789,8 @@
       "originalLanguage": "fr",
       "originalTitle": "Madame Curie",
       "stage1": {
-        "reviewer": "claude-stage1-o-010",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-010 + claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://fr.wikipedia.org/wiki/%C3%88ve_Curie",
@@ -3739,12 +3799,24 @@
           {
             "url": "https://openlibrary.org/search.json?q=Madame+Curie+Eve+Curie&fields=title,first_publish_year,publisher,language,author_name",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://beta.historyofmedicine.com/id/14947",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://raptisrarebooks.com/?p=54276",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/eve-curie/",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-010",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-010 + claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Madame+Curie+Eve+Curie&sortby=17",
@@ -3757,9 +3829,18 @@
           {
             "url": "https://data.bnf.fr/fr/search?term=Madame+Curie+Eve+Curie",
             "type": "national-bibliography"
+          },
+          {
+            "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22Madame%20Curie%22%20and%20bib.author%20all%20%22Curie%22%20and%20bib.date%20any%20%221937%201938%22&recordSchema=dublincore&maximumRecords=10",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/marie-curie-bir-bilimkadinin-olaganustu-yasamoykusu/293643.html",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1938
     },
     "lenin": {
       "firstPublicationYear": 2000,
@@ -6048,25 +6129,38 @@
       "firstPublisher": "John Wiley & Sons",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-001",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-001 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=title%3A%22Ready+Fire+Aim%22+author%3A%22Michael+Masterson%22&fields=title,author_name,first_publish_year,publisher,language&limit=5",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.oreilly.com/library/view/ready-fire-aim/9780470182024/pr01.html",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://www.abebooks.com/9780470182024/Ready-Fire-Aim-Zero-%24100-0470182024/plp",
+            "type": "retailer"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-001",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-001 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Ready+Fire+Aim%22+creator%3AMasterson",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28ready+fire+aim%29+AND+creator%3A%28masterson%29&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2008
     },
     "escapefromcubiclenation": {
       "firstPublicationYear": 2009,
@@ -6097,25 +6191,42 @@
       "firstPublisher": "Texere",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-001",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-001 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=title%3A%22Bankable+Business+Plans%22+author%3A%22Edward+Rogoff%22&fields=title,author_name,first_publish_year,publisher,language&limit=5",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.schweitzer-online.de/en/buch/Rogoff/Bankable-Business-Plans/9781587991639/A15549851/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.paperbackswap.com/Bankable-Business-Plans/book/1587991632",
+            "type": "retailer"
+          },
+          {
+            "url": "https://libcat.library.tamu.edu/Record/in00001817668/Similar",
+            "type": "library-catalog"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-001",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-001 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Bankable+Business+Plans%22",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28bankable+business+plans%29&fl%5B%5D=creator&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2003
     },
     "newbusinessroadtest": {
       "firstPublicationYear": 2003,
@@ -6316,18 +6427,26 @@
       "firstPublisher": "M J Lane Publishing",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-002",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-002 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.amazon.com/Simple-Numbers-Straight-Talk-Profits/dp/0989645231",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.richlandlibrary.com/catalog/detail/392282",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.goodreads.com/work/editions/17775954-simple-numbers-straight-talk-big-profits-4-keys-to-unlock-your-busin",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-002",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-002 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://isbnsearch.org/isbn/9780989645232",
@@ -6336,9 +6455,14 @@
           {
             "url": "https://openlibrary.org/isbn/9780989645232.json",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=simple+numbers+straight+talk&author=crabtree&fields=title,author_name,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2011
     },
     "1windfall": {
       "firstPublicationYear": 2010,
@@ -6699,8 +6823,8 @@
       "firstPublisher": "Harvard Business School Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-004",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-004 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/books/OL348898M/Smart_choices",
@@ -6709,12 +6833,24 @@
           {
             "url": "https://www.scirp.org/reference/referencespapers?referenceid=2677643",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://libcat.library.tamu.edu/Record/in00001743062/Description",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://csmonitor.com/1999/0301/p16s1.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://publishersweekly.com/9780875848570",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-004",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-004 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Smart+Choices+Hammond+Keeney+Raiffa&sts=t",
@@ -6723,9 +6859,14 @@
           {
             "url": "https://www.amazon.com/dp/0875848575",
             "type": "retailer"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28smart+choices%29+AND+creator%3A%28hammond%29&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1999
     },
     "ethicsfortherealworld": {
       "firstPublicationYear": 2008,
@@ -6756,25 +6897,46 @@
       "firstPublisher": "New Riders",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-004",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-004 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.biblio.com/book/presentation-zen-simple-ideas-presentation-design/d/1666528832",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://search.worldcat.org/title/Presentation-zen-:-simple-ideas-on-presentation-design-and-delivery/oclc/156831268",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.oreilly.com/library/view/presentation-zen-simple/9780321550163/pr01.html",
+            "type": "publisher-preview"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-004",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-004 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Presentation+Zen+Garr+Reynolds&sts=t",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.schweitzer-online.de/en/buch/Reynolds/Presentation-Zen/9780321525659/A25730389/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://creativepro.com/?p=122146",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=presentation+zen&author=reynolds&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2008
     },
     "copywritershandbook": {
       "firstPublicationYear": 1985,
@@ -7903,8 +8065,8 @@
       "firstPublisher": "Penguin Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-008",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-008 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.penguinrandomhouse.com/books/780438/streetwise-by-lloyd-blankfein/",
@@ -7913,19 +8075,36 @@
           {
             "url": "https://www.porchlightbooks.com/blogs/interviews/lloyd-blankfein-streetwise",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.kirkusreviews.com/book-reviews/lloyd-blankfein/streetwise/print/",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.hachette.co.uk/titles/lloyd-blankfein/streetwise/9781398725485/",
+            "type": "publisher"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-008",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-008 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Streetwise+Lloyd+Blankfein&sortby=17",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.bloomberg.com/news/articles/2026-03-06/in-streetwise-lloyd-blankfein-defends-goldman-sachs",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.cbsnews.com/news/book-excerpt-streetwise-by-lloyd-blankfein",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2026
     },
     "infinitymachine": {
       "firstPublicationYear": 2026,
@@ -9855,8 +10034,8 @@
       "firstPublisher": "The Bridge Street Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-015",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-015 + claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/apel.12323",
@@ -9865,12 +10044,20 @@
           {
             "url": "https://ideas.repec.org/a/bla/ecaffa/v40y2020i2p316-318.html",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.hachette.co.uk/titles/mervyn-king-2/radical-uncertainty/9781408712580",
+            "type": "publisher"
+          },
+          {
+            "url": "https://royalsociety.org/science-events-and-lectures/2022/10/radical-uncertainty/",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-015",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-015 + claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/isbn/9781408712603.json",
@@ -9879,9 +10066,18 @@
           {
             "url": "https://www.kirkusreviews.com/book-reviews/john-kay/radical-uncertainty/",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28radical+uncertainty%29+AND+creator%3A%28kay%29&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=radical+uncertainty&author=kay&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2020
     },
     "samsungrising": {
       "firstPublicationYear": 2020,
@@ -15837,18 +16033,26 @@
       "firstPublisher": "McGraw-Hill",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-036",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-036 + claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=title%3A%22Chasing+Daylight%22+author%3AO%27Kelly&fields=title,author_name,first_publish_year,publisher,isbn",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7301498M",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-07-147172-5",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-036",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-036 + claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Eugene_O%27Kelly",
@@ -15857,9 +16061,22 @@
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28Chasing+Daylight%29&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&output=json&rows=50&sort[]=date+asc",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.porchlightbooks.com/products/chasing-daylight-eugene-okelly-9780071471725",
+            "type": "retailer"
+          },
+          {
+            "url": "https://catalog.hathitrust.org/api/volumes/brief/isbn/9780071471725.json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eugene_O%27Kelly",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2005
     },
     "uptheorganization": {
       "firstPublicationYear": 1970,
@@ -22657,6 +22874,3650 @@
           },
           {
             "url": "https://www.britannica.com/summary/Thucydides-Greek-historian",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "makersofmodernstrategymilitarythoughtfrommachiavellitohitler": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1943,
+      "firstPublisher": "Princeton University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL7002891W/editions.json?limit=20",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL7002891W",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Edward_Mead_Earle",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.amazon.com.tr/dp/0691018537",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "makersofmodernstrategyfrommachiavellitothenuclearage": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1986,
+      "firstPublisher": "Princeton University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL2536205M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?q=makers+of+modern+strategy&fields=key,title,author_name,first_publish_year,publisher,isbn,cover_i,edition_count&limit=10",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Peter_Paret",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.amazon.com.tr/dp/0691018537",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "influenceofseapoweruponhistory16601783": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1890,
+      "firstPublisher": "Little, Brown and Company",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Influence_of_Sea_Power_upon_History",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.gutenberg.org/cache/epub/13529/pg13529-images.html",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "democraticidealsandrealityastudyinthepoliticsofreconstruction": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1919,
+      "firstPublisher": "Constable and Company",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=democratic+ideals+and+reality&author=mackinder&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.fpri.org/article/2020/01/sir-halford-mackinders-democratic-ideals-and-reality-a-centennial-appreciation/",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL4266829M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/metadata/democraticideals00mackiala/metadata",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/metadata/democraticideals00mack/metadata",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "precisdelartdelaguerre": {
+      "originalLanguage": "fr",
+      "originalTitle": "Précis de l'art de la guerre",
+      "firstPublicationYear": 1838,
+      "firstPublisher": "Anselin; G.-Laguionie (Paris)",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Summary_of_the_Art_of_War",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/0510a640-9125-4bb8-a92c-03cd8bee127a",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Precis+de+l%27art+de+la+guerre+Jomini+1838&critereRecherche=0",
+            "type": "national-bibliography"
+          }
+        ]
+      }
+    },
+    "discorsisopralaprimadecadititolivio": {
+      "originalLanguage": "it",
+      "firstPublicationYear": 1531,
+      "firstPublisher": "Antonio Blado d'Asola (Roma)",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Discourses_on_Livy",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://catalog.folger.edu/record/75491",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.maggs.com/discorsi-di-nicolo-machiavegli-cittadino-and-secretario-fiorentino_246653.htm",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.treccani.it/enciclopedia/discorsi-sopra-la-prima-deca-di-tito-livio_(Enciclopedia-machiavelliana)/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "dellartedellaguerra": {
+      "originalLanguage": "it",
+      "originalTitle": "Dell'arte della guerra",
+      "firstPublicationYear": 1521,
+      "firstPublisher": "Eredi di Filippo Giunta (Firenze)",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://it.wikipedia.org/wiki/Dell%27arte_della_guerra",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.christies.com.cn/lot/lot-3076543",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.treccani.it/enciclopedia/arte-della-guerra_(Enciclopedia-machiavelliana)/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "grandstrategyoftheromanempirefromthefirstcenturyadtothethird": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1976,
+      "firstPublisher": "Johns Hopkins University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL4886687M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.press.jhu.edu/books/title/10324/grand-strategy-roman-empire",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Edward_Luttwak",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.amazon.com.tr/dp/080181863X",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "grandstrategyofthebyzantineempire": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2009,
+      "firstPublisher": "Belknap Press of Harvard University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=luttwak+grand+strategy&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/0674035194",
+            "type": "retailer"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Edward_Luttwak",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "armsandinfluence": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1966,
+      "firstPublisher": "Yale University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=arms+and+influence&author=schelling&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://libcat.library.tamu.edu/Record/in00000065992/Details",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Thomas_Schelling",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "三十六计": {
+      "originalLanguage": "zh",
+      "firstPublicationYear": 1941,
+      "firstPublisher": "成都瑞琴楼",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Thirty-Six_Stratagems",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%89%E5%8D%81%E5%85%AD%E8%AE%A1",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "destructionandcreation": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1976,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/John_Boyd_(military_strategist)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.usmcu.edu/Portals/218/HD/Digitized Collections/COLL_2062 John Boyd/COLL 2062_John Boyd_Box 4/109960-Destruction and Creation annotated 3 September 1976.PDF",
+            "type": "official"
+          },
+          {
+            "url": "https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_0151_Boyd_Discourse_Winning_Losing.pdf",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://feraljundi.com/publications-destruction-and-creation-by-john-r-boyd/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "patternsofconflict": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1981,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Patterns_of_Conflict",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_0151_Boyd_Discourse_Winning_Losing.pdf",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.usmcu.edu/Portals/218/HD/Digitized Collections/COLL_2062 John Boyd/COLL 2062_John Boyd_Box 6/110088-Patterns of Conflict Briefing April 1981.PDF",
+            "type": "official"
+          },
+          {
+            "url": "https://slightlyeastofnew.com/wp-content/uploads/2010/03/boyds-big-ideas-11-2017-pdf2.pdf",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "clashofcivilizationsandtheremakingofworldorder": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1996,
+      "firstPublisher": "Simon & Schuster",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Clash_of_Civilizations",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=clash+of+civilizations+and+the+remaking+of+world+order&fields=key,title,first_publish_year,publisher,isbn,cover_i&limit=2",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28clash+of+civilizations+remaking+world+order%29+AND+creator%3A%28huntington%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&rows=20&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "destinedforwarcanamericaandchinaescapethucydidesstrap": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Houghton Mifflin Harcourt",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Destined_for_War",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/0544935276",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "siyasatnama": {
+      "originalLanguage": "fa",
+      "originalTitle": "سیاست‌نامه (Siyāsatnāma; also Siyar al-mulūk)",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Siyasatnama",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ci.nii.ac.jp/ncid/BA65560558",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "crux": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "PublicAffairs",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachettebookgroup.com/titles/richard-p-rumelt/the-crux/9781541701243/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.hachettebookgroup.com/titles/richard-p-rumelt/the-crux/9781541701267/",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=rumelt+crux&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL35992059M.json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "blueoceanshift": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Hachette Books",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=blue+ocean+shift&author=kim&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.hachettebookgroup.com/titles/w-chan-kim/blue-ocean-shift/9780316314046/",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/W._Chan_Kim",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "riseandfallofstrategicplanning": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1994,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL1417671M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=rise+and+fall+of+strategic+planning&author=mintzberg&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Henry_Mintzberg",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "strategyandstructurechaptersinthehistoryoftheindustrialenterprise": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1962,
+      "firstPublisher": "M.I.T. Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL5851719M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL2194396M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Alfred_D._Chandler_Jr.",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "theoryofthegrowthofthefirm": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1959,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL5790667M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Edith_Penrose",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL1588729W/editions.json?limit=50",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL1027668M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ideas.repec.org/b/oxp/obooks/9780199573844.html",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "profitfromthecore": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2001,
+      "firstPublisher": "Harvard Business School Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Profit_from_the_Core",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL8754143M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bain.com/insights/books/profit-from-the-core/",
+            "type": "author"
+          },
+          {
+            "url": "https://library.usi.edu/record/243296",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "strategyfocusedorganization": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2000,
+      "firstPublisher": "Harvard Business School Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=strategy-focused+organization&author=kaplan&fields=key,title,first_publish_year,publish_year,publisher,isbn,cover_i,lccn&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL8754150M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.opm.gov/perform/articles/2001/spr01-5.asp",
+            "type": "official"
+          },
+          {
+            "url": "https://www.library.hbs.edu/working-knowledge/the-strategy-focused-organization",
+            "type": "official"
+          }
+        ]
+      }
+    },
+    "executionpremium": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2008,
+      "firstPublisher": "Harvard Business Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL23173108M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/execution-premium-robert-s-kaplan-9781422121160",
+            "type": "retailer"
+          },
+          {
+            "url": "https://search.worldcat.org/oclc/227277585",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "marketingwarfare": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1986,
+      "firstPublisher": "McGraw-Hill",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL2534221M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=marketing+warfare&author=ries&fields=key,title,first_publish_year,publisher,isbn,cover_i,lccn,edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Jack_Trout",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "businessofplatformsstrategyintheageofdigitalcompetitioninnovationandpower": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "Harper Business",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.harpercollins.com/products/the-business-of-platforms-michael-a-cusumanoannabelle-gawerdavid-b-yoffie",
+            "type": "publisher"
+          },
+          {
+            "url": "https://mitsloan.mit.edu/press/new-book-mit-sloan-reveals-principles-have-helped-make-digital-platforms-including-amazon-google-and-apple-worlds-most-valuable-firms",
+            "type": "official"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=business+of+platforms+cusumano&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language,cover_edition_key&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL27333304M.json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "platformrevolution": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2016,
+      "firstPublisher": "W. W. Norton & Company",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=platform+revolution&author=parker&fields=key,title,first_publish_year,publisher,isbn,cover_i,lccn,edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://wwnorton.com/books/9780393249132",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "matchmakerstheneweconomicsofmultisidedplatforms": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2016,
+      "firstPublisher": "Harvard Business Review Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL27213142M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Richard_Schmalensee",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "platformdelusionwhowinsandwholosesintheageoftechtitans": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "Portfolio",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguinrandomhouse.com/books/627388/the-platform-delusion-by-jonathan-a-knee/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=platform+delusion&author=knee&fields=key,title,first_publish_year,publisher,isbn,cover_i,lccn,edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/platform-delusion-jonathan-a-knee-9780593189436",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "fortuneatthebottomofthepyramid": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2004,
+      "firstPublisher": "Wharton School Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL7336626M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=fortune+at+the+bottom+of+the+pyramid&author=prahalad&fields=key,title,first_publish_year,publish_year,publisher,isbn,cover_i,lccn,edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Fortune_at_the_Bottom_of_the_Pyramid",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "invinciblecompany": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2020,
+      "firstPublisher": "Wiley",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.wiley.com/en-us/The+Invincible+Company%3A+How+to+Constantly+Reinvent+Your+Organization+with+Inspiration+From+the+World%27s+Best+Business+Models-p-9781119523963",
+            "type": "publisher"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL28691977M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/invincible-company-alexander-osterwalder-9781119523963",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.strategyzer.com/library/the-invincible-company",
+            "type": "author"
+          }
+        ]
+      }
+    },
+    "openinnovationthenewimperativeforcreatingandprofitingfromtechnology": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2003,
+      "firstPublisher": "Harvard Business School Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=Open+Innovation&author=Chesbrough&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL8493087M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28open+innovation%29+AND+creator%3A%28chesbrough%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1947,
+      "firstPublisher": "Macmillan",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Administrative_Behavior",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=Administrative+Behavior&author=Simon&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://tuklas.up.edu.ph/Record/UP-8027390931312252057/Description?lng=tr",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "functionsoftheexecutive": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1938,
+      "firstPublisher": "Harvard University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Functions_of_the_Executive",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=The+Functions+of+the+Executive&author=Barnard&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7692578M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/metadata/functionsofexec00barn/metadata",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.worldcat.org/oclc/1035085111",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "visiblehandthemanagerialrevolutioninamericanbusiness": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1977,
+      "firstPublisher": "Belknap Press of Harvard University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Visible_Hand",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=The+Visible+Hand&author=Chandler&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28visible+hand%29+AND+creator%3A%28chandler%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "organizations": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1958,
+      "firstPublisher": "John Wiley & Sons",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Administrative_Behavior",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=Organizations&author=March&fields=key,title,author_name,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=4",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%22organizations%22+AND+creator%3A%28simon%29+AND+creator%3A%28march%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&output=json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://kutuphane.chp.org.tr/cgi-bin/koha/opac-detail.pl?biblionumber=2727",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "behavioraltheoryofthefirm": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1963,
+      "firstPublisher": "Prentice-Hall",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/A_Behavioral_Theory_of_the_Firm",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=A+Behavioral+Theory+of+the+Firm&author=Cyert&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,edition_count&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL1557564M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28behavioral+theory+of+the+firm%29+AND+creator%3A%28cyert%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "marketsandhierarchiesanalysisandantitrustimplications": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1975,
+      "firstPublisher": "The Free Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=Markets+and+Hierarchies&author=Williamson&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,edition_count&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL5062431M.json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7270272M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28markets+and+hierarchies%29+AND+creator%3A%28williamson%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "exitvoiceandloyaltyresponsestodeclineinfirmsorganizationsandstates": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1970,
+      "firstPublisher": "Harvard University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL4574053M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28exit+voice+loyalty%29+AND+creator%3A%28hirschman%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "toyotaway14managementprinciplesfromtheworldsgreatestmanufacturer": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2004,
+      "firstPublisher": "McGraw-Hill",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Toyota_Way",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28toyota+way%29+AND+creator%3A%28liker%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "kaizenthekeytojapanscompetitivesuccess": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1986,
+      "firstPublisher": "Random House",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kirkusreviews.com/book-reviews/a/masaaki-imai/kaizen-the-key-to-japans-competitive-success/",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28kaizen%29+AND+creator%3A%28imai%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "トヨタ生産方式のie的考察": {
+      "originalLanguage": "ja",
+      "originalTitle": "トヨタ生産方式のIE的考察: ノン・ストック生産への展開",
+      "firstPublicationYear": 1980,
+      "firstPublisher": "日刊工業新聞社 (Nikkan Kōgyō Shimbunsha)",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032721177",
+            "type": "national-bibliography"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ci.nii.ac.jp/books/search?q=%E3%83%8E%E3%83%B3%E3%83%BB%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF%E7%94%9F%E7%94%A3%E3%81%B8%E3%81%AE%E5%B1%95%E9%96%8B",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "criticalchain": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1997,
+      "firstPublisher": "North River Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780884271536/Critical-Chain-Eliyahu-M-Goldratt-0884271536/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=Critical+Chain&author=Goldratt&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28critical+chain%29+AND+creator%3A%28goldratt%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "peoplewareproductiveprojectsandteams": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1987,
+      "firstPublisher": "Dorset House Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Peopleware:_Productive_Projects_and_Teams",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL2392791M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/first-edition/Peopleware-Productive-Projects-Teams-Tom-Demarco/31316096446/bd",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/work/editions/65773-peopleware-productive-projects-and-teams",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28peopleware%29+AND+creator%3A%28demarco%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2009,
+      "firstPublisher": "Celeritas Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=The+Principles+of+Product+Development+Flow&author=Reinertsen&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL26120187M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.allbookstores.com/The-Principles-Product-Development-Flow/9781935401001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=creator%3A%28reinertsen%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "phoenixprojectanovelaboutitdevopsandhelpingyourbusinesswin": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2013,
+      "firstPublisher": "IT Revolution Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL27152182M.json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=The+Phoenix+Project&author=Gene+Kim&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28phoenix+project%29+AND+creator%3A%28kim%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "acceleratethescienceofleansoftwareanddevopsbuildingandscalinghighperformingtechnologyorganizations": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2018,
+      "firstPublisher": "IT Revolution Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL26833682M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=Accelerate&author=Forsgren&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.simonandschuster.com/books/Accelerate/Nicole-Forsgren-PhD/9781942788331",
+            "type": "retailer"
+          },
+          {
+            "url": "https://itrevolution.com/product/accelerate/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "factoryphysicsfoundationsofmanufacturingmanagement": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1996,
+      "firstPublisher": "Irwin",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL1277786M.json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=Factory+Physics&author=Hopp&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/metadata/factoryphysicsfo0000hopp/metadata",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.tandfonline.com/doi/abs/10.1080/07408179708966315",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://books.google.com/books/about/Factory_Physics.html?id=varbAAAAMAAJ",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "economiccontrolofqualityofmanufacturedproduct": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1931,
+      "firstPublisher": "D. Van Nostrand Company",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=Economic+Control+of+Quality+of+Manufactured+Product&author=Shewhart&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL1641789M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://search.worldcat.org/title/Economic-control-of-quality-of-manufactured-product/oclc/1045408",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://catalog.hathitrust.org/Record/001115960",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28economic+control+of+quality%29+AND+creator%3A%28shewhart%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "mythicalmanmonthessaysonsoftwareengineering": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1975,
+      "firstPublisher": "Addison-Wesley",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL5044740M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28mythical+man-month%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "generalsystemantics": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1975,
+      "firstPublisher": "General Systemantics Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Systemantics",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL4904457M.json",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://catalog.libraries.psu.edu/catalog/521239",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://search.worldcat.org/title/general-systemantics-an-essay-on-how-systems-work-and-especially-how-they-fail-together-with-the-very-first-annotated-compendium-of-basic-systems-axioms-a-handbook-and-ready-reference-for-scientists-engineers-laboratory-workers-administrators-public-officials-systems-analysts-etc-etc-etc-and-the-general-public/oclc/1945319",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28systemantics%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&fl%5B%5D=creator&rows=10&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "virandoapropriamesa": {
+      "originalLanguage": "pt",
+      "firstPublicationYear": 1988,
+      "firstPublisher": "Best Seller",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://pt.wikipedia.org/wiki/Ricardo_Semler",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=semler+maverick&fields=key,title,publisher,isbn,language,first_publish_year,publish_year&limit=10",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "reinventingorganizations": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2014,
+      "firstPublisher": "Nelson Parker",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=reinventing+organizations&author=laloux&fields=key,title,first_publish_year,publisher,isbn,cover_i,language,edition_count&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Reinventing_Organizations",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "rideofalifetime": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "Random House",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=the+ride+of+a+lifetime&author=iger&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Ride_of_a_Lifetime",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "workingbackwards": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "St. Martin's Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=working+backwards&author=bryar&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://us.macmillan.com/books/9781250267597/workingbackwards/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "principleslifeandwork": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Simon & Schuster",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=principles&author=dalio&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Principles_(Dalio_book)",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "highgrowthhandbook": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2018,
+      "firstPublisher": "Stripe Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=high+growth+handbook&author=gil&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://growth.eladgil.com/",
+            "type": "author"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://stripe.press/catalog.json",
+            "type": "publisher"
+          },
+          {
+            "url": "https://techcrunch.com/2018/07/17/founder-and-investor-elad-gil-has-a-new-book-that-aims-to-help-startups-with-their-later-stage-challenges-before-they-get-to-that-point",
+            "type": "official"
+          },
+          {
+            "url": "https://www.porchlightbooks.com/products/high-growth-handbook-elad-gil-9781732265103",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "ampitup": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "Wiley",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=amp+it+up&author=slootman&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://books.apple.com/us/book/amp-it-up/id1605262653",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://oreilly.com/library/view/amp-it-up/9781119836117",
+            "type": "retailer"
+          },
+          {
+            "url": "https://bookshop.org/p/books/amp-it-up-leading-for-hypergrowth-by-raising-expectations-increasing-urgency-and-elevating-intensity-frank-slootman/2e4eec75b84855e1",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "inspiredhowtocreateproductscustomerslove": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2008,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=inspired&author=cagan&fields=key,title,subtitle,first_publish_year,publisher,publish_year,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/",
+            "type": "author"
+          },
+          {
+            "url": "https://www.librarything.com/work/5325217",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2016,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL17353358W/editions.json?limit=40",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=sprint&author=knapp&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.character.vc/sprint",
+            "type": "author"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Design_sprint",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "startupownersmanual": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2012,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=startup+owner%27s+manual&author=blank&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Steve_Blank",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://steveblank.com/books-for-startups/",
+            "type": "author"
+          }
+        ]
+      }
+    },
+    "experimentationworksthesurprisingpowerofbusinessexperiments": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2020,
+      "firstPublisher": "Harvard Business Review Press",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=experimentation+works&author=thomke&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Stefan_Thomke",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "difficultconversationshowtodiscusswhatmattersmost": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1999,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=difficult+conversations&author=stone&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Harvard_Negotiation_Project",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/331191/difficult-conversations-by-douglas-stone-bruce-patton-and-sheila-heen/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "gettingpastno": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1991,
+      "firstPublisher": "Bantam Books",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=getting+past+no&author=ury&fields=key,title,subtitle,first_publish_year,publisher,publish_year,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.publishersweekly.com/978-0-553-07274-7",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/William_Ury",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "presuasionarevolutionarywaytoinfluenceandpersuade": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2016,
+      "firstPublisher": "Simon & Schuster",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=pre-suasion&author=cialdini&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Cialdini",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "culturemap": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2014,
+      "firstPublisher": "PublicAffairs",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=the+culture+map&author=meyer&fields=key,title,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/the-culture-map--456821",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "culturecode": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2018,
+      "firstPublisher": "Bantam Books",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=the+culture+code&author=coyle&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguinrandomhouse.com/books/235200/the-culture-code-by-daniel-coyle/9780804176989/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "challengersale": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2011,
+      "firstPublisher": "Portfolio",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Challenger_Sale",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=the+challenger+sale&author=dixon&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguinrandomhouse.com/books/309666/the-challenger-sale-by-matthew-dixon/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "switchhowtochangethingswhenchangeishard": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2010,
+      "firstPublisher": "Broadway Books",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL24094371M.json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=switch&author=heath&fields=key,title,subtitle,first_publish_year,publisher,isbn,cover_i,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.ala.org/nmrt/news/footnotes/november2010/book_review_switch_odson",
+            "type": "official"
+          }
+        ]
+      }
+    },
+    "ogilvyonadvertising": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1983,
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=ogilvy+on+advertising&author=ogilvy&fields=key,title,first_publish_year,publisher,isbn,cover_i,cover_edition_key,language&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/David_Ogilvy_(businessman)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/124131/ogilvy-on-advertising-by-david-ogilvy/9780804170055/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "longandtheshortofitbalancingshortandlongtermmarketingstrategies": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2013,
+      "firstPublisher": "Institute of Practitioners in Advertising",
+      "stage1": {
+        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL32210829M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.schweitzer-online.de/en/buch/Binet/Long-Short-it/9780852941348/A4170682/",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Les_Binet",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ipa.co.uk/knowledge/publications-reports/the-long-and-the-short-of-it-balancing-short-and-long-term-marketing-strategies",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "psychologyofselling": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2004,
+      "firstPublisher": "Thomas Nelson",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://search.worldcat.org/oclc/57000965",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9780785212003",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL2392356W/editions.json?limit=30&fields=publish_date,publishers,physical_format,title",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "accountingmadesimple": {
+      "originalLanguage": "en",
+      "firstPublisher": "Simple Subjects, LLC",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://vdoc.pub/documents/accounting-made-simple-accounting-explained-in-100-pages-or-less-7v7c14pu0g60",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://www.goodreads.com/book/show/6602359",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.tatteredcover.com/products/9780981454221",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28accounting+made+simple%29+AND+creator%3A%28piper%29&fl%5B%5D=creator&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=accounting+made+simple&author=piper&fields=title,author_name,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "8020principle": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1997,
+      "firstPublisher": "Nicholas Brealey Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Richard_Koch",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/94579/the-8020-principle-expanded-and-updated-by-richard-koch",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=80/20+principle&author=koch&fields=title,author_name,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28%2280%2F20+principle%22%29+AND+creator%3A%28koch%29&fl%5B%5D=date&fl%5B%5D=publisher&rows=8&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "pathofleastresistance": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1984,
+      "firstPublisher": "DMA",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL2855040M",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Fritz",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/path-least-resistance-Principles-creating-what/30562417202/bd",
+            "type": "retailer"
+          },
+          {
+            "url": "https://bananabooks.com/books/the-path-of-least-resistance-principles-for-creating-what-0930641000-hardcover",
+            "type": "retailer"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28path+of+least+resistance%29+AND+creator%3A%28fritz%29&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=isbn&rows=8&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "sourcesofpower": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1998,
+      "firstPublisher": "MIT Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://lib.ecu.edu/catalog-preview/catalog/5711870",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://econpapers.repec.org/RePEc:mtp:titles:0262611465",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/657688/sources-of-power-20th-anniversary-edition-by-gary-klein/9780262343251",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=sources+of+power&author=gary+klein&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28sources+of+power%29+AND+creator%3A%28klein%29&fl%5B%5D=date&fl%5B%5D=publisher&rows=5&sort%5B%5D=date+asc&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "simplicitysurvivalhandbook": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2003,
+      "firstPublisher": "Basic Books",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachettebookgroup.com/titles/william-d-jensen/the-simplicity-survival-handbook/9780738209128/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.econbiz.de/Record/the-simplicity-survival-handbook-32-ways-to-do-less-and-accomplish-more/10004791019",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.getabstract.com/en/summary/the-simplicity-survival-handbook/9603",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=simplicity+survival+handbook&fields=title,author_name,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "hyperscale": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2026,
+      "firstPublisher": "Profile Books",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://profilebooks.com/work/hyperscale/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.kirkusreviews.com/book-reviews/paris-marx/hyperscale/print/",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/hyperscale-paris-marx-9798217048526",
+            "type": "retailer"
+          },
+          {
+            "url": "https://coolcuration.com/cool/books-hyperscale-paris-marx",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/26188/hyperscale",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "growth": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Allen Lane",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguin.co.uk/books/446381/growth-by-susskind-daniel/9780241542309",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.whsmith.co.uk/products/growth/daniel-susskind/hardback/9780241542309.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=growth&author=susskind&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "corporationinthetwentyfirstcentury": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Profile Books",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://profilebooks.com/work/the-corporation-in-the-twenty-first-century/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.readings.com.au/product/9781805221722/the-corporation-in-the-twenty-first-century--john-kay--2024--9781805221722",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.newstatesman.com/culture/books/2024/10/against-the-cult-of-profit",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.nbr.co.nz/book-review/the-post-capitalist-world-of-modern-business",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=corporation+in+the+twenty-first+century&author=kay&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "higherground": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Harvard Business Review Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://store.hbr.org/product/higher-ground-how-business-can-do-the-right-thing-in-a-turbulent-world/10558",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.porchlightbooks.com/products/higher-ground-alison-taylor-9781647823436",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=higher+ground&author=alison+taylor&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "algorithm": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Hachette Books",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachettebookgroup.com/titles/hilke-schellmann/the-algorithm/9780306827341/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://search.worldcat.org/en/title/1393099298",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=algorithm&author=schellmann&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "divineeconomy": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Princeton University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://press.princeton.edu/node/49488",
+            "type": "publisher"
+          },
+          {
+            "url": "https://publications.ut-capitole.fr/id/eprint/49363/",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=divine+economy&author=seabright&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "everythingwar": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Little, Brown and Company",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachettebookgroup.com/titles/dana-mattioli/the-everything-war/9780316269773/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.penguin.com.au/books/the-everything-war-9781529930092",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=everything+war&author=mattioli&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "frictionproject": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "St. Martin's Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.lindentreebooks.com/the-friction-project-how-smart-leaders-make-the-ri.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://publishersweekly.com/9781250284419",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://blackwells.co.uk/bookshop/product/The-Friction-Project-by-Robert-I-Sutton-Hayagreeva-Rao/9781250284419",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=friction+project&author=sutton&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "tradinggame": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Allen Lane",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://timesbookshop.co.uk/the-trading-game-9780241636602/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://thebookseller.com/rights/allen-lane-lands-gripping-memoir-by-ex-trader-stevenson-in-12-way-auction-for-six-figures",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://sites.prh.com/thetradinggamebook",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=trading+game&author=stevenson&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "warbelow": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Atria/One Signal Publishers",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/war-below-ernest-scheyder-9781668011805",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.simonandschuster.com/books/The-War-Below/Ernest-Scheyder/9781668011805",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=war+below&author=scheyder&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "beijingrules": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2023,
+      "firstPublisher": "Harper",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://search.worldcat.org/oclc/1356620867",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://porchlightbooks.com/products/beijing-rules-bethany-allen-9780063057418",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=beijing+rules&author=allen&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "billionairesrow": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2023,
+      "firstPublisher": "Crown",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kirkusreviews.com/book-reviews/katherine-clarke/billionaires-row/print",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/675775/billionaires-row-by-katherine-clarke",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=billionaires+row&author=clarke&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "deadinthewater": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "Portfolio",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bookshop.org/a/1620/9780593329238",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/658264/dead-in-the-water-by-matthew-campbell-and-kit-chellel/9780593329238/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.qbd.com.au/dead-in-the-water/matthew-campbell-kit-chellel/9781838952525",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=dead+in+the+water&author=chellel&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "disorder": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "Oxford University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://search.worldcat.org/oclc/1260819550",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.hive.co.uk/Product/Helen-Professor-of-Political-Economy-Professor-of-Politica-Thompson/Disorder--Hard-Times-in-the-21st-Century/26384150",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=disorder&author=helen+thompson&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "influenceempire": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "Hodder & Stoughton",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachette.co.uk/titles/lulu-yilun-chen/influence-empire/9781529346855/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.foyles.co.uk/book/9781529346855",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=influence+empire&fields=title,author_name,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "powerlaw": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2022,
+      "firstPublisher": "Penguin Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.netgalley.com/catalog/book/232066",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/isbn/9780525559993",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=power+law&author=mallaby&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "flyingblind": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "Doubleday",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.publishersweekly.com/9780385546492",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.netgalley.com/catalog/book/227722",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=flying+blind&author=robison&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "worldforsale": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "Cornerstone (Penguin Random House UK)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguin.co.uk/books/440353/the-world-for-sale-by-javier-blas-and-jack-farchy/9781473578135",
+            "type": "publisher"
+          },
+          {
+            "url": "https://mrbsemporium.com/shop/books/the-world-for-sale/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://eprints.soton.ac.uk/498647",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=world+for+sale&author=blas&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "remoteworkrevolution": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "Harper Business",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/remote-work-revolution-tsedal-neeley-9780063068308",
+            "type": "retailer"
+          },
+          {
+            "url": "https://publishersweekly.com/9780063068308",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.library.hbs.edu/working-knowledge/succeeding-in-the-new-work-from-anywhere-world",
+            "type": "author"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=remote+work+revolution&author=neeley&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "unraveled": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2021,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://bookbot.com/g/5261115",
+            "type": "retailer"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/isbn/9780593085974",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.penguin.com.au/authors/maxine-bedat",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=unraveled&author=bedat&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "kochland": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "Simon & Schuster",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.porchlightbooks.com/products/kochland-christopher-leonard-9781476775388",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.wikiwand.com/en/Kochland",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=kochland&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "ageofsurveillancecapitalism": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "PublicAffairs",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://search.worldcat.org/oclc/1049577294",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%C3%9Cberwachungskapitalismus%20and%20per%3DZuboff%20and%20jhr%3D2018&recordSchema=oai_dc&maximumRecords=5",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=age+of+surveillance+capitalism&author=zuboff&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "equal": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "Virago",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.hachette.co.uk/titles/carrie-gracie/equal/9780349012230",
+            "type": "publisher"
+          },
+          {
+            "url": "https://thebookseller.com/news/virago-signs-carrie-gracie-equality-workplace-following-bbc-pay-row-890511",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-1-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=equal&author=carrie+gracie&fields=title,first_publish_year,publisher,publish_year&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "orbitingthegianthairball": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1996,
+      "firstPublisher": "OpusPocus Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://bookwyrm.tilde.zone/book/741",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/authors/251098/gordon-mackenzie",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=orbiting+the+giant+hairball&fields=key,title,first_publish_year,publisher,publish_year,language,isbn&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "toengineerishuman": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1985,
+      "firstPublisher": "St. Martin's Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://libcat.scu.edu/Record/b1107153/Details",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL112186W/To_engineer_is_human",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Henry_Petroski",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=To%20Engineer%20Is%20Human&language=en&format=json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "creativedestruction": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2001,
+      "firstPublisher": "Currency/Doubleday",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://libcat.scu.edu/Record/b1721837/Description",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/54982/creative-destruction-by-richard-foster-and-sarah-kaplan",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=creative+destruction&author=foster&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language,author_name&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "strategicoperations": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1996,
+      "firstPublisher": "Free Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://catalog.hathitrust.org/Record/004537911/Cite",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://gpisano.com/book/strategic-operations/",
+            "type": "author"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=strategic+operations&author=hayes&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language,author_name&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "孫子兵法sunzibingfa": {
+      "originalLanguage": "zh",
+      "firstPublicationYear": -500,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Art_of_War",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://worldhistory.org/The_Art_of_War",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=The%20Art%20of%20War&language=en&format=json&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "五輪書gorinnosho": {
+      "originalLanguage": "ja",
+      "firstPublicationYear": 1645,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.nippon.com/en/japan-topics/g00689",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.mlit.go.jp/tagengo-db/en/R2-02043.html",
+            "type": "official"
+          },
+          {
+            "url": "https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=Q572180&property=P577&format=json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "अरथशसतरarthasastra": {
+      "originalLanguage": "sa",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.com/wiki/Arthasastra",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.worldhistory.org/Arthashastra/",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://scroll.in/article/829605/the-arthasastra-is-a-manual-of-statecraft-it-is-neither-a-hindu-nor-a-moral-treatise",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Arthashastra&language=en&format=json&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "مقدمةابنخلدونmukaddime": {
+      "originalLanguage": "ar",
+      "firstPublicationYear": 1377,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://EN.wikipedia.com/wiki/Muqaddima",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://islamansiklopedisi.org.tr/mukaddime--ibn-haldun",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "askeristratejinintemellerikuramcilar": {
+      "originalTitle": "Askeri Stratejinin Temelleri: Kuramcılar",
+      "originalLanguage": "tr",
+      "firstPublicationYear": 2024,
+      "firstPublisher": "Kronik Kitap",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/askeri-stratejinin-temelleri-kuramcilar/680664.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/askeri-stratejinin-temelleri-kuramcilar-p-2619219",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/askeri-stratejinin-temelleri-kuramcilar/arastirma-tarih/tarih/dunya-tarihi/urunno=0002115549001",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "presentationofselfineverydaylife": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 1956,
+      "firstPublisher": "University of Edinburgh Social Sciences Research Centre",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241547991/9780241547991-sample.pdf",
+            "type": "publisher-preview"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=presentation+of+self+in+everyday+life&author=goffman&fields=key,title,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://archive.org/advancedsearch.php?q=title%3A%28presentation+of+self%29+AND+creator%3A%28goffman%29&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=year&rows=20&output=json",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "abartmatozu": {
+      "originalTitle": "Abartma Tozu",
+      "originalLanguage": "tr",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "Taze Kitap",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.idefix.com/abartma-tozu-p-33256815",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/abarttikca-abartma-tozu--7649137",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/abartma-tozu/sermin-yasar/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-oyku-hikaye/urunno=0001824299001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/abartma-tozu/sermin-yasar/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-oyku-hikaye/urunno=0001824299002",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "turkmitolojisiatlasi": {
+      "originalTitle": "Türk Mitolojisi Atlası",
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.goodreads.com/book/show/61755952",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.webtekno.com/turk-mitolojisi-bartu-bolukbasi-h125148.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.dr.com.tr/search?q=t%C3%BCrk+mitolojisi+atlas%C4%B1+bartu",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=t%C3%BCrk%20mitolojisi%20atlas%C4%B1",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "чемлюдиживы": {
+      "originalLanguage": "ru",
+      "firstPublicationYear": 1881,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://itwiki.kr/w/%EC%82%AC%EB%9E%8C%EC%9D%80_%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C_%EC%82%AC%EB%8A%94%EA%B0%80",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ru.wikisource.org/wiki/%D0%A7%D0%B5%D0%BC_%D0%BB%D1%8E%D0%B4%D0%B8_%D0%B6%D0%B8%D0%B2%D1%8B_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC_%D0%BB%D1%8E%D0%B4%D0%B8_%D0%B6%D0%B8%D0%B2%D1%8B",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "churchill": {
+      "originalTitle": "Churchill: A Life",
+      "originalLanguage": "en",
+      "firstPublicationYear": 1991,
+      "firstPublisher": "Heinemann",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/churchill--188316",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://vufind.lboro.ac.uk/Record/171809/Similar",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.spectator.co.uk/article/4th-may-1991/27/papering-over-the-cracks",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.iskultur.com.tr/churchill",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/churchill-karton-kapak/680149.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Martin_Gilbert",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?q=churchill+a+life+gilbert+heinemann&fields=key,title,first_publish_year,publisher,publish_year,language,number_of_pages_median,author_name&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "simonbolivar": {
+      "originalTitle": "Simón Bolívar: A Life",
+      "originalLanguage": "en",
+      "firstPublicationYear": 2006,
+      "firstPublisher": "Yale University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://search.worldcat.org/oclc/213331197",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://libcat.library.tamu.edu/Record/in00002396078/TOC",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nybooks.com/articles/2006/07/13/the-first-bolivarian-revolution/",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=simon+bolivar&author=john+lynch&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "descartes": {
+      "originalTitle": "Descartes: A Biography",
+      "originalLanguage": "en",
+      "firstPublicationYear": 2006,
+      "firstPublisher": "Cambridge University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.cambridge.org/core/books/descartes-a-biography/3E90E817F178D303A8C2DE849A979344",
+            "type": "publisher"
+          },
+          {
+            "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN111054710/Description?lng=en",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.iskultur.com.tr/descartes",
+            "type": "publisher"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=descartes&author=desmond+clarke&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "wayofthewarriorthewayofthesamuraitheartofwarthebookoffiverings": {
+      "originalLanguage": "en",
+      "firstPublisher": "Arcturus Publishing",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.schweitzer-online.de/en/buch/Tzu/Way-Warrior/9781839400735/A57158525/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.axelbooks.com/products/the-way-of-the-warrior-deluxe-3-volume-box-set-edition-arcturus-collectors-classics-12",
+            "type": "retailer"
+          },
+          {
+            "url": "https://theportobellobookshop.com/9781398834941",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=%22way+of+the+warrior%22+musashi+nitobe&fields=key,title,subtitle,first_publish_year,publisher,publish_year,language,isbn,author_name&limit=10",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/isbn/9781839400735.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://readings.com.au/product/9781839400735/the-way-of-the-warrior--sun-tzu-miyamoto-musashi-inazo-nitobe--2021--9781839400735",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "dedekorkutcocukuyarlamasi": {
+      "originalLanguage": "tr",
+      "firstPublicationYear": 1958,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ci.nii.ac.jp/ncid/BB0116163X",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.biyografya.com/en/biographies/eflatun-cem-guney-35a677b5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://tr.wikipedia.org/wiki/Eflatun_Cem_G%C3%BCney",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://teis.yesevi.edu.tr/madde-detay/guney-eflatun-cem",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "anadolumasallari": {
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/masallar--88631",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-2-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://tr.wikipedia.org/wiki/Eflatun_Cem_G%C3%BCney",
             "type": "bibliographic"
           }
         ]

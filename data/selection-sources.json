@@ -6,7 +6,8 @@
   "notSelections": {
     "core": "Kitap Atlası'nın öteki listelerden kendi seçtiği çekirdek. Bağımsız bir öneri değildir.",
     "next": "Kitap Atlası'nın kendi türettiği yakın vade sırası. Bağımsız bir öneri değildir.",
-    "raf-fotograflari": "Proje sahibinin rafındaki kitaplar. Rafta durmak bir öneri değildir."
+    "raf-fotograflari": "Proje sahibinin rafındaki kitaplar. Rafta durmak bir öneri değildir.",
+    "eksik-temel-eserler": "Proje sahibinin eksik eser incelemesi. Kitapları başka listelerin andığı için seçti. Bağımsız bir öneri değildir."
   },
   "notRecommendations": {
     "sedat-peker-videolari:video-2021": "2021 videolarında masada ve tahtada görülen kitaplar. Görülmek bir öneri değildir.",

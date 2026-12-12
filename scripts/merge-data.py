@@ -36,7 +36,7 @@ def clean_cover(cover):
 # The Personal MBA list shortens co-authors to "et al", misspells two names and
 # drops a space. The catalog credits the authors as the books print them; the
 # fixes apply after merging, so source matching still sees the list's own text.
-AUTHOR_FIXES={'smartchoices':'John S. Hammond, Ralph L. Keeney & Howard Raiffa','crucialconversations':'Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler','newleaders100dayactionplan':'George B. Bradt, Jayme A. Check & Jorge Pedraza','marketingmetrics':'Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer & David J. Reibstein','seeingwhatsnext':'Clayton M. Christensen, Scott D. Anthony & Erik A. Roth','universalprinciplesofdesign':'William Lidwell, Kritina Holden & Jill Butler','yourmoneyoryourlife':'Vicki Robin & Joe Dominguez','economistnumbersguide':'Richard Stutely','aguidetothegoodlife':'William B. Irvine','poweroffullengagement':'Jim Loehr & Tony Schwartz'}
+AUTHOR_FIXES={'gravenewworld':'Stephen D. King','smartchoices':'John S. Hammond, Ralph L. Keeney & Howard Raiffa','crucialconversations':'Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler','newleaders100dayactionplan':'George B. Bradt, Jayme A. Check & Jorge Pedraza','marketingmetrics':'Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer & David J. Reibstein','seeingwhatsnext':'Clayton M. Christensen, Scott D. Anthony & Erik A. Roth','universalprinciplesofdesign':'William Lidwell, Kritina Holden & Jill Butler','yourmoneyoryourlife':'Vicki Robin & Joe Dominguez','economistnumbersguide':'Richard Stutely','aguidetothegoodlife':'William B. Irvine','poweroffullengagement':'Jim Loehr & Tony Schwartz'}
 WORK_FORMATS={'article','essay'}
 def apply_format(b,item):
  """Articles and essays are listed like books but name where they appeared."""
@@ -326,7 +326,7 @@ def add_review_item(review,origin,item):
   note(b,placement['reason'],label)
   extra={k:v for k,v in (('role',item.get('role')),('order',placement.get('order'))) if v}
   member(b,cid,cid+':'+placement['id'],source=review['source'],note=placement['reason'],**extra)
-REVIEWS=[('data/shelf-review.json','shelf','RAF','Raf taraması'),('data/original-sources.json','originals','ÖZ','Özgün kaynak'),('data/management-founders.json','founders','YD','Kurucu eserler'),('data/manager-foundations.json','managerprep','YA','Yönetici adayı'),('data/manager-reading-areas.json','managerareas','OA','Okuma alanları'),('data/shelf-photos.json','shelfphotos','RF','Raf fotoğrafı'),('data/peker-videos.json','peker','SP','Peker videoları'),('data/stoicism-for-managers.json','stoic','ST','Stoacılık'),('data/grand-strategy.json','strategy','BS','Büyük strateji')]
+REVIEWS=[('data/shelf-review.json','shelf','RAF','Raf taraması'),('data/original-sources.json','originals','ÖZ','Özgün kaynak'),('data/management-founders.json','founders','YD','Kurucu eserler'),('data/manager-foundations.json','managerprep','YA','Yönetici adayı'),('data/manager-reading-areas.json','managerareas','OA','Okuma alanları'),('data/shelf-photos.json','shelfphotos','RF','Raf fotoğrafı'),('data/peker-videos.json','peker','SP','Peker videoları'),('data/stoicism-for-managers.json','stoic','ST','Stoacılık'),('data/grand-strategy.json','strategy','BS','Büyük strateji'),('data/missing-works.json','missingworks','EE','Eksik eser')]
 reviews={};review_links=[];review_purposes={};deferred_reviews=[]
 for path,origin,mark,tag in REVIEWS:
  if not (ROOT/path).exists():continue

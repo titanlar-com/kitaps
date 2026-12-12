@@ -4,8 +4,8 @@
  "records": {
   "100bestbusinessbooksofalltime": {
    "date": "2026-09-28",
-   "repository": "kitap-atlasi",
-   "commit": "012ce3e",
+   "repository": "kitaplik",
+   "commit": "161a44a",
    "matchedBy": "id"
   },
   "100yearlife": {
@@ -116,6 +116,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "acceleratethescienceofleansoftwareanddevopsbuildingandscalinghighperformingtechnologyorganizations": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "accidentalgenius": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -157,6 +163,12 @@
    "repository": "kitaplik",
    "commit": "098e88c",
    "matchedBy": "id"
+  },
+  "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "adventuresofsherlockholmes": {
    "date": "2026-09-28",
@@ -284,6 +296,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "ampitup": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "anadolumasallari": {
    "date": "2026-09-02",
    "repository": "kitaps",
@@ -349,6 +367,12 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "armsandinfluence": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "artificialintelligenceaguideforthinkinghumans": {
    "date": "2026-09-28",
@@ -548,6 +572,12 @@
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
   },
+  "behavioraltheoryofthefirm": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "beijingrules": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -698,6 +728,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "blueoceanshift": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "blueoceanstrategy": {
    "date": "2026-09-02",
    "repository": "kitaps",
@@ -836,6 +872,12 @@
    "commit": "19c033d",
    "matchedBy": "id"
   },
+  "businessofplatformsstrategyintheageofdigitalcompetitioninnovationandpower": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "butlertotheworld": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -938,6 +980,12 @@
    "commit": "2d35e9c",
    "matchedBy": "id"
   },
+  "challengersale": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "changebydesign": {
    "date": "2026-10-21",
    "repository": "kitaplik",
@@ -1015,6 +1063,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "clashofcivilizationsandtheremakingofworldorder": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "clever": {
    "date": "2026-09-26",
@@ -1202,6 +1256,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "criticalchain": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "crossingthechasm": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -1214,6 +1274,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "crux": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "cultoftheamateur": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -1225,6 +1291,18 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "culturecode": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "culturemap": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "curseofcash": {
    "date": "2026-09-26",
@@ -1298,11 +1376,23 @@
    "commit": "9fe9aa6",
    "matchedBy": "id"
   },
+  "dellartedellaguerra": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "deltaproject": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "democraticidealsandrealityastudyinthepoliticsofreconstruction": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "democratizinginnovation": {
    "date": "2026-09-26",
@@ -1333,6 +1423,18 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "destinedforwarcanamericaandchinaescapethucydidesstrap": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "destructionandcreation": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "devitabeatadebrevitatevitae": {
    "date": "2026-10-22",
@@ -1370,6 +1472,12 @@
    "commit": "2d35e9c",
    "matchedBy": "id"
   },
+  "difficultconversationshowtodiscusswhatmattersmost": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "digitalgold": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -1385,8 +1493,8 @@
   "diplomacy": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "direct": {
    "date": "2026-09-26",
@@ -1405,6 +1513,12 @@
    "repository": "kitaplik",
    "commit": "19c033d",
    "matchedBy": "id"
+  },
+  "discorsisopralaprimadecadititolivio": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "discourses": {
    "date": "2026-09-28",
@@ -1525,6 +1639,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "economiccontrolofqualityofmanufacturedproduct": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "economicsforthecommongood": {
    "date": "2026-09-26",
@@ -1742,6 +1862,18 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "executionpremium": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "exitvoiceandloyaltyresponsestodeclineinfirmsorganizationsandstates": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "exorbitantprivilege": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -1759,6 +1891,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "experimentationworksthesurprisingpowerofbusinessexperiments": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "extremeeconomies": {
    "date": "2026-09-26",
@@ -1795,6 +1933,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "factoryphysicsfoundationsofmanufacturingmanagement": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "fadis": {
    "date": "2026-09-02",
@@ -1958,6 +2102,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "fortuneatthebottomofthepyramid": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "fortunesfool": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -2036,6 +2186,12 @@
    "commit": "521ff1d",
    "matchedBy": "id"
   },
+  "functionsoftheexecutive": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "futureofcompetition": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -2066,6 +2222,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "generalsystemantics": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "genghiskhanandthemakingofthemodernworld": {
    "date": "2026-09-28",
    "repository": "kitaplik",
@@ -2095,6 +2257,12 @@
    "repository": "kitaplik",
    "commit": "2d35e9c",
    "matchedBy": "id"
+  },
+  "gettingpastno": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "gettingstartedinconsulting": {
    "date": "2026-09-26",
@@ -2213,8 +2381,8 @@
   "grandchessboardamericanprimacyanditsgeostrategicimperatives": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "grandpursuit": {
    "date": "2026-09-26",
@@ -2224,6 +2392,18 @@
   },
   "grandstrategiesinwarandpeace": {
    "date": "2026-11-16",
+   "repository": "kitaplik",
+   "commit": "77d2312",
+   "matchedBy": "id"
+  },
+  "grandstrategyofthebyzantineempire": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "grandstrategyoftheromanempirefromthefirstcenturyadtothethird": {
+   "date": "2026-12-12",
    "repository": "kitaplik",
    "commit": null,
    "matchedBy": "working-tree"
@@ -2467,6 +2647,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "highgrowthhandbook": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "highoutputmanagement": {
    "date": "2026-09-26",
@@ -2780,6 +2966,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "influenceofseapoweruponhistory16601783": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "infographicworldwariilasecondeguerremondialeinfographie": {
    "date": "2026-09-02",
    "repository": "kitaps",
@@ -2828,6 +3020,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "inspiredhowtocreateproductscustomerslove": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "intelligentinvestor": {
    "date": "2026-09-28",
    "repository": "kitaplik",
@@ -2845,6 +3043,12 @@
    "repository": "kitaplik",
    "commit": "19b8c53",
    "matchedBy": "id"
+  },
+  "invinciblecompany": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "invisiblewomen": {
    "date": "2026-09-26",
@@ -2941,6 +3145,12 @@
    "repository": "kitaplik",
    "commit": "1176650",
    "matchedBy": "id"
+  },
+  "kaizenthekeytojapanscompetitivesuccess": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "kaplumbagaterbiyecisi": {
    "date": "2026-09-02",
@@ -3236,6 +3446,12 @@
    "commit": "19b8c53",
    "matchedBy": "id"
   },
+  "longandtheshortofitbalancingshortandlongtermmarketingstrategies": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "longevityimperative": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -3362,6 +3578,18 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "makersofmodernstrategyfrommachiavellitothenuclearage": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "makersofmodernstrategymilitarythoughtfrommachiavellitohitler": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "makethinkimagine": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -3464,6 +3692,18 @@
    "commit": "19b8c53",
    "matchedBy": "id"
   },
+  "marketingwarfare": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "marketsandhierarchiesanalysisandantitrustimplications": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "marypoppins": {
    "date": "2026-09-28",
    "repository": "kitaplik",
@@ -3481,6 +3721,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "matchmakerstheneweconomicsofmultisidedplatforms": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "materialworld": {
    "date": "2026-09-26",
@@ -3656,6 +3902,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "mythicalmanmonthessaysonsoftwareengineering": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "mythoftherationalmarket": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -3755,8 +4007,8 @@
   "newmakersofmodernstrategyfromtheancientworldtothedigitalage": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "newnewproductdevelopmentgame": {
    "date": "2026-10-21",
@@ -3878,6 +4130,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "ogilvyonadvertising": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "ohtheplacesyoullgo": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -3935,8 +4193,8 @@
   "ongrandstrategy": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "onlytheparanoidsurvive": {
    "date": "2026-09-02",
@@ -3949,6 +4207,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "openinnovationthenewimperativeforcreatingandprofitingfromtechnology": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "operationyaoming": {
    "date": "2026-09-26",
@@ -3973,6 +4237,12 @@
    "repository": "kitaplik",
    "commit": "19b8c53",
    "matchedBy": "id"
+  },
+  "organizations": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "orneklerlekolayekonomi": {
    "date": "2026-09-28",
@@ -4058,6 +4328,12 @@
    "commit": "2d35e9c",
    "matchedBy": "id"
   },
+  "patternsofconflict": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "pauldirac": {
    "date": "2026-09-02",
    "repository": "kitaps",
@@ -4069,6 +4345,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "peoplewareproductiveprojectsandteams": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "perikles": {
    "date": "2026-09-02",
@@ -4096,8 +4378,8 @@
   },
   "personalmbamastertheartofbusiness": {
    "date": "2026-09-28",
-   "repository": "kitap-atlasi",
-   "commit": "012ce3e",
+   "repository": "kitaplik",
+   "commit": "161a44a",
    "matchedBy": "id"
   },
   "peterandwendy": {
@@ -4118,10 +4400,16 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "phoenixprojectanovelaboutitdevopsandhelpingyourbusinesswin": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "pictureofdoriangray": {
    "date": "2026-09-28",
-   "repository": "kitap-atlasi",
-   "commit": "012ce3e",
+   "repository": "kitaplik",
+   "commit": "161a44a",
    "matchedBy": "id"
   },
   "pippilangstrump": {
@@ -4153,6 +4441,18 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "platformdelusionwhowinsandwholosesintheageoftechtitans": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "platformrevolution": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "playingtowin": {
    "date": "2026-09-02",
@@ -4262,6 +4562,12 @@
    "commit": "521ff1d",
    "matchedBy": "id"
   },
+  "precisdelartdelaguerre": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "predictablyirrational": {
    "date": "2026-09-28",
    "repository": "kitaplik",
@@ -4280,11 +4586,29 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "presuasionarevolutionarywaytoinfluenceandpersuade": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "priceoftime": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "principleslifeandwork": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "principlesofscientificmanagement": {
    "date": "2026-10-22",
@@ -4327,6 +4651,12 @@
    "repository": "kitaplik",
    "commit": "19c033d",
    "matchedBy": "id"
+  },
+  "profitfromthecore": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "projectmaven": {
    "date": "2026-09-26",
@@ -4490,6 +4820,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "reinventingorganizations": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "remix": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -4544,6 +4880,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "rideofalifetime": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "rightkindofwrong": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -4562,6 +4904,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "riseandfallofstrategicplanning": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "riseandfalloftheartificialstate": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -4571,8 +4919,8 @@
   "riseandfallofthegreatpowers": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "riseandfalloftheneoliberalorder": {
    "date": "2026-09-26",
@@ -4892,6 +5240,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "siyasatnama": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "slouchingtowardsutopia": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -4988,11 +5342,23 @@
    "commit": "1176650",
    "matchedBy": "id"
   },
+  "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "standingonthesun": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "startupownersmanual": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "statisticalmethodfromtheviewpointofqualitycontrol": {
    "date": "2026-10-21",
@@ -5048,6 +5414,12 @@
    "commit": "1176650",
    "matchedBy": "id"
   },
+  "strategyandstructurechaptersinthehistoryoftheindustrialenterprise": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "strategyandthebusinesslandscape": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -5059,6 +5431,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "strategyfocusedorganization": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "strategymaps": {
    "date": "2026-09-26",
@@ -5168,6 +5546,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "switchhowtochangethingswhenchangeishard": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "syrup": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -5239,6 +5623,12 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "theoryofthegrowthofthefirm": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "thinkertoys": {
    "date": "2026-09-26",
@@ -5401,6 +5791,12 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "toyotaway14managementprinciplesfromtheworldsgreatestmanufacturer": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "traction": {
    "date": "2026-09-28",
@@ -5623,6 +6019,18 @@
    "repository": "kitaplik",
    "commit": "2d35e9c",
    "matchedBy": "id"
+  },
+  "virandoapropriamesa": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "visiblehandthemanagerialrevolutioninamericanbusiness": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "volcker": {
    "date": "2026-09-26",
@@ -5912,6 +6320,12 @@
    "commit": "2d35e9c",
    "matchedBy": "id"
   },
+  "workingbackwards": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "workplacemanagement": {
    "date": "2026-09-02",
    "repository": "kitaps",
@@ -5945,8 +6359,8 @@
   "worldorder": {
    "date": "2026-11-16",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "77d2312",
+   "matchedBy": "id"
   },
   "yasasincharfikardesligi": {
    "date": "2026-09-28",
@@ -6127,6 +6541,18 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "トヨタ生産方式のie的考察": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "三十六计": {
+   "date": "2026-12-12",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "五輪書gorinnosho": {
    "date": "2026-09-02",

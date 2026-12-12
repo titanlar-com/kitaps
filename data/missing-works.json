@@ -1,0 +1,2587 @@
+{
+ "id": "eksik-temel-eserler",
+ "title": "Eksik temel eserler",
+ "short": "Eksik eserler",
+ "description": "Strateji, yönetim ve iletişim alanında kütüphanede eksik kalan 71 temel eser. Kitaplar altı grupta toplanır.",
+ "source": "https://github.com/titanlar-com/kitaps/blob/main/data/missing-works.json",
+ "checkedAt": "2026-12-12",
+ "context": {
+  "purpose": "Öğrenme hedefinizdeki alanlarda kütüphanede eksik kalan temel eserleri tamamlamak.",
+  "criterion": "Kitaplar proje sahibinin eksik eser incelemesinden alındı. Her kitabın özgün bilgileri iki aşamada araştırıldı. Türkçe baskı yalnız iki ayrı sitede görüldüğünde gösterilir.",
+  "verdict": "Önce strateji ve kurumsal strateji kitaplarını okuyun. Sonra yönetim kitaplarına geçin. İletişim ve ilişkiler kitapları bunların ardından gelir."
+ },
+ "note": "Liste proje sahibinin eksik eser incelemesinden derlendi. Kitaplar arasındaki bağlar editoryal öneridir, zorunlu önkoşul değildir. Bu liste bağımsız bir öneri sayılmaz.",
+ "groups": [
+  {
+   "id": "strateji",
+   "title": "Strateji klasikleri"
+  },
+  {
+   "id": "kurumsal",
+   "title": "Kurumsal strateji ve iş modeli"
+  },
+  {
+   "id": "kuram",
+   "title": "Yönetim ve örgüt kuramı"
+  },
+  {
+   "id": "operasyon",
+   "title": "Üretim, kalite ve operasyon"
+  },
+  {
+   "id": "pratik",
+   "title": "Yönetim pratiği ve büyüme"
+  },
+  {
+   "id": "iletisim",
+   "title": "İletişim, ikna ve ilişkiler"
+  }
+ ],
+ "books": [
+  {
+   "key": "makersofmodernstrategy1943",
+   "group": "strateji",
+   "title": "Makers of Modern Strategy: Military Thought from Machiavelli to Hitler",
+   "author": "Edward Mead Earle",
+   "originalLanguage": "en",
+   "year": 1943,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Stratejik düşüncenin Machiavelli’den Hitler’e kadar gelişimini anlatan makaleler. Dizinin 1943’te çıkan ilk kitabıdır.",
+   "purpose": "Büyük stratejistlerin fikirlerini kendi dönemleri içinde tanımak için okuyun.",
+   "titleTr": "Modern Stratejinin Yaratıcıları",
+   "edition": {
+    "title": "Modern Stratejinin Yaratıcıları",
+    "isbn": "9789756769287",
+    "publisher": "ASAM (Avrasya Stratejik Araştırmalar Merkezi)",
+    "translators": [
+     "Demirhan Erdem",
+     "Çiğdem Erdem",
+     "Gülçin Ülgezen"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-stratejinin-yaraticilari/53189.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/modern-stratejinin-yaraticilari-edward-mead-earle-kitap46877745.html",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve nadirkitap.com aynı ISBN’i (9789756769287) gösteriyor. Yayınevi: ASAM (Avrasya Stratejik Araştırmalar Merkezi). Çevirmen: Demirhan Erdem, Çiğdem Erdem, Gülçin Ülgezen.",
+    "year": 2003
+   },
+   "cover": {
+    "src": "covers/missing-makersofmodernstrategy1943.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:46069/wh:7d088b6d1/miw:200/mih:200",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-stratejinin-yaraticilari/53189.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Modern Stratejinin Yaratıcıları",
+    "author": "Edward Mead Earle",
+    "publisher": "ASAM (Avrasya Stratejik Araştırmalar Merkezi)",
+    "isbn": "9789756769287",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "makersofmodernstrategy1986",
+   "group": "strateji",
+   "title": "Makers of Modern Strategy: From Machiavelli to the Nuclear Age",
+   "author": "Peter Paret",
+   "originalLanguage": "en",
+   "year": 1986,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Dizinin 1986 baskısı. Makaleler Machiavelli’den nükleer çağa kadar uzanır. Brands’in 2023 kitabından önce gelir.",
+   "purpose": "Modern stratejinin nükleer çağa kadar nasıl değiştiğini görmek için okuyun.",
+   "titleTr": "Modern Strateji: Machiavelli'den Nükleer Çağa",
+   "edition": {
+    "title": "Modern Strateji: Machiavelli'den Nükleer Çağa",
+    "isbn": "9789755536392",
+    "publisher": "Doruk Yayınları",
+    "translators": [
+     "Doruk Can Koçak"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-strateji-machiavelliden-nukleer-caga/371883.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/9755536396",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9789755536392) gösteriyor. Yayınevi: Doruk Yayınları. Çevirmen: Doruk Can Koçak.",
+    "year": 2015
+   },
+   "cover": {
+    "src": "covers/missing-makersofmodernstrategy1986.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1034999",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/modern-strateji-machiavelliden-nukleer-caga/371883.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Modern Strateji: Machiavelli'den Nükleer Çağa",
+    "author": "Peter Paret",
+    "publisher": "Doruk Yayınları",
+    "isbn": "9789755536392",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "influenceofseapower",
+   "group": "strateji",
+   "title": "The Influence of Sea Power upon History, 1660–1783",
+   "author": "Alfred Thayer Mahan",
+   "originalLanguage": "en",
+   "year": 1890,
+   "categories": [
+    "strategy",
+    "history",
+    "politics"
+   ],
+   "reason": "Deniz gücünün devletlerin yükselişini nasıl belirlediğini anlatır. Deniz stratejisinin kurucu metnidir.",
+   "purpose": "Ticaret yolları ile deniz gücü arasındaki bağı anlamak için okuyun.",
+   "issue": "Türkçe baskı adayı: Deniz Gücünün Tarih Üzerine Etkisi 1660-1783 (Grifin Yayınları, çeviren A. Tunçer Büyükonat, ISBN 9786056174551). İkinci, bağımsız bir sitede görülemediği için doğrulanmış sayılmadı. Kapak da bu yüzden gösterilmiyor."
+  },
+  {
+   "key": "democraticidealsandreality",
+   "group": "strateji",
+   "title": "Democratic Ideals and Reality: A Study in the Politics of Reconstruction",
+   "author": "Halford J. Mackinder",
+   "originalLanguage": "en",
+   "year": 1919,
+   "categories": [
+    "politics",
+    "strategy",
+    "history"
+   ],
+   "reason": "Kara gücünü ve Avrasya’nın ortasındaki “kalp bölge” fikrini anlatır. Jeopolitiğin temel metinlerinden biridir.",
+   "purpose": "Coğrafyanın büyük güç rekabetini nasıl etkilediğini anlamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-democraticidealsandreality.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Qhbsh1blL._SY522_.jpg",
+    "sourceUrl": "https://www.amazon.com.tr/dp/0313231508",
+    "sourceName": "amazon.com.tr",
+    "title": "Democratic Ideals and Reality: A Study in the Politics of Reconstruction",
+    "author": "Halford J. Mackinder",
+    "publisher": "Constable and Company",
+    "isbn": "9780313231506",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "precisdelartdelaguerre",
+   "group": "strateji",
+   "title": "Précis de l’art de la guerre",
+   "author": "Antoine-Henri Jomini",
+   "originalLanguage": "fr",
+   "year": 1838,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Napolyon savaşlarından ilkeler çıkaran savaş sanatı özeti. Clausewitz ile birlikte okunan klasik bir metindir.",
+   "purpose": "Savaşta gücü doğru yerde toplama ilkelerini görmek için okuyun.",
+   "issue": "Türkçede Jomini’nin kitapları var. Ancak hiçbiri bu kitabın tam çevirisi olarak doğrulanamadı. Doruk baskısının bir kısaltma olduğu söyleniyor. Kapak da bu yüzden gösterilmiyor."
+  },
+  {
+   "key": "discorsi",
+   "group": "strateji",
+   "title": "Discorsi sopra la prima deca di Tito Livio",
+   "author": "Niccolò Machiavelli",
+   "originalLanguage": "it",
+   "year": 1531,
+   "categories": [
+    "politics",
+    "strategy",
+    "philosophy"
+   ],
+   "reason": "Machiavelli cumhuriyetlerin nasıl ayakta kaldığını Roma örneğiyle anlatır. Prens ile birlikte okunur.",
+   "purpose": "Bir kurumun nasıl kurulduğunu ve nasıl ayakta kaldığını Roma örneğiyle görmek için okuyun.",
+   "titleTr": "Söylevler: Titus Livius'un On Kitabı Üzerine",
+   "edition": {
+    "title": "Söylevler: Titus Livius'un On Kitabı Üzerine",
+    "isbn": "9789754688009",
+    "publisher": "Say Yayınları",
+    "translators": [
+     "Alev Tolga"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/soylevler-titus-liviusun-on-kitabi-uzerine/123816.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/9754688001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9789754688009) gösteriyor. Yayınevi: Say Yayınları. Çevirmen: Alev Tolga."
+   },
+   "cover": {
+    "src": "covers/missing-discorsi.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11476037",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/soylevler-titus-liviusun-on-kitabi-uzerine/123816.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Söylevler: Titus Livius'un On Kitabı Üzerine",
+    "author": "Niccolò Machiavelli",
+    "publisher": "Say Yayınları",
+    "isbn": "9789754688009",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "artedellaguerra",
+   "group": "strateji",
+   "title": "Dell’arte della guerra",
+   "author": "Niccolò Machiavelli",
+   "originalLanguage": "it",
+   "year": 1521,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Machiavelli’nin ordu kurmak ve savaşmak üzerine yazdığı söyleşi biçimindeki kitap. Ordunun devletle bağını tartışır.",
+   "purpose": "Machiavelli’nin güç ve düzen fikrini askerî örneklerle görmek için okuyun.",
+   "titleTr": "Savaş Sanatı",
+   "edition": {
+    "title": "Savaş Sanatı",
+    "isbn": "9789755534626",
+    "publisher": "Doruk Yayınları",
+    "translators": [
+     "Berna Hasan"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanati/107841.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/9755534628",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9789755534626) gösteriyor. Yayınevi: Doruk Yayınları. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2007
+   },
+   "cover": {
+    "src": "covers/missing-artedellaguerra.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:137638",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanati/107841.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Savaş Sanatı",
+    "author": "Niccolò Machiavelli",
+    "publisher": "Doruk Yayınları",
+    "isbn": "9789755534626",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "grandstrategyromanempire",
+   "group": "strateji",
+   "title": "The Grand Strategy of the Roman Empire: From the First Century A.D. to the Third",
+   "author": "Edward N. Luttwak",
+   "originalLanguage": "en",
+   "year": 1976,
+   "categories": [
+    "strategy",
+    "history",
+    "politics"
+   ],
+   "reason": "Roma’nın sınırlarını üç dönemde nasıl koruduğunu anlatır. Büyük stratejiyi tarihî bir örnekle gösterir.",
+   "purpose": "Sınırlı güçle geniş bir toprağı korumanın yollarını görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-grandstrategyromanempire.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/91ZXM4LIu-L._SY522_.jpg",
+    "sourceUrl": "https://www.amazon.com.tr/dp/080181863X",
+    "sourceName": "amazon.com.tr",
+    "title": "The Grand Strategy of the Roman Empire: From the First Century A.D. to the Third",
+    "author": "Edward N. Luttwak",
+    "publisher": "Johns Hopkins University Press",
+    "isbn": "9780801818639",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "grandstrategybyzantineempire",
+   "group": "strateji",
+   "title": "The Grand Strategy of the Byzantine Empire",
+   "author": "Edward N. Luttwak",
+   "originalLanguage": "en",
+   "year": 2009,
+   "categories": [
+    "strategy",
+    "history",
+    "politics"
+   ],
+   "reason": "Bizans’ın diplomasi, istihbarat ve ittifaklarla yüzyıllarca ayakta kalmasını anlatır. Luttwak’ın Roma kitabının devamıdır.",
+   "purpose": "Güçsüz kalınan yerde akıl ve diplomasiyle kazanmanın yollarını görmek için okuyun.",
+   "titleTr": "Bizans İmparatorluğu'nun Büyük Stratejisi",
+   "edition": {
+    "title": "Bizans İmparatorluğu'nun Büyük Stratejisi",
+    "isbn": "9789944825771",
+    "publisher": "Epsilon Yayınevi",
+    "translators": [
+     "M. Efe Tuzcu"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bizans-imparatorlugunun-buyuk-stratejisi/280688.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/bizans-imparatorlugu-nun-buyuk-stratejisi-edward-n-luttwak-kitap35624657.html",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve nadirkitap.com aynı ISBN’i (9789944825771) gösteriyor. Yayınevi: Epsilon Yayınevi. Çevirmen: M. Efe Tuzcu.",
+    "year": 2012
+   },
+   "cover": {
+    "src": "covers/missing-grandstrategybyzantineempire.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:252290",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bizans-imparatorlugunun-buyuk-stratejisi/280688.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Bizans İmparatorluğu'nun Büyük Stratejisi",
+    "author": "Edward N. Luttwak",
+    "publisher": "Epsilon Yayınevi",
+    "isbn": "9789944825771",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "armsandinfluence",
+   "group": "strateji",
+   "title": "Arms and Influence",
+   "author": "Thomas C. Schelling",
+   "originalLanguage": "en",
+   "year": 1966,
+   "categories": [
+    "strategy",
+    "politics"
+   ],
+   "reason": "Gücü kullanmadan, tehditle karşı tarafın davranışını değiştirmeyi anlatır. The Strategy of Conflict kitabının devamıdır.",
+   "purpose": "Caydırmak ile zorlamak arasındaki farkı anlamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-armsandinfluence.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8271753-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL14988028M",
+    "sourceName": "openlibrary.org",
+    "title": "Arms and Influence",
+    "author": "Thomas C. Schelling",
+    "publisher": "Yale University Press",
+    "isbn": "9780300008821",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "thirtysixstratagems",
+   "group": "strateji",
+   "title": "三十六计",
+   "author": "Anonim",
+   "originalLanguage": "zh",
+   "year": 1941,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Çin geleneğinden gelen otuz altı hileyi ve taktiği bir araya getirir. Sun Tzu’nun yanında okunur.",
+   "purpose": "Rakibi şaşırtan ve yanıltan taktikleri tanımak için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Bu metnin tek bir özgün baskısı olmadığı için kapak gösterilmiyor."
+  },
+  {
+   "key": "destructionandcreation",
+   "group": "strateji",
+   "title": "Destruction and Creation",
+   "author": "John R. Boyd",
+   "originalLanguage": "en",
+   "year": 1976,
+   "categories": [
+    "strategy",
+    "psychology"
+   ],
+   "reason": "John Boyd’un kısa denemesi. Zihnin eski kavramları yıkıp yenilerini nasıl kurduğunu anlatır.",
+   "purpose": "Boyd’un gözle, yönel, karar ver ve uygula döngüsünün temelini görmek için okuyun.",
+   "format": "essay",
+   "publication": {
+    "venue": "John R. Boyd’un 3 Eylül 1976 tarihli yayımlanmamış makalesi. Kopyası Marine Corps University arşivindeki Boyd belgelerindedir.",
+    "readUrl": "https://www.usmcu.edu/Portals/218/HD/Digitized%20Collections/COLL_2062%20John%20Boyd/COLL%202062_John%20Boyd_Box%204/109960-Destruction%20and%20Creation%20annotated%203%20September%201976.PDF"
+   }
+  },
+  {
+   "key": "patternsofconflict",
+   "group": "strateji",
+   "title": "Patterns of Conflict",
+   "author": "John R. Boyd",
+   "originalLanguage": "en",
+   "year": 1981,
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Boyd’un savaş tarihini tarayan uzun sunumu. Rakipten hızlı karar vermenin üstünlüğünü anlatır.",
+   "purpose": "Hızlı karar döngüsünün savaşta ve rekabette nasıl üstünlük sağladığını görmek için okuyun.",
+   "format": "essay",
+   "publication": {
+    "venue": "John R. Boyd’un brifing slaytları. Bağlantı Nisan 1981 sürümünü gösterir. Kopyası Marine Corps University arşivindeki Boyd belgelerindedir.",
+    "readUrl": "https://www.usmcu.edu/Portals/218/HD/Digitized%20Collections/COLL_2062%20John%20Boyd/COLL%202062_John%20Boyd_Box%206/110088-Patterns%20of%20Conflict%20Briefing%20April%201981.PDF"
+   }
+  },
+  {
+   "key": "clashofcivilizations",
+   "group": "strateji",
+   "title": "The Clash of Civilizations and the Remaking of World Order",
+   "author": "Samuel P. Huntington",
+   "originalLanguage": "en",
+   "year": 1996,
+   "categories": [
+    "politics",
+    "history"
+   ],
+   "reason": "Soğuk Savaş’tan sonraki çatışmaların medeniyetler arasında olacağını savunur. Çok tartışılan bir dünya düzeni tezidir.",
+   "purpose": "Kültürün ve kimliğin dünya siyasetindeki ağırlığını tartmak için okuyun.",
+   "titleTr": "Medeniyetler Çatışması ve Dünya Düzeninin Yeniden Kurulması",
+   "edition": {
+    "title": "Medeniyetler Çatışması ve Dünya Düzeninin Yeniden Kurulması",
+    "isbn": "9789758420407",
+    "publisher": "Okuyan Us Yayınları",
+    "translators": [
+     "Cem Soydemir",
+     "Mehmet Turhan"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/medeniyetler-catismasi-ve-dunya-duzeninin-yeniden-kurulmasi/58453.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/9758420402",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9789758420407) gösteriyor. Yayınevi: Okuyan Us Yayınları. Çevirmen: Cem Soydemir, Mehmet Turhan."
+   },
+   "cover": {
+    "src": "covers/missing-clashofcivilizations.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11223327",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/medeniyetler-catismasi-ve-dunya-duzeninin-yeniden-kurulmasi/58453.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Medeniyetler Çatışması ve Dünya Düzeninin Yeniden Kurulması",
+    "author": "Samuel P. Huntington",
+    "publisher": "Okuyan Us Yayınları",
+    "isbn": "9789758420407",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "destinedforwar",
+   "group": "strateji",
+   "title": "Destined for War: Can America and China Escape Thucydides's Trap?",
+   "author": "Graham Allison",
+   "originalLanguage": "en",
+   "year": 2017,
+   "categories": [
+    "politics",
+    "strategy",
+    "history"
+   ],
+   "reason": "Yükselen güç ile yerleşik güç arasındaki savaş riskini Thukydides tuzağı adıyla anlatır. Peloponnesos Savaşı’nı bugüne uygular.",
+   "purpose": "ABD ile Çin rekabetini tarihî örneklerle değerlendirmek için okuyun.",
+   "titleTr": "Thukydides Tuzağı: Amerika ile Çin Savaşa Mahkûm mu?",
+   "edition": {
+    "title": "Thukydides Tuzağı: Amerika ile Çin Savaşa Mahkûm mu?",
+    "isbn": "9786253845216",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "translators": [
+     "Tansel Demirel"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/thukydides-tuzagi-amerika-ile-cin-savasa-mahkum-mu/773405.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/6253845217",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9786253845216) gösteriyor. Yayınevi: Türkiye İş Bankası Kültür Yayınları. Çevirmen: Tansel Demirel.",
+    "year": 2026
+   },
+   "cover": {
+    "src": "covers/missing-destinedforwar.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12326794/wh:4807ff637/miw:200/mih:200",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/thukydides-tuzagi-amerika-ile-cin-savasa-mahkum-mu/773405.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Thukydides Tuzağı: Amerika ile Çin Savaşa Mahkûm mu?",
+    "author": "Graham Allison",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "isbn": "9786253845216",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "siyasetname",
+   "group": "strateji",
+   "title": "Siyāsatnāma",
+   "author": "Nizâmülmülk",
+   "originalLanguage": "fa",
+   "categories": [
+    "politics",
+    "management",
+    "history"
+   ],
+   "reason": "Selçuklu veziri Nizâmülmülk’ün devlet yönetimi üzerine öğütleri. Türk-İslam devlet geleneğinin temel metinlerindendir.",
+   "purpose": "Devlet yönetimini Selçuklu geleneğinden öğrenmek için okuyun.",
+   "titleTr": "Siyasetname",
+   "edition": {
+    "title": "Siyasetname",
+    "isbn": "9789944887427",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "translators": [
+     "Mehmet Taha Ayar"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/siyasetname-karton-kapak/139868.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/9944887420",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9789944887427) gösteriyor. Yayınevi: Türkiye İş Bankası Kültür Yayınları. Çevirmen: Mehmet Taha Ayar."
+   },
+   "cover": {
+    "src": "covers/missing-siyasetname.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:288763",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/siyasetname-karton-kapak/139868.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Siyasetname",
+    "author": "Nizâmülmülk",
+    "publisher": "Türkiye İş Bankası Kültür Yayınları",
+    "isbn": "9789944887427",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "crux",
+   "group": "kurumsal",
+   "title": "The Crux",
+   "author": "Richard Rumelt",
+   "originalLanguage": "en",
+   "year": 2022,
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Rumelt stratejinin özünü en önemli zorluğu bulmak olarak tanımlar. İyi Strateji / Kötü Strateji kitabının devamıdır.",
+   "purpose": "Bir kurumun asıl sorununu bulup ona odaklanmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-crux.jpg",
+    "imageUrl": "https://www.hachettebookgroup.com/wp-content/uploads/2021/08/Crux.jpeg",
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/richard-p-rumelt/the-crux/9781541701243/",
+    "sourceName": "hachettebookgroup.com",
+    "title": "The Crux",
+    "author": "Richard Rumelt",
+    "publisher": "PublicAffairs",
+    "isbn": "9781541701243",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "blueoceanshift",
+   "group": "kurumsal",
+   "title": "Blue Ocean Shift",
+   "author": "W. Chan Kim, Renée Mauborgne",
+   "originalLanguage": "en",
+   "year": 2017,
+   "categories": [
+    "strategy",
+    "innovation"
+   ],
+   "reason": "Kim ve Mauborgne rekabetin olmadığı yeni pazarı bulmayı adım adım anlatır. Mavi Okyanus Stratejisi kitabının uygulamasıdır.",
+   "purpose": "Mavi okyanus fikrini kendi kurumunuzda adım adım uygulamak için okuyun.",
+   "titleTr": "Mavi Okyanusa Doğru & Rekabetin Ötesinde",
+   "edition": {
+    "title": "Mavi Okyanusa Doğru & Rekabetin Ötesinde",
+    "isbn": "9786254141614",
+    "publisher": "Epsilon Yayınevi",
+    "translators": [
+     "Büşra Şahinaslan"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mavi-okyanusa-dogru-rekabetin-otesinde/619042.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/mavi-okyanusa-dogru-rekabetin-otesinde/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001983941001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786254141614) gösteriyor. Yayınevi: Epsilon Yayınevi. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2022
+   },
+   "cover": {
+    "src": "covers/missing-blueoceanshift.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11577184",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mavi-okyanusa-dogru-rekabetin-otesinde/619042.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Mavi Okyanusa Doğru & Rekabetin Ötesinde",
+    "author": "W. Chan Kim, Renée Mauborgne",
+    "publisher": "Epsilon Yayınevi",
+    "isbn": "9786254141614",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "riseandfallofstrategicplanning",
+   "group": "kurumsal",
+   "title": "The Rise and Fall of Strategic Planning",
+   "author": "Henry Mintzberg",
+   "originalLanguage": "en",
+   "year": 1994,
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Mintzberg resmî planlamanın stratejinin yerine geçemeyeceğini savunur. Strategy Safari ile birlikte okunur.",
+   "purpose": "Plan yapmak ile strateji kurmayı birbirinden ayırmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-riseandfallofstrategicplanning.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15265035-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL1417671M",
+    "sourceName": "openlibrary.org",
+    "title": "The Rise and Fall of Strategic Planning",
+    "author": "Henry Mintzberg",
+    "publisher": "The Free Press",
+    "isbn": "9780029216057",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "strategyandstructure",
+   "group": "kurumsal",
+   "title": "Strategy and Structure: Chapters in the History of the Industrial Enterprise",
+   "author": "Alfred D. Chandler Jr.",
+   "originalLanguage": "en",
+   "year": 1962,
+   "categories": [
+    "strategy",
+    "management",
+    "history"
+   ],
+   "reason": "Büyük Amerikan şirketlerinde yapının stratejiyi nasıl izlediğini anlatır. Kurumsal strateji alanının kurucu kitabıdır.",
+   "purpose": "Bir şirketin yapısının stratejisine göre nasıl değişmesi gerektiğini görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-strategyandstructure.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/151233-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL2194396M",
+    "sourceName": "openlibrary.org",
+    "title": "Strategy and Structure: Chapters in the History of the Industrial Enterprise",
+    "author": "Alfred D. Chandler Jr.",
+    "publisher": "M.I.T. Press",
+    "isbn": "9780262530095",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "theoryofthegrowthofthefirm",
+   "group": "kurumsal",
+   "title": "The Theory of the Growth of the Firm",
+   "author": "Edith Tilton Penrose",
+   "originalLanguage": "en",
+   "year": 1959,
+   "categories": [
+    "strategy",
+    "economy"
+   ],
+   "reason": "Şirketlerin büyümesini sahip oldukları kaynaklar ve yöneticiler üzerinden açıklar. Kaynağa dayalı strateji anlayışının kökenidir.",
+   "purpose": "Şirketin iç kaynaklarının büyümeyi nasıl sınırladığını anlamak için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Özgün baskının kapağı doğrulanamadığı için gösterilmiyor."
+  },
+  {
+   "key": "profitfromthecore",
+   "group": "kurumsal",
+   "title": "Profit from the Core",
+   "author": "Chris Zook",
+   "originalLanguage": "en",
+   "year": 2001,
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Kârlı büyümenin şirketin güçlü olduğu çekirdek işten geldiğini gösterir. Dağılmadan büyümeyi anlatır.",
+   "purpose": "Yeni işlere girmeden önce çekirdek işi güçlendirmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-profitfromthecore.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/834731-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL8754143M",
+    "sourceName": "openlibrary.org",
+    "title": "Profit from the Core",
+    "author": "Chris Zook",
+    "publisher": "Harvard Business School Press",
+    "isbn": "9781578512300",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "strategyfocusedorganization",
+   "group": "kurumsal",
+   "title": "The Strategy-Focused Organization",
+   "author": "Robert S. Kaplan, David P. Norton",
+   "originalLanguage": "en",
+   "year": 2000,
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Kaplan ve Norton dengeli karneyi kurumun yönetim sistemine yerleştirir. Dengeli karne, stratejiyi ölçülebilir hedeflere çeviren bir ölçüm sistemidir.",
+   "purpose": "Stratejiyi bütün kurumun günlük işine yaymak için okuyun.",
+   "cover": {
+    "src": "covers/missing-strategyfocusedorganization.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/834742-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL8754150M",
+    "sourceName": "openlibrary.org",
+    "title": "The Strategy-Focused Organization",
+    "author": "Robert S. Kaplan, David P. Norton",
+    "publisher": "Harvard Business School Press",
+    "isbn": "9781578512508",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "executionpremium",
+   "group": "kurumsal",
+   "title": "The Execution Premium",
+   "author": "Robert S. Kaplan, David P. Norton",
+   "originalLanguage": "en",
+   "year": 2008,
+   "categories": [
+    "strategy",
+    "management"
+   ],
+   "reason": "Kaplan ve Norton stratejiyi uygulamayı altı aşamalı bir yönetim sistemiyle anlatır. Dengeli karne dizisinin son kitabıdır.",
+   "purpose": "Stratejiyi kâğıttan sahaya taşıyan yönetim döngüsünü kurmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-executionpremium.jpg",
+    "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9781422121160.jpg?v=1742334772",
+    "sourceUrl": "https://www.porchlightbooks.com/products/execution-premium-robert-s-kaplan-9781422121160",
+    "sourceName": "porchlightbooks.com",
+    "title": "The Execution Premium",
+    "author": "Robert S. Kaplan, David P. Norton",
+    "publisher": "Harvard Business Press",
+    "isbn": "9781422121160",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "marketingwarfare",
+   "group": "kurumsal",
+   "title": "Marketing Warfare",
+   "author": "Al Ries, Jack Trout",
+   "originalLanguage": "en",
+   "year": 1986,
+   "categories": [
+    "marketing",
+    "strategy"
+   ],
+   "reason": "Ries ve Trout pazarlamayı savaş ilkeleriyle anlatır. Lider, takipçi ve küçük oyuncu için ayrı stratejiler önerir.",
+   "purpose": "Pazardaki yerinize göre saldırı ya da savunma stratejisi seçmek için okuyun.",
+   "titleTr": "Pazarlama Savaşı",
+   "edition": {
+    "title": "Pazarlama Savaşı",
+    "isbn": "9786052314937",
+    "publisher": "MediaCat Kitapları",
+    "translators": [],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/pazarlama-savasi-pazarlama-uzerine-yazilmis-en-iyi-kitap/697977.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/pazarlama-savasi-pazarlama-uzerine-yazilmis-en-iyi-kitap/al-ries/basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0002145377001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786052314937) gösteriyor. Yayınevi: MediaCat Kitapları. Sitelerde çevirmen adı farklı yazılıyor. Bu yüzden çevirmen gösterilmiyor.",
+    "year": 2024
+   },
+   "cover": {
+    "src": "covers/missing-marketingwarfare.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11960578",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/pazarlama-savasi-pazarlama-uzerine-yazilmis-en-iyi-kitap/697977.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Pazarlama Savaşı",
+    "author": "Al Ries, Jack Trout",
+    "publisher": "MediaCat Kitapları",
+    "isbn": "9786052314937",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "businessofplatforms",
+   "group": "kurumsal",
+   "title": "The Business of Platforms: Strategy in the Age of Digital Competition, Innovation, and Power",
+   "author": "Michael A. Cusumano, Annabelle Gawer, David B. Yoffie",
+   "originalLanguage": "en",
+   "year": 2019,
+   "categories": [
+    "strategy",
+    "technology"
+   ],
+   "reason": "Platform şirketlerinin nasıl kazandığını ve nasıl kaybettiğini verilerle anlatır.",
+   "purpose": "Platform iş modellerinin gücünü ve risklerini anlamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-businessofplatforms.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8797878-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL27333304M",
+    "sourceName": "openlibrary.org",
+    "title": "The Business of Platforms: Strategy in the Age of Digital Competition, Innovation, and Power",
+    "author": "Michael A. Cusumano, Annabelle Gawer, David B. Yoffie",
+    "publisher": "Harper Business",
+    "isbn": "9780062896322",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "platformrevolution",
+   "group": "kurumsal",
+   "title": "Platform Revolution",
+   "author": "Geoffrey G. Parker, Marshall W. Van Alstyne, Sangeet Paul Choudary",
+   "originalLanguage": "en",
+   "year": 2016,
+   "categories": [
+    "strategy",
+    "technology",
+    "enterprise"
+   ],
+   "reason": "Platform iş modelinin temel kavramlarını anlatır. Ağ etkisi, kullanıcı arttıkça hizmetin değerinin artmasıdır.",
+   "purpose": "Ağ etkisiyle büyüyen platformların nasıl kurulduğunu öğrenmek için okuyun.",
+   "titleTr": "Platform Devrimi",
+   "edition": {
+    "title": "Platform Devrimi",
+    "isbn": "9786053223351",
+    "publisher": "Optimist",
+    "translators": [
+     "Melis İnan",
+     "Nevra Yaraç"
+    ],
+    "sourceUrl": "https://kutuphane.sbb.gov.tr/vufind/Record/64989/Details",
+    "sourceType": "library-catalog",
+    "secondSourceUrl": "https://www.dr.com.tr/ekitap/platform-devrimi",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kutuphane.sbb.gov.tr ve dr.com.tr aynı ISBN’i (9786053223351) gösteriyor. Yayınevi: Optimist. Çevirmen: Melis İnan, Nevra Yaraç."
+   },
+   "issue": "Kapak gösterilmiyor. Bu baskının kapağı ikinci bir sitede görülemedi."
+  },
+  {
+   "key": "matchmakers",
+   "group": "kurumsal",
+   "title": "Matchmakers: The New Economics of Multisided Platforms",
+   "author": "David S. Evans, Richard Schmalensee",
+   "originalLanguage": "en",
+   "year": 2016,
+   "categories": [
+    "strategy",
+    "economy"
+   ],
+   "reason": "Alıcı ile satıcıyı buluşturan işlerin ekonomisini anlatır. Bu işlere çok taraflı platform denir.",
+   "purpose": "İki tarafı buluşturan işlerde fiyat ve büyüme kararlarını anlamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-matchmakers.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12536348-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL27213142M",
+    "sourceName": "openlibrary.org",
+    "title": "Matchmakers: The New Economics of Multisided Platforms",
+    "author": "David S. Evans, Richard Schmalensee",
+    "publisher": "Harvard Business Review Press",
+    "isbn": "9781633691728",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "platformdelusion",
+   "group": "kurumsal",
+   "title": "The Platform Delusion: Who Wins and Who Loses in the Age of Tech Titans",
+   "author": "Jonathan A. Knee",
+   "originalLanguage": "en",
+   "year": 2021,
+   "categories": [
+    "strategy",
+    "technology"
+   ],
+   "reason": "Platform modelinin her zaman kazandırdığı fikrine itiraz eder. Platform kitaplarını eleştirel bir bakışla dengeler.",
+   "purpose": "Platform heyecanını rekabet üstünlüğü ölçüsüyle sınamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-platformdelusion.jpg",
+    "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780593189436.jpg?v=1732615908",
+    "sourceUrl": "https://www.porchlightbooks.com/products/platform-delusion-jonathan-a-knee-9780593189436",
+    "sourceName": "porchlightbooks.com",
+    "title": "The Platform Delusion: Who Wins and Who Loses in the Age of Tech Titans",
+    "author": "Jonathan A. Knee",
+    "publisher": "Portfolio",
+    "isbn": "9780593189436",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "fortuneatthebottomofthepyramid",
+   "group": "kurumsal",
+   "title": "The Fortune at the Bottom of the Pyramid",
+   "author": "C. K. Prahalad",
+   "originalLanguage": "en",
+   "year": 2004,
+   "categories": [
+    "strategy",
+    "economy",
+    "ethics"
+   ],
+   "reason": "Dünyanın en yoksul insanlarını kârlı bir pazar ve ortak olarak görür. Yoksulluğu ve iş modelini birlikte ele alır.",
+   "purpose": "Düşük gelirli pazarlar için yeni iş modelleri düşünmek için okuyun.",
+   "titleTr": "Piramidin Altındaki Servet & Yoksulluğu Refaha Dönüştürmek",
+   "edition": {
+    "title": "Piramidin Altındaki Servet & Yoksulluğu Refaha Dönüştürmek",
+    "isbn": "9789753225144",
+    "publisher": "Sistem Yayıncılık",
+    "translators": [
+     "Serpil Demirci"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/piramidin-altindaki-servet-yoksullugu-refaha-donusturmek/120695.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/pramidin-altindaki-servet-cd-rom-eki/ckprahalad/egitim-ve-sinav-kitaplari/akademik-kitaplar/iktisat-ekonomi/urunno=0000000283504",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789753225144) gösteriyor. Yayınevi: Sistem Yayıncılık. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2008
+   },
+   "cover": {
+    "src": "covers/missing-fortuneatthebottomofthepyramid.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:9447",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/piramidin-altindaki-servet-yoksullugu-refaha-donusturmek/120695.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Piramidin Altındaki Servet & Yoksulluğu Refaha Dönüştürmek",
+    "author": "C. K. Prahalad",
+    "publisher": "Sistem Yayıncılık",
+    "isbn": "9789753225144",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "invinciblecompany",
+   "group": "kurumsal",
+   "title": "The Invincible Company",
+   "author": "Alexander Osterwalder, Yves Pigneur, Fred Etiemble, Alan Smith",
+   "originalLanguage": "en",
+   "year": 2020,
+   "categories": [
+    "strategy",
+    "innovation"
+   ],
+   "reason": "Osterwalder ekibinin iş modeli dizisinin devamıdır. Var olan işi yönetirken yeni iş modelleri aramayı anlatır.",
+   "purpose": "Bugünkü işi korurken yarının iş modellerini aramak için okuyun.",
+   "issue": "Kapak gösterilmiyor. Bulunan görsel kitabın ön ve arka yüzünü birlikte gösteriyordu."
+  },
+  {
+   "key": "openinnovation",
+   "group": "kurumsal",
+   "title": "Open Innovation: The New Imperative for Creating and Profiting from Technology",
+   "author": "Henry Chesbrough",
+   "originalLanguage": "en",
+   "year": 2003,
+   "categories": [
+    "innovation",
+    "strategy"
+   ],
+   "reason": "Şirketlerin dışarıdaki fikirleri ve ortakları yenilik için kullanmasını anlatır. Açık yenilik kavramını bu kitap tanıttı.",
+   "purpose": "Yeniliği yalnız şirketin içinde aramamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-openinnovation.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/765967-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL8493087M",
+    "sourceName": "openlibrary.org",
+    "title": "Open Innovation: The New Imperative for Creating and Profiting from Technology",
+    "author": "Henry Chesbrough",
+    "publisher": "Harvard Business School Press",
+    "isbn": "9781422102831",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "administrativebehavior",
+   "group": "kuram",
+   "title": "Administrative Behavior: A Study of Decision-Making Processes in Administrative Organization",
+   "author": "Herbert A. Simon",
+   "originalLanguage": "en",
+   "year": 1947,
+   "categories": [
+    "management",
+    "psychology"
+   ],
+   "reason": "Örgütlerde kararların nasıl verildiğini anlatan kurucu kitap. Sınırlı rasyonellik, insanın her seçeneği bilmeden karar vermesidir.",
+   "purpose": "Örgütte kararların gerçekte nasıl verildiğini anlamak için okuyun.",
+   "titleTr": "Yönetsel Davranış",
+   "edition": {
+    "title": "Yönetsel Davranış",
+    "isbn": "9786259675237",
+    "publisher": "Serbest Kitaplar",
+    "translators": [
+     "Mustafa Göktuğ Kaya",
+     "Fatih Kaleci"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/yonetsel-davranis/737123.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/6259675232",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9786259675237) gösteriyor. Yayınevi: Serbest Kitaplar. Yayınevinin ve çevirmenlerin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2025
+   },
+   "cover": {
+    "src": "covers/missing-administrativebehavior.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12135963",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/yonetsel-davranis/737123.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Yönetsel Davranış",
+    "author": "Herbert A. Simon",
+    "publisher": "Serbest Kitaplar",
+    "isbn": "9786259675237",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "functionsoftheexecutive",
+   "group": "kuram",
+   "title": "The Functions of the Executive",
+   "author": "Chester I. Barnard",
+   "originalLanguage": "en",
+   "year": 1938,
+   "categories": [
+    "management"
+   ],
+   "reason": "Barnard yöneticinin asıl görevini işbirliğini sürdürmek olarak tanımlar. Yönetim kuramının ilk klasiklerindendir.",
+   "purpose": "Yöneticinin örgütü bir arada tutan rolünü anlamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-functionsoftheexecutive.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/413235-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL7692578M",
+    "sourceName": "openlibrary.org",
+    "title": "The Functions of the Executive",
+    "author": "Chester I. Barnard",
+    "publisher": "Harvard University Press",
+    "isbn": "9780674328037",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "visiblehand",
+   "group": "kuram",
+   "title": "The Visible Hand: The Managerial Revolution in American Business",
+   "author": "Alfred D. Chandler Jr.",
+   "originalLanguage": "en",
+   "year": 1977,
+   "categories": [
+    "management",
+    "history",
+    "economy"
+   ],
+   "reason": "Profesyonel yöneticilerin Amerikan ekonomisini nasıl dönüştürdüğünü anlatır. Kitap Pulitzer tarih ödülünü aldı.",
+   "purpose": "Modern şirketin ve profesyonel yöneticinin doğuşunu görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-visiblehand.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6873910-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL24930266M",
+    "sourceName": "openlibrary.org",
+    "title": "The Visible Hand: The Managerial Revolution in American Business",
+    "author": "Alfred D. Chandler Jr.",
+    "publisher": "Belknap Press of Harvard University Press",
+    "isbn": "9780674940529",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "organizationsmarchsimon",
+   "group": "kuram",
+   "title": "Organizations",
+   "author": "James G. March, Herbert A. Simon",
+   "originalLanguage": "en",
+   "year": 1958,
+   "categories": [
+    "management",
+    "psychology"
+   ],
+   "reason": "March ve Simon örgütlerdeki kararı ve davranışı sistemli olarak inceler. Yönetsel Davranış kitabının devamıdır.",
+   "purpose": "Örgüt içinde insanların neden böyle davrandığını anlamak için okuyun.",
+   "titleTr": "Örgütler",
+   "edition": {
+    "title": "Örgütler",
+    "isbn": "",
+    "publisher": "Türkiye ve Orta Doğu Amme İdaresi Enstitüsü (TODAİE) Yayınları",
+    "translators": [
+     "Ömer Bozkurt",
+     "Oğuz Onaran"
+    ],
+    "sourceUrl": "https://www.nadirkitap.com/orgutler-james-g-march-ve-herbert-a-simon-kitap48384684.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://kutuphane.chp.org.tr/cgi-bin/koha/opac-detail.pl?biblionumber=2727",
+    "secondSourceType": "library-catalog",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "nadirkitap.com ve kutuphane.chp.org.tr aynı baskıyı gösteriyor: Türkiye ve Orta Doğu Amme İdaresi Enstitüsü (TODAİE) Yayınları, 1975. Çevirmen: Ömer Bozkurt, Oğuz Onaran.",
+    "year": 1975
+   },
+   "cover": {
+    "src": "covers/missing-organizationsmarchsimon.jpg",
+    "imageUrl": "https://static.nadirkitap.com/fotograf/67337/48/Kitap_20260806212400673372.jpg",
+    "sourceUrl": "https://www.nadirkitap.com/orgutler-james-g-march-ve-herbert-a-simon-kitap48384684.html",
+    "sourceName": "nadirkitap.com",
+    "title": "Örgütler",
+    "author": "James G. March, Herbert A. Simon",
+    "publisher": "Türkiye ve Orta Doğu Amme İdaresi Enstitüsü (TODAİE) Yayınları",
+    "isbn": "",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "behavioraltheoryofthefirm",
+   "group": "kuram",
+   "title": "A Behavioral Theory of the Firm",
+   "author": "Richard M. Cyert, James G. March",
+   "originalLanguage": "en",
+   "year": 1963,
+   "categories": [
+    "management",
+    "economy"
+   ],
+   "reason": "Şirket kararlarını hedefleri çatışan gruplar arasındaki pazarlıkla açıklar. Simon ve March çizgisinin devamıdır.",
+   "purpose": "Şirketlerin gerçekte nasıl karar verdiğini görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-behavioraltheoryofthefirm.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/395606-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL1557564M",
+    "sourceName": "openlibrary.org",
+    "title": "A Behavioral Theory of the Firm",
+    "author": "Richard M. Cyert, James G. March",
+    "publisher": "Prentice-Hall",
+    "isbn": "9780631174516",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "marketsandhierarchies",
+   "group": "kuram",
+   "title": "Markets and Hierarchies: Analysis and Antitrust Implications",
+   "author": "Oliver E. Williamson",
+   "originalLanguage": "en",
+   "year": 1975,
+   "categories": [
+    "economy",
+    "management"
+   ],
+   "reason": "Bir işi piyasadan almak ile şirket içinde yapmak arasındaki seçimi anlatır. Williamson 2009’da Nobel ekonomi ödülünü aldı.",
+   "purpose": "Hangi işi dışarıdan alacağınıza, hangisini kendiniz yapacağınıza karar vermek için okuyun.",
+   "cover": {
+    "src": "covers/missing-marketsandhierarchies.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/19260-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL7270272M",
+    "sourceName": "openlibrary.org",
+    "title": "Markets and Hierarchies: Analysis and Antitrust Implications",
+    "author": "Oliver E. Williamson",
+    "publisher": "The Free Press",
+    "isbn": "9780029347805",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "exitvoiceandloyalty",
+   "group": "kuram",
+   "title": "Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States",
+   "author": "Albert O. Hirschman",
+   "originalLanguage": "en",
+   "year": 1970,
+   "categories": [
+    "management",
+    "economy",
+    "politics"
+   ],
+   "reason": "Memnun olmayan müşterinin ya da üyenin iki seçeneğini anlatır. Bu kişi ya ayrılır ya da sesini yükseltir.",
+   "purpose": "Kurumların gerilediğini gösteren uyarıları okumayı öğrenmek için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Özgün baskının kapağı doğrulanamadığı için gösterilmiyor."
+  },
+  {
+   "key": "toyotaway",
+   "group": "operasyon",
+   "title": "The Toyota Way: 14 Management Principles from the World's Greatest Manufacturer",
+   "author": "Jeffrey K. Liker",
+   "originalLanguage": "en",
+   "year": 2004,
+   "categories": [
+    "systems",
+    "management"
+   ],
+   "reason": "Toyota’nın 14 yönetim ilkesini anlatır. Toyota Ruhu kitabının devamı olarak okunur.",
+   "purpose": "Yalın yönetimin arkasındaki kültürü ve ilkeleri öğrenmek için okuyun.",
+   "titleTr": "Toyota Tarzı",
+   "edition": {
+    "title": "Toyota Tarzı",
+    "isbn": "9786055655754",
+    "publisher": "Optimist Kitap",
+    "translators": [
+     "Ümit Şensoy"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/toyota-tarzi/244641.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://1000kitap.com/kitap/toyota-tarzi--119610",
+    "secondSourceType": "bibliographic",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve 1000kitap.com aynı ISBN’i (9786055655754) gösteriyor. Yayınevi: Optimist Kitap. Çevirmen: Ümit Şensoy.",
+    "year": 2014
+   },
+   "cover": {
+    "src": "covers/missing-toyotaway.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:128437",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/toyota-tarzi/244641.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Toyota Tarzı",
+    "author": "Jeffrey K. Liker",
+    "publisher": "Optimist Kitap",
+    "isbn": "9786055655754",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "kaizen",
+   "group": "operasyon",
+   "title": "Kaizen: The Key to Japan's Competitive Success",
+   "author": "Masaaki Imai",
+   "originalLanguage": "en",
+   "year": 1986,
+   "categories": [
+    "systems",
+    "management"
+   ],
+   "reason": "Küçük ve sürekli iyileştirme fikrini Japon şirketlerinden örneklerle anlatır.",
+   "purpose": "Her gün küçük adımlarla iyileştirme alışkanlığı kurmak için okuyun.",
+   "titleTr": "Kaizen: Japonya'nın Rekabetteki Başarısının Anahtarı",
+   "edition": {
+    "title": "Kaizen: Japonya'nın Rekabetteki Başarısının Anahtarı",
+    "isbn": "9789759850265",
+    "publisher": "KalDer Yayınları",
+    "translators": [],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kaizen-japonyanin-rekabetteki-basarisinin-anahtari/26628.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://nobelkitap.com/kitap/kaizen-japonyanin-rekabetteki-basarisinin-anahtari",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve nobelkitap.com aynı ISBN’i (9789759850265) gösteriyor. Yayınevi: KalDer Yayınları. Hiçbir kaynak çevirmenin adını vermiyor.",
+    "year": 2014
+   },
+   "cover": {
+    "src": "covers/missing-kaizen.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:9671956",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kaizen-japonyanin-rekabetteki-basarisinin-anahtari/26628.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Kaizen: Japonya'nın Rekabetteki Başarısının Anahtarı",
+    "author": "Masaaki Imai",
+    "publisher": "KalDer Yayınları",
+    "isbn": "9789759850265",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "toyotaproductionsystemshingo",
+   "group": "operasyon",
+   "title": "トヨタ生産方式のIE的考察",
+   "author": "Shigeo Shingo",
+   "originalLanguage": "ja",
+   "year": 1980,
+   "categories": [
+    "systems"
+   ],
+   "reason": "Shigeo Shingo Toyota üretim sistemini mühendis gözüyle açıklar. Stoksuz üretimin tekniklerini anlatır.",
+   "purpose": "Stoksuz üretimin teknik temellerini öğrenmek için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Japonca ilk baskının kapağı görülemedi."
+  },
+  {
+   "key": "criticalchain",
+   "group": "operasyon",
+   "title": "Critical Chain",
+   "author": "Eliyahu M. Goldratt",
+   "originalLanguage": "en",
+   "year": 1997,
+   "categories": [
+    "systems",
+    "management"
+   ],
+   "reason": "Goldratt Amaç kitabındaki kısıt fikrini proje yönetimine uygular. Kitap roman biçiminde yazılmıştır.",
+   "purpose": "Projelerin neden geciktiğini ve bunun nasıl önleneceğini görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-criticalchain.jpg",
+    "imageUrl": "https://pictures.abebooks.com/isbn/9780884271536-us.jpg",
+    "sourceUrl": "https://www.abebooks.com/9780884271536/Critical-Chain-Eliyahu-M-Goldratt-0884271536/plp",
+    "sourceName": "abebooks.com",
+    "title": "Critical Chain",
+    "author": "Eliyahu M. Goldratt",
+    "publisher": "North River Press",
+    "isbn": "9780884271536",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "principlesofproductdevelopmentflow",
+   "group": "operasyon",
+   "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
+   "author": "Donald G. Reinertsen",
+   "originalLanguage": "en",
+   "year": 2009,
+   "categories": [
+    "systems",
+    "innovation"
+   ],
+   "reason": "Ürün geliştirmede bekleyen işi, iş yükünü ve gecikmenin maliyetini ekonomik ilkelerle anlatır.",
+   "purpose": "Ürün geliştirme işini akış ilkeleriyle hızlandırmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-principlesofproductdevelopmentflow.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/7763171-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL26120187M",
+    "sourceName": "openlibrary.org",
+    "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
+    "author": "Donald G. Reinertsen",
+    "publisher": "Celeritas Publishing",
+    "isbn": "9781935401001",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "phoenixproject",
+   "group": "operasyon",
+   "title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
+   "author": "Gene Kim, Kevin Behr, George Spafford",
+   "originalLanguage": "en",
+   "year": 2013,
+   "categories": [
+    "systems",
+    "technology",
+    "management"
+   ],
+   "reason": "Bir bilişim yöneticisinin batan bir projeyi kurtarmasını roman olarak anlatır. Amaç kitabının bilişimdeki karşılığıdır.",
+   "purpose": "Bilişim işlerinde akışı ve darboğazları bir hikâyeyle öğrenmek için okuyun.",
+   "titleTr": "Bitmeyen Proje",
+   "edition": {
+    "title": "Bitmeyen Proje",
+    "isbn": "9786050824223",
+    "publisher": "Timaş Yayınları",
+    "translators": [
+     "M. Sinan Alpsoy"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bitmeyen-proje/406513.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/6050824223",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN’i (9786050824223) gösteriyor. Yayınevi: Timaş Yayınları. Çevirmen: M. Sinan Alpsoy.",
+    "year": 2016
+   },
+   "cover": {
+    "src": "covers/missing-phoenixproject.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:2234173",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bitmeyen-proje/406513.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Bitmeyen Proje",
+    "author": "Gene Kim, Kevin Behr, George Spafford",
+    "publisher": "Timaş Yayınları",
+    "isbn": "9786050824223",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "accelerate",
+   "group": "operasyon",
+   "title": "Accelerate: The Science of Lean Software and DevOps: Building and Scaling High Performing Technology Organizations",
+   "author": "Nicole Forsgren, Jez Humble, Gene Kim",
+   "originalLanguage": "en",
+   "year": 2018,
+   "categories": [
+    "technology",
+    "systems",
+    "management"
+   ],
+   "reason": "Yazılım ekiplerinin başarısını dört ölçüyle ölçen araştırmayı anlatır.",
+   "purpose": "Yazılım teslimini verilerle ölçmek ve iyileştirmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-accelerate.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8509069-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL26833682M",
+    "sourceName": "openlibrary.org",
+    "title": "Accelerate: The Science of Lean Software and DevOps: Building and Scaling High Performing Technology Organizations",
+    "author": "Nicole Forsgren, Jez Humble, Gene Kim",
+    "publisher": "IT Revolution Press",
+    "isbn": "9781942788331",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "factoryphysics",
+   "group": "operasyon",
+   "title": "Factory Physics: Foundations of Manufacturing Management",
+   "author": "Wallace J. Hopp, Mark L. Spearman",
+   "originalLanguage": "en",
+   "year": 1996,
+   "categories": [
+    "systems"
+   ],
+   "reason": "Üretim sistemlerini kuyruk ve değişkenlik yasalarıyla açıklayan bir ders kitabıdır.",
+   "purpose": "Fabrikada stok, süre ve kapasite arasındaki bağı hesaplamak için okuyun.",
+   "cover": {
+    "src": "covers/missing-factoryphysics.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/1153461-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL1277786M",
+    "sourceName": "openlibrary.org",
+    "title": "Factory Physics: Foundations of Manufacturing Management",
+    "author": "Wallace J. Hopp, Mark L. Spearman",
+    "publisher": "Irwin",
+    "isbn": "9780256154641",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "economiccontrolofquality",
+   "group": "operasyon",
+   "title": "Economic Control of Quality of Manufactured Product",
+   "author": "Walter A. Shewhart",
+   "originalLanguage": "en",
+   "year": 1931,
+   "categories": [
+    "systems"
+   ],
+   "reason": "İstatistiksel kalite kontrolünün kurucu kitabıdır. Deming’in kalite anlayışı bu kitaptan doğdu.",
+   "purpose": "Üretimdeki değişkenliği istatistikle izlemeyi öğrenmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-economiccontrolofquality.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/1623959-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL1641789M",
+    "sourceName": "openlibrary.org",
+    "title": "Economic Control of Quality of Manufactured Product",
+    "author": "Walter A. Shewhart",
+    "publisher": "D. Van Nostrand Company",
+    "isbn": "9780873890762",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "mythicalmanmonth",
+   "group": "operasyon",
+   "title": "The Mythical Man-Month: Essays on Software Engineering",
+   "author": "Frederick P. Brooks Jr.",
+   "originalLanguage": "en",
+   "year": 1975,
+   "categories": [
+    "management",
+    "technology"
+   ],
+   "reason": "Geciken bir yazılım projesine insan eklemenin onu daha da geciktirdiğini anlatır.",
+   "purpose": "Büyük projelerdeki planlama hatalarını önceden görmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-mythicalmanmonth.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6915361-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL5044740M",
+    "sourceName": "openlibrary.org",
+    "title": "The Mythical Man-Month: Essays on Software Engineering",
+    "author": "Frederick P. Brooks Jr.",
+    "publisher": "Addison-Wesley",
+    "isbn": "9780201006506",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "systemantics",
+   "group": "operasyon",
+   "title": "General Systemantics",
+   "author": "John Gall",
+   "originalLanguage": "en",
+   "year": 1975,
+   "categories": [
+    "systems"
+   ],
+   "reason": "Karmaşık sistemlerin neden beklenmedik biçimde bozulduğunu esprili kurallarla anlatır.",
+   "purpose": "Büyük sistemlerin şaşırtıcı davranışlarına karşı uyanık olmak için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Özgün baskının kapağı doğrulanamadığı için gösterilmiyor."
+  },
+  {
+   "key": "peopleware",
+   "group": "pratik",
+   "title": "Peopleware: Productive Projects and Teams",
+   "author": "Tom DeMarco, Timothy Lister",
+   "originalLanguage": "en",
+   "year": 1987,
+   "categories": [
+    "management",
+    "technology"
+   ],
+   "reason": "Yazılım projelerindeki asıl sorunların teknik değil insani olduğunu anlatır.",
+   "purpose": "Ekiplerin verimli çalışacağı ortamı kurmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-peopleware.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14418677-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL2392791M",
+    "sourceName": "openlibrary.org",
+    "title": "Peopleware: Productive Projects and Teams",
+    "author": "Tom DeMarco, Timothy Lister",
+    "publisher": "Dorset House Publishing",
+    "isbn": "9780932633057",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "maverick",
+   "group": "pratik",
+   "title": "Virando a própria mesa",
+   "author": "Ricardo Semler",
+   "originalLanguage": "pt",
+   "year": 1988,
+   "categories": [
+    "management",
+    "enterprise"
+   ],
+   "reason": "Ricardo Semler aile şirketini çalışanlara söz hakkı vererek nasıl dönüştürdüğünü anlatır.",
+   "purpose": "Çalışanlara güvenen, katılımcı bir yönetim örneğini görmek için okuyun.",
+   "titleTr": "Maverick",
+   "edition": {
+    "title": "Maverick",
+    "isbn": "9789753220378",
+    "publisher": "Sistem Yayıncılık",
+    "translators": [
+     "Tevfik Ertan"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/maverick/13407.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/maverick-ricardo-semler-kitap46689590.html",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve nadirkitap.com aynı baskıyı gösteriyor. Yayınevi: Sistem Yayıncılık. ISBN yalnız kitapyurdu.com sitesinde görüldü. Kitabın adı, yayınevi ve çevirmeni iki sitede de aynı. Çevirmen: Tevfik Ertan.",
+    "year": 2000
+   },
+   "cover": {
+    "src": "covers/missing-maverick.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:90885/wh:d7436dbd3/miw:200/mih:200",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/maverick/13407.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Maverick",
+    "author": "Ricardo Semler",
+    "publisher": "Sistem Yayıncılık",
+    "isbn": "9789753220378",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "reinventingorganizations",
+   "group": "pratik",
+   "title": "Reinventing Organizations",
+   "author": "Frederic Laloux",
+   "originalLanguage": "en",
+   "year": 2014,
+   "categories": [
+    "management"
+   ],
+   "reason": "Hiyerarşisi az olan ve kendini yöneten örgütleri örneklerle anlatır.",
+   "purpose": "Kendini yöneten örgütlerin nasıl çalıştığını görmek için okuyun.",
+   "issue": "Türkçede yalnız kısaltılmış ve resimli bir baskı bulundu (Optimist, 2024, ISBN 9786254345036, 176 sayfa). Bu baskı kitabın tamamı değildir.",
+   "cover": {
+    "src": "covers/missing-reinventingorganizations.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/9159064-L.jpg",
+    "sourceUrl": "https://openlibrary.org/works/OL16821476W",
+    "sourceName": "openlibrary.org",
+    "title": "Reinventing Organizations",
+    "author": "Frederic Laloux",
+    "publisher": "Nelson Parker",
+    "isbn": "9782960133509",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "rideofalifetime",
+   "group": "pratik",
+   "title": "The Ride of a Lifetime",
+   "author": "Robert Iger",
+   "originalLanguage": "en",
+   "year": 2019,
+   "categories": [
+    "management",
+    "biography"
+   ],
+   "reason": "Bob Iger Disney’i yönettiği on beş yılda öğrendiklerini anlatır.",
+   "purpose": "Büyük bir şirketi yöneten bir liderin kararlarını yakından görmek için okuyun.",
+   "titleTr": "Düşler Nasıl Gerçekleşti? Walt Disney'nin Başında Geçirdiğim 15 Yılda Öğrendiklerim",
+   "edition": {
+    "title": "Düşler Nasıl Gerçekleşti? Walt Disney'nin Başında Geçirdiğim 15 Yılda Öğrendiklerim",
+    "isbn": "9786256989290",
+    "publisher": "Kronik Kitap",
+    "translators": [
+     "Belgin Selen Haktanır"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/dusler-nasil-gerceklesti-karton-kapak-walt-disneynin-basinda-gecirdigim-15-yilda-ogrendiklerim/642282.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/dusler-nasil-gerceklesti/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002032002001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786256989290) gösteriyor. Yayınevi: Kronik Kitap. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2023
+   },
+   "cover": {
+    "src": "covers/missing-rideofalifetime.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11679666",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/dusler-nasil-gerceklesti-karton-kapak-walt-disneynin-basinda-gecirdigim-15-yilda-ogrendiklerim/642282.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Düşler Nasıl Gerçekleşti? Walt Disney'nin Başında Geçirdiğim 15 Yılda Öğrendiklerim",
+    "author": "Robert Iger",
+    "publisher": "Kronik Kitap",
+    "isbn": "9786256989290",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "workingbackwards",
+   "group": "pratik",
+   "title": "Working Backwards",
+   "author": "Colin Bryar, Bill Carr",
+   "originalLanguage": "en",
+   "year": 2021,
+   "categories": [
+    "management",
+    "innovation"
+   ],
+   "reason": "Amazon’un iç yönetim yöntemlerini iki eski yöneticisi anlatır.",
+   "purpose": "Müşteriden geriye doğru çalışmayı ve Amazon’un karar yöntemlerini öğrenmek için okuyun.",
+   "titleTr": "Amazon Nasıl Çalışıyor?",
+   "edition": {
+    "title": "Amazon Nasıl Çalışıyor?",
+    "isbn": "9786258431728",
+    "publisher": "Kronik Kitap",
+    "translators": [
+     "Kadir Yiğit Us"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/amazon-nasil-calisiyor/625430.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/amazon-nasil-calisiyor-basarili-bir-sirketin-stratejileri/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001998127001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786258431728) gösteriyor. Yayınevi: Kronik Kitap. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2022
+   },
+   "cover": {
+    "src": "covers/missing-workingbackwards.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11599152",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/amazon-nasil-calisiyor/625430.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Amazon Nasıl Çalışıyor?",
+    "author": "Colin Bryar, Bill Carr",
+    "publisher": "Kronik Kitap",
+    "isbn": "9786258431728",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "principlesdalio",
+   "group": "pratik",
+   "title": "Principles: Life and Work",
+   "author": "Ray Dalio",
+   "originalLanguage": "en",
+   "year": 2017,
+   "categories": [
+    "management",
+    "psychology"
+   ],
+   "reason": "Ray Dalio hayatta ve işte uyguladığı ilkeleri anlatır.",
+   "purpose": "Kararlarınızı açık ve yazılı ilkelere bağlamak için okuyun.",
+   "titleTr": "İlkeler: Hayat - İş",
+   "edition": {
+    "title": "İlkeler: Hayat - İş",
+    "isbn": "9786254100680",
+    "publisher": "Pegasus Yayınları",
+    "translators": [
+     "Çağdaş Gümüşoluk"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ilkeler-hayatis-ciltli/601778.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/ilkeler/basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002104842001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786254100680) gösteriyor. Yayınevi: Pegasus Yayınları. Çevirmen: Çağdaş Gümüşoluk.",
+    "year": 2021
+   },
+   "cover": {
+    "src": "covers/missing-principlesdalio.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11490746",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ilkeler-hayatis-ciltli/601778.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İlkeler: Hayat - İş",
+    "author": "Ray Dalio",
+    "publisher": "Pegasus Yayınları",
+    "isbn": "9786254100680",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "highgrowthhandbook",
+   "group": "pratik",
+   "title": "High Growth Handbook",
+   "author": "Elad Gil",
+   "originalLanguage": "en",
+   "year": 2018,
+   "categories": [
+    "enterprise",
+    "management"
+   ],
+   "reason": "Hızla büyüyen girişimlerin yönetim sorunlarını deneyimli kurucularla yapılan söyleşilerle anlatır.",
+   "purpose": "Hızlı büyüyen bir şirkette ekip ve yapı kurmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-highgrowthhandbook.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/9205954-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL27809497M",
+    "sourceName": "openlibrary.org",
+    "title": "High Growth Handbook",
+    "author": "Elad Gil",
+    "publisher": "Stripe Press",
+    "isbn": "9781732265103",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "ampitup",
+   "group": "pratik",
+   "title": "Amp It Up",
+   "author": "Frank Slootman",
+   "originalLanguage": "en",
+   "year": 2022,
+   "categories": [
+    "management",
+    "enterprise"
+   ],
+   "reason": "Frank Slootman şirketlerde temponun ve standartların nasıl yükseltileceğini anlatır.",
+   "purpose": "Bir ekibin temposunu ve odağını artırmak için okuyun.",
+   "cover": {
+    "src": "covers/missing-ampitup.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12406562-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL33922147M",
+    "sourceName": "openlibrary.org",
+    "title": "Amp It Up",
+    "author": "Frank Slootman",
+    "publisher": "Wiley",
+    "isbn": "9781119836117",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "inspired",
+   "group": "pratik",
+   "title": "Inspired: How to Create Products Customers Love",
+   "author": "Marty Cagan",
+   "originalLanguage": "en",
+   "year": 2008,
+   "categories": [
+    "innovation",
+    "technology",
+    "management"
+   ],
+   "reason": "Müşterinin sevdiği teknoloji ürünlerinin nasıl yapıldığını anlatır.",
+   "purpose": "Ürün yönetiminin temel işini ve ekibini öğrenmek için okuyun.",
+   "titleTr": "İlham: Heyecan Verici Teknoloji Ürünleri Nasıl Yaratılır?",
+   "edition": {
+    "title": "İlham: Heyecan Verici Teknoloji Ürünleri Nasıl Yaratılır?",
+    "isbn": "9786258489606",
+    "publisher": "Nova Kitap",
+    "translators": [
+     "Öykü Toros Irvana"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ilham-heyecan-verici-teknoloji-urunleri-nasil-yaratilir/637802.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/ilham-heyecan-verici-teknoloji-urunleri-nasil-yaratilir/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002024367001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786258489606) gösteriyor. Yayınevi: Nova Kitap. Çevirmenin adı yalnız kitapyurdu.com sitesinde görüldü.",
+    "year": 2023
+   },
+   "cover": {
+    "src": "covers/missing-inspired.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11656842",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ilham-heyecan-verici-teknoloji-urunleri-nasil-yaratilir/637802.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İlham: Heyecan Verici Teknoloji Ürünleri Nasıl Yaratılır?",
+    "author": "Marty Cagan",
+    "publisher": "Nova Kitap",
+    "isbn": "9786258489606",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "sprint",
+   "group": "pratik",
+   "title": "Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days",
+   "author": "Jake Knapp, John Zeratsky, Braden Kowitz",
+   "originalLanguage": "en",
+   "year": 2016,
+   "categories": [
+    "innovation",
+    "productivity"
+   ],
+   "reason": "Büyük bir sorunu beş günde çözüp denemeyi anlatan Google Ventures yöntemidir.",
+   "purpose": "Bir fikri beş günde deneyip sonuç almak için okuyun.",
+   "titleTr": "Sprint: Sadece Beş Günde Büyük Sorunları Çözün, Yeni Fikirleri Test Edin",
+   "edition": {
+    "title": "Sprint: Sadece Beş Günde Büyük Sorunları Çözün, Yeni Fikirleri Test Edin",
+    "isbn": "9786058213227",
+    "publisher": "Buzdağı Yayınevi",
+    "translators": [
+     "Ali Atav"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/sprint-sadece-bes-gunde-buyuk-sorunlari-cozun-yeni-fikirleri-test-edin/404038.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/sprint/john-zeratsky/egitim-ve-sinav-kitaplari/akademik-kitaplar/isletme-is-idaresi/urunno=0000000713569",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786058213227) gösteriyor. Yayınevi: Buzdağı Yayınevi. Çevirmen: Ali Atav.",
+    "year": 2016
+   },
+   "cover": {
+    "src": "covers/missing-sprint.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11416023",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/sprint-sadece-bes-gunde-buyuk-sorunlari-cozun-yeni-fikirleri-test-edin/404038.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Sprint: Sadece Beş Günde Büyük Sorunları Çözün, Yeni Fikirleri Test Edin",
+    "author": "Jake Knapp, John Zeratsky, Braden Kowitz",
+    "publisher": "Buzdağı Yayınevi",
+    "isbn": "9786058213227",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "startupownersmanual",
+   "group": "pratik",
+   "title": "The Startup Owner's Manual",
+   "author": "Steve Blank, Bob Dorf",
+   "originalLanguage": "en",
+   "year": 2012,
+   "categories": [
+    "enterprise"
+   ],
+   "reason": "Blank’in müşteri geliştirme yöntemini adım adım anlatan uygulama kitabıdır. The Four Steps to the Epiphany kitabının devamıdır.",
+   "purpose": "Girişiminizi müşteriyle sınayarak kurmak için okuyun.",
+   "titleTr": "Girişimcinin El Kitabı",
+   "edition": {
+    "title": "Girişimcinin El Kitabı",
+    "isbn": "9789752311350",
+    "publisher": "Boyut Yayın Grubu",
+    "translators": [
+     "Ahmet Usta"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/girisimcinin-el-kitabi/349179.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/girisimcinin-el-kitabi/bob-dorf/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000612033",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752311350) gösteriyor. Yayınevi: Boyut Yayın Grubu. Çevirmen: Ahmet Usta.",
+    "year": 2014
+   },
+   "cover": {
+    "src": "covers/missing-startupownersmanual.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:4162567",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/girisimcinin-el-kitabi/349179.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Girişimcinin El Kitabı",
+    "author": "Steve Blank, Bob Dorf",
+    "publisher": "Boyut Yayın Grubu",
+    "isbn": "9789752311350",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "experimentationworks",
+   "group": "pratik",
+   "title": "Experimentation Works: The Surprising Power of Business Experiments",
+   "author": "Stefan H. Thomke",
+   "originalLanguage": "en",
+   "year": 2020,
+   "categories": [
+    "innovation",
+    "management"
+   ],
+   "reason": "Şirketlerde iş deneyleri yapmayı ve deney kültürü kurmayı anlatır.",
+   "purpose": "Kararları tahmin yerine deneyle vermek için okuyun.",
+   "issue": "Türkçe baskı adayı: Deney Kültürü Yaratmak (Optimist, ISBN 9786254341113). Bu baskının aynı kitap olduğu ikinci bir sitede doğrulanamadı.",
+   "cover": {
+    "src": "covers/missing-experimentationworks.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/13837260-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL29425508M",
+    "sourceName": "openlibrary.org",
+    "title": "Experimentation Works: The Surprising Power of Business Experiments",
+    "author": "Stefan H. Thomke",
+    "publisher": "Harvard Business Review Press",
+    "isbn": "9781633697102",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "difficultconversations",
+   "group": "iletisim",
+   "title": "Difficult Conversations: How to Discuss What Matters Most",
+   "author": "Douglas Stone, Bruce Patton, Sheila Heen",
+   "originalLanguage": "en",
+   "year": 1999,
+   "categories": [
+    "communication",
+    "psychology"
+   ],
+   "reason": "Harvard Müzakere Projesi’nin zor konuşmalar üzerine kitabıdır. Her zor konuşmanın içindeki üç ayrı konuşmayı anlatır.",
+   "purpose": "Zor bir konuşmayı kırmadan ve kaçmadan yapmak için okuyun.",
+   "titleTr": "Zorlu Konuşmalar: Önemli Konular Nasıl Tartışılmalı",
+   "edition": {
+    "title": "Zorlu Konuşmalar: Önemli Konular Nasıl Tartışılmalı",
+    "isbn": "9786057409249",
+    "publisher": "Diyojen Yayıncılık",
+    "translators": [
+     "Özüm Erdil"
+    ],
+    "sourceUrl": "https://www.dr.com.tr/kitap/zorlu-konusmalar-onemli-konular-nasil-tartisilmali/bruce-patton/egitim-basvuru/kisisel-gelisim/urunno=0001945495001",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.kitapyurdu.com/kitap/zorlu-konusmalar/597492.html",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "dr.com.tr ve kitapyurdu.com aynı ISBN’i (9786057409249) gösteriyor. Yayınevi: Diyojen Yayıncılık. Çevirmen: Özüm Erdil.",
+    "year": 2021
+   },
+   "cover": {
+    "src": "covers/missing-difficultconversations.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11469421",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/zorlu-konusmalar/597492.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Zorlu Konuşmalar: Önemli Konular Nasıl Tartışılmalı",
+    "author": "Douglas Stone, Bruce Patton, Sheila Heen",
+    "publisher": "Diyojen Yayıncılık",
+    "isbn": "9786057409249",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "gettingpastno",
+   "group": "iletisim",
+   "title": "Getting Past No",
+   "author": "William Ury",
+   "originalLanguage": "en",
+   "year": 1991,
+   "categories": [
+    "communication"
+   ],
+   "reason": "Zor insanlarla müzakereyi beş adımda anlatır. \"Evet\" Dedirtme Sanatı: Ödün Vermeden Anlaşmaya Varmak kitabının devamıdır.",
+   "purpose": "Karşı taraf “hayır” dediğinde müzakereyi sürdürmek için okuyun.",
+   "issue": "Eski Türkçe baskısı: Zor İnsanla Diyalog (Öteki Yayınevi, Ankara, 1999, çeviren Murat Özkul). Bu bilgiyi yalnız bir sahaf ilanı gösteriyor. Bu yüzden doğrulanmış sayılmadı.",
+   "cover": {
+    "src": "covers/missing-gettingpastno.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/369545-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL1211569M",
+    "sourceName": "openlibrary.org",
+    "title": "Getting Past No",
+    "author": "William Ury",
+    "publisher": "Bantam Books",
+    "isbn": "9780553072747",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "presuasion",
+   "group": "iletisim",
+   "title": "Pre-Suasion: A Revolutionary Way to Influence and Persuade",
+   "author": "Robert B. Cialdini",
+   "originalLanguage": "en",
+   "year": 2016,
+   "categories": [
+    "communication",
+    "psychology"
+   ],
+   "reason": "Cialdini ikna etmeden hemen önceki anın önemini anlatır. İknanın Psikolojisi kitabının devamıdır.",
+   "purpose": "İkna konuşmasından önce dikkati doğru yere çekmek için okuyun.",
+   "titleTr": "İknaya Açılan Kapı",
+   "edition": {
+    "title": "İknaya Açılan Kapı",
+    "isbn": "9786054584987",
+    "publisher": "MediaCat Yayıncılık",
+    "translators": [
+     "Taner Gezer"
+    ],
+    "sourceUrl": "https://www.dr.com.tr/kitap/iknaya-acilan-kapi/robert-b-cialdini/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0001703832001",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.idefix.com/iknaya-acilan-kapi-p-234116",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "dr.com.tr ve idefix.com aynı ISBN’i (9786054584987) gösteriyor. Yayınevi: MediaCat Yayıncılık. Çevirmenin adı yalnız idefix.com sitesinde görüldü.",
+    "year": 2017
+   },
+   "cover": {
+    "src": "covers/missing-presuasion.jpg",
+    "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001703832001-1.jpg",
+    "sourceUrl": "https://www.dr.com.tr/kitap/iknaya-acilan-kapi/robert-b-cialdini/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0001703832001",
+    "sourceName": "dr.com.tr",
+    "title": "İknaya Açılan Kapı",
+    "author": "Robert B. Cialdini",
+    "publisher": "MediaCat Yayıncılık",
+    "isbn": "9786054584987",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "culturemap",
+   "group": "iletisim",
+   "title": "The Culture Map",
+   "author": "Erin Meyer",
+   "originalLanguage": "en",
+   "year": 2014,
+   "categories": [
+    "communication",
+    "management"
+   ],
+   "reason": "Kültürlerin iletişim, karar ve güven biçimlerini sekiz ölçekle karşılaştırır.",
+   "purpose": "Farklı kültürlerden insanlarla çalışırken yanlış anlaşılmaları önlemek için okuyun.",
+   "titleTr": "The Culture Map: Küresel Ticaretin Görünmez Sınırlarını Aşmak",
+   "edition": {
+    "title": "The Culture Map: Küresel Ticaretin Görünmez Sınırlarını Aşmak",
+    "isbn": "9786054789115",
+    "publisher": "Türk Hava Yolları Yayınları",
+    "translators": [
+     "Pınar Şengözer"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/the-culture-map-kuresel-ticaretin-gorunmez-sinirlarini-asmak/364528.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://1000kitap.com/kitap/the-culture-map--51018",
+    "secondSourceType": "bibliographic",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve 1000kitap.com aynı ISBN’i (9786054789115) gösteriyor. Yayınevi: Türk Hava Yolları Yayınları. Çevirmen: Pınar Şengözer.",
+    "year": 2015
+   },
+   "cover": {
+    "src": "covers/missing-culturemap.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1014707",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/the-culture-map-kuresel-ticaretin-gorunmez-sinirlarini-asmak/364528.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "The Culture Map: Küresel Ticaretin Görünmez Sınırlarını Aşmak",
+    "author": "Erin Meyer",
+    "publisher": "Türk Hava Yolları Yayınları",
+    "isbn": "9786054789115",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "culturecode",
+   "group": "iletisim",
+   "title": "The Culture Code",
+   "author": "Daniel Coyle",
+   "originalLanguage": "en",
+   "year": 2018,
+   "categories": [
+    "management",
+    "communication"
+   ],
+   "reason": "Başarılı ekiplerin güven, açıklık ve ortak amaç üzerine kurulduğunu anlatır.",
+   "purpose": "Ekibinizde güven ve aidiyet duygusunu kurmak için okuyun.",
+   "titleTr": "Kültürün Şifresi: Çok Başarılı Ekiplerin Sırları",
+   "edition": {
+    "title": "Kültürün Şifresi: Çok Başarılı Ekiplerin Sırları",
+    "isbn": "9786056902475",
+    "publisher": "Buzdağı Yayınevi",
+    "translators": [
+     "Barış Satılmış"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kulturun-sifresi-cok-basarili-ekiplerin-sirlari/534722.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/kulturun-sifresi-cok-basarili-ekiplerin-sirlari/daniel-coyle/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001874750001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786056902475) gösteriyor. Yayınevi: Buzdağı Yayınevi. Çevirmen: Barış Satılmış.",
+    "year": 2020
+   },
+   "cover": {
+    "src": "covers/missing-culturecode.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11130075",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/kulturun-sifresi-cok-basarili-ekiplerin-sirlari/534722.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Kültürün Şifresi: Çok Başarılı Ekiplerin Sırları",
+    "author": "Daniel Coyle",
+    "publisher": "Buzdağı Yayınevi",
+    "isbn": "9786056902475",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "challengersale",
+   "group": "iletisim",
+   "title": "The Challenger Sale",
+   "author": "Matthew Dixon, Brent Adamson",
+   "originalLanguage": "en",
+   "year": 2011,
+   "categories": [
+    "marketing",
+    "communication"
+   ],
+   "reason": "Müşteriye yeni bir bakış öğreten satıcının daha başarılı olduğunu araştırmayla gösterir.",
+   "purpose": "Karmaşık satışlarda müşteriye değer katan konuşmayı öğrenmek için okuyun.",
+   "cover": {
+    "src": "covers/missing-challengersale.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/7970492-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL24886401M",
+    "sourceName": "openlibrary.org",
+    "title": "The Challenger Sale",
+    "author": "Matthew Dixon, Brent Adamson",
+    "publisher": "Portfolio",
+    "isbn": "9781591844358",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  },
+  {
+   "key": "switch",
+   "group": "iletisim",
+   "title": "Switch: How to Change Things When Change Is Hard",
+   "author": "Chip Heath, Dan Heath",
+   "originalLanguage": "en",
+   "year": 2010,
+   "categories": [
+    "psychology",
+    "management",
+    "communication"
+   ],
+   "reason": "Heath kardeşler değişimi akıl, duygu ve ortam üzerinden anlatır. Yazarlar İşte Bu Fikir Tutar! kitabını da yazdı.",
+   "purpose": "Değişim zor olduğunda insanları harekete geçirmek için okuyun.",
+   "titleTr": "Switch: Değiştir!",
+   "edition": {
+    "title": "Switch: Değiştir!",
+    "isbn": "9786055655389",
+    "publisher": "Optimist Kitap",
+    "translators": [
+     "Filiz Şar",
+     "Asiye Hekimoğlu"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/switch-degistir/240396.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/switch-degistir/egitim-basvuru/kisisel-gelisim/urunno=0000000338757",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9786055655389) gösteriyor. Yayınevi: Optimist Kitap. Çevirmen: Filiz Şar, Asiye Hekimoğlu.",
+    "year": 2013
+   },
+   "cover": {
+    "src": "covers/missing-switch.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:52998",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/switch-degistir/240396.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Switch: Değiştir!",
+    "author": "Chip Heath, Dan Heath",
+    "publisher": "Optimist Kitap",
+    "isbn": "9786055655389",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "ogilvyonadvertising",
+   "group": "iletisim",
+   "title": "Ogilvy on Advertising",
+   "author": "David Ogilvy",
+   "originalLanguage": "en",
+   "year": 1983,
+   "categories": [
+    "marketing",
+    "communication"
+   ],
+   "reason": "David Ogilvy reklamcılıktaki deneyimlerini ve kurallarını anlatır.",
+   "purpose": "Satış getiren reklamın kurallarını bir ustadan öğrenmek için okuyun.",
+   "issue": "Türkçe çevirisi bulunamadı. Özgün baskının kapağı doğrulanamadığı için gösterilmiyor."
+  },
+  {
+   "key": "longandshortofit",
+   "group": "iletisim",
+   "title": "The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies",
+   "author": "Les Binet, Peter Field",
+   "originalLanguage": "en",
+   "year": 2013,
+   "categories": [
+    "marketing"
+   ],
+   "reason": "Marka kuran uzun vadeli reklam ile hızlı satış getiren kampanyanın dengesini anlatır.",
+   "purpose": "Pazarlama bütçesini uzun ve kısa vade arasında dengelemek için okuyun.",
+   "cover": {
+    "src": "covers/missing-longandshortofit.jpg",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10858687-L.jpg",
+    "sourceUrl": "https://openlibrary.org/books/OL32210829M",
+    "sourceName": "openlibrary.org",
+    "title": "The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies",
+    "author": "Les Binet, Peter Field",
+    "publisher": "Institute of Practitioners in Advertising",
+    "isbn": "9780852941348",
+    "language": "en",
+    "checkedAt": "2026-12-12",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  }
+ ],
+ "links": [
+  {
+   "type": "sequence",
+   "first": "makersofmodernstrategy1943",
+   "then": "makersofmodernstrategy1986",
+   "why": "Paret 1986’da diziyi yeniden derledi. Üç makaleyi korudu, dördünü yeniledi ve yirmi iki yeni makale ekledi.",
+   "next": "Dizinin nükleer çağa uzanan ikinci kitabını okumak için."
+  },
+  {
+   "type": "sequence",
+   "first": "makersofmodernstrategy1986",
+   "then": "newmakersofmodernstrategyfromtheancientworldtothedigitalage",
+   "why": "Brands 2023’te diziyi üçüncü kez derledi. Yeni kitap dijital çağa kadar uzanır.",
+   "next": "Dizinin güncel kitabıyla bugüne gelmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "goodstrategybadstrategy",
+   "then": "crux",
+   "why": "Rumelt ilk kitapta stratejinin çekirdeğini anlattı. Crux bu çekirdeğin ilk adımını, asıl zorluğu bulmayı derinleştirir.",
+   "next": "Asıl zorluğu bulma yöntemini derinleştirmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "blueoceanstrategy",
+   "then": "blueoceanshift",
+   "why": "Kim ve Mauborgne ilk kitaptaki fikri ikinci kitapta adım adım uygulanan bir sürece çevirdi.",
+   "next": "Mavi okyanus fikrini uygulamaya geçirmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "balancedscorecard",
+   "then": "strategyfocusedorganization",
+   "why": "Kaplan ve Norton ilk kitapta dengeli karneyi bir ölçüm aracı olarak anlattı. İkinci kitap onu kurumun yönetim sistemine yerleştirir.",
+   "next": "Dengeli karneyi bütün kuruma yaymak için."
+  },
+  {
+   "type": "sequence",
+   "first": "strategyfocusedorganization",
+   "then": "strategymaps",
+   "why": "Strateji Haritaları, stratejinin hedeflerini birbirine bağlayan haritayı ayrıntılı anlatır. Dizinin üçüncü kitabıdır.",
+   "next": "Stratejiyi tek sayfalık bir haritaya dökmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "strategymaps",
+   "then": "executionpremium",
+   "why": "Dizinin son kitabı haritayı ve karneyi stratejiyi uygulayan bir yönetim döngüsüne bağlar.",
+   "next": "Stratejiyi uygulamanın yönetim döngüsünü kurmak için."
+  },
+  {
+   "type": "sequence",
+   "first": "goal",
+   "then": "criticalchain",
+   "why": "Goldratt Amaç’ta fabrikadaki darboğazı anlattı. Critical Chain aynı fikri proje yönetimine taşır.",
+   "next": "Darboğaz fikrini projelere uygulamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "goal",
+   "then": "phoenixproject",
+   "why": "Bitmeyen Proje, Amaç’ın roman biçimini ve darboğaz fikrini bilişim işlerine uygular.",
+   "next": "Darboğaz fikrini bilişim işlerinde görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "phoenixproject",
+   "then": "accelerate",
+   "why": "Gene Kim iki kitabın da yazarıdır. Roman yöntemi anlatır, Accelerate ise aynı yöntemin sonuçlarını araştırmayla ölçer.",
+   "next": "Romandaki yöntemin verilerle ölçülen sonuçlarını görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "toyotaproductionsystem",
+   "then": "toyotaway",
+   "why": "Ohno Toyota üretim sistemini içeriden anlattı. Liker aynı sistemin arkasındaki yönetim ilkelerini çıkarır.",
+   "next": "Toyota sisteminin yönetim ilkelerini öğrenmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "functionsoftheexecutive",
+   "then": "administrativebehavior",
+   "why": "Simon Yönetsel Davranış’ta Barnard’ın örgüt anlayışından yola çıktı. Barnard kitabın önsözünü de yazdı.",
+   "next": "Barnard’ın fikirlerini karar kuramıyla sürdürmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "administrativebehavior",
+   "then": "organizationsmarchsimon",
+   "why": "March ve Simon, Yönetsel Davranış’taki karar fikrini bütün örgüt davranışına genişletir.",
+   "next": "Karar kuramını örgütün tamamına uygulamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "organizationsmarchsimon",
+   "then": "behavioraltheoryofthefirm",
+   "why": "Cyert ve March aynı çizgiyi şirket kararlarına uygular. Şirketi pazarlık eden gruplar olarak görür.",
+   "next": "Şirket kararlarının nasıl oluştuğunu görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "strategyandstructure",
+   "then": "visiblehand",
+   "why": "Chandler ilk kitapta şirket yapısının stratejiyi izlediğini gösterdi. İkinci kitapta profesyonel yönetimin doğuşunu anlatır.",
+   "next": "Modern şirketin tarihini bütünüyle görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "strategyofconflict",
+   "then": "armsandinfluence",
+   "why": "Schelling ilk kitapta çatışmayı pazarlık olarak anlattı. İkinci kitapta askerî gücün tehdit olarak kullanılmasını inceler.",
+   "next": "Caydırma fikrini askerî güç üzerinden derinleştirmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "grandstrategyromanempire",
+   "then": "grandstrategybyzantineempire",
+   "why": "Luttwak Roma kitabından otuz yıl sonra Doğu Roma’nın stratejisini yazdı. İki kitap aynı soruyu iki ayrı imparatorlukta sorar.",
+   "next": "Aynı soruyu Bizans örneğinde görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "ιστοριαιpeloponnesossavasitarihi",
+   "then": "destinedforwar",
+   "why": "Allison, Thukydides’in Atina ile Sparta savaşı için yaptığı açıklamayı bugünkü ABD ve Çin rekabetine uygular.",
+   "next": "Thukydides’in açıklamasını bugüne uygulamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "ilprincipe",
+   "then": "discorsi",
+   "why": "Machiavelli Prens’te tek bir hükümdara seslenir. Söylevler’de cumhuriyetin nasıl ayakta kalacağını anlatır.",
+   "next": "Machiavelli’nin cumhuriyet üzerine düşüncesini görmek için."
+  },
+  {
+   "type": "sequence",
+   "first": "gettingtoyes",
+   "then": "gettingpastno",
+   "why": "Ury Fisher ile yazdığı ilk kitabın yöntemini zor insanlara karşı uygular.",
+   "next": "Müzakere yöntemini zor durumlara taşımak için."
+  },
+  {
+   "type": "sequence",
+   "first": "gettingtoyes",
+   "then": "difficultconversations",
+   "why": "İki kitap da Harvard Müzakere Projesi’nden çıktı. İkincisi pazarlık yerine zor konuşmalara odaklanır.",
+   "next": "Müzakere yöntemini günlük zor konuşmalara uygulamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "influence",
+   "then": "presuasion",
+   "why": "Cialdini ilk kitapta ikna ilkelerini anlattı. İkinci kitap ikna etmeden önceki anı ve yedinci ilkeyi ekler.",
+   "next": "İkna ilkelerini ikna öncesi anla tamamlamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "madetostick",
+   "then": "switch",
+   "why": "Heath kardeşler ilk kitapta akılda kalan fikirleri anlattı. İkinci kitapta değişimi başlatmayı anlatırlar.",
+   "next": "Fikri anlattıktan sonra değişimi başlatmak için."
+  },
+  {
+   "type": "sequence",
+   "first": "businessmodelgeneration",
+   "then": "invinciblecompany",
+   "why": "Osterwalder ekibi ilk kitapta iş modeli tuvalini anlattı. Son kitap yeni iş modelleri aramayı bir yönetim işine çevirir.",
+   "next": "İş modeli tuvalini sürekli yeniliğe bağlamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "fourstepstotheepiphany",
+   "then": "startupownersmanual",
+   "why": "Blank ilk kitapta müşteri geliştirme yöntemini anlattı. İkinci kitap aynı yöntemi adım adım uygulanır hale getirir.",
+   "next": "Müşteri geliştirme yöntemini uygulamak için."
+  },
+  {
+   "type": "sequence",
+   "first": "economiccontrolofquality",
+   "then": "outofthecrisis",
+   "why": "Deming istatistiksel kalite kontrolünü Shewhart’tan öğrendi. Krizden Çıkış bu yöntemi yönetim felsefesine dönüştürür.",
+   "next": "Kalite kontrolünü yönetim anlayışına taşımak için."
+  },
+  {
+   "type": "sequence",
+   "first": "destructionandcreation",
+   "then": "patternsofconflict",
+   "why": "Boyd önce denemede düşüncenin nasıl yenilendiğini yazdı. Sonra brifingde bu fikri savaşta hızlı karar döngüsüne uyguladı.",
+   "next": "Boyd’un fikrini savaş tarihine uygulanmış haliyle görmek için."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "vomkriege",
+    "precisdelartdelaguerre"
+   ],
+   "reason": "Clausewitz ve Jomini Napolyon savaşlarından iki farklı ders çıkardı. Clausewitz belirsizliği, Jomini ilkeleri öne çıkarır."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "孫子兵法sunzibingfa",
+    "thirtysixstratagems"
+   ],
+   "reason": "İki metin de Çin strateji geleneğindendir. Sun Tzu ilkeleri, Otuz Altı Strateji ise somut hileleri anlatır."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "positioning",
+    "marketingwarfare"
+   ],
+   "reason": "Ries ve Trout önce zihindeki yeri anlattı. Pazarlama Savaşı aynı fikri rakiplere karşı saldırı ve savunma stratejisine çevirir."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "platformrevolution",
+    "businessofplatforms"
+   ],
+   "reason": "İki kitap platform iş modelini anlatır. Biri kavramları kurar, diğeri platformların başarı ve başarısızlığını verilerle sınar."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "businessofplatforms",
+    "platformdelusion"
+   ],
+   "reason": "Knee platform modelinin her zaman kazandırdığı fikrine itiraz eder. Cusumano ve arkadaşlarının verileriyle birlikte okunmalıdır."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "strategysafari",
+    "riseandfallofstrategicplanning"
+   ],
+   "reason": "İki kitap da Mintzberg’indir. Biri strateji okullarını tanıtır, diğeri planlama okulunu ayrıntılı eleştirir."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "howbrandsgrow",
+    "longandshortofit"
+   ],
+   "reason": "İki kitap da reklamın etkisini verilerle ölçer. Biri marka büyümesini, diğeri uzun ve kısa vadeli reklamın dengesini anlatır."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "toyotaway",
+    "kaizen"
+   ],
+   "reason": "İki kitap da Japon yönetiminin sürekli iyileştirme fikrini anlatır. Biri Toyota’ya, diğeri pek çok şirkete bakar."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "leanstartup",
+    "experimentationworks"
+   ],
+   "reason": "İki kitap da kararları deneyle vermeyi önerir. Biri girişimlere, diğeri büyük şirketlere seslenir."
+  }
+ ]
+}

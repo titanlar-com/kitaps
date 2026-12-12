@@ -1,6 +1,6 @@
 {
  "note": "Each cover's real resolution and, where one existed, the larger copy of the same image from the same source that replaced it. Written by scripts/upgrade-covers.py.",
- "checkedAt": "2026-11-16",
+ "checkedAt": "2026-12-12",
  "target": 540,
  "covers": {
   "covers/00300821ba7a54b2.jpg": {
@@ -10212,6 +10212,602 @@
     "effective": 349
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/missing-accelerate.jpg": {
+   "bookId": "acceleratethescienceofleansoftwareanddevopsbuildingandscalinghighperformingtechnologyorganizations",
+   "from": {
+    "width": 331,
+    "effective": 331
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-administrativebehavior.jpg": {
+   "bookId": "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization",
+   "from": {
+    "width": 997,
+    "effective": 997,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-ampitup.jpg": {
+   "bookId": "ampitup",
+   "from": {
+    "width": 265,
+    "effective": 265
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-armsandinfluence.jpg": {
+   "bookId": "armsandinfluence",
+   "from": {
+    "width": 294,
+    "effective": 294
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-artedellaguerra.jpg": {
+   "bookId": "dellartedellaguerra",
+   "from": {
+    "width": 400,
+    "effective": 400,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:137638/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/missing-behavioraltheoryofthefirm.jpg": {
+   "bookId": "behavioraltheoryofthefirm",
+   "from": {
+    "width": 323,
+    "effective": 323
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-blueoceanshift.jpg": {
+   "bookId": "blueoceanshift",
+   "from": {
+    "width": 1594,
+    "effective": 1594,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-businessofplatforms.jpg": {
+   "bookId": "businessofplatformsstrategyintheageofdigitalcompetitioninnovationandpower",
+   "from": {
+    "width": 331,
+    "effective": 331
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-challengersale.jpg": {
+   "bookId": "challengersale",
+   "from": {
+    "width": 321,
+    "effective": 321
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-clashofcivilizations.jpg": {
+   "bookId": "clashofcivilizationsandtheremakingofworldorder",
+   "from": {
+    "width": 696,
+    "effective": 696,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-criticalchain.jpg": {
+   "bookId": "criticalchain",
+   "from": {
+    "width": 334,
+    "effective": 334
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-crux.jpg": {
+   "bookId": "crux",
+   "from": {
+    "width": 1838,
+    "effective": 1287
+   },
+   "status": "kept"
+  },
+  "covers/missing-culturecode.jpg": {
+   "bookId": "culturecode",
+   "from": {
+    "width": 1594,
+    "effective": 1355,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-culturemap.jpg": {
+   "bookId": "culturemap",
+   "from": {
+    "width": 354,
+    "effective": 354,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1014707/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-democraticidealsandreality.jpg": {
+   "bookId": "democraticidealsandrealityastudyinthepoliticsofreconstruction",
+   "from": {
+    "width": 341,
+    "effective": 341
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-destinedforwar.jpg": {
+   "bookId": "destinedforwarcanamericaandchinaescapethucydidesstrap",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12326794/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-difficultconversations.jpg": {
+   "bookId": "difficultconversationshowtodiscusswhatmattersmost",
+   "from": {
+    "width": 600,
+    "effective": 600,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-discorsi.jpg": {
+   "bookId": "discorsisopralaprimadecadititolivio",
+   "from": {
+    "width": 330,
+    "effective": 330,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11476037/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-economiccontrolofquality.jpg": {
+   "bookId": "economiccontrolofqualityofmanufacturedproduct",
+   "from": {
+    "width": 298,
+    "effective": 298
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-executionpremium.jpg": {
+   "bookId": "executionpremium",
+   "from": {
+    "width": 427,
+    "effective": 427
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-experimentationworks.jpg": {
+   "bookId": "experimentationworksthesurprisingpowerofbusinessexperiments",
+   "from": {
+    "width": 266,
+    "effective": 266
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-factoryphysics.jpg": {
+   "bookId": "factoryphysicsfoundationsofmanufacturingmanagement",
+   "from": {
+    "width": 370,
+    "effective": 370
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-fortuneatthebottomofthepyramid.jpg": {
+   "bookId": "fortuneatthebottomofthepyramid",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:9447/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/missing-functionsoftheexecutive.jpg": {
+   "bookId": "functionsoftheexecutive",
+   "from": {
+    "width": 314,
+    "effective": 314
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-gettingpastno.jpg": {
+   "bookId": "gettingpastno",
+   "from": {
+    "width": 318,
+    "effective": 318
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-grandstrategybyzantineempire.jpg": {
+   "bookId": "grandstrategyofthebyzantineempire",
+   "from": {
+    "width": 400,
+    "effective": 400,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 560,
+    "effective": 560,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:252290/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/missing-grandstrategyromanempire.jpg": {
+   "bookId": "grandstrategyoftheromanempirefromthefirstcenturyadtothethird",
+   "from": {
+    "width": 350,
+    "effective": 350
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-highgrowthhandbook.jpg": {
+   "bookId": "highgrowthhandbook",
+   "from": {
+    "width": 338,
+    "effective": 338
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-inspired.jpg": {
+   "bookId": "inspiredhowtocreateproductscustomerslove",
+   "from": {
+    "width": 1063,
+    "effective": 744,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-kaizen.jpg": {
+   "bookId": "kaizenthekeytojapanscompetitivesuccess",
+   "from": {
+    "width": 232,
+    "effective": 232,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 400,
+    "effective": 400,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:9671956/wi:1600",
+    "hashDistance": 6
+   }
+  },
+  "covers/missing-longandshortofit.jpg": {
+   "bookId": "longandtheshortofitbalancingshortandlongtermmarketingstrategies",
+   "from": {
+    "width": 375,
+    "effective": 375
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-makersofmodernstrategy1943.jpg": {
+   "bookId": "makersofmodernstrategymilitarythoughtfrommachiavellitohitler",
+   "from": {
+    "width": 200,
+    "effective": 170,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-makersofmodernstrategy1986.jpg": {
+   "bookId": "makersofmodernstrategyfrommachiavellitothenuclearage",
+   "from": {
+    "width": 1893,
+    "effective": 1893,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-marketingwarfare.jpg": {
+   "bookId": "marketingwarfare",
+   "from": {
+    "width": 284,
+    "effective": 284,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 560,
+    "effective": 560,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11960578/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/missing-marketsandhierarchies.jpg": {
+   "bookId": "marketsandhierarchiesanalysisandantitrustimplications",
+   "from": {
+    "width": 307,
+    "effective": 307
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-matchmakers.jpg": {
+   "bookId": "matchmakerstheneweconomicsofmultisidedplatforms",
+   "from": {
+    "width": 320,
+    "effective": 320
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-maverick.jpg": {
+   "bookId": "virandoapropriamesa",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:90885/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/missing-mythicalmanmonth.jpg": {
+   "bookId": "mythicalmanmonthessaysonsoftwareengineering",
+   "from": {
+    "width": 340,
+    "effective": 340
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-openinnovation.jpg": {
+   "bookId": "openinnovationthenewimperativeforcreatingandprofitingfromtechnology",
+   "from": {
+    "width": 330,
+    "effective": 330
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-organizationsmarchsimon.jpg": {
+   "bookId": "organizations",
+   "from": {
+    "width": 412,
+    "effective": 412
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-peopleware.jpg": {
+   "bookId": "peoplewareproductiveprojectsandteams",
+   "from": {
+    "width": 339,
+    "effective": 339
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-phoenixproject.jpg": {
+   "bookId": "phoenixprojectanovelaboutitdevopsandhelpingyourbusinesswin",
+   "from": {
+    "width": 1064,
+    "effective": 1064,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-platformdelusion.jpg": {
+   "bookId": "platformdelusionwhowinsandwholosesintheageoftechtitans",
+   "from": {
+    "width": 429,
+    "effective": 429
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-presuasion.jpg": {
+   "bookId": "presuasionarevolutionarywaytoinfluenceandpersuade",
+   "from": {
+    "width": 256,
+    "effective": 256
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 350,
+    "effective": 350,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001703832001-1.jpg",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-principlesdalio.jpg": {
+   "bookId": "principleslifeandwork",
+   "from": {
+    "width": 273,
+    "effective": 273,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 560,
+    "effective": 560,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11490746/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-principlesofproductdevelopmentflow.jpg": {
+   "bookId": "principlesofproductdevelopmentflowsecondgenerationleanproductdevelopment",
+   "from": {
+    "width": 261,
+    "effective": 261
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-profitfromthecore.jpg": {
+   "bookId": "profitfromthecore",
+   "from": {
+    "width": 329,
+    "effective": 329
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-reinventingorganizations.jpg": {
+   "bookId": "reinventingorganizations",
+   "from": {
+    "width": 327,
+    "effective": 327
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-rideofalifetime.jpg": {
+   "bookId": "rideofalifetime",
+   "from": {
+    "width": 652,
+    "effective": 652,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-riseandfallofstrategicplanning.jpg": {
+   "bookId": "riseandfallofstrategicplanning",
+   "from": {
+    "width": 314,
+    "effective": 314
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-siyasetname.jpg": {
+   "bookId": "siyasatnama",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:288763/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-sprint.jpg": {
+   "bookId": "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays",
+   "from": {
+    "width": 1594,
+    "effective": 956,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-startupownersmanual.jpg": {
+   "bookId": "startupownersmanual",
+   "from": {
+    "width": 2251,
+    "effective": 2251,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/missing-strategyandstructure.jpg": {
+   "bookId": "strategyandstructurechaptersinthehistoryoftheindustrialenterprise",
+   "from": {
+    "width": 312,
+    "effective": 312
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-strategyfocusedorganization.jpg": {
+   "bookId": "strategyfocusedorganization",
+   "from": {
+    "width": 326,
+    "effective": 326
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-switch.jpg": {
+   "bookId": "switchhowtochangethingswhenchangeishard",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 400,
+    "effective": 400,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:52998/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/missing-toyotaway.jpg": {
+   "bookId": "toyotaway14managementprinciplesfromtheworldsgreatestmanufacturer",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 480,
+    "effective": 480,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:128437/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/missing-visiblehand.jpg": {
+   "bookId": "visiblehandthemanagerialrevolutioninamericanbusiness",
+   "from": {
+    "width": 328,
+    "effective": 328
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/missing-workingbackwards.jpg": {
+   "bookId": "workingbackwards",
+   "from": {
+    "width": 617,
+    "effective": 617,
+    "watermark": true
+   },
+   "status": "kept"
   },
   "covers/originals-boyd.jpg": {
    "bookId": "boyd",
