@@ -8319,6 +8319,380 @@
         ],
         "year": 2019
       }
+    },
+    "balancedscorecard": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/blanced-scorecard-sirket-stratejisini-eyleme-donusturmek/373845.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/balanced-scorecard-robert-s-kaplan/20763.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Balanced+Scorecard+Kaplan",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/balanced-scorecard-sirket-stratejisini-eyleme-donusturmek-robert-s-kaplan-david-p-norton-kitap42309022.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL35361890M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Blanced Scorecard & Şirket Stratejisini Eyleme Dönüştürmek",
+        "publisher": "AURA KİTAPLARI",
+        "isbn": "9786051032863",
+        "translators": [
+          "Serra Egeli"
+        ]
+      }
+    },
+    "bonjourlaziness": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/merhaba-tembellik/79594.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Merhaba+Tembellik",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/merhaba-tembellik-corinne-maier-kitap16210169.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Merhaba Tembellik",
+        "publisher": "TURKUVAZ KİTAP",
+        "isbn": "9789759174286",
+        "translators": [
+          "Renan Akman"
+        ]
+      }
+    },
+    "capitalismsocialismanddemocracy": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kapitalizm-sosyalizm-ve-demokrasi/630901.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Kapitalizm+Sosyalizm+ve+Demokrasi",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786057389732",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/arama?q=Kapitalizm+Sosyalizm+ve+Demokrasi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Kapitalizm+Sosyalizm+ve+Demokrasi+Schumpeter",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Kapitalizm, Sosyalizm ve Demokrasi",
+        "publisher": "SERBEST KİTAPLAR",
+        "isbn": "9786057389732",
+        "translators": [
+          "Mustafa Acar"
+        ]
+      }
+    },
+    "controlyourdestinyorsomeoneelsewill": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/sirketinizin-kaderini-degistirin/31616.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=%C5%9Eirketinizin+Kaderini+De%C4%9Fi%C5%9Ftirin",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Şirketinizin Kaderini Değiştirin",
+        "publisher": "FORM YAYINLARI",
+        "isbn": "9757701416",
+        "translators": []
+      }
+    },
+    "endofcompetitiveadvantage": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/rekabet-avantajinin-sonu/333663.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Rekabet+Avantaj%C4%B1n%C4%B1n+Sonu",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Rekabet Avantajının Sonu",
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "6055090333",
+        "translators": [
+          "İlker Gülfidan"
+        ]
+      }
+    },
+    "futureofmanagement": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yonetimin-gelecegi-ciltli/108586.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/yonetimin-gelecegi-gary-hamel-kitap47956296.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Y%C3%B6netimin+Gelece%C4%9Fi+Hamel",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Yönetimin Geleceği",
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "9756589953",
+        "translators": [
+          "Fezal Gülfidan"
+        ]
+      }
+    },
+    "giveandtake": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/vermek-ve-almak/340857.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/vermek-ve-almak-basari-icin-devrimsel-bir-yasam-adam-grant-kitap47873204.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Vermek ve Almak",
+        "publisher": "MODUS KİTAP",
+        "isbn": "9786058651876",
+        "translators": [
+          "Acar Erdoğan"
+        ]
+      }
+    },
+    "hardthingabouthardthings": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/zor-seyler-hakkinda-her-sey/520008.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/zor-seyler-hakkinda-her-sey-kimsenin-soz-etmedigi-start-up-sirlari-ben-horowitz-kitap48399052.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Ben+Horowitz",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Zor Şeyler Hakkında Her Şey",
+        "publisher": "CEO PLUS",
+        "isbn": "6050967296",
+        "translators": [
+          "Zeynep Koçak"
+        ]
+      }
+    },
+    "herecomeseverybody": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/herkes-orgut-internet-gruplarinin-gucu/144121.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/herkes-orgut-internet-gruplarinin-gucu-here-comes-everybody-the-power-of-organizing-without-organizations-clay-shirky-kitap29107817.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Clay+Shirky",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Herkes Örgüt & İnternet Gruplarının Gücü",
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "6055655167",
+        "translators": [
+          "Pınar Şiraz"
+        ]
+      }
+    },
+    "hitrefresh": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yenile/455326.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786050950236",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/yenile-bill-gates-in-onsozuyle-ilk-baski-elif-sema-mutlu-satya-nadella-kitap41976075.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Satya+Nadella",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Yenile",
+        "publisher": "CEO PLUS",
+        "isbn": "6050950236",
+        "translators": []
+      }
     }
   }
 }
