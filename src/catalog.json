@@ -28609,7 +28609,7 @@
     {
       "id": "alibaba",
       "title": "Alibaba",
-      "titleTr": "",
+      "titleTr": "Alibaba Jack Ma'nın Evi",
       "author": "Duncan Clark",
       "aliases": [],
       "years": [
@@ -28647,6 +28647,39 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/alibaba-jack-manin-evi/425247.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.toplukatalog.gov.tr/?cwid=2&keyword=Clark%2C+Duncan&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Alibaba Jack Ma'nın Evi",
+          "publisher": "CEO PLUS",
+          "isbn": "9786050942224",
+          "translators": [
+            "Mehmet Gürsel"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Ecco (HarperCollins)",
@@ -34838,7 +34871,7 @@
     {
       "id": "bigshort",
       "title": "The Big Short",
-      "titleTr": "",
+      "titleTr": "Büyük Açık: Kıyamet Çarkının İçinde",
       "author": "Michael Lewis",
       "aliases": [],
       "years": [
@@ -34876,6 +34909,41 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/buyuk-acik-kiyamet-carkinin-icinde/248395.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=michael+lewis",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.toplukatalog.gov.tr/?cwid=2&keyword=B%C3%BCy%C3%BCk+a%C3%A7%C4%B1k+k%C4%B1yamet&tokat_search_field=2&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Büyük Açık: Kıyamet Çarkının İçinde",
+          "publisher": "SCALA YAYINCILIK",
+          "isbn": "9786257191142",
+          "translators": []
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "W. W. Norton & Company",
@@ -35596,7 +35664,7 @@
     {
       "id": "animalspirits",
       "title": "Animal Spirits",
-      "titleTr": "",
+      "titleTr": "Hayvansal Güdüler",
       "author": "George Akerlof, Robert Shiller",
       "aliases": [],
       "years": [
@@ -35634,6 +35702,44 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hayvansal-guduler/143088.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Akerlof",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.toplukatalog.gov.tr/?cwid=2&keyword=Hayvansal+g%C3%BCd%C3%BCler&tokat_search_field=2&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hayvansal Güdüler",
+          "publisher": "SCALA YAYINCILIK",
+          "isbn": "9786059248464",
+          "translators": [
+            "Neşenur Domaniç",
+            "Levent Konyar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Princeton University Press",
@@ -45492,7 +45598,7 @@
     {
       "id": "awhackonthesideofthehead",
       "title": "A Whack on the Side of the Head",
-      "titleTr": "",
+      "titleTr": "Beyninizi Kamçılayın",
       "author": "Roger Von Oech",
       "aliases": [],
       "years": [
@@ -45530,6 +45636,41 @@
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
       },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/beyninizi-kamcilayin/136553.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=von+Oech",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.toplukatalog.gov.tr/?cwid=2&keyword=Oech%2C+Roger+von&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Beyninizi Kamçılayın",
+          "publisher": "KORİDOR YAYINCILIK",
+          "isbn": "9786054188208",
+          "translators": []
+        }
+      },
       "originalLanguage": "en",
       "originalPublisher": "Warner Books",
       "originalTitle": "A Whack on the Side of the Head",
@@ -45551,7 +45692,7 @@
     {
       "id": "artofpossibility",
       "title": "The Art of Possibility",
-      "titleTr": "",
+      "titleTr": "Yaşam Sanatında Ustalaşmak: Dönüşüm İçin Hayat Dersleri",
       "author": "Rosamund Stone Zander and Benjamin Zander",
       "aliases": [],
       "years": [
@@ -45588,6 +45729,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/yasam-sanatinda-ustalasmak-donusum-icin-hayat-dersleri/290886.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/sinirsiz-dusunun-hayatiniz-degissin/46060.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.toplukatalog.gov.tr/?cwid=2&keyword=Zander%2C+Benjamin&tokat_search_field=3&language%5b%5d=tur&order=0",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Yaşam Sanatında Ustalaşmak: Dönüşüm İçin Hayat Dersleri",
+          "publisher": "OPTİMİST KİTAP",
+          "isbn": "9786054538706",
+          "translators": [
+            "Evin Kantemir"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Harvard Business School Press",
