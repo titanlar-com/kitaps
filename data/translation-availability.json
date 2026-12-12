@@ -10650,6 +10650,92 @@
           "Zeynep Umuroğlu Çetinol"
         ]
       }
+    },
+    "losingmyvirginity": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/richard-branson/68030.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Branson%20Richard&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://1000kitap.com/kitap/richard-branson--83261",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.nadirkitap.com/richard-branson-richard-branson-kitap42566795.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/richard-branson/edebiyat/biyografi-oto-biyografi/urunno=0000000173908",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Richard Branson",
+        "publisher": "ELİPS KİTAP",
+        "isbn": "9789758651542",
+        "translators": [
+          "Çağlayan Şantepe"
+        ]
+      }
+    },
+    "nwecametotheend": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Ve%20i%C5%9Fimiz%20bitti&tokat_search_field=2&command=Tara",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/ve-isimiz-bitti/112117.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/ve-isimiz-bitti-joshua-ferris-kitap49399965.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Ve+%C4%B0%C5%9Fimiz+Bitti",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Ve İşimiz Bitti",
+        "publisher": "SİREN YAYINLARI",
+        "isbn": "9786055903008",
+        "translators": [
+          "Duygu Günkut"
+        ]
+      }
     }
   }
 }
