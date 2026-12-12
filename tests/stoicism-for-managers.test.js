@@ -31,9 +31,12 @@ test('the advised İş Bankası edition of the Enchiridion is the one shown, and
  // De ira's Doğu Batı edition was confirmed by two research stages on 12 December 2026.
  assert.equal(displayTitle(byId[resolve('deira')]),'Öfke Üzerine');
  assert.equal(translationStatus(byId[resolve('deira')]).status,'available');
- for(const key of ['howtobeastoic']){
-  const book=byId[resolve(key)];
-  assert.ok(book.sourceIssue?.note,key);
-  assert.notEqual(translationStatus(book).status,'available',key);
+ // How to Be a Stoic's Pegasus edition was confirmed by two research stages on 12 December 2026.
+ assert.equal(displayTitle(byId[resolve('howtobeastoic')]),'Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe');
+ assert.equal(translationStatus(byId[resolve('howtobeastoic')]).status,'available');
+ for(const item of source.books.filter(entry=>entry.issue)){
+  const book=byId[resolve(item.key)];
+  assert.ok(book.sourceIssue?.note,item.key);
+  assert.notEqual(translationStatus(book).status,'available',item.key);
  }
 });

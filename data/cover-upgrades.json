@@ -11880,6 +11880,22 @@
    },
    "status": "kept"
   },
+  "covers/stoic-howtobeastoic.jpg": {
+   "bookId": "howtobeastoic",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12232767/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/strategy-diplomacy.jpg": {
    "bookId": "diplomacy",
    "from": {

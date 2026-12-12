@@ -193,7 +193,35 @@
    ],
    "reason": "Klasiklerdeki düşüncelerin gerekçelerini ve günlük hayata nasıl uygulanacağını çağdaş örneklerle anlamak için; klasiklerin kısa anlatımı açıklamasız gelirse onlardan önce okunur.",
    "year": 2017,
-   "issue": "Türkçe baskı adayı: Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe (Pegasus Yayınları, çeviren Ayşe Nur Aksu Sezgin, ISBN 9786254106569). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı."
+   "titleTr": "Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe",
+   "edition": {
+    "title": "Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe",
+    "isbn": "9786254106569",
+    "publisher": "Pegasus Yayınları",
+    "translators": [
+     "Ayşe Nur Aksu Sezgin"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/755744.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/massimo-pigliucci/felsefe/felsefe-bilimi/urunno=0002226547001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com, dr.com.tr ve bkmkitap.com aynı ISBN'i (9786254106569) gösteriyor. Yayınevi: Pegasus Yayınları. Çevirmen: Ayşe Nur Aksu Sezgin. kitapyurdu.com özgün adı How to Be a Stoic olarak veriyor."
+   },
+   "cover": {
+    "src": "covers/stoic-howtobeastoic.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12232767/wi:500/wh:d0704f4e7",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/755744.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe",
+    "author": "Massimo Pigliucci",
+    "publisher": "Pegasus Yayınları",
+    "isbn": "9786254106569",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   }
  ],
  "links": [

@@ -9801,6 +9801,248 @@
           "Yasin Konyalı"
         ]
       }
+    },
+    "howtobeastoic": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/755744.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/stoaci-olmanin-yolu-modern-yasam-icin-antik-felsefe/massimo-pigliucci/felsefe/felsefe-bilimi/urunno=0002226547001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/stoaci-olmanin-yolu",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Stoacı Olmanın Yolu: Modern Yaşam İçin Antik Felsefe",
+        "publisher": "Pegasus Yayınları",
+        "isbn": "9786254106569",
+        "translators": [
+          "Ayşe Nur Aksu Sezgin"
+        ]
+      }
+    },
+    "howtobecomearainmaker": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yagmurcu-olmaya-giden-yol/60240.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Jeffrey+J.+Fox",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Ya%C4%9Fmurcu+Olmaya+Giden+Yol&tokat_search_field=1&order=0&dt=0&la=0&yer=0&ln=tr",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.nadirkitap.com/yagmurcu-olmaya-giden-yol-jeffrey-j-fox-musterileri-kazanmanin-ve-elde-tutmanin-yollari-jeffrey-j-fox-kitap47637008.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Yağmurcu Olmaya Giden Yol",
+        "publisher": "Nokta Kitap",
+        "isbn": "975882337X",
+        "translators": [
+          "Derya Atakan"
+        ]
+      }
+    },
+    "littleredbookofselling": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/satisin-kucuk-kirmizi-kitabi/84497.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Gitomer",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=little+red+book+of+selling&tokat_search_field=1&language%5b%5d=tur&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Sat%C4%B1%C5%9F%C4%B1n+k%C3%BC%C3%A7%C3%BCk+k%C4%B1rm%C4%B1z%C4%B1+kitab%C4%B1&tokat_search_field=1&order=0",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.nadirkitap.com/satisin-kucuk-kirmizi-kitabi-satista-basarinin-12-5-ilkesi-surekli-satis-nasil-yapilir-jeffrey-gitomer-kitap48215430.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Satışın Küçük Kırmızı Kitabı",
+        "publisher": "Sistem Yayıncılık",
+        "isbn": "9789753224390",
+        "translators": [
+          "Serkan Okar"
+        ]
+      }
+    },
+    "longtail": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/uzun-kuyruk/104953.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=Chris+Anderson",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Uzun+kuyruk+Anderson&tokat_search_field=1&order=0",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Uzun+Kuyruk+Chris+Anderson",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Uzun Kuyruk",
+        "publisher": "Optimist Kitap",
+        "isbn": "9789944186537",
+        "translators": [
+          "Saadet Özkal"
+        ]
+      }
+    },
+    "loonshots": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/cilgin-fikirler-savaslar-kazandiran-hastaliklari-iyilestiren-ve-sektorleri-donusturen-cilginca-fikirleri-beslemenin-yollari/550343.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Bahcall&tokat_search_field=1&language%5b%5d=tur&order=0",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.dr.com.tr/search?q=Safi+Bahcall",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Çılgın Fikirler: Savaşlar Kazandıran, Hastalıkları İyileştiren ve Sektörleri Dönüştüren Çılgınca Fikirleri Beslemenin Yolları",
+        "publisher": "Panama Yayıncılık",
+        "isbn": "9786057739452",
+        "translators": [
+          "Desire Eylül Cannon Canbaz"
+        ]
+      }
+    },
+    "makers": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/gelecegi-uretenler/341108.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL35391156M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Gelece%C4%9Fi+%C3%BCretenler&tokat_search_field=1&order=0",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.nadirkitap.com/gelecegi-uretenler-chris-anderson-kitap40979208.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Geleceği Üretenler",
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055090371",
+        "translators": [
+          "Levent Göktem"
+        ]
+      }
     }
   }
 }
