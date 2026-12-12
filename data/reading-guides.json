@@ -1,118 +1,118 @@
 {
   "note": "Kitap Atlası için hazırlanmış editoryal okuma amaçları ve isteğe bağlı sıralar. Kaynakların zorunlu önkoşul iddiası değildir. Kitaba özel not bulunmayan eserler için mevcut konu etiketlerinden açıkça belirtilen bir çalışma amacı üretilir.",
   "purposes": {
-    "goodstrategybadstrategy": "Bir hedef listesiyle gerçek stratejiyi ayırt etmek; temel engeli tanımlayıp onu aşacak tutarlı eylemleri seçmek için oku.",
-    "competitivestrategy": "Bir sektörün kârlılığını ve rekabet baskısını beş güç üzerinden çözümlemek; işletmenin nerede ve nasıl rekabet edeceğini tartmak için oku.",
-    "competitiveadvantage": "Rekabet konumunu şirketin faaliyetlerine bağlamak; değer zincirinde maliyet ve farklılaşmanın nerede oluştuğunu incelemek için oku.",
-    "playingtowin": "Stratejiyi birbirini destekleyen seçimlere dönüştürmek; nerede oynayacağını, nasıl kazanacağını ve hangi yetkinliklere ihtiyaç duyduğunu belirlemek için oku.",
-    "blueoceanstrategy": "Mevcut rekabetin sınırlarını sorgulamak ve müşteriye sunulan değeri yeniden tasarlayarak yeni talep alanları düşünmek için oku.",
-    "thinkinginsystems": "Geri bildirimleri, gecikmeleri ve birikimleri tanımak; bir parçayı iyileştirirken bütün sistemde oluşabilecek sonuçları öngörmek için oku.",
-    "goal": "Darboğazları görmeyi ve yerel verimlilik yerine bütün iş akışının sonucunu iyileştirmeyi öğrenmek için oku.",
-    "innovatorsdilemma": "İyi yönetilen şirketlerin yeni teknolojiler karşısında neden zorlanabildiğini; mevcut müşteriyi dinlemekle yeni pazarı keşfetmek arasındaki gerilimi anlamak için oku.",
-    "innovatorssolution": "Yenilikçinin İkilemi’ndeki sorunu büyüme kararlarına taşımak; yeni işlerin müşterisini, kaynaklarını ve örgütsel yapısını düşünmek için oku.",
-    "competingforthefuture": "Bugünkü ürünlerin ötesinde gelecekte ihtiyaç duyulacak yetkinlikleri tartışmak ve şirketin uzun vadeli yönünü tasarlamak için oku.",
-    "strategyconceptandprocess": "Stratejik analizin işletme, şirket bütünü ve uygulama düzeylerini birlikte ele almak; karar sürecine bir yapı kazandırmak için oku.",
-    "strategysafari": "Farklı strateji ekollerini karşılaştırmak; tek bir planlama yaklaşımını her duruma uygulama alışkanlığını sorgulamak için oku.",
-    "strategyofconflict": "Pazarlıkta taahhüt, tehdit ve karşılıklı beklentilerin davranışı nasıl etkilediğini düşünmek; rakibin kararına bağlı seçimleri çözümlemek için oku.",
-    "coopetition": "Rakip, müşteri, tedarikçi ve tamamlayıcıların birlikte değer yaratabildiği durumları görmek; rekabet ile işbirliğini aynı çerçevede değerlendirmek için oku.",
-    "informationrules": "Dijital pazarlarda ağ etkileri, geçiş maliyetleri ve standartların rekabeti nasıl değiştirdiğini incelemek için oku.",
-    "strategymaps": "Stratejideki amaçları birbirine bağlamak; insan, süreç, müşteri ve finansal sonuçlar arasındaki varsayımları görünür kılmak için oku.",
-    "balancedscorecard": "Finansal göstergeleri müşteri, süreç ve öğrenme ölçümleriyle tamamlamak; stratejinin uygulanmasını nasıl izleyeceğini düşünmek için oku.",
-    "strategicoperations": "Operasyon yetkinliklerini rekabet tercihlerine bağlamak; süreç tasarımını şirketin stratejisinin bir parçası olarak değerlendirmek için oku.",
-    "strategicmanagement": "Rekabet, örgüt ve kaynak kararlarını ortak bir stratejik yönetim çerçevesinde çalışmak için oku.",
-    "corporatestrategy": "Bir şirketin hangi işlerde yer alması gerektiğini ve kaynaklarını işler arasında nasıl dağıtabileceğini incelemek için oku.",
-    "deltaproject": "Stratejik konumu müşteriyle kurulan ilişki üzerinden yeniden düşünmek; ürünün ötesinde bağ kurma ve sistem çözümlerini karşılaştırmak için oku.",
-    "strategyandthebusinesslandscape": "İşletmenin çevresini, konumunu ve yetkinliklerini birlikte değerlendirmek; strateji araçlarının varsayımlarını karşılaştırmak için oku.",
-    "competitiveadvantageofnations": "Sektörlerin rekabet gücünü ülkenin kurumları, talep yapısı ve üretim ortamıyla ilişkilendirmek için oku.",
-    "endofcompetitiveadvantage": "Üstünlüğün kalıcı olduğu varsayımını sorgulamak; fırsatlara giriş, kaynak aktarma ve gerektiğinde çıkış kararlarını tartışmak için oku.",
-    "onlytheparanoidsurvive": "İşin temel koşullarını değiştiren dönüm noktalarını fark etmek ve yön değiştirmenin gerektirdiği kararları düşünmek için oku.",
-    "seeingwhatsnext": "Yenilik karşısında sektörlerin nasıl değişebileceğine ilişkin işaretleri okumak; büyüme beklentilerini varsayımlarıyla birlikte sınamak için oku.",
-    "fastsecond": "Bir pazarda ilk olmakla doğru zamanda ölçeklenmek arasındaki farkı tartmak; yeniliği ticari modele dönüştürme kararlarını incelemek için oku.",
-    "futureofcompetition": "Müşteriyi yalnızca alıcı olarak görmek yerine değer yaratma sürecine katmak; deneyim ve etkileşim üzerinden rekabeti düşünmek için oku.",
-    "loyaltyrules": "Sadakati müşteri ve çalışan ilişkileriyle birlikte ele almak; kısa vadeli işlemlerle kalıcı ilişki kurma arasındaki gerilimi incelemek için oku.",
-    "experimentationmatters": "Belirsiz kararları deneylerle öğrenmeye çevirmek; testlerin zamanını, maliyetini ve öğrenme değerini düşünmek için oku.",
-    "democratizinginnovation": "Kullanıcıların yenilik geliştirmedeki rolünü anlamak; yalnızca şirket içi araştırmaya dayanan yenilik anlayışını genişletmek için oku.",
-    "creativedestruction": "Şirketlerin kendini yenileme hızıyla piyasaların değişme hızı arasındaki farkı tartışmak için oku.",
-    "strategicthinkingfortheneweconomy": "Teknolojik değişim karşısında farklı stratejik yaklaşımları karşılaştırmak; yeni ekonomi iddialarının altında kalan kalıcı soruları aramak için oku.",
-    "beyondthecore": "Büyümeyi mevcut işin yakınındaki alanlara taşırken hangi bağlantılara ve yetkinliklere güvenilebileceğini değerlendirmek için oku.",
-    "resiliententerprise": "Kesintiler karşısında iş sürekliliğini düşünmek; tedarik zinciri ve örgütte dayanıklılık sağlayan tercihleri incelemek için oku.",
-    "execution": "Stratejik hedeflerin insan, sorumluluk ve iş takibiyle nasıl uygulamaya dönüştürüleceğini düşünmek için oku.",
-    "highoutputmanagement": "Yöneticinin etkisini toplantı, geri bildirim, eğitim ve süreç tasarımı üzerinden artırmak; ekibin çıktısını sistem olarak ele almak için oku.",
-    "effectiveexecutive": "Zamanını, katkını ve önceliklerini gözden geçirmek; etkin karar vermek ve güçlü yanları sonuca dönüştürmek için oku.",
-    "personalmbamastertheartofbusiness": "Değer yaratma, pazarlama, satış, finans ve sistemlerin ortak dilini edinmek; uzmanlık kitaplarını yerleştireceğin bir işletme haritası kurmak için oku.",
-    "outofthecrisis": "Kalite sorunlarını yalnızca çalışan hatasına bağlamak yerine yönetim sistemi ve değişkenlik açısından değerlendirmek için oku.",
-    "toyotaproductionsystem": "İsrafı, akışı ve yerinde problem çözmeyi düşünmek; yalın üretimin arkasındaki yönetim mantığını incelemek için oku.",
-    "leanthinking": "Müşteri değerini ve değer akışını birlikte ele almak; yalın düşünceyi tek bir üretim aracının ötesine taşımak için oku.",
-    "scrumtheartofdoingtwicetheworkinhalfthetime": "İşi kısa döngülerde görünür kılmak, geri bildirim toplamak ve ekipçe iyileştirmek için oku. Uygulamada güncel Scrum Kılavuzu ile birlikte değerlendir.",
-    "workplacemanagement": "Yalın üretimin günlük yönetim ve gözlem tarafını çalışmak; sorunları işin yapıldığı yerde sorgulama alışkanlığı geliştirmek için oku.",
-    "fifthdiscipline": "Bireysel öğrenmeyle örgütsel öğrenme arasındaki bağı görmek; ortak vizyonu, zihinsel modelleri ve sistem düşüncesini birlikte değerlendirmek için oku.",
-    "thinkingfastandslow": "Sezgisel yargının güçlü ve yanıltıcı yanlarını tanımak; kendi kararlarında aşırı güven, çerçeveleme ve kestirme yolları sorgulamak için oku.",
-    "haloeffect": "Başarılı şirketler hakkında anlatılan hikâyeleri kanıt sanmamak; sonuçlardan geriye doğru üretilen açıklamaları sorgulamak için oku.",
-    "superforecasting": "Tahminlerini açık, güncellenebilir ve ölçülebilir hale getirmek; belirsizliği olasılıklarla ifade etme alışkanlığı kazanmak için oku.",
-    "noise": "Aynı konuda karar veren kişilerin neden farklı yargılara vardığını incelemek; değerlendirme sürecindeki tutarsızlığı azaltmayı düşünmek için oku.",
-    "antifragile": "Belirsizlik ve değişkenliğin yalnızca zarar vermediği durumları düşünmek; dayanıklılık ile düzensizlikten yararlanma arasındaki farkı tartışmak için oku.",
-    "sourcesofpower": "Deneyimli insanların zaman baskısı altında karar vermesini incelemek; sezgiyi bağlam ve uzmanlıkla birlikte değerlendirmek için oku.",
-    "smartchoices": "Karar problemini hedefler, seçenekler ve sonuçlara ayırmak; ödünleşimleri açıkça tartışabilmek için oku.",
-    "ethicsfortherealworld": "Zor kararları yalnızca sonuçlarıyla değil etik gerekçeleriyle de değerlendirmek; kendi sınırlarını ve ilkelerini netleştirmek için oku.",
-    "madetostick": "Bir fikrin neden hatırlandığını ve aktarılabildiğini düşünmek; anlatımını somut, anlaşılır ve anlamlı hale getirmek için oku.",
-    "influence": "İkna mekanizmalarını tanımak ve yönlendirmelere karşı daha bilinçli olmak; etik iletişim ile manipülasyonu ayırmak için oku.",
-    "nonviolentcommunication": "Gözlem, duygu, ihtiyaç ve rica arasındaki farkı çalışmak; çatışmalarda suçlama yerine anlaşılabilir bir dil kurmak için oku.",
-    "gettingtoyes": "Pazarlıkta sabit pozisyonların altındaki çıkarları görmek; seçenek, ölçüt ve anlaşma dışı alternatifler üzerinden düşünmek için oku.",
-    "neversplitthedifference": "Zor görüşmelerde dinleme ve soru sormayı çalışmak; anlatılan taktikleri kendi bağlamının güç dengeleri ve etik sınırlarıyla değerlendirmek için oku.",
-    "radicalcandor": "Geri bildirimi kişiye özen gösterme ve açık sözlülükle birlikte ele almak; yöneticilikte zor konuşmalardan kaçınmamak için oku.",
-    "crucialconversations": "Duyguların yükseldiği önemli görüşmelerde güvenli bir diyalog kurmayı ve ortak anlam üretmeyi çalışmak için oku.",
-    "atomichabits": "Küçük davranışları sürdürülebilir hale getirmek; çevre, ipuçları ve tekrar düzenini hedeflerinle uyumlu tasarlamak için oku.",
-    "drive": "Motivasyonu ödül ve cezanın ötesinde tartışmak; özerklik, ustalık ve amaçla çalışma koşulları arasındaki bağı düşünmek için oku.",
-    "gettingthingsdone": "Açık işleri zihninin dışında güvenilir bir sistemde toplamak; bir sonraki somut eylemi belirleme alışkanlığı kurmak için oku.",
-    "7habitsofhighlyeffectivepeople": "Kişisel önceliklerini değerlerinle ilişkilendirmek; sorumluluk, ilişkiler ve uzun vadeli gelişim üzerine çalışmak için oku.",
-    "meditations": "Kontrol edebildiğin davranışlarla dış koşulları ayırmak; yargıların, görevlerin ve günlük tutumların üzerine düşünmek için oku.",
-    "obstacleistheway": "Engelleri yeniden yorumlama fikrini Stoacı örnekler üzerinden incelemek; bunu gerçek sınırları inkâr etmeden kendi durumuna uygulamak için oku.",
-    "leanstartup": "Bir iş fikrini büyük yatırım yapmadan önce varsayımlarına ayırmak; küçük deneylerle müşteri ihtiyacını ve iş modelini sınamak için oku.",
-    "rework": "İş kurma ve yürütmeyle ilgili alışılmış kabulleri sorgulamak; daha küçük ve sade bir çalışma düzeninin sana uyup uymadığını değerlendirmek için oku.",
-    "newbusinessroadtest": "Bir girişim fikrinin pazarını, sektörünü ve ekibini birlikte tartmak; harekete geçmeden önce kritik belirsizlikleri belirlemek için oku.",
-    "foundersdilemmas": "Ortak, ekip, yatırım ve kontrol kararlarının girişimciye getirdiği ödünleşimleri anlamak için oku.",
-    "emythrevisited": "İşi iyi yapmakla bir işletmeyi yönetmek arasındaki farkı görmek; kurucuya bağımlı işleri tekrar edilebilir süreçlere dönüştürmeyi düşünmek için oku.",
-    "thisismarketing": "Herkese ulaşmak yerine kime değer sunduğunu netleştirmek; güven, konumlandırma ve müşteri anlayışı üzerinde çalışmak için oku.",
-    "howbrandsgrow": "Marka büyümesi hakkındaki sezgilerini verilerle karşılaştırmak; erişim, bulunabilirlik ve satın alma davranışını incelemek için oku.",
-    "positioning": "Bir ürünün müşterinin zihnindeki yerini düşünmek; rakipler ve kategoriyle kurduğu ilişkiyi netleştirmek için oku.",
-    "permissionmarketing": "Kesintiye uğratan tanıtımla izin ve güvene dayalı iletişimi karşılaştırmak; müşteri ilişkisini zamana yayarak düşünmek için oku.",
-    "spinselling": "Satış görüşmesinde soru sormanın rolünü çalışmak; müşterinin durumunu, sorununu ve ihtiyacın sonuçlarını anlamak için oku.",
-    "financialintelligence": "Finansal tabloların arkasındaki kavram ve varsayımları anlamak; kâr, nakit ve bilanço arasındaki farkı iş kararlarına taşımak için oku.",
-    "financialintelligenceforentrepreneurs": "Girişim kararlarını gelir, maliyet, nakit ve finansal tablo bilgisiyle tartmak; muhasebe rakamlarının neyi gösterip göstermediğini öğrenmek için oku.",
-    "accountingmadesimple": "Gelir tablosu, bilanço ve temel muhasebe diline giriş yapmak; ileri finans okumaları için kavramsal zemin kurmak için oku.",
-    "howtoreadafinancialreport": "Bir şirketin finansal raporundaki tabloları birlikte okumak; rakamların birbirine nasıl bağlandığını anlamak için oku.",
-    "nakedeconomics": "Ekonomik teşvikleri ve ödünleşimleri gündelik örneklerle düşünmek; ekonomi kitaplarını okurken kullanacağın kavramları tanımak için oku.",
-    "thinkingstatistically": "İstatistiksel iddiaları belirsizlik, örneklem ve değişkenlik açısından değerlendirmek için oku.",
-    "howtoliewithstatistics": "Grafik, ortalama ve örneklem seçimlerinin algıyı nasıl değiştirebildiğini görmek; sayısal iddiaları daha dikkatli okumak için oku.",
-    "designofeverydaythings": "Kullanım hatalarını yalnızca kullanıcıya yüklememek; işaretler, geri bildirim ve zihinsel modeller üzerinden tasarımı değerlendirmek için oku.",
-    "whomovedmycheese": "Değişime verilen farklı tepkileri kısa bir anlatı üzerinden tartışmak; kendi kaçınma ve uyum davranışlarını gözden geçirmek için oku.",
-    "leanin": "Kadınların çalışma yaşamındaki deneyimlerini ve liderlik engellerini tartışmak; bireysel tavsiyelerle yapısal sorunları ayrı ayrı değerlendirmek için oku.",
-    "преступлениеинаказание": "Suçluluk, vicdan ve kendini haklı çıkarma arasındaki gerilimi bir karakterin kararları üzerinden incelemek için oku.",
-    "братьякарамазовы": "İnanç, özgürlük, sorumluluk ve aile çatışmasını farklı sesler arasında tartışmak; romanın karşıt görüşleri nasıl yan yana tuttuğunu görmek için oku.",
-    "запискиизподполья": "Kendi davranışını açıklayan bir anlatıcıya ne kadar güvenebileceğini sorgulamak; özgürlük ve kendine zarar verme arasındaki çelişkiyi düşünmek için oku.",
-    "идиот": "İyilik ve dürüstlüğün toplumsal çıkarlarla çatışmasını izlemek; karakterlerin ahlaki yargılarını sorgulamak için oku.",
-    "аннакаренина": "Bireysel arzu, aile, toplumsal beklenti ve yargı arasındaki gerilimi farklı karakterlerin bakışından incelemek için oku.",
-    "смертьиванаильича": "Başkalarının onayına göre yaşamakla anlamlı yaşamak arasındaki farkı ölümle yüzleşme üzerinden düşünmek için oku.",
-    "чемлюдиживы": "Merhamet, dayanışma ve insanın ihtiyaçları üzerine kısa anlatılarla düşünmek; ahlaki yargını somut olaylar üzerinden tartışmak için oku.",
-    "воинаимир": "Bireysel yaşamlarla tarihsel olayların iç içe geçişini izlemek; tarih anlatısında büyük kişilere verilen rolü sorgulamak için oku.",
-    "pictureofdoriangray": "Görünüş, haz, sorumluluk ve ahlaki bedel arasındaki ilişkiyi incelemek; estetikle etik arasındaki gerilimi düşünmek için oku.",
-    "balladofreadinggaol": "Cezalandırma, ölüm ve ortak insanlık deneyimini şiirin sesi ve biçimi üzerinden değerlendirmek için oku.",
-    "bravenewworld": "Toplumsal düzenin haz, koşullandırma ve tüketimle kurulmasını sorgulamak; istikrarın özgürlük karşısındaki bedelini tartışmak için oku.",
-    "timemachine": "Zaman yolculuğu anlatısı üzerinden sınıf, ilerleme ve insanlığın geleceği üzerine düşünmek için oku.",
-    "kucukprens": "Dostluk, sorumluluk ve yetişkinlerin değer yargılarını kısa bir anlatı üzerinden birlikte tartışmak için oku.",
-    "matilda": "Merak, okuma sevgisi ve haksızlığa karşı durmayı bir çocuk kahramanın deneyimi üzerinden konuşmak için oku.",
-    "charlotteunsevgiagi": "Dostluk, dayanışma ve kayıpla yüzleşmeyi konuşmak; birlikte okurken karakterlerin birbirine nasıl yardım ettiğini tartışmak için oku.",
-    "ronjarovardotter": "Bağımsızlaşma, dostluk ve aileden devralınan çatışmaları sorgulamak; karakterlerin seçimlerini birlikte konuşmak için oku.",
-    "allavibarnibullerbyn": "Gündelik yaşamın küçük olaylarında arkadaşlık ve birlikte yaşama deneyimini keşfetmek; çocukla olayları yeniden anlatma pratiği yapmak için oku.",
-    "abartmatozu": "Ölçüyü kaçırma ve gündelik alışkanlıkları mizah üzerinden konuşmak; anlatıdaki abartıların gerçek yaşamla ilişkisini tartışmak için oku.",
-    "taleofdespereaux": "Cesaret, dışlanma ve bağışlama üzerine konuşmak; farklı karakterlerin aynı olayları nasıl yaşadığını izlemek için oku.",
-    "孫子兵法sunzibingfa": "Çatışmada hazırlık, bilgi ve koşullara uyumu tarihsel bağlamıyla okumak; askerî düşünceyi iş yaşamına aktarırken benzetmenin sınırlarını görmek için oku.",
-    "ilprincipe": "Siyasal iktidarın korunması üzerine tarihsel bir metni eleştirel okumak; yazarın gözlemleriyle kendi ahlaki ölçütlerini karşılaştırmak için oku.",
-    "vomkriege": "Savaşın siyaset, belirsizlik ve sürtünmeyle ilişkisini çalışmak; askerî stratejiyi yalnızca taktiklerden ibaret görmemek için oku.",
-    "五輪書gorinnosho": "Ustalık, dikkat ve stratejik tutum üzerine birincil bir tarihsel metin okumak; döneminin savaş sanatları bağlamını koruyarak düşünmek için oku.",
-    "strategytheindirectapproach": "Dolaylı yaklaşım fikrini askerî tarih örnekleriyle tartmak; bir stratejik ilkenin hangi koşullarda işe yaradığını sorgulamak için oku.",
-    "strategythelogicofwarandpeace": "Stratejik kararların beklenmedik ve ters sonuçlarını düşünmek; askerî başarı ile siyasal sonuçları birlikte tartışmak için oku.",
-    "askeristratejinintemellerikuramcilar": "Askerî düşünürlerin farklı açıklamalarını karşılaştırmak; birincil metinlere geçmeden kavramları ve tarihsel bağlamı tanımak için oku.",
+    "goodstrategybadstrategy": "Bir hedef listesiyle gerçek stratejiyi ayırt etmek ve temel engeli tanımlayıp onu aşacak tutarlı eylemleri seçmek için okuyun.",
+    "competitivestrategy": "Bir sektörün kârlılığını ve rekabet baskısını beş güç üzerinden çözümlemek ve işletmenin nerede ve nasıl rekabet edeceğini tartmak için okuyun.",
+    "competitiveadvantage": "Rekabet konumunu şirketin faaliyetlerine bağlamak ve değer zincirinde maliyet ve farklılaşmanın nerede oluştuğunu incelemek için okuyun.",
+    "playingtowin": "Stratejiyi birbirini destekleyen seçimlere dönüştürmek ve nerede oynayacağınızı, nasıl kazanacağınızı ve hangi yetkinliklere ihtiyaç duyduğunuzu belirlemek için okuyun.",
+    "blueoceanstrategy": "Mevcut rekabetin sınırlarını sorgulamak ve müşteriye sunulan değeri yeniden tasarlayarak yeni talep alanları düşünmek için okuyun.",
+    "thinkinginsystems": "Geri bildirimleri, gecikmeleri ve birikimleri tanımak ve bir parçayı iyileştirirken bütün sistemde oluşabilecek sonuçları öngörmek için okuyun.",
+    "goal": "Darboğazları görmeyi ve yerel verimlilik yerine bütün iş akışının sonucunu iyileştirmeyi öğrenmek için okuyun.",
+    "innovatorsdilemma": "İyi yönetilen şirketlerin yeni teknolojiler karşısında neden zorlanabildiğini ve mevcut müşteriyi dinlemekle yeni pazarı keşfetmek arasındaki gerilimi anlamak için okuyun.",
+    "innovatorssolution": "Yenilikçinin İkilemi’ndeki sorunu büyüme kararlarına taşımak ve yeni işlerin müşterisini, kaynaklarını ve örgütsel yapısını düşünmek için okuyun.",
+    "competingforthefuture": "Bugünkü ürünlerin ötesinde gelecekte ihtiyaç duyulacak yetkinlikleri tartışmak ve şirketin uzun vadeli yönünü tasarlamak için okuyun.",
+    "strategyconceptandprocess": "Stratejik analizin işletme, şirket bütünü ve uygulama düzeylerini birlikte ele almak ve karar sürecine bir yapı kazandırmak için okuyun.",
+    "strategysafari": "Farklı strateji ekollerini karşılaştırmak ve tek bir planlama yaklaşımını her duruma uygulama alışkanlığını sorgulamak için okuyun.",
+    "strategyofconflict": "Pazarlıkta taahhüt, tehdit ve karşılıklı beklentilerin davranışı nasıl etkilediğini düşünmek ve rakibin kararına bağlı seçimleri çözümlemek için okuyun.",
+    "coopetition": "Rakip, müşteri, tedarikçi ve tamamlayıcıların birlikte değer yaratabildiği durumları görmek ve rekabet ile işbirliğini aynı çerçevede değerlendirmek için okuyun.",
+    "informationrules": "Dijital pazarlarda ağ etkileri, geçiş maliyetleri ve standartların rekabeti nasıl değiştirdiğini incelemek için okuyun.",
+    "strategymaps": "Stratejideki amaçları birbirine bağlamak ve insan, süreç, müşteri ve finansal sonuçlar arasındaki varsayımları görünür kılmak için okuyun.",
+    "balancedscorecard": "Finansal göstergeleri müşteri, süreç ve öğrenme ölçümleriyle tamamlamak ve stratejinin uygulanmasını nasıl izleyeceğinizi düşünmek için okuyun.",
+    "strategicoperations": "Operasyon yetkinliklerini rekabet tercihlerine bağlamak ve süreç tasarımını şirketin stratejisinin bir parçası olarak değerlendirmek için okuyun.",
+    "strategicmanagement": "Rekabet, örgüt ve kaynak kararlarını ortak bir stratejik yönetim çerçevesinde çalışmak için okuyun.",
+    "corporatestrategy": "Bir şirketin hangi işlerde yer alması gerektiğini ve kaynaklarını işler arasında nasıl dağıtabileceğini incelemek için okuyun.",
+    "deltaproject": "Stratejik konumu müşteriyle kurulan ilişki üzerinden yeniden düşünmek ve ürünün ötesinde bağ kurma ve sistem çözümlerini karşılaştırmak için okuyun.",
+    "strategyandthebusinesslandscape": "İşletmenin çevresini, konumunu ve yetkinliklerini birlikte değerlendirmek ve strateji araçlarının varsayımlarını karşılaştırmak için okuyun.",
+    "competitiveadvantageofnations": "Sektörlerin rekabet gücünü ülkenin kurumları, talep yapısı ve üretim ortamıyla ilişkilendirmek için okuyun.",
+    "endofcompetitiveadvantage": "Üstünlüğün kalıcı olduğu varsayımını sorgulamak ve fırsatlara giriş, kaynak aktarma ve gerektiğinde çıkış kararlarını tartışmak için okuyun.",
+    "onlytheparanoidsurvive": "İşin temel koşullarını değiştiren dönüm noktalarını fark etmek ve yön değiştirmenin gerektirdiği kararları düşünmek için okuyun.",
+    "seeingwhatsnext": "Yenilik karşısında sektörlerin nasıl değişebileceğine ilişkin işaretleri okumak ve büyüme beklentilerini varsayımlarıyla birlikte sınamak için okuyun.",
+    "fastsecond": "Bir pazarda ilk olmakla doğru zamanda ölçeklenmek arasındaki farkı tartmak ve yeniliği ticari modele dönüştürme kararlarını incelemek için okuyun.",
+    "futureofcompetition": "Müşteriyi yalnızca alıcı olarak görmek yerine değer yaratma sürecine katmak, deneyim ve etkileşim üzerinden rekabeti düşünmek için okuyun.",
+    "loyaltyrules": "Sadakati müşteri ve çalışan ilişkileriyle birlikte ele almak ve kısa vadeli işlemlerle kalıcı ilişki kurma arasındaki gerilimi incelemek için okuyun.",
+    "experimentationmatters": "Belirsiz kararları deneylerle öğrenmeye çevirmek ve testlerin zamanını, maliyetini ve öğrenme değerini düşünmek için okuyun.",
+    "democratizinginnovation": "Kullanıcıların yenilik geliştirmedeki rolünü anlamak ve yalnızca şirket içi araştırmaya dayanan yenilik anlayışını genişletmek için okuyun.",
+    "creativedestruction": "Şirketlerin kendini yenileme hızıyla piyasaların değişme hızı arasındaki farkı tartışmak için okuyun.",
+    "strategicthinkingfortheneweconomy": "Teknolojik değişim karşısında farklı stratejik yaklaşımları karşılaştırmak ve yeni ekonomi iddialarının altında kalan kalıcı soruları aramak için okuyun.",
+    "beyondthecore": "Büyümeyi mevcut işin yakınındaki alanlara taşırken hangi bağlantılara ve yetkinliklere güvenilebileceğini değerlendirmek için okuyun.",
+    "resiliententerprise": "Kesintiler karşısında iş sürekliliğini düşünmek, tedarik zinciri ve örgütte dayanıklılık sağlayan tercihleri incelemek için okuyun.",
+    "execution": "Stratejik hedeflerin insan, sorumluluk ve iş takibiyle nasıl uygulamaya dönüştürüleceğini düşünmek için okuyun.",
+    "highoutputmanagement": "Yöneticinin etkisini toplantı, geri bildirim, eğitim ve süreç tasarımı üzerinden artırmak ve ekibin çıktısını sistem olarak ele almak için okuyun.",
+    "effectiveexecutive": "Zamanınızı, katkınızı ve önceliklerinizi gözden geçirmek, etkin karar vermek ve güçlü yanları sonuca dönüştürmek için okuyun.",
+    "personalmbamastertheartofbusiness": "Değer yaratma, pazarlama, satış, finans ve sistemlerin ortak dilini edinmek ve uzmanlık kitaplarını yerleştireceğiniz bir işletme haritası kurmak için okuyun.",
+    "outofthecrisis": "Kalite sorunlarını yalnızca çalışan hatasına bağlamak yerine yönetim sistemi ve değişkenlik açısından değerlendirmek için okuyun.",
+    "toyotaproductionsystem": "İsrafı, akışı ve yerinde problem çözmeyi düşünmek ve yalın üretimin arkasındaki yönetim mantığını incelemek için okuyun.",
+    "leanthinking": "Müşteri değerini ve değer akışını birlikte ele almak ve yalın düşünceyi tek bir üretim aracının ötesine taşımak için okuyun.",
+    "scrumtheartofdoingtwicetheworkinhalfthetime": "İşi kısa döngülerde görünür kılmak, geri bildirim toplamak ve ekipçe iyileştirmek için okuyun. Uygulamada güncel Scrum Kılavuzu ile birlikte değerlendirin.",
+    "workplacemanagement": "Yalın üretimin günlük yönetim ve gözlem tarafını çalışmak ve sorunları işin yapıldığı yerde sorgulama alışkanlığı geliştirmek için okuyun.",
+    "fifthdiscipline": "Bireysel öğrenmeyle örgütsel öğrenme arasındaki bağı görmek ve ortak vizyonu, zihinsel modelleri ve sistem düşüncesini birlikte değerlendirmek için okuyun.",
+    "thinkingfastandslow": "Sezgisel yargının güçlü ve yanıltıcı yanlarını tanımak ve kendi kararlarınızda aşırı güven, çerçeveleme ve kestirme yolları sorgulamak için okuyun.",
+    "haloeffect": "Başarılı şirketler hakkında anlatılan hikâyeleri kanıt sanmamak ve sonuçlardan geriye doğru üretilen açıklamaları sorgulamak için okuyun.",
+    "superforecasting": "Tahminlerinizi açık, güncellenebilir ve ölçülebilir hale getirmek ve belirsizliği olasılıklarla ifade etme alışkanlığı kazanmak için okuyun.",
+    "noise": "Aynı konuda karar veren kişilerin neden farklı yargılara vardığını incelemek ve değerlendirme sürecindeki tutarsızlığı azaltmayı düşünmek için okuyun.",
+    "antifragile": "Belirsizlik ve değişkenliğin yalnızca zarar vermediği durumları düşünmek ve dayanıklılık ile düzensizlikten yararlanma arasındaki farkı tartışmak için okuyun.",
+    "sourcesofpower": "Deneyimli insanların zaman baskısı altında karar vermesini incelemek ve sezgiyi bağlam ve uzmanlıkla birlikte değerlendirmek için okuyun.",
+    "smartchoices": "Karar problemini hedefler, seçenekler ve sonuçlara ayırmak ve ödünleşimleri açıkça tartışabilmek için okuyun.",
+    "ethicsfortherealworld": "Zor kararları yalnızca sonuçlarıyla değil etik gerekçeleriyle de değerlendirmek ve kendi sınırlarınızı ve ilkelerinizi netleştirmek için okuyun.",
+    "madetostick": "Bir fikrin neden hatırlandığını ve aktarılabildiğini düşünmek ve anlatımınızı somut, anlaşılır ve anlamlı hale getirmek için okuyun.",
+    "influence": "İkna mekanizmalarını tanımak ve yönlendirmelere karşı daha bilinçli olmak, etik iletişim ile manipülasyonu ayırmak için okuyun.",
+    "nonviolentcommunication": "Gözlem, duygu, ihtiyaç ve rica arasındaki farkı çalışmak ve çatışmalarda suçlama yerine anlaşılabilir bir dil kurmak için okuyun.",
+    "gettingtoyes": "Pazarlıkta sabit pozisyonların altındaki çıkarları görmek ve seçenek, ölçüt ve anlaşma dışı alternatifler üzerinden düşünmek için okuyun.",
+    "neversplitthedifference": "Zor görüşmelerde dinleme ve soru sormayı çalışmak ve anlatılan taktikleri kendi bağlamınızın güç dengeleri ve etik sınırlarıyla değerlendirmek için okuyun.",
+    "radicalcandor": "Geri bildirimi kişiye özen gösterme ve açık sözlülükle birlikte ele almak ve yöneticilikte zor konuşmalardan kaçınmamak için okuyun.",
+    "crucialconversations": "Duyguların yükseldiği önemli görüşmelerde güvenli bir diyalog kurmayı ve ortak anlam üretmeyi çalışmak için okuyun.",
+    "atomichabits": "Küçük davranışları sürdürülebilir hale getirmek ve çevre, ipuçları ve tekrar düzenini hedeflerinizle uyumlu tasarlamak için okuyun.",
+    "drive": "Motivasyonu ödül ve cezanın ötesinde tartışmak ve özerklik, ustalık ve amaçla çalışma koşulları arasındaki bağı düşünmek için okuyun.",
+    "gettingthingsdone": "Açık işleri zihninizin dışında güvenilir bir sistemde toplamak ve bir sonraki somut eylemi belirleme alışkanlığı kurmak için okuyun.",
+    "7habitsofhighlyeffectivepeople": "Kişisel önceliklerinizi değerlerinizle ilişkilendirmek ve sorumluluk, ilişkiler ve uzun vadeli gelişim üzerine çalışmak için okuyun.",
+    "meditations": "Kontrol edebildiğiniz davranışlarla dış koşulları ayırmak ve yargılarınız, görevleriniz ve günlük tutumlarınız üzerine düşünmek için okuyun.",
+    "obstacleistheway": "Engelleri yeniden yorumlama fikrini Stoacı örnekler üzerinden incelemek ve bunu gerçek sınırları inkâr etmeden kendi durumunuza uygulamak için okuyun.",
+    "leanstartup": "Bir iş fikrini büyük yatırım yapmadan önce varsayımlarına ayırmak ve küçük deneylerle müşteri ihtiyacını ve iş modelini sınamak için okuyun.",
+    "rework": "İş kurma ve yürütmeyle ilgili alışılmış kabulleri sorgulamak ve daha küçük ve sade bir çalışma düzeninin size uyup uymadığını değerlendirmek için okuyun.",
+    "newbusinessroadtest": "Bir girişim fikrinin pazarını, sektörünü ve ekibini birlikte tartmak ve harekete geçmeden önce kritik belirsizlikleri belirlemek için okuyun.",
+    "foundersdilemmas": "Ortak, ekip, yatırım ve kontrol kararlarının girişimciye getirdiği ödünleşimleri anlamak için okuyun.",
+    "emythrevisited": "İşi iyi yapmakla bir işletmeyi yönetmek arasındaki farkı görmek ve kurucuya bağımlı işleri tekrar edilebilir süreçlere dönüştürmeyi düşünmek için okuyun.",
+    "thisismarketing": "Herkese ulaşmak yerine kime değer sunduğunuzu netleştirmek ve güven, konumlandırma ve müşteri anlayışı üzerinde çalışmak için okuyun.",
+    "howbrandsgrow": "Marka büyümesi hakkındaki sezgilerinizi verilerle karşılaştırmak ve erişim, bulunabilirlik ve satın alma davranışını incelemek için okuyun.",
+    "positioning": "Bir ürünün müşterinin zihnindeki yerini düşünmek, rakipler ve kategoriyle kurduğu ilişkiyi netleştirmek için okuyun.",
+    "permissionmarketing": "Kesintiye uğratan tanıtımla izin ve güvene dayalı iletişimi karşılaştırmak ve müşteri ilişkisini zamana yayarak düşünmek için okuyun.",
+    "spinselling": "Satış görüşmesinde soru sormanın rolünü çalışmak ve müşterinin durumunu, sorununu ve ihtiyacın sonuçlarını anlamak için okuyun.",
+    "financialintelligence": "Finansal tabloların arkasındaki kavram ve varsayımları anlamak ve kâr, nakit ve bilanço arasındaki farkı iş kararlarına taşımak için okuyun.",
+    "financialintelligenceforentrepreneurs": "Girişim kararlarını gelir, maliyet, nakit ve finansal tablo bilgisiyle tartmak ve muhasebe rakamlarının neyi gösterip göstermediğini öğrenmek için okuyun.",
+    "accountingmadesimple": "Gelir tablosu, bilanço ve temel muhasebe diline giriş yapmak ve ileri finans okumaları için kavramsal zemin kurmak için okuyun.",
+    "howtoreadafinancialreport": "Bir şirketin finansal raporundaki tabloları birlikte okumak ve rakamların birbirine nasıl bağlandığını anlamak için okuyun.",
+    "nakedeconomics": "Ekonomik teşvikleri ve ödünleşimleri gündelik örneklerle düşünmek ve ekonomi kitaplarını okurken kullanacağınız kavramları tanımak için okuyun.",
+    "thinkingstatistically": "İstatistiksel iddiaları belirsizlik, örneklem ve değişkenlik açısından değerlendirmek için okuyun.",
+    "howtoliewithstatistics": "Grafik, ortalama ve örneklem seçimlerinin algıyı nasıl değiştirebildiğini görmek ve sayısal iddiaları daha dikkatli okumak için okuyun.",
+    "designofeverydaythings": "Kullanım hatalarını yalnızca kullanıcıya yüklememek ve işaretler, geri bildirim ve zihinsel modeller üzerinden tasarımı değerlendirmek için okuyun.",
+    "whomovedmycheese": "Değişime verilen farklı tepkileri kısa bir anlatı üzerinden tartışmak ve kendi kaçınma ve uyum davranışlarınızı gözden geçirmek için okuyun.",
+    "leanin": "Kadınların çalışma yaşamındaki deneyimlerini ve liderlik engellerini tartışmak ve bireysel tavsiyelerle yapısal sorunları ayrı ayrı değerlendirmek için okuyun.",
+    "преступлениеинаказание": "Suçluluk, vicdan ve kendini haklı çıkarma arasındaki gerilimi bir karakterin kararları üzerinden incelemek için okuyun.",
+    "братьякарамазовы": "İnanç, özgürlük, sorumluluk ve aile çatışmasını farklı sesler arasında tartışmak ve romanın karşıt görüşleri nasıl yan yana tuttuğunu görmek için okuyun.",
+    "запискиизподполья": "Kendi davranışını açıklayan bir anlatıcıya ne kadar güvenebileceğinizi sorgulamak, özgürlük ve kendine zarar verme arasındaki çelişkiyi düşünmek için okuyun.",
+    "идиот": "İyilik ve dürüstlüğün toplumsal çıkarlarla çatışmasını izlemek ve karakterlerin ahlaki yargılarını sorgulamak için okuyun.",
+    "аннакаренина": "Bireysel arzu, aile, toplumsal beklenti ve yargı arasındaki gerilimi farklı karakterlerin bakışından incelemek için okuyun.",
+    "смертьиванаильича": "Başkalarının onayına göre yaşamakla anlamlı yaşamak arasındaki farkı ölümle yüzleşme üzerinden düşünmek için okuyun.",
+    "чемлюдиживы": "Merhamet, dayanışma ve insanın ihtiyaçları üzerine kısa anlatılarla düşünmek ve ahlaki yargınızı somut olaylar üzerinden tartışmak için okuyun.",
+    "воинаимир": "Bireysel yaşamlarla tarihsel olayların iç içe geçişini izlemek ve tarih anlatısında büyük kişilere verilen rolü sorgulamak için okuyun.",
+    "pictureofdoriangray": "Görünüş, haz, sorumluluk ve ahlaki bedel arasındaki ilişkiyi incelemek ve estetikle etik arasındaki gerilimi düşünmek için okuyun.",
+    "balladofreadinggaol": "Cezalandırma, ölüm ve ortak insanlık deneyimini şiirin sesi ve biçimi üzerinden değerlendirmek için okuyun.",
+    "bravenewworld": "Toplumsal düzenin haz, koşullandırma ve tüketimle kurulmasını sorgulamak ve istikrarın özgürlük karşısındaki bedelini tartışmak için okuyun.",
+    "timemachine": "Zaman yolculuğu anlatısı üzerinden sınıf, ilerleme ve insanlığın geleceği üzerine düşünmek için okuyun.",
+    "kucukprens": "Dostluk, sorumluluk ve yetişkinlerin değer yargılarını kısa bir anlatı üzerinden birlikte tartışmak için okuyun.",
+    "matilda": "Merak, okuma sevgisi ve haksızlığa karşı durmayı bir çocuk kahramanın deneyimi üzerinden konuşmak için okuyun.",
+    "charlotteunsevgiagi": "Dostluk, dayanışma ve kayıpla yüzleşmeyi konuşmak ve birlikte okurken karakterlerin birbirine nasıl yardım ettiğini tartışmak için okuyun.",
+    "ronjarovardotter": "Bağımsızlaşma, dostluk ve aileden devralınan çatışmaları sorgulamak ve karakterlerin seçimlerini birlikte konuşmak için okuyun.",
+    "allavibarnibullerbyn": "Gündelik yaşamın küçük olaylarında arkadaşlık ve birlikte yaşama deneyimini keşfetmek ve çocukla olayları yeniden anlatma pratiği yapmak için okuyun.",
+    "abartmatozu": "Ölçüyü kaçırma ve gündelik alışkanlıkları mizah üzerinden konuşmak ve anlatıdaki abartıların gerçek yaşamla ilişkisini tartışmak için okuyun.",
+    "taleofdespereaux": "Cesaret, dışlanma ve bağışlama üzerine konuşmak ve farklı karakterlerin aynı olayları nasıl yaşadığını izlemek için okuyun.",
+    "孫子兵法sunzibingfa": "Çatışmada hazırlık, bilgi ve koşullara uyumu tarihsel bağlamıyla okumak ve askerî düşünceyi iş yaşamına aktarırken benzetmenin sınırlarını görmek için okuyun.",
+    "ilprincipe": "Siyasal iktidarın korunması üzerine tarihsel bir metni eleştirel okumak ve yazarın gözlemleriyle kendi ahlaki ölçütlerinizi karşılaştırmak için okuyun.",
+    "vomkriege": "Savaşın siyaset, belirsizlik ve sürtünmeyle ilişkisini çalışmak ve askerî stratejiyi yalnızca taktiklerden ibaret görmemek için okuyun.",
+    "五輪書gorinnosho": "Ustalık, dikkat ve stratejik tutum üzerine birincil bir tarihsel metin okumak ve döneminin savaş sanatları bağlamını koruyarak düşünmek için okuyun.",
+    "strategytheindirectapproach": "Dolaylı yaklaşım fikrini askerî tarih örnekleriyle tartmak ve bir stratejik ilkenin hangi koşullarda işe yaradığını sorgulamak için okuyun.",
+    "strategythelogicofwarandpeace": "Stratejik kararların beklenmedik ve ters sonuçlarını düşünmek ve askerî başarı ile siyasal sonuçları birlikte tartışmak için okuyun.",
+    "askeristratejinintemellerikuramcilar": "Askerî düşünürlerin farklı açıklamalarını karşılaştırmak ve birincil metinlere geçmeden kavramları ve tarihsel bağlamı tanımak için okuyun.",
     "12": "İyi yöneticiliğin 12 temel öğesini öğrenmek için okuyun. Kitap çalışan ve yönetici görüşmelerini psikoloji araştırmalarıyla birleştirip insan doğasını yönetime uygular.",
     "33strategiesofwar": "Saldırı ve savunma stratejilerini iş pazarlıklarına ve aile tartışmalarına uygulamak için okuyun. Kitap savaş stratejilerini çok farklı kişilerden ve durumlardan örneklerle anlatır.",
     "3dnegotiation": "Önemli bir pazarlıkta anlaşmanın önündeki engelleri bulup aşmak için okuyun. Kitap masadaki taktiği, anlaşmanın tasarımını ve masa dışındaki hazırlığı birlikte kullanmayı öğretir.",
@@ -192,13 +192,93 @@
     "norulesrules": "Netflix'in alışılmadık şirket kültürünü ve özgürlüğe dayalı yönetimini tanımak için okuyun. Hastings, kural yerine bilgi veren ve açık geri bildirimi öne çıkaran düzeni anlatır.",
     "nowdiscoveryourstrengths": "Kendi doğal yeteneklerinizi bulup güçlü yanlarınızı geliştirmek için okuyun. Kitap, en başarılı kişilerin güçlü yanlarına odaklandığını gösterir ve 34 yetenek teması sunar.",
     "onbecomingaleader": "Liderliğin doğuştan gelmediğini, sonradan kazanıldığını görmek için okuyun. Bennis, insanların nasıl lider olduğunu ve kurumların bunu nasıl desteklediğini ya da engellediğini anlatır.",
-    "oncompetition": "Şirketinize kalıcı bir rekabet üstünlüğü kazandırmak için okuyun. Porter, başarının anahtarının farklı bir konum seçip onu sürekli geliştirmek olduğunu savunur."
+    "oncompetition": "Şirketinize kalıcı bir rekabet üstünlüğü kazandırmak için okuyun. Porter, başarının anahtarının farklı bir konum seçip onu sürekli geliştirmek olduğunu savunur.",
+    "oneminutemanager": "Çalışanlarınızı kısa ve açık konuşmalarla yönetmek için okuyun. Kitap bir öyküyle bir dakikalık hedef, övgü ve uyarı tekniklerini anlatır.",
+    "onwritingwell": "Okulda, işte ya da evde daha sade ve açık yazmak için okuyun. Kitap metinden gereksiz kelimeleri ve süslü sözleri ayıklamayı öğretir.",
+    "org": "İş yerindeki günlük aksaklıkların nereden geldiğini anlamak için okuyun. Kitap her kurumun bir kazanç için bir şeyden vazgeçtiğini örneklerle anlatır.",
+    "outofcontrol": "Karmaşık sistemlerin canlılar gibi nasıl kendi kendini düzenlediğini anlamak için okuyun. Kitap yaşayan ve yapay sistemlerin dokuz ortak ilkesini anlatır.",
+    "partnershipcharter": "Bir iş ortaklığını sağlam kurmak ya da bozulan ortaklığı düzeltmek için okuyun. Kitap ortakların hedef, sorumluluk ve anlaşmazlık çözümünü yazdığı bir belge önerir.",
+    "paywithoutperformance": "Üst yöneticilerin kendi ücretlerini nasıl etkileyebildiğini anlamak için okuyun. Kitap şirket yönetim düzenindeki kusurların onlara bu gücü verdiğini gösterir.",
+    "pitchanything": "Bir fikri yatırımcıya ya da müşteriye ikna edici biçimde sunmak için okuyun. Kitap karşınızdakinin sizi önce kimin güçlü ve kendinden emin olduğuna bakarak tarttığını anlatır.",
+    "powerfailure": "General Electric şirketinin 130 yıllık yükseliş ve tökezleme öyküsünü anlamak için okuyun. Kitap eski genel müdür Jack Welch'in şirketin zayıflıklarını nasıl gizlediğini anlatır.",
+    "powerstolead": "Liderliğin türlerini ve temel yönlerini anlamak için okuyun. Kitap iş, siyaset ve toplumdaki liderliği tek bir genel çerçevede ele alır.",
+    "presentationzen": "Daha sade ve etkili sunumlar hazırlayıp anlatmak için okuyun. Kitap tasarım ilkelerini Zen öğretisindeki sadelik anlayışıyla birleştirir.",
+    "psychologyofselling": "Daha çok, daha hızlı ve daha kolay satış yapmak için okuyun. Kitap hemen kullanabileceğiniz satış fikirlerini, stratejilerini ve tekniklerini anlatır.",
+    "purpose": "Şirketinize paradan öte bir amaç kazandırmak için okuyun. Kitap keşif, mükemmellik, yardım ve kahramanlık olmak üzere dört temel amacı örneklerle anlatır.",
+    "questionsofcharacter": "Liderlikte karakterinizi sınayan zor anlara hazırlanmak için okuyun. Kitap sekiz temel sınavı Bir Satıcının Ölümü gibi edebiyat eserlerinin kahramanları üzerinden inceler.",
+    "radicalleap": "Risk almaktan ve çalışanların önünde hata yapmaktan korkmayan bir lider olmak için okuyun. Kitap bir öyküyle sevgi, enerji, cesaret ve kanıt üzerine kurulu bir liderlik modeli anlatır.",
+    "reengineeringthecorporation": "Şirketin işleri yapma biçimini kökten yeniden tasarlamak için okuyun. Kitap müşteriye değer yaratan işleri baştan sona bir bütün olarak yeniden düşünmeyi önerir.",
+    "reimagine": "İş dünyasının nasıl değiştiğini ve yeni düzenin nasıl işlediğini anlamak için okuyun. Kitap eski şirket değerlerini aşıp herkesin söz sahibi olduğu kurumlar kurmayı önerir.",
+    "remoteworkrevolution": "Uzaktan çalışan bir ekibi verimli ve birbirine bağlı tutmak için okuyun. Kitap güven kurmayı, ekibi uzaktan yönetmeyi ve dijital araçları seçmeyi adım adım anlatır.",
+    "resultswithoutauthority": "Size bağlı olmayan kişilerden oluşan bir proje ekibini yönetmek için okuyun. Kitap yetkiye değil ikna ve açık iletişime dayanarak projeyi planlamayı ve izlemeyi öğretir.",
+    "rightkindofwrong": "İyi başarısızlığı kötü başarısızlıktan ayırmak için okuyun. Kitap hatadan kaçmak ya da hatayı övmek yerine iyi başarısız olmayı öğretir.",
+    "riseofthecreativeclass": "Bilim insanı, tasarımcı ve yazılımcı gibi yaratıcı çalışanların şehir ekonomisini nasıl büyüttüğünü anlamak için okuyun. Kitap bu çalışanların yaşayacak yer seçerken çeşitlilik ve bireyselliğe baktığını anlatır.",
+    "samwalton": "Tek bir küçük mağazadan dünyanın en büyük mağaza zincirini kurmanın öyküsünü öğrenmek için okuyun. Sam Walton Wal-Mart'ı büyütürken izlediği kuralları kendi sözleriyle anlatır.",
+    "secretsofconsulting": "İşinizde başkalarını etkilemek, tavsiye vermek ve tavsiye almak için okuyun. Kitap sorun çözmeyi ve insanlarla çalışmayı eğlenceli ve açık bir dille anlatır.",
+    "showmethenumbers": "İş verilerini tablo ve grafiklerle açık ve doğru göstermek için okuyun. Kitap önemli öğeleri öne çıkarıp gereksiz olanları atmayı öğretir.",
+    "simplicitysurvivalhandbook": "İş yerinde önemli işleri en az zaman, emek ve iç çekişmeyle bitirmek için okuyun. Kitap en önemli işlerin önündeki engelleri aşmanın ya da kaldırmanın yollarını anlatır.",
+    "sixsigmaway": "Six Sigma adlı kalite yönetimi yöntemini şirketinizde adım adım uygulamak için okuyun. Kitap GE ve Motorola gibi şirketlerin bu yöntemle maliyeti nasıl düşürdüğünü gösterir.",
+    "sixthinkinghats": "Toplantıda herkesin aynı anda aynı yönden düşünmesini sağlamak için okuyun. Kitap bilgi, duygu, eleştiri, fayda, yeni fikir ve yönetim için altı renkli şapka önerir.",
+    "smallgiants": "Büyümek yerine işinde en iyi olmayı seçen şirketlerden ders almak için okuyun. Kitap iyi bir iş yeri ve iyi hizmet için büyüme baskısını reddeden 14 şirketi anlatır.",
+    "storyfactor": "İnsanları rakam yerine hikâyeyle etkilemek ve ikna etmek için okuyun. Kitap insanlarla bağ kurmak için kullanabileceğiniz altı hikâye türünü anlatır.",
+    "streetwise": "Yetenekli ve rekabetçi bir ekibi ortak hedefte birleştirmek için okuyun. Goldman Sachs bankasının eski yöneticisi Lloyd Blankfein riski yönetmeyi ve krizi erken görmeyi anlatır.",
+    "strengthsfinder20": "Zayıf yönlerinizi düzeltmek yerine doğal yeteneklerinizi geliştirmek için okuyun. Kitap çevrim içi bir testle en güçlü beş yeteneğinizi bulmanıza yardım eder.",
+    "sumantraghoshalonmanagement": "Yönetim düşüncesinin temel varsayımlarını sorgulamak için okuyun. Kitap Sumantra Ghoshal'ın yirmi yıllık çalışmasındaki temel fikirleri inceler.",
+    "supercorp": "Kâr ederken topluma da yarar sağlayan şirketlerin nasıl çalıştığını anlamak için okuyun. Kitap IBM ve P&G gibi şirketlerin değerlerle yönetilerek nasıl hızlı ve yaratıcı kaldığını anlatır.",
+    "swimwiththesharkswithoutbeingeatenalive": "Satışta ve iş hayatında rakiplerinizi geride bırakmak için okuyun. Usta satıcı Harvey Mackay müşteri bulma ve satışı tamamlama tekniklerini anlatır.",
+    "talent": "Değeri henüz bilinmeyen parlak insanları bulmak için okuyun. Kitap hem yetenek arayanlara hem de keşfedilmek isteyenlere yol gösterir.",
+    "talk": "Sohbetlerinizi küçük adımlarla iyileştirip iş ve özel hayattaki ilişkilerinizi güçlendirmek için okuyun. Kitap bir konuşma psikolojisi uzmanının gözüyle sohbetlerin görünmeyen yapısını anlatır.",
+    "teamhandbook": "Ekip çalışmasıyla işinizin kalitesini artırmak için okuyun. Kitap ekipleri kaliteyi artırmak için nasıl kullanacağınızı gösteren bir el kitabıdır.",
+    "thrivingonchaos": "Belirsiz ve hızla değişen bir ekonomide kurumunuzu ayakta tutmak için okuyun. Kitap her düzeydeki yöneticiye 45 somut öneri sunar.",
+    "toengineerishuman": "Mühendislikte hataların başarılı tasarıma nasıl yol açtığını anlamak için okuyun. Kitap Tacoma Narrows Köprüsü gibi ünlü çöküşleri ve başarıları inceler.",
+    "tomorrowsorganization": "Yeni rekabet ortamına uygun, daha az kademeli ve esnek bir kurum tasarlamak için okuyun. Kitap büyük şirketlerle yapılan 18 yıllık araştırmaya dayanan uygulamalı çözümler sunar.",
+    "totalleadership": "Temel değerlerinizi iş, ev, toplum ve kendi hayatınızda aynı anda yaşatmak için okuyun. Kitap bu alanları birlikte iyileştirmek için 30'dan fazla uygulamalı araç sunar.",
+    "toughcalls": "Büyük telefon şirketi AT&T'nin rekabet ve kriz yıllarında nasıl küçüldüğünü içeriden görmek için okuyun. Şirketin eski halkla ilişkiler yöneticisi, yönetimin yanlış adımlarını ve iletişim hatalarını anlatır.",
+    "tribes": "Ortak bir fikir etrafında toplanan bir topluluğa nasıl önderlik edeceğinizi öğrenmek için okuyun. Godin bu topluluklara kabile der ve internetin onlara önderlik etmeyi kolaylaştırdığını anlatır.",
+    "ultimatesalesmachine": "Şirketinizin satışını ve yönetimini birkaç temel alana odaklanarak geliştirmek için okuyun. Holmes, on iki temel alanı sırayla ele alıp her birini inatla çalışmayı önerir.",
+    "uncharted": "Geleceğin neden tahmin edilemediğini ve bu belirsizlikle nasıl yaşanacağını anlamak için okuyun. Heffernan, bilmediğimiz çok şey varken iş ve hayatta nasıl yol bulacağımızı tartışır.",
+    "unfinishedbusiness": "İş ile aile arasındaki dengeyi ve kadın erkek eşitliğini yeniden düşünmek için okuyun. Yazar, çocukları için bıraktığı üst düzey devlet görevinden yola çıkarak gerçek eşitliğin yolunu arar.",
+    "unwrittenlawsofbusiness": "İş hayatında kimsenin açıkça söylemediği davranış kurallarını öğrenmek için okuyun. 1944'te yazılıp güncellenen kitap, iş arkadaşlarıyla ilişkiyi ve kişisel gelişimi anlatır.",
+    "uptheorganization": "Büyük şirketlerin çalışanları nasıl boğduğunu ve bunun nasıl önleneceğini görmek için okuyun. Avis'i kâra geçiren Townsend, kararların mümkün olan en alt düzeyde alınmasını savunur.",
+    "valuebasedfees": "Danışmanlık ücretinizi müşterinin gördüğü değere göre belirlemek için okuyun. Weiss, düşük ücretlerin asıl nedeninin müşteri değil danışmanın kendisi olduğunu savunur.",
+    "wayofthewarriorthewayofthesamuraitheartofwarthebookoffiverings": "Savaş stratejisini ve eski Japon savaşçılarının ahlakını üç klasik metinden tanımak için okuyun. Kitap Sun Tzu, Musashi ve Nitobe'nin strateji ve savaşçı ahlakı üzerine yazdıklarını birleştirir.",
+    "whatgotyouherewontgetyouthere": "Zirveye çıkmanızı engelleyen küçük davranış hatalarını fark etmek için okuyun. Goldsmith, yeterince teşekkür etmemek gibi alışkanlıkların nasıl değiştirileceğini gösterir.",
+    "whattheceowantsyoutoknow": "Büyük bir şirketin nasıl para kazandığını küçük bir dükkânın mantığıyla anlamak için okuyun. Charan, iyi yöneticilerin karmaşık işi nasıl temel kurallara indirdiğini sade dille anlatır.",
+    "whattheyteachyouatharvardbusinessschool": "Harvard İşletme Okulu'nda neyin öğretildiğini ve zirveye çıkmanın bedelini görmek için okuyun. Broughton, okuldaki iki yılını dersleri ve öğrenci hayatıyla birlikte esprili bir dille anlatır.",
+    "whatworks-hamishmcrae": "Bazı şirketlerin ve toplulukların neden başarılı olup diğerlerinin neden zorlandığını anlamak için okuyun. McRae, dünyanın büyük başarı örneklerine bakarak neyin işe yaradığını açıklar.",
+    "whatworks-irisbohnet": "İş yerinde kadın erkek eşitliğini kurumun düzenini değiştirerek sağlamak için okuyun. Bohnet, kişilerin farkında olmadığı önyargıları değiştirmek yerine kurumu yeniden tasarlamayı önerir.",
+    "whyshouldanyonebeledbyyou": "Başkalarının size neden gönülden uyacağını anlamak ve kendiniz olarak liderlik etmek için okuyun. Yazarlar, iyi liderin güçlü yanlarını öne çıkarırken insani zayıflıklarını da gösterdiğini anlatır.",
+    "winningnowwinninglater": "Şirketinizde bugünkü sonuçlar ile gelecek yatırımları arasında seçim yapmadan ikisini birlikte yürütmek için okuyun. Honeywell'i büyüten Cote, bugün çekici görünüp yarın şirkete zarar veren işleri fark etmeyi öğretir.",
+    "wisdomofcrowds": "Bir grubun doğru koşullarda tek bir uzmandan daha iyi karar verebileceğini görmek için okuyun. Surowiecki bu koşulları çeşitlilik, bağımsız düşünce ve kararın tek elde toplanmaması olarak sayar.",
+    "अरथशसतरarthasastra": "Eski Hindistan'da devletin nasıl yönetildiğini, ekonominin ve savaşın nasıl düzenlendiğini öğrenmek için okuyun. Metin hukuk, ticaret, başka devletlerle ilişkiler ve kralın görevleri gibi konuları ele alır.",
+    "独行道dokkodothewayofwalkingalone": "Yalnız yürüme yolunu anlatan 21 kısa yaşam ilkesini tanımak için okuyun. Kılıç ustası Musashi bu ilkeleri ölümünden bir hafta önce öğrencisi için yazdı.",
+    "葉隠hagakure": "Samurayların, yani eski Japon savaşçılarının davranış kurallarını tanımak için okuyun. Kitap sadakati ve her an ölmeye hazır olmayı savaşçının yolu olarak anlatır.",
+    "22immutablelawsofmarketing": "Pazarlamada başarıyı ve başarısızlığı belirleyen temel kuralları öğrenmek için okuyun. Ries ve Trout, başarılı ve başarısız kampanyalardan yola çıkarak bir alanda ilk olmanın önemini gösterir.",
+    "7powersthefoundationsofbusinessstrategy": "Bir şirketin rakiplerinden uzun süre daha çok kazanmasını sağlayan koşulları anlamak için okuyun. Helmer bu koşullara güç der ve şirketin gücünü hangi aşamada kurması gerektiğini gösterir.",
+    "8020principle": "Daha az emek, zaman ve parayla daha çok sonuç almak için okuyun. Koch, sonuçların çoğunu üreten önemli yüzde 20'ye odaklanmayı örneklerle öğretir.",
+    "abundance-ezrakleinderekthompson": "ABD'de uygun fiyatlı konut, altyapı ve iklim projelerinin neden ilerlemediğini anlamak için okuyun. Klein ve Thompson, iyi niyetli kuralların ve sonuç yerine sürece odaklanmanın yeni yapıları engellediğini savunur.",
+    "abundance-peterdiamandisstevenkotler": "Teknolojinin gelecekte herkese yetecek su, gıda ve enerji sağlayabileceğini görmek için okuyun. Yazarlar, hızlı teknolojik gelişmenin dokuz milyar insana iyi bir yaşam sunacağını savunur.",
+    "accidentalgenius": "Takıldığınız sorunlara serbest yazma yöntemiyle yeni çözümler bulmak için okuyun. Serbest yazmada bir konu hakkında kurallara aldırmadan olabildiğince hızlı ve uzun yazarsınız.",
+    "adaptivemarkets": "Piyasalarda yatırımcıların neden bazen mantıkla bazen içgüdüyle davrandığını anlamak için okuyun. Lo, piyasaları canlılar gibi koşullara uyum sağlayan bir sistem olarak açıklar.",
+    "ageofsurveillancecapitalism": "Şirketlerin kişisel deneyimlerinizi nasıl veriye ve paraya çevirdiğini anlamak için okuyun. Zuboff, bu verilerden davranışınızı tahmin eden ürünler yapılıp satıldığını anlatır.",
+    "alchemists": "2008 krizinde dünya ekonomisini ayakta tutmaya çalışan merkez bankalarını içeriden görmek için okuyun. Irwin, ABD, İngiltere ve Avrupa merkez bankası başkanlarının ekonominin çökmesini önleme çabasını anlatır.",
+    "algorithm": "İşe alma, işten çıkarma ve terfi kararlarında yapay zekânın nasıl kullanıldığını öğrenmek için okuyun. Gazeteci Schellmann, araçları kendisi deneyerek birçoğunun yarardan çok zarar verdiğini gösterir.",
+    "alibaba": "Bir İngilizce öğretmeninin dünyanın en büyük internet şirketlerinden birini nasıl kurduğunu görmek için okuyun. Clark, Jack Ma ve şirketinin Çin'in özel sektöründe nasıl öne çıktığını özel görüşmelerle anlatır.",
+    "allmarketersareliars": "İyi pazarlamanın ürün özelliklerini değil insanların inanmak istediği bir hikâyeyi anlattığını görmek için okuyun. Godin, güvenin az olduğu bir dünyada samimi hikâyelerin gücünü örneklerle gösterir.",
+    "anewbrandworld": "Güçlü bir markanın hangi ilkelerle kurulduğunu öğrenmek için okuyun. Nike ve Starbucks markalarını büyüten Bedbury, başarılı ve başarısız marka örneklerini anlatır.",
+    "animalspirits": "Ekonomiyi yalnız hesapların değil, güven ve adalet duygusu gibi duyguların da yönettiğini anlamak için okuyun. Akerlof ve Shiller, bu duyguların işsizliği ve piyasalardaki iniş çıkışları nasıl etkilediğini açıklar.",
+    "aristocracyoftalent": "İnsanları doğuştan konumlarına göre değil yeteneklerine göre ilerletme fikrinin tarihini öğrenmek için okuyun. Wooldridge, bu fikrin modern dünyayı nasıl kurduğunu ve bugün neden eleştirildiğini anlatır.",
+    "artofchoosing": "Seçimlerinizi neyin etkilediğini ve nasıl daha iyi karar verebileceğinizi anlamak için okuyun. Iyengar, psikoloji ve beyin araştırmalarıyla kültürün ve çevrenin seçimlerimizi nasıl biçimlendirdiğini gösterir.",
+    "artofinnovation": "Yeni ürün fikirlerinin bir tasarım şirketinde nasıl üretildiğini görmek için okuyun. Kelley, IDEO'nun tasarım sürecini ve Nike gibi şirketlerden yenilik örneklerini anlatır.",
+    "artofpossibility": "Hayatta ve işte yeni olasılıklar görmenizi sağlayan bakış açısını kazanmak için okuyun. Bir orkestra şefi ile bir terapist, yaratıcılığı artıran on iki uygulamayı hikâyelerle anlatır.",
+    "artofthestart20": "Yeni bir iş kurarken karşılaşacağınız temel konularda yol bulmak için okuyun. Kawasaki, iş planı yazmayı, çalışan bulmayı, para toplamayı ve marka kurmayı anlatır.",
+    "ashottosavetheworld": "Covid-19 aşılarının çok kısa sürede nasıl geliştirildiğini içeriden görmek için okuyun. Zuckerman, yıllarca küçümsenen bilim insanlarının çalışmalarını aylar içinde aşıya dönüştürme yarışını anlatır."
   },
   "routes": [
     {
       "category": "strategy",
       "heading": "Strateji öğrenmek için",
-      "goal": "Rekabeti, kaynakları ve seçimlerin bedelini birlikte değerlendirmek; kendi stratejik kararların için açık bir gerekçe kurmak.",
+      "goal": "Rekabeti, kaynakları ve seçimlerin bedelini birlikte değerlendirmek ve kendi stratejik kararlarınız için açık bir gerekçe kurmak.",
       "books": [
         "goodstrategybadstrategy",
         "playingtowin",
@@ -214,7 +294,7 @@
         "strategyahistory"
       ],
       "reasons": {
-        "goodstrategybadstrategy": "Gerçek stratejiyi hedef listesinden ayırır; temel engeli teşhis edip tutarlı eylemler kurmayı öğretir. Bu rotanın gerisini değerlendirecek temel ölçütü verdiği için buradan başla.",
+        "goodstrategybadstrategy": "Gerçek stratejiyi hedef listesinden ayırır ve temel engeli teşhis edip tutarlı eylemler kurmayı öğretir. Bu rotanın gerisini değerlendirecek temel ölçütü verdiği için buradan başlayın.",
         "playingtowin": "Rumelt'in çekirdek fikrini somut bir karar çerçevesine dönüştürür: nerede oynanacağı ve nasıl kazanılacağı sorularını birbirini destekleyen seçimler olarak ele alır.",
         "competitivestrategy": "Nerede oynanacağı sorusuna beş güç modeliyle sistematik bir cevap ekler; bir sektörün kârlılığını ve rekabet baskısını yapısal biçimde çözümlemeyi öğretir.",
         "competitiveadvantage": "Analizi sektör düzeyinden şirket içine taşır; rekabet konumunu değer zincirine bağlayarak nasıl kazanılacağı sorusunu maliyet ve farklılaşma kaynaklarıyla derinleştirir.",
@@ -308,22 +388,22 @@
         "attentionmerchants"
       ],
       "reasons": {
-        "allmarketersareliars": "Pazarlamanın ürünü değil, ürün hakkında anlatılan hikâyeyi sattığını göstererek konuya geniş ve erişilebilir bir girizgah yapmak için oku.",
-        "permissionmarketing": "Hikâye anlatmaktan, kesintiye uğratan tanıtımla izin ve güvene dayalı iletişimi karşılaştırmaya geçmek; müşteri ilişkisini zaman içinde düşünmek için oku.",
-        "thisismarketing": "İzin ve güvenden, herkese ulaşmak yerine kime değer sunduğunu netleştirmeye geçmek; konumlandırma ve müşteri anlayışı üzerinde çalışmak için oku.",
-        "positioning": "Kime değer sunduğunu netleştirdikten sonra, ürünün müşterinin zihnindeki yerini ve rakiplerle kurduğu ilişkiyi netleştirmek için oku.",
-        "22immutablelawsofmarketing": "Konumlandırma fikrini, aynı yazarların pazarlamayı yöneten daha genel kurallarıyla genişletmek; farklı durumlarda hangi ilkenin geçerli olduğunu tartışmak için oku.",
-        "crossingthechasm": "Genel kurallardan, erken kullanıcıdan ana pazara geçişin özel zorluklarını planlamaya geçmek; farklı müşteri gruplarının ürünü neden farklı algıladığını görmek için oku.",
-        "howbrandsgrow": "Pazar geçişi sezgilerini, marka büyümesi hakkındaki genel kabulleri veriyle sınayan bir yaklaşımla karşılaştırmak; erişim ve satın alma davranışını incelemek için oku.",
-        "influence": "Marka ve satın alma davranışının ardından, ikna mekanizmalarının bireysel düzeyde nasıl işlediğini incelemek; etik iletişim ile manipülasyonu ayırmak için oku.",
-        "spinselling": "İkna mekanizmalarını öğrendikten sonra, satış görüşmesinde doğru soruları sormayı çalışmak; müşterinin durumunu ve ihtiyacının sonuçlarını anlamak için oku.",
-        "ultimatesalesmachine": "Soru sormayı öğrendikten sonra, satış ve pazarlama çabalarını tekrarlanabilir ve ölçeklenebilir bir sisteme dönüştürmeyi çalışmak için oku.",
-        "attentionmerchants": "Satış tekniklerinden sonra, reklam ve dikkat ekonomisinin tarihini kurarak bugüne kadarki platform eleştirilerini geniş bir bağlama yerleştirmek için oku."
+        "allmarketersareliars": "Pazarlamanın ürünü değil, ürün hakkında anlatılan hikâyeyi sattığını göstererek konuya geniş ve erişilebilir bir girizgah yapmak için okuyun.",
+        "permissionmarketing": "Hikâye anlatmaktan, kesintiye uğratan tanıtımla izin ve güvene dayalı iletişimi karşılaştırmaya geçmek ve müşteri ilişkisini zaman içinde düşünmek için okuyun.",
+        "thisismarketing": "İzin ve güvenden, herkese ulaşmak yerine kime değer sunduğunuzu netleştirmeye geçmek, konumlandırma ve müşteri anlayışı üzerinde çalışmak için okuyun.",
+        "positioning": "Kime değer sunduğunuzu netleştirdikten sonra, ürünün müşterinin zihnindeki yerini ve rakiplerle kurduğu ilişkiyi netleştirmek için okuyun.",
+        "22immutablelawsofmarketing": "Konumlandırma fikrini, aynı yazarların pazarlamayı yöneten daha genel kurallarıyla genişletmek ve farklı durumlarda hangi ilkenin geçerli olduğunu tartışmak için okuyun.",
+        "crossingthechasm": "Genel kurallardan, erken kullanıcıdan ana pazara geçişin özel zorluklarını planlamaya geçmek ve farklı müşteri gruplarının ürünü neden farklı algıladığını görmek için okuyun.",
+        "howbrandsgrow": "Pazar geçişi sezgilerini, marka büyümesi hakkındaki genel kabulleri veriyle sınayan bir yaklaşımla karşılaştırmak, erişim ve satın alma davranışını incelemek için okuyun.",
+        "influence": "Marka ve satın alma davranışının ardından, ikna mekanizmalarının bireysel düzeyde nasıl işlediğini incelemek ve etik iletişim ile manipülasyonu ayırmak için okuyun.",
+        "spinselling": "İkna mekanizmalarını öğrendikten sonra, satış görüşmesinde doğru soruları sormayı çalışmak ve müşterinin durumunu ve ihtiyacının sonuçlarını anlamak için okuyun.",
+        "ultimatesalesmachine": "Soru sormayı öğrendikten sonra, satış ve pazarlama çabalarını tekrarlanabilir ve ölçeklenebilir bir sisteme dönüştürmeyi çalışmak için okuyun.",
+        "attentionmerchants": "Satış tekniklerinden sonra, reklam ve dikkat ekonomisinin tarihini kurarak bugüne kadarki platform eleştirilerini geniş bir bağlama yerleştirmek için okuyun."
       }
     },
     {
       "category": "communication",
-      "heading": "İletişimini geliştirmek için",
+      "heading": "İletişiminizi geliştirmek için",
       "goal": "Karşı tarafın ihtiyaçlarını anlamak, anlaşmazlıkları açıkça konuşmak ve iknanın etik sınırlarını değerlendirmek.",
       "books": [
         "howtowinfriendsandinfluencepeople",
@@ -339,23 +419,23 @@
         "fivedysfunctionsofateam"
       ],
       "reasons": {
-        "howtowinfriendsandinfluencepeople": "Karşındakinin ihtiyaçlarını görmeye dayanan genel ve erişilebilir bir temelle başlamak; günlük iletişimde başkalarının bakış açısını nasıl fark edeceğini konuşmak için oku.",
-        "nonviolentcommunication": "Genel insan ilişkileri tavsiyesinden, gözlem, duygu, ihtiyaç ve rica arasındaki farkı çalışan somut bir dile geçmek; çatışmalarda suçlama yerine anlaşılabilir bir dil kurmak için oku.",
-        "crucialconversations": "Bu dili kurduktan sonra, duyguların yükseldiği önemli görüşmelerde güvenli bir diyalog kurmayı ve ortak anlam üretmeyi çalışmak için oku.",
-        "madetostick": "Güvenli bir diyalog kurmayı öğrendikten sonra, söylediğinin akılda kalması için bir fikri somut, anlaşılır ve anlamlı hale getirmeyi çalışmak için oku.",
-        "humorseriously": "Fikri somutlaştırmayı öğrendikten sonra, mizahı ciddiye alarak güven kurmak ve gerginliği azaltmak için bir iletişim aracı olarak kullanmayı çalışmak için oku.",
-        "48lawsofpower": "Bağ kurmaya dayalı iletişimden, ilişkilerdeki güç dinamiklerinin daha stratejik ve kimi zaman rahatsız edici bir okumasına geçmek; bunu sonraki adımda etik sınırlarla karşılaştırmak için oku.",
-        "influence": "İkna mekanizmalarını tanımak ve yönlendirmelere karşı daha bilinçli olmak; güç stratejilerini etik iletişim ile manipülasyon arasındaki farkla karşılaştırmak için oku.",
-        "gettingtoyes": "İkna ile manipülasyon arasındaki farkı gördükten sonra, pazarlıkta sabit pozisyonların altındaki çıkarları görmeyi; seçenek ve ölçütler üzerinden düşünmeyi çalışmak için oku.",
-        "neversplitthedifference": "Yapılandırılmış pazarlıktan sonra, zor görüşmelerde dinleme ve doğru soru sormayı çalışmak; taktikleri kendi bağlamının güç dengesi ve etik sınırlarıyla tartmak için oku.",
-        "radicalcandor": "Pazarlık becerilerini sürekli iş ilişkilerine taşımak; geri bildirimi kişiye özen gösterme ve açık sözlülükle birlikte ele alarak zor konuşmalardan kaçınmamayı çalışmak için oku.",
-        "fivedysfunctionsofateam": "Bireyler arası becerileri takım düzeyine taşımak; güven eksikliğinin sağlıklı fikir çatışmasını nasıl engellediğini ve bunun sonuçlarını konuşmak için oku."
+        "howtowinfriendsandinfluencepeople": "Karşınızdakinin ihtiyaçlarını görmeye dayanan genel ve erişilebilir bir temelle başlamak ve günlük iletişimde başkalarının bakış açısını nasıl fark edeceğinizi konuşmak için okuyun.",
+        "nonviolentcommunication": "Genel insan ilişkileri tavsiyesinden, gözlem, duygu, ihtiyaç ve rica arasındaki farkı çalışan somut bir dile geçmek ve çatışmalarda suçlama yerine anlaşılabilir bir dil kurmak için okuyun.",
+        "crucialconversations": "Bu dili kurduktan sonra, duyguların yükseldiği önemli görüşmelerde güvenli bir diyalog kurmayı ve ortak anlam üretmeyi çalışmak için okuyun.",
+        "madetostick": "Güvenli bir diyalog kurmayı öğrendikten sonra, söylediğinizin akılda kalması için bir fikri somut, anlaşılır ve anlamlı hale getirmeyi çalışmak için okuyun.",
+        "humorseriously": "Fikri somutlaştırmayı öğrendikten sonra, mizahı ciddiye alarak güven kurmak ve gerginliği azaltmak için bir iletişim aracı olarak kullanmayı çalışmak için okuyun.",
+        "48lawsofpower": "Bağ kurmaya dayalı iletişimden, ilişkilerdeki güç dinamiklerinin daha stratejik ve kimi zaman rahatsız edici bir okumasına geçmek ve bunu sonraki adımda etik sınırlarla karşılaştırmak için okuyun.",
+        "influence": "İkna mekanizmalarını tanımak ve yönlendirmelere karşı daha bilinçli olmak, güç stratejilerini etik iletişim ile manipülasyon arasındaki farkla karşılaştırmak için okuyun.",
+        "gettingtoyes": "İkna ile manipülasyon arasındaki farkı gördükten sonra, pazarlıkta sabit pozisyonların altındaki çıkarları görmeyi, seçenek ve ölçütler üzerinden düşünmeyi çalışmak için okuyun.",
+        "neversplitthedifference": "Yapılandırılmış pazarlıktan sonra, zor görüşmelerde dinleme ve doğru soru sormayı çalışmak ve taktikleri kendi bağlamınızın güç dengesi ve etik sınırlarıyla tartmak için okuyun.",
+        "radicalcandor": "Pazarlık becerilerini sürekli iş ilişkilerine taşımak ve geri bildirimi kişiye özen gösterme ve açık sözlülükle birlikte ele alarak zor konuşmalardan kaçınmamayı çalışmak için okuyun.",
+        "fivedysfunctionsofateam": "Bireyler arası becerileri takım düzeyine taşımak ve güven eksikliğinin sağlıklı fikir çatışmasını nasıl engellediğini ve bunun sonuçlarını konuşmak için okuyun."
       }
     },
     {
       "category": "psychology",
       "heading": "Davranışı anlamak için",
-      "goal": "İnsanların nasıl düşündüğünü ve karar verdiğini sorgulamak; kendi sezgilerini kanıtlarla karşılaştırmak.",
+      "goal": "İnsanların nasıl düşündüğünü ve karar verdiğini sorgulamak ve kendi sezgilerinizi kanıtlarla karşılaştırmak.",
       "books": [
         "psych101",
         "dusunmeninalfabesi",
@@ -371,10 +451,10 @@
       ],
       "reasons": {
         "psych101": "Psikoloji ve karar alma kitaplarında sık geçen temel kavramları tanıtan kısa bir çerçeve sunar; rotaya hazırlıksız başlamamak için uygun bir giriş noktasıdır.",
-        "dusunmeninalfabesi": "İddia, gerekçe, varsayım ve akıl yürütme hatalarını ayırt etmeyi öğretir; ilerideki kitapların savlarını daha eleştirel okumanı sağlar.",
+        "dusunmeninalfabesi": "İddia, gerekçe, varsayım ve akıl yürütme hatalarını ayırt etmeyi öğretir ve ilerideki kitapların savlarını daha eleştirel okumanızı sağlar.",
         "predictablyirrational": "Akıldışı davranışları gündelik örneklerle anlatarak davranışsal iktisada yumuşak bir giriş yapar; daha yoğun karar bilimi kitaplarına geçişi kolaylaştırır.",
         "thinkingfastandslow": "Önceki kitaptaki örnekleri sistemli bir çerçeveye oturtur; sezgisel yargının güçlü ve yanıltıcı yönlerini iki sistemli düşünme modeliyle derinlemesine inceler.",
-        "undoingproject": "Az önce okuduğun kuramların arkasındaki insan hikayesini anlatır; Kahneman ve Tversky'nin ortak çalışmasını izleyerek fikirlerin nasıl geliştiğini gösterir.",
+        "undoingproject": "Az önce okuduğunuz kuramların arkasındaki insan hikayesini anlatır. Kahneman ve Tversky'nin ortak çalışmasını izleyerek fikirlerin nasıl geliştiğini gösterir.",
         "howtowinfriendsandinfluencepeople": "Yoğun bir kuram kitabından sonra gündelik ilişkilere döner; insanlarla kurulan etkileşimde basit ama sınanmış davranış kurallarını anlatır.",
         "influence": "Bir önceki kitabın pratik tavsiyelerini araştırma temelli ikna mekanizmalarıyla derinleştirir; yönlendirmelere karşı daha bilinçli olmayı hedefler.",
         "nudge": "İkna ve yönlendirme bilgisini politika ve tasarım düzeyine taşır; seçim mimarisiyle davranışın nasıl yönlendirilebileceğini davranışsal iktisat çerçevesinde ele alır.",
@@ -386,7 +466,7 @@
     {
       "category": "productivity",
       "heading": "Çalışma düzenini geliştirmek için",
-      "goal": "Önceliklerinle günlük davranışların arasındaki farkı görmek ve sürdürülebilir bir çalışma düzeni tasarlamak.",
+      "goal": "Önceliklerinizle günlük davranışlarınız arasındaki farkı görmek ve sürdürülebilir bir çalışma düzeni tasarlamak.",
       "books": [
         "7habitsofhighlyeffectivepeople",
         "howtowinfriendsandinfluencepeople",
@@ -399,9 +479,9 @@
         "obstacleistheway"
       ],
       "reasons": {
-        "7habitsofhighlyeffectivepeople": "Değerlerini önceliklerinle ilişkilendiren karakter temelli bir çerçeve kurar; günlük davranışların bu önceliklerle nerede çeliştiğini görmeye buradan başlamak uygundur.",
+        "7habitsofhighlyeffectivepeople": "Değerlerinizi önceliklerinizle ilişkilendiren karakter temelli bir çerçeve kurar. Günlük davranışların bu önceliklerle nerede çeliştiğini görmeye buradan başlamak uygundur.",
         "howtowinfriendsandinfluencepeople": "Bir önceki kitabın ilişki odaklı alışkanlıklarını gündelik pratiğe indirger; insanlarla kurulan etkileşimde basit ama sınanmış davranış kuralları sunar.",
-        "effectiveexecutive": "Kişisel karaktere dayalı yaklaşımı profesyonel pratiğe taşır; zamanını, katkını ve önceliklerini düzenli gözden geçirerek etkin karar vermeyi öğretir.",
+        "effectiveexecutive": "Kişisel karaktere dayalı yaklaşımı profesyonel pratiğe taşır. Zamanınızı, katkınızı ve önceliklerinizi düzenli gözden geçirerek etkin karar vermeyi öğretir.",
         "powerofless": "Katkı odaklı bakışı uç noktasına taşır; az sayıda önceliğe odaklanmanın günlük dağınıklığı nasıl azalttığını basit bir dille gösterir.",
         "gettingthingsdone": "Az sayıdaki önceliği somut bir sisteme dönüştürür; açık işleri zihnin dışında güvenilir bir yerde toplayıp bir sonraki eylemi netleştirme alışkanlığı kurar.",
         "atomichabits": "Sistemi tek seferlik bir düzenlemeden sürdürülebilir bir alışkanlığa dönüştürür; çevre ve tekrar tasarımıyla küçük davranışları kalıcı hale getirir.",
@@ -551,7 +631,7 @@
         "universalprinciplesofdesign": "Tek kitaptaki sezgileri, görsel algı ve bilişe dayanan çok sayıda tasarım ilkesiyle genelleştirir; kısa referanslarla tasarım kararlarını gerekçelendirmeyi öğretir.",
         "fourstepstotheepiphany": "Odağı nesne tasarımından girişim kurmaya kaydırır; müşteri geliştirme sürecini kurar, Yalın Startup'ın kaynak çerçevesi olarak varsayımları sahada test etmeyi öğretir.",
         "newbusinessroadtest": "Müşteri geliştirmeyi genişletir; bir girişim fikrinin pazarını, sektörünü ve ekibini birlikte tartıp harekete geçmeden önce kritik belirsizlikleri belirlemeyi sağlar.",
-        "rework": "Alışılmış girişim kabullerini sorgular; büyük planlar yerine küçük, sade ve hızlı test edilen bir çalışma düzeninin sana uyup uymadığını sınamayı önerir.",
+        "rework": "Alışılmış girişim kabullerini sorgular ve büyük planlar yerine küçük, sade ve hızlı test edilen bir çalışma düzeninin size uyup uymadığını sınamayı önerir.",
         "mythsofinnovation": "Bir adım geri çekilip yenilik hakkındaki popüler anlatıları sorgular; ani buluş anı gibi mitlerin gerçek süreci nasıl gizlediğini gösterir.",
         "artofinnovation": "Mitleri somut bir yöntemle karşılar; IDEO'nun kullanıcıyı doğrudan gözlemleme ve hızlı prototipleme pratiğini adım adım anlatır.",
         "creativityinc": "Bireysel yöntemi kurum kültürüne taşır; Pixar'ın başarısızlık korkusunu yönetip açık sözlülüğü koruyan yapılarını anlatır.",
@@ -669,7 +749,7 @@
         "reimaginingcapitalism"
       ],
       "reasons": {
-        "justicewhatstherightthingtodo": "Fayda, ödev ve adalet gibi temel etik çerçeveleri gündelik örneklerle tanıtır; rotadaki vakaları hangi ölçütle değerlendireceğini baştan kurar.",
+        "justicewhatstherightthingtodo": "Fayda, ödev ve adalet gibi temel etik çerçeveleri gündelik örneklerle tanıtır ve rotadaki vakaları hangi ölçütle değerlendireceğinizi baştan kurar.",
         "whatmoneycantbuy": "Aynı yazardan devam eder; adalet çerçevesini pazarların nerede durması gerektiği sorusuna taşıyıp parayla satın alınamayacak şeyleri tartışır.",
         "leanin": "Tartışmayı kurum içine indirir; kadınların liderlik önündeki engellerini bireysel çabayla yapısal sorunlar arasında tartarak kişisel sorumluluk eksenini açar.",
         "higherground": "Bireysel düzeyden şirket stratejisine geçer; kutuplaşmış bir ortamda işletmelerin etik duruşu nasıl uygulanabilir bir stratejiye dönüşebileceğini ele alır.",
@@ -715,7 +795,7 @@
     {
       "category": "literature",
       "heading": "Edebiyat okumasını derinleştirmek için",
-      "goal": "Anlatıcının bakış açısını, karakterlerin çelişkilerini ve dilin etkisini izlemek; kendi yorumunu metindeki ayrıntılarla desteklemek.",
+      "goal": "Anlatıcının bakış açısını, karakterlerin çelişkilerini ve dilin etkisini izlemek ve kendi yorumunuzu metindeki ayrıntılarla desteklemek.",
       "books": [
         "шинель",
         "нос",
@@ -731,24 +811,24 @@
         "братьякарамазовы"
       ],
       "reasons": {
-        "шинель": "Kısa ve yoğun bir anlatıyla Rus öykücülüğünün anlatıcı ve toplum eleştirisi geleneğine giriş yapar; okumaya buradan başla.",
+        "шинель": "Kısa ve yoğun bir anlatıyla Rus öykücülüğünün anlatıcı ve toplum eleştirisi geleneğine giriş yapar. Okumaya buradan başlayın.",
         "нос": "Aynı yazarın grotesk kaydına geçer; ironik ve güvenilmez bir anlatıcının anlamı nasıl şekillendirdiğini fark etmeyi derinleştirir.",
         "капитанскаядочка": "Kısa öyküden ilk tam anlatıya geçişi sağlar; kişisel çatışmayı tarihsel olaylarla birlikte izlemeyi öğretir.",
-        "отцыидети": "Kuşak çatışmasını ve nihilist genç tipini kurar; sıradaki Dostoyevski romanlarının bu tipe verdiği edebî cevapları fark etmeni sağlar.",
+        "отцыидети": "Kuşak çatışmasını ve nihilist genç tipini kurar. Sıradaki Dostoyevski romanlarının bu tipe verdiği edebî cevapları fark etmenizi sağlar.",
         "запискиизподполья": "Güvenilmez bir anlatıcıyı ilk elden dener; kendi davranışını açıklayan bir sesin ne kadar inandırıcı olduğunu sorgulatır.",
         "чемлюдиживы": "Tolstoy'un doğrudan ahlaki anlatımına geçer; kısa öykülerle Dostoyevski'nin belirsizliğine karşı bir karşılaştırma sunar.",
         "смертьиванаильича": "Kısa öykülerden sonra yeniden yoğun bir anlatıya geçer; ölümle yüzleşen tek bir karakter üzerinden daha derin bir psikolojik izlek açar.",
-        "преступлениеинаказание": "Şimdiye kadar çalıştığın anlatıcı ve karakter çözümleme becerilerini uzun soluklu, gerilimli bir romana taşır.",
+        "преступлениеинаказание": "Şimdiye kadar çalıştığınız anlatıcı ve karakter çözümleme becerilerini uzun soluklu, gerilimli bir romana taşır.",
         "идиот": "Başka bir tam boy Dostoyevski romanına geçer; iyiliğin ve dürüstlüğün toplumsal çıkarla nasıl çatıştığını sınar.",
-        "lecturesonrussianliterature": "Okumaya ara verip geri döner; Nabokov'un dersleri biçim, ayrıntı ve anlatım üzerinden buraya kadar okuduklarını yeniden yorumlaman için bir sözlük verir.",
-        "аннакаренина": "Bu eleştirel bakışı Tolstoy'un en katmanlı romanına uygular; arzu, aile ve toplumsal yargıyı birden çok karakterin gözünden izlersin.",
-        "братьякарамазовы": "Rotayı en zorlu kitapla kapatır; inanç, özgürlük ve sorumluluk üzerine farklı seslerin tartıştığı çok katmanlı bir roman okursun."
+        "lecturesonrussianliterature": "Okumaya ara verip geri döner. Nabokov'un dersleri biçim, ayrıntı ve anlatım üzerinden buraya kadar okuduklarınızı yeniden yorumlamanız için bir sözlük verir.",
+        "аннакаренина": "Bu eleştirel bakışı Tolstoy'un en katmanlı romanına uygular. Arzu, aile ve toplumsal yargıyı birden çok karakterin gözünden izlersiniz.",
+        "братьякарамазовы": "Rotayı en zorlu kitapla kapatır. İnanç, özgürlük ve sorumluluk üzerine farklı seslerin tartıştığı çok katmanlı bir roman okursunuz."
       }
     },
     {
       "category": "philosophy",
       "heading": "Felsefi düşünmeyi geliştirmek için",
-      "goal": "Bir görüşün savını, gerekçesini ve itirazlarını ayırmak; gündelik kabullerini sorgulamak.",
+      "goal": "Bir görüşün savını, gerekçesini ve itirazlarını ayırmak ve gündelik kabullerinizi sorgulamak.",
       "books": [
         "dusunmeninalfabesi",
         "littlehistoryofphilosophy",
@@ -769,10 +849,10 @@
         "historyofwesternphilosophy": "Batı felsefesinin uzun soluklu tartışmalarını çok daha kapsamlı bir başvuru çerçevesinde ele alarak Felsefenin Kısa Tarihi'nde tanışılan düşünürleri derinleştirir.",
         "justicewhatstherightthingtodo": "Adalet üzerine başlıca yaklaşımları somut örneklerle karşılaştırarak bir savı, gerekçesini ve itirazlarını ayırma pratiğini gerçek tartışmalar üzerinden yaptırır.",
         "whatmoneycantbuy": "Aynı yazarın adalet çerçevesini piyasaların ahlaki sınırlarına taşıyarak neyin satılabilir olması gerektiğine dair itirazları aynı yöntemle sürdürür.",
-        "ilprincipe": "Siyasal iktidarın korunması üzerine tarihsel bir metni eleştirel okumayı ister; adalet tartışmalarında kazanılan ayırma becerisini yazarın gözlemleriyle kendi ahlaki ölçütlerin arasında sınar.",
+        "ilprincipe": "Siyasal iktidarın korunması üzerine tarihsel bir metni eleştirel okumayı ister. Adalet tartışmalarında kazanılan ayırma becerisini yazarın gözlemleriyle kendi ahlaki ölçütleriniz arasında sınar.",
         "enchiridion": "Kontrol alanı ve yargı disiplini üzerine kısa bir Stoacı giriş sunarak Prens'teki siyasi metinden gündelik pratik felsefeye geçişi kolaylaştırır.",
         "discourses": "Stoacı uygulamanın öğretici çerçevesini El Kitabı'ndaki kısa girişin ötesine taşıyarak aynı ilkelerin gerekçelerini daha ayrıntılı biçimde tartışır.",
-        "meditations": "Kontrol edebildiğin davranışlarla dış koşulları ayırmayı, yargıların ve gündelik tutumların üzerine düşünmeyi; Söylevler'de kurulan öğretici çerçevenin kişisel günlük pratiğe dönüşmüş halini gösterir.",
+        "meditations": "Kontrol edebildiğiniz davranışlarla dış koşulları ayırmayı, yargılarınız ve gündelik tutumlarınız üzerine düşünmeyi ve Söylevler'de kurulan öğretici çerçevenin kişisel günlük pratiğe dönüşmüş halini gösterir.",
         "epistulaemoralesadlucilium": "Stoacı etiği gündelik sorunlar üzerinden pedagojik biçimde işleyerek Kendime Düşünceler'deki kişisel notları, mektup formunda başka bir öğretmenin sesiyle sürdürür.",
         "obstacleistheway": "Engelleri yeniden yorumlama fikrini Stoacı örnekler üzerinden inceleyerek üç antik yazarın çerçevesini güncel, gündelik zorluklara uygulamayı gösterir.",
         "dialektikderaufklarung": "Aydınlanma aklının kendisini nasıl bir tahakküm biçimine dönüştürebileceğini sorgulayarak rotanın en soyut ve en özgün eleştirel tartışmasıyla kapanışı yapar."
@@ -795,16 +875,16 @@
         "durdurulamayaninsanlikdunyaninhakimiyetininasilelegecirdik"
       ],
       "reasons": {
-        "ayipaddington": "Kısa, bölümlü ve mizahi bir anlatıyla anlatı takibine kolay bir başlangıç yapmak; günlük aksiliklerin sonuçlarını çocukla konuşmak için oku.",
-        "abartmatozu": "Hafif mizahtan sonra, ölçüyü kaçırmanın gündelik sonuçlarını özgün bir Türkçe anlatıyla konuşmak; abartının gerçek yaşamla ilişkisini birlikte tartışmak için oku.",
-        "matilda": "Mizahi bir anlatıdan, haksızlığa karşı duran ve merakıyla öne çıkan bir çocuk kahramana geçmek; okuma sevgisini ve adalet duygusunu birlikte konuşmak için oku.",
-        "charlienincikolatafabrikasi": "Aynı yazardan farklı çocuk karakterlerin seçimlerini ve ödüllerini karşılaştırarak doğru davranışın ne olduğunu tartışmayı derinleştirmek için oku.",
-        "kucukprens": "Somut karakterlerden, dostluk ve sorumluluğu daha soyut ve şiirsel bir anlatıyla ele almaya geçmek; yetişkinlerin değer yargılarını sorgulamak için oku.",
-        "charlotteunsevgiagi": "Dostluk ve sorumluluk temasını, kayıpla yüzleşmeyi de içeren daha duygusal bir anlatıyla derinleştirmek; karakterlerin birbirine nasıl yardım ettiğini konuşmak için oku.",
-        "ronjarovardotter": "Dostluktan, bağımsızlaşma ve aileden devralınan çatışmaları sorgulamaya geçmek; karakterin kendi seçimlerini ailesine rağmen savunmasını konuşmak için oku.",
-        "taleofdespereaux": "Tek kahramanlı anlatılardan, birden fazla karakterin bakışını taşıyan bir kurguya geçmek; cesaret, dışlanma ve bağışlamayı farklı gözlerden konuşmak için oku.",
-        "kucukkarabalik": "Çok katmanlı bir kurgudan, özgürlük arayışını simgesel ve açık uçlu bir masalla ele almaya geçmek; hikayenin sonunu birlikte yorumlamak için oku.",
-        "durdurulamayaninsanlikdunyaninhakimiyetininasilelegecirdik": "Kurgudan, insanlığın tarihini ele alan bir bilgi kitabına geçerek merakı anlatı dışına da taşımak; büyük ölçekli nedenlerin sonuçlarını çocukla konuşmak için oku."
+        "ayipaddington": "Kısa, bölümlü ve mizahi bir anlatıyla anlatı takibine kolay bir başlangıç yapmak ve günlük aksiliklerin sonuçlarını çocukla konuşmak için okuyun.",
+        "abartmatozu": "Hafif mizahtan sonra, ölçüyü kaçırmanın gündelik sonuçlarını özgün bir Türkçe anlatıyla konuşmak ve abartının gerçek yaşamla ilişkisini birlikte tartışmak için okuyun.",
+        "matilda": "Mizahi bir anlatıdan, haksızlığa karşı duran ve merakıyla öne çıkan bir çocuk kahramana geçmek ve okuma sevgisini ve adalet duygusunu birlikte konuşmak için okuyun.",
+        "charlienincikolatafabrikasi": "Aynı yazardan farklı çocuk karakterlerin seçimlerini ve ödüllerini karşılaştırarak doğru davranışın ne olduğunu tartışmayı derinleştirmek için okuyun.",
+        "kucukprens": "Somut karakterlerden, dostluk ve sorumluluğu daha soyut ve şiirsel bir anlatıyla ele almaya geçmek ve yetişkinlerin değer yargılarını sorgulamak için okuyun.",
+        "charlotteunsevgiagi": "Dostluk ve sorumluluk temasını, kayıpla yüzleşmeyi de içeren daha duygusal bir anlatıyla derinleştirmek ve karakterlerin birbirine nasıl yardım ettiğini konuşmak için okuyun.",
+        "ronjarovardotter": "Dostluktan, bağımsızlaşma ve aileden devralınan çatışmaları sorgulamaya geçmek ve karakterin kendi seçimlerini ailesine rağmen savunmasını konuşmak için okuyun.",
+        "taleofdespereaux": "Tek kahramanlı anlatılardan, birden fazla karakterin bakışını taşıyan bir kurguya geçmek ve cesaret, dışlanma ve bağışlamayı farklı gözlerden konuşmak için okuyun.",
+        "kucukkarabalik": "Çok katmanlı bir kurgudan, özgürlük arayışını simgesel ve açık uçlu bir masalla ele almaya geçmek ve hikayenin sonunu birlikte yorumlamak için okuyun.",
+        "durdurulamayaninsanlikdunyaninhakimiyetininasilelegecirdik": "Kurgudan, insanlığın tarihini ele alan bir bilgi kitabına geçerek merakı anlatı dışına da taşımak ve büyük ölçekli nedenlerin sonuçlarını çocukla konuşmak için okuyun."
       }
     },
     {
@@ -846,17 +926,17 @@
       "before": [
         {
           "id": "personalmbamastertheartofbusiness",
-          "reason": "İşletme kavramlarına yeniysen değer, maliyet ve rekabet dilini önce kurman, Rumelt’in örneklerini izlemeyi kolaylaştırır."
+          "reason": "İşletme kavramlarına yeniyseniz değer, maliyet ve rekabet dilini önce kurmanız, Rumelt’in örneklerini izlemeyi kolaylaştırır."
         }
       ],
       "after": [
         {
           "id": "competitivestrategy",
-          "reason": "Rumelt’in teşhis yaklaşımını sektörün beş rekabet gücünü çözümleyerek derinleştirebilirsin."
+          "reason": "Rumelt’in teşhis yaklaşımını sektörün beş rekabet gücünü çözümleyerek derinleştirebilirsiniz."
         },
         {
           "id": "playingtowin",
-          "reason": "Teşhisten sonra nerede oynayacağın ve nasıl kazanacağın gibi birbirini destekleyen seçimleri çalışabilirsin."
+          "reason": "Teşhisten sonra nerede oynayacağınız ve nasıl kazanacağınız gibi birbirini destekleyen seçimleri çalışabilirsiniz."
         }
       ]
     },
@@ -864,17 +944,17 @@
       "before": [
         {
           "id": "goodstrategybadstrategy",
-          "reason": "Hedefle strateji arasındaki farkı netleştirmek, seçim dizisinin hangi sorunu çözmesi gerektiğini anlamanı kolaylaştırır."
+          "reason": "Hedefle strateji arasındaki farkı netleştirmek, seçim dizisinin hangi sorunu çözmesi gerektiğini anlamanızı kolaylaştırır."
         }
       ],
       "after": [
         {
           "id": "competitiveadvantage",
-          "reason": "Seçtiğin stratejiyi değer zincirindeki faaliyetlere ve maliyetlere bağlamana yardımcı olur."
+          "reason": "Seçtiğiniz stratejiyi değer zincirindeki faaliyetlere ve maliyetlere bağlamanıza yardımcı olur."
         },
         {
           "id": "blueoceanstrategy",
-          "reason": "Mevcut pazarda kazanma tercihlerinin yanına yeni talep yaratma yaklaşımını koyarak seçeneklerini karşılaştırabilirsin."
+          "reason": "Mevcut pazarda kazanma tercihlerinizin yanına yeni talep yaratma yaklaşımını koyarak seçeneklerinizi karşılaştırabilirsiniz."
         }
       ]
     },
@@ -888,11 +968,11 @@
       "after": [
         {
           "id": "competitiveadvantage",
-          "reason": "Sektör düzeyinden şirket içindeki faaliyetlere geçerek değer zincirini çalışabilirsin."
+          "reason": "Sektör düzeyinden şirket içindeki faaliyetlere geçerek değer zincirini çalışabilirsiniz."
         },
         {
           "id": "blueoceanstrategy",
-          "reason": "Mevcut sektör içindeki konumlanmayı, rekabet alanını yeniden tanımlama fikriyle karşılaştırabilirsin."
+          "reason": "Mevcut sektör içindeki konumlanmayı, rekabet alanını yeniden tanımlama fikriyle karşılaştırabilirsiniz."
         }
       ]
     },
@@ -906,7 +986,7 @@
       "after": [
         {
           "id": "strategymaps",
-          "reason": "Faaliyetlerden doğan üstünlüğü hedefler ve ölçümler arasındaki ilişkilere taşıyabilirsin."
+          "reason": "Faaliyetlerden doğan üstünlüğü hedefler ve ölçümler arasındaki ilişkilere taşıyabilirsiniz."
         }
       ]
     },
@@ -914,13 +994,13 @@
       "before": [
         {
           "id": "competitivestrategy",
-          "reason": "Mevcut sektör rekabetini anlamak, yeni talep alanı yaratma yaklaşımının hangi varsayımları değiştirdiğini görmeni sağlar."
+          "reason": "Mevcut sektör rekabetini anlamak, yeni talep alanı yaratma yaklaşımının hangi varsayımları değiştirdiğini görmenizi sağlar."
         }
       ],
       "after": [
         {
           "id": "leanstartup",
-          "reason": "Yeni değer önerisi fikrini müşteriyle sınanabilen küçük deneylere dönüştürme yaklaşımını çalışabilirsin."
+          "reason": "Yeni değer önerisi fikrini müşteriyle sınanabilen küçük deneylere dönüştürme yaklaşımını çalışabilirsiniz."
         }
       ]
     },
@@ -934,7 +1014,7 @@
       "after": [
         {
           "id": "innovatorssolution",
-          "reason": "Sorunun açıklamasından, yeni büyüme alanlarını oluşturma ve yönetme sorularına geçebilirsin."
+          "reason": "Sorunun açıklamasından, yeni büyüme alanlarını oluşturma ve yönetme sorularına geçebilirsiniz."
         }
       ]
     },
@@ -948,7 +1028,7 @@
       "after": [
         {
           "id": "seeingwhatsnext",
-          "reason": "Büyüme çerçevesini sektörlerin değişimini okuma ve olası gelişmeleri tartışma yönünde genişletebilirsin."
+          "reason": "Büyüme çerçevesini sektörlerin değişimini okuma ve olası gelişmeleri tartışma yönünde genişletebilirsiniz."
         }
       ]
     },
@@ -962,11 +1042,11 @@
       "after": [
         {
           "id": "fifthdiscipline",
-          "reason": "Sistem düşüncesini örgütsel öğrenme, ortak vizyon ve ekip alışkanlıklarına taşıyabilirsin."
+          "reason": "Sistem düşüncesini örgütsel öğrenme, ortak vizyon ve ekip alışkanlıklarına taşıyabilirsiniz."
         },
         {
           "id": "outofthecrisis",
-          "reason": "Sistem bakışını kalite, ölçüm ve yönetim sorumluluğu üzerinden derinleştirebilirsin."
+          "reason": "Sistem bakışını kalite, ölçüm ve yönetim sorumluluğu üzerinden derinleştirebilirsiniz."
         }
       ]
     },
@@ -975,11 +1055,11 @@
       "after": [
         {
           "id": "thinkinginsystems",
-          "reason": "Romanda gördüğün akış ve kısıtları daha genel geri bildirim, birikim ve gecikme kavramlarına bağlayabilirsin."
+          "reason": "Romanda gördüğünüz akış ve kısıtları daha genel geri bildirim, birikim ve gecikme kavramlarına bağlayabilirsiniz."
         },
         {
           "id": "toyotaproductionsystem",
-          "reason": "Darboğazlara odaklanmanın yanına israfı azaltma ve akışı düzenleme yaklaşımını koyabilirsin."
+          "reason": "Darboğazlara odaklanmanın yanına israfı azaltma ve akışı düzenleme yaklaşımını koyabilirsiniz."
         }
       ]
     },
@@ -997,7 +1077,7 @@
       "after": [
         {
           "id": "highoutputmanagement",
-          "reason": "Ekip döngülerini yöneticinin geri bildirim, eğitim ve karar verme sorumluluğuyla tamamlayabilirsin."
+          "reason": "Ekip döngülerini yöneticinin geri bildirim, eğitim ve karar verme sorumluluğuyla tamamlayabilirsiniz."
         }
       ]
     },
@@ -1011,11 +1091,11 @@
       "after": [
         {
           "id": "leanthinking",
-          "reason": "Üretim sistemindeki ilkelerin farklı değer akışlarına nasıl taşındığını karşılaştırabilirsin."
+          "reason": "Üretim sistemindeki ilkelerin farklı değer akışlarına nasıl taşındığını karşılaştırabilirsiniz."
         },
         {
           "id": "workplacemanagement",
-          "reason": "İlkeleri günlük gözlem ve iş yerindeki yönetim sorularıyla birlikte çalışabilirsin."
+          "reason": "İlkeleri günlük gözlem ve iş yerindeki yönetim sorularıyla birlikte çalışabilirsiniz."
         }
       ]
     },
@@ -1024,7 +1104,7 @@
       "after": [
         {
           "id": "gettingtoyes",
-          "reason": "İhtiyaçları ifade etme becerisini çıkar temelli müzakere ve ortak seçenek üretmeyle tamamlayabilirsin."
+          "reason": "İhtiyaçları ifade etme becerisini çıkar temelli müzakere ve ortak seçenek üretmeyle tamamlayabilirsiniz."
         }
       ]
     },
@@ -1033,11 +1113,11 @@
       "after": [
         {
           "id": "haloeffect",
-          "reason": "Yargı yanılgılarını şirket başarısı üzerine anlatılan hikâyeleri incelerken kullanabilirsin."
+          "reason": "Yargı yanılgılarını şirket başarısı üzerine anlatılan hikâyeleri incelerken kullanabilirsiniz."
         },
         {
           "id": "superforecasting",
-          "reason": "Yanılgıları fark etmenin ardından tahminlerini ölçme ve güncelleme pratiğine geçebilirsin."
+          "reason": "Yanılgıları fark etmenin ardından tahminlerinizi ölçme ve güncelleme pratiğine geçebilirsiniz."
         }
       ]
     },
@@ -1051,7 +1131,7 @@
       "after": [
         {
           "id": "братьякарамазовы",
-          "reason": "Vicdan ve sorumluluk sorularını inanç, aile ve birden fazla karakterin karşıt görüşleri üzerinden genişletebilirsin."
+          "reason": "Vicdan ve sorumluluk sorularını inanç, aile ve birden fazla karakterin karşıt görüşleri üzerinden genişletebilirsiniz."
         }
       ]
     },
@@ -1065,7 +1145,7 @@
       "after": [
         {
           "id": "аннакаренина",
-          "reason": "Aile, toplumsal yargı ve ahlaki sorumluluk sorunlarını farklı bir romancının anlatımıyla karşılaştırabilirsin."
+          "reason": "Aile, toplumsal yargı ve ahlaki sorumluluk sorunlarını farklı bir romancının anlatımıyla karşılaştırabilirsiniz."
         }
       ]
     },
@@ -1079,7 +1159,7 @@
       "after": [
         {
           "id": "coopetition",
-          "reason": "Stratejik etkileşimi işletmeler arasındaki değer yaratma ve paylaşma ilişkilerine taşıyabilirsin."
+          "reason": "Stratejik etkileşimi işletmeler arasındaki değer yaratma ve paylaşma ilişkilerine taşıyabilirsiniz."
         }
       ]
     },
@@ -1093,7 +1173,7 @@
       "after": [
         {
           "id": "strategytheindirectapproach",
-          "reason": "Clausewitz’in çerçevesini daha sonraki dolaylı yaklaşım yorumuyla karşılaştırabilirsin."
+          "reason": "Clausewitz’in çerçevesini daha sonraki dolaylı yaklaşım yorumuyla karşılaştırabilirsiniz."
         }
       ]
     },
@@ -1102,7 +1182,7 @@
       "after": [
         {
           "id": "aguidetothegoodlife",
-          "reason": "Birincil metindeki düşünceleri modern bir Stoacılık yorumuyla karşılaştırabilir, yorumun eklediği varsayımları ayırabilirsin."
+          "reason": "Birincil metindeki düşünceleri modern bir Stoacılık yorumuyla karşılaştırabilir, yorumun eklediği varsayımları ayırabilirsiniz."
         }
       ]
     }
@@ -1628,6 +1708,486 @@
       {
         "label": "Kitap tanıtımı · Open Library",
         "url": "https://openlibrary.org/works/OL1827730W"
+      }
+    ],
+    "oneminutemanager": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_One_Minute_Manager"
+      }
+    ],
+    "onwritingwell": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_Zinsser"
+      }
+    ],
+    "org": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2013/longlist/the-org-by-ray-fisman-and-tim-sullivan/"
+      }
+    ],
+    "outofcontrol": [
+      {
+        "label": "Kitap tanıtımı · Yazarın sitesi",
+        "url": "https://kk.org/books/out-of-control"
+      }
+    ],
+    "partnershipcharter": [
+      {
+        "label": "Kitap tanıtımı · Porchlight Books",
+        "url": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/partnership-charter-david-gage-9780738208985"
+      }
+    ],
+    "paywithoutperformance": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pay_Without_Performance"
+      }
+    ],
+    "pitchanything": [
+      {
+        "label": "Kitap tanıtımı · The Personal MBA",
+        "url": "https://personalmba.com/review/pitch-anything/"
+      }
+    ],
+    "powerfailure": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2022/longlist/power-failure-by-william-d-cohan/"
+      }
+    ],
+    "powerstolead": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2008/longlist/the-powers-to-lead-by-joseph-nye/"
+      }
+    ],
+    "presentationzen": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://www.informit.com/store/presentation-zen-simple-ideas-on-presentation-design-9780321525765"
+      }
+    ],
+    "psychologyofselling": [
+      {
+        "label": "Kitap tanıtımı · Kitapyurdu",
+        "url": "https://www.kitapyurdu.com/kitap/satisin-psikolojisi/459476.html"
+      }
+    ],
+    "purpose": [
+      {
+        "label": "Kitap tanıtımı · Yazarın sitesi",
+        "url": "https://nikos.com/purpose/"
+      }
+    ],
+    "questionsofcharacter": [
+      {
+        "label": "Kitap tanıtımı · Porchlight Books",
+        "url": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/questions-of-character-joseph-l-badaracco-9781591399681"
+      }
+    ],
+    "radicalleap": [
+      {
+        "label": "Kitap tanıtımı · Porchlight Books",
+        "url": "https://www.porchlightbooks.com/products/radical-leap-steve-farber-9780989300216"
+      }
+    ],
+    "reengineeringthecorporation": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL3254793W"
+      }
+    ],
+    "reimagine": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2634078W"
+      }
+    ],
+    "remoteworkrevolution": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2021/longlist/remote-work-revolution-by-tsedal-neeley/"
+      }
+    ],
+    "resultswithoutauthority": [
+      {
+        "label": "Kitap tanıtımı · The Personal MBA",
+        "url": "https://personalmba.com/review/results-without-authority/"
+      }
+    ],
+    "rightkindofwrong": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2023/winner/right-kind-of-wrong-by-amy-edmondson/"
+      }
+    ],
+    "riseofthecreativeclass": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Creative_class"
+      }
+    ],
+    "samwalton": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL4291646W"
+      }
+    ],
+    "secretsofconsulting": [
+      {
+        "label": "Kitap tanıtımı · The Personal MBA",
+        "url": "https://personalmba.com/review/secrets-of-consulting/"
+      }
+    ],
+    "showmethenumbers": [
+      {
+        "label": "Kitap tanıtımı · The Personal MBA",
+        "url": "https://personalmba.com/review/show-me-the-numbers/"
+      }
+    ],
+    "simplicitysurvivalhandbook": [
+      {
+        "label": "Kitap tanıtımı · The Personal MBA",
+        "url": "https://personalmba.com/review/simplicity-survival-handbook/"
+      }
+    ],
+    "sixsigmaway": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL5814212W"
+      }
+    ],
+    "sixthinkinghats": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Six_Thinking_Hats"
+      }
+    ],
+    "smallgiants": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL5849534W"
+      }
+    ],
+    "storyfactor": [
+      {
+        "label": "Kitap tanıtımı · getAbstract",
+        "url": "https://www.getabstract.com/en/summary/6082"
+      }
+    ],
+    "streetwise": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2026/longlist/streetwise-by-lloyd-blankfein/"
+      }
+    ],
+    "strengthsfinder20": [
+      {
+        "label": "Kitap tanıtımı · Authentic Happiness",
+        "url": "https://www.authentichappiness.sas.upenn.edu/resources/strengthsfinder-20"
+      }
+    ],
+    "sumantraghoshalonmanagement": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2005/longlist/sumantra-ghoshal-on-management-by-sumantra-ghoshal/"
+      }
+    ],
+    "supercorp": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2009/longlist/supercorp-by-rosabeth-moss-kanter/"
+      }
+    ],
+    "swimwiththesharkswithoutbeingeatenalive": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL1982437W"
+      }
+    ],
+    "talent": [
+      {
+        "label": "Kitap tanıtımı · Financial Times",
+        "url": "https://ig.ft.com/sites/business-book-award/books/2022/longlist/talent-by-daniel-gross-and-tyler-cowen/"
+      }
+    ],
+    "talk": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL42403354W"
+      }
+    ],
+    "teamhandbook": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2754040W"
+      }
+    ],
+    "thrivingonchaos": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2634086W"
+      }
+    ],
+    "toengineerishuman": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL112186W"
+      }
+    ],
+    "tomorrowsorganization": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2734007W"
+      }
+    ],
+    "totalleadership": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL4873219W"
+      }
+    ],
+    "toughcalls": [
+      {
+        "label": "Kitap tanıtımı · Publishers Weekly",
+        "url": "https://publishersweekly.com/978-0-8144-7243-9"
+      }
+    ],
+    "tribes": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2329241W"
+      }
+    ],
+    "ultimatesalesmachine": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL9176664W"
+      }
+    ],
+    "uncharted": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Margaret_Heffernan"
+      }
+    ],
+    "unfinishedbusiness": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL19666461W"
+      }
+    ],
+    "unwrittenlawsofbusiness": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://profilebooks.com/work/the-unwritten-laws-of-business/"
+      }
+    ],
+    "uptheorganization": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Up_the_Organization"
+      }
+    ],
+    "valuebasedfees": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL478131W"
+      }
+    ],
+    "wayofthewarriorthewayofthesamuraitheartofwarthebookoffiverings": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings"
+      }
+    ],
+    "whatgotyouherewontgetyouthere": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL15172684W"
+      }
+    ],
+    "whattheceowantsyoutoknow": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL1867066W"
+      }
+    ],
+    "whattheyteachyouatharvardbusinessschool": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL15181586W"
+      }
+    ],
+    "whatworks-hamishmcrae": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL16170123W"
+      }
+    ],
+    "whatworks-irisbohnet": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL20022705W"
+      }
+    ],
+    "whyshouldanyonebeledbyyou": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL1895599W"
+      }
+    ],
+    "winningnowwinninglater": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://www.harpercollinsleadership.com/9781599510217/winning-now-winning-later/"
+      }
+    ],
+    "wisdomofcrowds": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds"
+      }
+    ],
+    "अरथशसतरarthasastra": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthashastra"
+      }
+    ],
+    "独行道dokkodothewayofwalkingalone": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dokk%C5%8Dd%C5%8D"
+      }
+    ],
+    "葉隠hagakure": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hagakure"
+      }
+    ],
+    "22immutablelawsofmarketing": [
+      {
+        "label": "Kitap tanıtımı · Goodreads",
+        "url": "https://www.goodreads.com/book/show/93733"
+      }
+    ],
+    "7powersthefoundationsofbusinessstrategy": [
+      {
+        "label": "Kitap tanıtımı · Kitabın sitesi",
+        "url": "https://7powers.com/synopsis/"
+      }
+    ],
+    "8020principle": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2722133W"
+      }
+    ],
+    "abundance-ezrakleinderekthompson": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abundance_(Klein_and_Thompson_book)"
+      }
+    ],
+    "abundance-peterdiamandisstevenkotler": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abundance:_The_Future_Is_Better_Than_You_Think"
+      }
+    ],
+    "accidentalgenius": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://bkconnection.com/products/9781605096513_accidental-genius"
+      }
+    ],
+    "adaptivemarkets": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL20054738W"
+      }
+    ],
+    "ageofsurveillancecapitalism": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Age_of_Surveillance_Capitalism"
+      }
+    ],
+    "alchemists": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL17667243W"
+      }
+    ],
+    "algorithm": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL37578600W"
+      }
+    ],
+    "alibaba": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL20023885W"
+      }
+    ],
+    "allmarketersareliars": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL2329244W"
+      }
+    ],
+    "anewbrandworld": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL7988040W"
+      }
+    ],
+    "animalspirits": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Animal_Spirits_(book)"
+      }
+    ],
+    "aristocracyoftalent": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://www.penguin.co.uk/books/313113/the-aristocracy-of-talent-by-wooldridge-adrian/9780141990378"
+      }
+    ],
+    "artofchoosing": [
+      {
+        "label": "Kitap tanıtımı · Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Art_of_Choosing"
+      }
+    ],
+    "artofinnovation": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL262684W"
+      }
+    ],
+    "artofpossibility": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL15841554W"
+      }
+    ],
+    "artofthestart20": [
+      {
+        "label": "Kitap tanıtımı · Open Library",
+        "url": "https://openlibrary.org/works/OL20001839W"
+      }
+    ],
+    "ashottosavetheworld": [
+      {
+        "label": "Kitap tanıtımı · Yayınevi",
+        "url": "https://www.penguinrandomhouse.com/books/678673/a-shot-to-save-the-world-by-gregory-zuckerman/"
       }
     ]
   }

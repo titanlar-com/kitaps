@@ -1421,6 +1421,285 @@
     ],
     "verdict": "rewritten"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "tippingpoint",
+   "then": "madetostick",
+   "why": "Kıvılcım Anı, fikirlerin yayılmasında “yapışkanlık” etkenini ortaya atar. Bu kitap, bir fikri akılda kalıcı yapan altı ilkeyi sayar.",
+   "next": "İşte Bu Fikir Tutar!, Gladwell'in “yapışkanlık” etkenini ayrıntılı açar. Heath kardeşler akılda kalan fikirlerin ortak özelliklerini gösterir.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Made_to_Stick",
+     "https://content.time.com/time/magazine/article/0,9171,1552029,00.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.csmonitor.com/2007/0123/p15s02-bogn.html",
+     "https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/9781400064281/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "highoutputmanagement",
+   "then": "hardthingabouthardthings",
+   "why": "Horowitz bu kitapta Grove'un Yüksek Çıktılı Yönetim kitabını kaynak gösterir. Kitap zor dönemde şirket yönetmeyi anlatır.",
+   "next": "Horowitz, kendi kitabında Grove'un bu kitabını kaynak gösterir. The Hard Thing About Hard Things, krizdeki bir şirketin yönetimini anlatır.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://a16z.com/2015/11/13/high-output-management/",
+     "https://tim.blog/?p=47090",
+     "https://a16z.com/peacetime-ceo-wartime-ceo/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://wiki.opensourceecology.org/wiki/Thtaht",
+     "https://techcrunch.com/2014/03/03/the-hard-thing-about-hard-things-ben-horowitzs-honest-and-real-take-on-entrepreneurship/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "powerofhabit",
+   "then": "atomichabits",
+   "why": "Alışkanlıkların Gücü, işaret, rutin ve ödülden oluşan alışkanlık döngüsünü anlatır. Atomik Alışkanlıklar bu döngüye “istek” adımını ekler.",
+   "next": "Duhigg'in üç adımlı döngüsü Atomik Alışkanlıklar'da dört adıma çıkar. Clear her adım için bir davranış kuralı önerir.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Power_of_Habit",
+     "https://www.litcharts.com/lit/atomic-habits/chapter-3"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jamesclear.com/three-steps-habit-change"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "longtail",
+   "then": "free",
+   "why": "Anderson, The Long Tail'den sonra bu kitabı yazdı. Bedava, dijital ürünlerin fiyatının sıfıra doğru indiğini anlatır.",
+   "next": "Anderson'ın sonraki kitabı Bedava, dijital ekonomiyi anlatmayı sürdürür. Kitap dijital ürünlerin neden bedava verildiğini inceler.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.wikiwand.com/en/articles/Free_(Anderson_book)",
+     "https://www.publishersweekly.com/article/402818-Rip_My_Book_Please.php"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.newyorker.com/magazine/2009/07/06/priced-to-sell"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "sourcesofpower",
+   "then": "powerofintuition",
+   "why": "Sources of Power, uzmanların baskı altında tanıma yoluyla karar verdiğini gösterir. The Power of Intuition bu sezgiyi işte geliştirilebilir bir beceri sayar.",
+   "next": "Klein, tanıma temelli karar modelini The Power of Intuition'da iş hayatına taşır. Kitap sezgiyi öğrenilen bir beceri olarak anlatır.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Recognition-primed_decision",
+     "https://www.penguinrandomhouse.com/books/93618/the-power-of-intuition-by-gary-klein/9780385502894/",
+     "https://readingraphics.com/book-summary-the-power-of-intuition/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/72638"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "powerofintuition",
+    "thinkingfastandslow"
+   ],
+   "reason": "Klein ile Kahneman, uzman sezgisine ne zaman güvenileceği üzerine 2009'da ortak makale yazdı. Klein sezgiyi beceri sayar, Kahneman ise sezginin yanılgılarını gösterir.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.litcharts.com/lit/thinking-fast-and-slow/part-3-chapter-22",
+     "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/strategic-decisions-when-can-you-trust-your-gut",
+     "https://www.penguinrandomhouse.com/books/93618/the-power-of-intuition-by-gary-klein/9780385502894/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gary_A._Klein",
+     "https://www.goodreads.com/book/show/72638",
+     "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "helplessness",
+   "then": "grit",
+   "why": "Helplessness, kontrol edilemeyen olayların çaresizliği öğrettiğini deneylerle anlatır. Azim'in “Umut” bölümü Seligman'ın köpek deneylerinden yola çıkar.",
+   "next": "Duckworth, Azim kitabında Seligman'ın çaresizlik deneylerini umut konusuna bağlar. Kitap pes etmeyen insanın inancını inceler.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://thetedkarchive.com/library/martin-seligman-helplessness",
+     "https://ppc.sas.upenn.edu/sites/default/files/lhtheoryevidence.pdf",
+     "https://www.litcharts.com/lit/grit/chapter-9-hope"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.shortform.com/blog/how-to-have-hope/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "grit",
+    "mindset"
+   ],
+   "reason": "Dweck, yeteneğin çabayla gelişebileceği inancını anlatır. Duckworth, bu inancın azmi beslediğini söyler.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747892",
+     "https://www.litcharts.com/lit/grit/chapter-9-hope"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance/transcript"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "innovatorssolution",
+   "then": "competingagainstluck",
+   "why": "Christensen bu kitabı The Innovator's Solution'dan sonra yazdı. Kitap, müşterinin bir ürünü hangi iş için seçtiğini sorar.",
+   "next": "Christensen'in sonraki kitabı İnovasyonda Ustalaşmak, “yapılacak iş” fikrini anlatır. Kitap, müşterinin bir ürünü neden seçtiğini sorar.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.coursehero.com/lit/The-Innovators-Solution-Creating-and-Sustaining-Successful-Growth/chapter-3-summary/",
+     "https://www.cio.com/article/272800/innovation-book-excerpt-the-innovator-s-solution-what-customers-really-want-is-for-you-to-do-their-jobs.html",
+     "https://www.ybrikman.com/blog/2022/06/26/competing-against-luck/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.strategy-business.com/article/The-Jobs-to-Be-Done-Theory-of-Innovation",
+     "https://www.christenseninstitute.org/theory/jobs-to-be-done/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "newrulesfortheneweconomy",
+    "informationrules"
+   ],
+   "reason": "İki kitap da 1998'de internet çağında iş yapmanın kurallarını anlatır. Kelly iyimser bir gelecek çizer, Shapiro ile Varian ise ekonomi modellerine dayanır.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://kk.org/newrules/",
+     "https://en.wikipedia.org/wiki/Information_Rules",
+     "https://www.barnesandnoble.com/w/information-rules-carl-shapiro/1111953031"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.mit.edu/krugman/www/ugly.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "positioning",
+   "then": "obviouslyawesome",
+   "why": "Positioning, konumlandırma kavramını 1981'de tanımlar ama nasıl yapılacağını adım adım göstermez. Obviously Awesome bu kavrama uygulanabilir bir yöntem kurar.",
+   "next": "Ries ile Trout'un konumlandırma fikri Obviously Awesome'da uygulanabilir bir yönteme dönüşür. Dunford, şablon doldurmanın yöntem olmadığını söyler.",
+   "batch": "bag-5",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://podcastaddict.com/episode/https%3A%2F%2Fapi.substack.com%2Ffeed%2Fpodcast%2F192912337%2Fcc03ec1ffabde5f4859739784ed32585.mp3&podcastId=5628626",
+     "https://www.goodreads.com/book/show/45166937"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-5",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://share.transistor.fm/s/ae7d865b/transcript.txt",
+     "https://commoncog.com/obviously-awesome/"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }

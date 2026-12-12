@@ -10710,18 +10710,30 @@
     "factfulness": {
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-018",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-018 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Factfulness_(book)",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Factfulness",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://sv.wikipedia.org/wiki/Factfulness",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://hachette.co.uk/titles/hans-rosling/factfulness/9781473637467",
+            "type": "publisher"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-018",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-018 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.gapminder.org/factfulness-book/",
@@ -10730,9 +10742,22 @@
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28Factfulness%29+AND+creator%3A%28Rosling%29&output=json",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://us.macmillan.com/books/9781250107817/factfulness/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.gapminder.org/factfulness-book/",
+            "type": "rights-holder"
+          },
+          {
+            "url": "https://lakartidningen.se/kultur/recensioner/bra-bok-visar-en-battre-varld/",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2018
     },
     "fiftymillionrising": {
       "firstPublicationYear": 2018,
@@ -11548,25 +11573,42 @@
       "firstPublisher": "Simon & Schuster",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-021",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-021 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=The+Profiteers+Sally+Denton&fields=title,first_publish_year,publisher,language,author_name",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=the+profiteers&author=sally+denton&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-1-4767-0646-7",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-021",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-021 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28The+Profiteers+Bechtel%29&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&output=json&rows=20&sort[]=date+asc",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://bookpal.com/the-profiteers-bechtel-and-the-men-who-built-the-world-9781476706467",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.readings.com.au/product/9781476706474/the-profiteers--sally-denton--2017--9781476706474",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2016
     },
     "smartestplacesonearth": {
       "firstPublicationYear": 2016,
@@ -12074,18 +12116,30 @@
       "firstPublisher": "Alfred A. Knopf",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-022",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-022 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=China%27s+Second+Continent+Howard+French&fields=title,author_name,first_publish_year,publisher,language",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Howard_W._French",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=china%27s+second+continent&author=french&fields=key,title,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9780307956989",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-022",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-022 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28China%27s+Second+Continent%29+AND+creator%3A%28French%29&fl[]=title&fl[]=date&fl[]=publisher&fl[]=language&output=json&rows=10",
@@ -12094,9 +12148,14 @@
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28China%27s+Second+Continent%29&fl[]=title&fl[]=date&fl[]=publisher&fl[]=language&output=json&rows=20&sort[]=date+asc",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780307956989",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2014
     },
     "flashboys": {
       "firstPublicationYear": 2014,
@@ -13259,8 +13318,8 @@
       "firstPublisher": "Simon & Schuster",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-026",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-026 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=Wilful+Blindness+Margaret+Heffernan",
@@ -13269,12 +13328,24 @@
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%28Wilful+Blindness%29+AND+creator%3A%28Heffernan%29&fl[]=title&fl[]=date&fl[]=publisher&output=json",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Margaret_Heffernan",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL16162134W/editions.json?limit=30",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.simonandschuster.co.uk/books/Wilful-Blindness/Margaret-Heffernan/9781847377715",
+            "type": "publisher"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-026",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-026 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Wilful+Blindness+Heffernan",
@@ -13283,9 +13354,18 @@
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?kn=Wilful+Blindness+Heffernan+2010",
             "type": "retailer"
+          },
+          {
+            "url": "https://mheffernan.com/book-wilfulblindness.php",
+            "type": "author"
+          },
+          {
+            "url": "https://macleans.ca/culture/books/review-willful-blindness-why-we-ignore-the-obvious-at-our-peril/",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2011
     },
     "carguysvsbeancounters": {
       "firstPublicationYear": 2011,
@@ -13803,18 +13883,26 @@
       "firstPublisher": "Harvard Business Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-028",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-028 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=The+Lords+of+Strategy+Walter+Kiechel&fields=title,author_name,first_publish_year,publisher,language",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://oreilly.com/library/view/lords-of-strategy/9781422157312/TheLordsofSt_copy.html",
+            "type": "publisher-preview"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL22695977M.json",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-028",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-028 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/The_Lords_of_Strategy",
@@ -13823,9 +13911,18 @@
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Lords+of+Strategy%22+AND+creator%3AKiechel&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&output=json",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9781591397823",
+            "type": "retailer"
+          },
+          {
+            "url": "https://search.worldcat.org/oclc/259247279",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2010
     },
     "rationaloptimist": {
       "firstPublicationYear": 2010,
@@ -13859,25 +13956,46 @@
       "firstPublisher": "Nan A. Talese/Doubleday",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-028",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-028 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Union_Atlantic",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Union_Atlantic",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-385-52447-6",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-028",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-028 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Union+Atlantic%22+AND+creator%3AHaslett&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&output=json",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780385524476",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.npr.org/2010/02/11/123087520/money-collides-with-history-in-union-atlantic",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/76707/union-atlantic-by-adam-haslett/",
+            "type": "publisher"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2010
     },
     "whatworks-hamishmcrae": {
       "firstPublicationYear": 2010,
@@ -14164,8 +14282,8 @@
       "firstPublisher": "HarperCollins",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-029",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-029 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Myth+of+the+Rational+Market%22+AND+creator%3AFox&fl[]=title&fl[]=date&fl[]=publisher&output=json",
@@ -14174,12 +14292,16 @@
           {
             "url": "https://openlibrary.org/search.json?q=Myth+of+the+Rational+Market+Justin+Fox",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-06-059899-0",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-029",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-029 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.abebooks.com/servlet/SearchResults?tn=Myth+of+the+Rational+Market&an=Fox",
@@ -14188,9 +14310,14 @@
           {
             "url": "https://en.wikipedia.org/w/index.php?search=The+Myth+of+the+Rational+Market+Justin+Fox&title=Special:Search",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780060598990",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2009
     },
     "thistimeisdifferent": {
       "firstPublicationYear": 2009,
@@ -15272,8 +15399,8 @@
       "firstPublisher": "FT Press",
       "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-t-033",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-t-033 + claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Satyajit_Das",
@@ -15282,19 +15409,32 @@
           {
             "url": "https://openlibrary.org/search.json?q=Traders+Guns+and+Money+Satyajit+Das&fields=title,first_publish_year,publisher,language,author_name",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL9822230M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Satyajit_Das",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-t-033",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-t-033 + claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://archive.org/advancedsearch.php?q=title%3A%22Traders%2C+Guns+and+Money%22&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&output=json",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.abebooks.com/9780273704744/Traders-Guns-Money-Knowns-unknowns-0273704745/plp",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 2006
     },
     "whyshouldanyonebeledbyyou": {
       "firstPublicationYear": 2006,
@@ -26519,6 +26659,505 @@
           {
             "url": "https://tr.wikipedia.org/wiki/Eflatun_Cem_G%C3%BCney",
             "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "extremeeconomies": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL28183769M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguin.co.uk/books/436931/extreme-economies-by-richard-davies/9781784163259",
+            "type": "publisher"
+          },
+          {
+            "url": "https://search.worldcat.org/title/1090422257",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=6627",
+            "type": "official"
+          },
+          {
+            "url": "https://www.extremeeconomies.com/book",
+            "type": "author"
+          },
+          {
+            "url": "https://www.penguin.com.au/books/extreme-economies-9781784163259",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "loonshots": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2019,
+      "firstPublisher": "St. Martin's Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=loonshots&author=bahcall&fields=key,title,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-1-250-18596-9",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Loonshots",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "damagedgoods": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2018,
+      "firstPublisher": "Portfolio Penguin",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=damaged+goods&author=oliver+shah&fields=key,title,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL28688059M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguin.co.uk/books/308633/damaged-goods-by-shah-oliver/9780241341247",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780241341186/Damaged-Goods-Shah-Oliver-0241341183/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.newstatesman.com/culture/2018/07/oliver-shah-damaged-goods-philip-green-review-Inside-Story-Collapse-BHS-Death-High-Street",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "gravenewworld": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Yale University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=grave+new+world&author=stephen+king&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=10",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL26495047M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://lareviewofbooks.org/article/has-society-reached-peak-globalization-on-grave-new-world",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780300218046/Grave-New-World-Globalization-Return-0300218044/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://libcat.library.tamu.edu/Record/in00004019650/Versions",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://timesbookshop.co.uk/grave-new-world-9780300234503",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "movefastandbreakthings": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2017,
+      "firstPublisher": "Little, Brown and Company",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=move+fast+and+break+things&author=taplin&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jonathan_Taplin",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.hachettebookgroup.com/titles/jonathan-taplin/move-fast-and-break-things/9780316275750/",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780316275774",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "curseofcash": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2016,
+      "firstPublisher": "Princeton University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL26887078M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-691-17213-2",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ideas.repec.org/b/pup/pbooks/10798.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ingramacademic.com/products/the-curse-of-cash-9780691172132",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "powerhouse": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2015,
+      "firstPublisher": "Viking",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=the+powerhouse&author=levine&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL27173305M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780670025848",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "goodvalue": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2009,
+      "firstPublisher": "Allen Lane",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL15305502W/editions.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Good_Value",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguin.co.uk/books/133330/good-value-by-green-stephen/9781846142376",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?an=stephen+green&tn=good+value&sortby=1",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "imaginingindia": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2008,
+      "firstPublisher": "Allen Lane (Penguin Books India)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.afaqs.com/news/advertising/22904_imagining-india-has-a-very-real-marketing-story-to-it",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.tribuneindia.com/2009/20090215/spectrum/book1.htm",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?title=imagining+india&author=nilekani&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780670081967/Imagining-India-Ideas-New-Century-0670081965/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?an=nilekani&tn=imagining+india&sortby=1",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "winnertakesall": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2008,
+      "firstPublisher": "Hyperion",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=winner+takes+all&author=binkley&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-1-4013-0236-8",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9781401302368",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "pitchinvasion": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2006,
+      "firstPublisher": "Allen Lane",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=pitch+invasion&author=smit&fields=key,title,subtitle,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=num%3D9783593376912",
+            "type": "national-bibliography"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780713998887/Pitch-Invasion-Three-Stripes-Brothers-0713998881/plp",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.de/servlet/SearchResults?isbn=9783593376912",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.sgieurope.com/pitch-invasion-the-first-english-language-version-of-barbara-smits-book-/10454.article",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "fastsecond": {
+      "originalLanguage": "en",
+      "firstPublisher": "Jossey-Bass",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fast_Second",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL8149217M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780787971540",
+            "type": "retailer"
+          },
+          {
+            "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0787971545.html",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.eyrolles.com/Entreprise/Livre/fast-second-9780787971540/",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "toughcalls": {
+      "originalLanguage": "en",
+      "firstPublisher": "AMACOM",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL12353984W/editions.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL6659217W/editions.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-8144-7243-9",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780814472439",
+            "type": "retailer"
+          },
+          {
+            "url": "https://spectrum.ieee.org/sorry-wrong-numbers",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://wholesale.awesomebooks.com/book/9780814472439/tough-calls-att-and-the-hard-lessons-learned-from/",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "whatshouldidowithmylife": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2002,
+      "firstPublisher": "Random House",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL3292805W/editions.json?limit=50",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7426034M.json",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Po_Bronson",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/978-0-375-50749-6",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-3-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780375507496",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/18813/what-should-i-do-with-my-life-by-po-bronson/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://valsec.barnesandnoble.com/w/what-should-i-do-with-my-life/po-bronson/1102391958",
+            "type": "retailer"
           }
         ]
       }

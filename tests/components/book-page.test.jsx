@@ -31,8 +31,10 @@ describe('EditionSummary', () => {
   });
 
   it('shows the source list’s trusted translation instead of “not verified”', () => {
-    // Playing to Win has no researched edition yet; only the source list names its translation.
-    renderWithTheme(<EditionSummary book={book('playingtowin')}/>);
+    // Without its researched edition (found on 12 December 2026), only the source list names Playing to Win's translation.
+    const { translationResearch, ...fromSourceList } = book('playingtowin');
+    expect(translationResearch?.status).toBe('available');
+    renderWithTheme(<EditionSummary book={fromSourceList}/>);
     expect(screen.getByText(/Meriç Aydonat/)).toBeTruthy();
     expect(screen.getByText(/Kaynak listesindeki doğrulanmış çeviri notundan alındı/)).toBeTruthy();
     expect(screen.queryByText(/Türkçe baskı doğrulanamadı/)).toBeNull();
@@ -115,12 +117,12 @@ describe('BookDiscovery', () => {
   const discovery = id => renderWithTheme(<BookDiscovery book={book(id)} catalog={catalog} states={{}} onOpen={vi.fn()} onCategory={vi.fn()} onCollection={vi.fn()} BookCover={Cover}/>);
 
   it('suggests no preparation where the engine counts none', () => {
-    // Built to Last has no preparation relation (Good to Great gained two from the manager-candidate programme).
-    discovery('builttolast');
+    // Leading Change has no preparation relation. Built to Last gained one from the researched reading links (12 December 2026).
+    discovery('leadingchange');
     const before = screen.getByRole('button', { name: /Önce ne okumalıyım\? · 0/ });
     expect(before).toBeTruthy();
     expect(screen.getByText(/Doğrudan bu kitapla başlayabilirsin/)).toBeTruthy();
-    expect(ranking.byId.builttolast.criteria.find(item => item.id === 'preparationFit').evidence).toMatch(/önerilmiyor/);
+    expect(ranking.byId.leadingchange.criteria.find(item => item.id === 'preparationFit').evidence).toMatch(/önerilmiyor/);
   });
 
   it('shows editorial preparation with its reason', () => {
