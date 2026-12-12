@@ -1700,6 +1700,285 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "careermanagementsecrets",
+   "then": "first90days",
+   "why": "Kariyer Yönetimi Sırları hedef koymayı, mülakata hazırlanmayı ve terfi almayı anlatır. Yeni göreve geçiş bu adımlardan sonra gelir.",
+   "next": "İlk 90 Gün, yeni bir göreve geçen kişinin ilk üç ayını anlatır.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.barnesandnoble.com/w/career-management-carolyn-boyes/1112218863",
+     "https://www.skillsoft.com/book/career-management-secrets-the-experts-tell-all-6f452630-f31e-11e6-bb29-0242c0a80506",
+     "https://www.publishersweekly.com/9781591391104"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://litres.com/book/carolyn-boyes/career-management-42408318/read/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "creativehabit",
+    "improvwisdom"
+   ],
+   "reason": "Tharp yaratıcılığın hazırlıkla ve günlük alışkanlıkla geldiğini savunur. Madson ise doğaçlama tiyatrosundan gelen “hazırlanmadan gel” ilkesini önerir.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.simonandschuster.com/books/The-Creative-Habit/Twyla-Tharp/9780743235273",
+     "https://www.penguinrandomhouse.com/books/106001/improv-wisdom-by-patricia-ryan-madson/9781400081882"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9781400081882",
+     "https://www.publishersweekly.com/9780743235266"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "essentialdrucker",
+   "then": "innovationandentrepreneurship",
+   "why": "Temel Drucker, girişimci işletme ve girişimci stratejiler bölümlerini bu kitaptan alır.",
+   "next": "İnovasyon ve Girişimcilik, Temel Drucker'daki girişimcilik bölümlerinin tam kaynağıdır.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.schweitzer-online.de/en/ebook/Drucker/Essential-Drucker/9780061793622/A551541/",
+     "https://studylib.net/doc/27695650/the-essential-drucker",
+     "https://www.routledge.com/Innovation-and-Entrepreneurship/Drucker/p/book/9781138168343"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.everand.com/book/163587048"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "unitx",
+    "projectmaven"
+   ],
+   "reason": "İki kitap da Pentagon'un yeni teknolojiyi orduya sokma çabasını anlatır. Unit X Silikon Vadisi birimini, Project Maven yapay zekâ ekibini izler.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Unit_X_(book)",
+     "https://wwnorton.co.uk/books/9781324123316-project-maven"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/199798270"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "innovationinrealplaces",
+    "smartestplacesonearth"
+   ],
+   "reason": "İki kitap da yeniliğin Silikon Vadisi dışında nasıl büyüdüğünü sorar. Breznitz bölgesel uzmanlaşmayı, Agtmael ve Bakker eski sanayi kentlerini inceler.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.timeshighereducation.com/news/want-be-innovation-hot-spot-dont-copy-siliconvalley",
+     "https://www.hachettebookgroup.com/titles/antoine-van-agtmael/the-smartest-places-on-earth/9781610394369/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Dan_Breznitz",
+     "https://www.publishersweekly.com/9781610394369"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "longtail",
+   "then": "makers",
+   "why": "Makers, yazarın Uzun Kuyruk kitabındaki fikir üzerine kurulur. Bu fikri dijital içerikten fiziksel ürünlere taşır.",
+   "next": "Anderson aynı fikri sonra 3B yazıcı gibi araçlarla fiziksel üretime uygular.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.strategy-business.com/article/00153",
+     "https://www.goodreads.com/book/show/17307680",
+     "https://en.wikipedia.org/wiki/Makers:_The_New_Industrial_Revolution"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.technologyreview.com/2013/01/02/180758/the-difference-between-makers-and-manufacturers/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "makers",
+    "democratizinginnovation"
+   ],
+   "reason": "İki kitap da yeniliğin büyük üreticilerin tekelinden çıktığını anlatır. Von Hippel kullanıcıların yeniliğini, Anderson küçük üreticilerin masaüstü üretimini inceler.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.mit.edu/evhippel/www/democ.htm",
+     "https://www.technologyreview.com/2013/01/02/180758/the-difference-between-makers-and-manufacturers/amp/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Makers:_The_New_Industrial_Revolution",
+     "https://en.wikipedia.org/wiki/Eric_von_Hippel"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "knowingdoinggap",
+   "then": "frictionproject",
+   "why": "Sutton önce şirketlerin bildiği doğru işi neden yapmadığını inceledi. Bu kitapta doğru işi zorlaştıran engellerin nasıl azaltılacağını anlatır.",
+   "next": "Sutton sonra doğru işi zorlaştıran, yanlış işi kolaylaştıran sürtünmeyi ele alır.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gsb.stanford.edu/faculty-research/books/knowing-doing-gap-how-smart-companies-turn-knowledge-action",
+     "https://penguin.co.uk/books/452450/the-friction-project-by-rao-robert-sutton-and-huggy/9780241594865"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Robert_I._Sutton"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "orbitingthegianthairball",
+    "frictionproject"
+   ],
+   "reason": "MacKenzie büyük şirketteki kural yumağının yaratıcılığı boğduğunu anlatır. Sutton ve Rao doğru işi zorlaştıran kural ve süreçleri azaltmayı önerir.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/330616/orbiting-the-giant-hairball-by-gordon-mackenzie/9780670879830/",
+     "https://gsb.stanford.edu/faculty-research/books/friction-project-how-smart-leaders-make-right-things-easier-wrong-things"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.orbiting.org/",
+     "https://en.wikipedia.org/wiki/Robert_I._Sutton"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "madetostick",
+   "then": "presentationzen",
+   "why": "Reynolds, akılda kalan mesaj bölümünde Made to Stick'in altı ilkesini kullanır.",
+   "next": "Presentation Zen, akılda kalan mesaj ilkelerini slayt ve sunum tasarımına uygular.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.oreilly.com/library/view/presentation-zen-simple/9780132901529/ch05lev1sec4.html",
+     "https://garrreynolds.com/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/1908456.Presentation_Zen",
+     "https://www.peachpit.com/store/presentation-zen-simple-ideas-on-presentation-design-9780321525659"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "awhackonthesideofthehead",
+    "thinkertoys"
+   ],
+   "reason": "İki kitap da alışılmış düşünceden çıkıp yeni fikir bulmayı öğretir. Von Oech düşünceyi kilitleyen alışkanlıkları, Michalko fikir üretme tekniklerini anlatır.",
+   "batch": "bag-6",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.cut-the-knot.org/books/whack/content.shtml",
+     "https://penguinrandomhouse.com/books/198264/thinkertoys-by-michael-michalko/9781580087735"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-6",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Roger_von_Oech",
+     "https://www.goodreads.com/book/show/517518.Thinkertoys"
+    ],
+    "verdict": "rewritten"
+   }
   }
  ]
 }

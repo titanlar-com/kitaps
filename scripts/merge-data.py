@@ -36,7 +36,7 @@ def clean_cover(cover):
 # The Personal MBA list shortens co-authors to "et al", misspells two names and
 # drops a space. The catalog credits the authors as the books print them; the
 # fixes apply after merging, so source matching still sees the list's own text.
-AUTHOR_FIXES={'gravenewworld':'Stephen D. King','smartchoices':'John S. Hammond, Ralph L. Keeney & Howard Raiffa','crucialconversations':'Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler','newleaders100dayactionplan':'George B. Bradt, Jayme A. Check & Jorge Pedraza','marketingmetrics':'Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer & David J. Reibstein','seeingwhatsnext':'Clayton M. Christensen, Scott D. Anthony & Erik A. Roth','universalprinciplesofdesign':'William Lidwell, Kritina Holden & Jill Butler','yourmoneyoryourlife':'Vicki Robin & Joe Dominguez','economistnumbersguide':'Richard Stutely','aguidetothegoodlife':'William B. Irvine','poweroffullengagement':'Jim Loehr & Tony Schwartz'}
+AUTHOR_FIXES={'adimadimmatematikessizbirgorselrehber':'Carol Vorderman','gravenewworld':'Stephen D. King','smartchoices':'John S. Hammond, Ralph L. Keeney & Howard Raiffa','crucialconversations':'Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler','newleaders100dayactionplan':'George B. Bradt, Jayme A. Check & Jorge Pedraza','marketingmetrics':'Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer & David J. Reibstein','seeingwhatsnext':'Clayton M. Christensen, Scott D. Anthony & Erik A. Roth','universalprinciplesofdesign':'William Lidwell, Kritina Holden & Jill Butler','yourmoneyoryourlife':'Vicki Robin & Joe Dominguez','economistnumbersguide':'Richard Stutely','aguidetothegoodlife':'William B. Irvine','poweroffullengagement':'Jim Loehr & Tony Schwartz'}
 WORK_FORMATS={'article','essay'}
 def apply_format(b,item):
  """Articles and essays are listed like books but name where they appeared."""
@@ -436,7 +436,8 @@ if undated:print(len(undated),'books have no added date; run scripts/infer-added
 for bid,author in AUTHOR_FIXES.items():
  assert bid in books,bid
  # Book URLs are built from the author line; the corrected credit must not break shared links.
- books[bid]['slugAuthor']=books[bid]['author']
+ # A book that had no author kept the address word 'unknown'.
+ books[bid]['slugAuthor']=books[bid]['author'] or 'unknown'
  books[bid]['author']=author
 # Book-specific categories where a source's group gave a book a field it does not cover (see the file's note).
 for item in read('data/category-additions.json')['books']:

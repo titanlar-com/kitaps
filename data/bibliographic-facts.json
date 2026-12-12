@@ -5786,11 +5786,10 @@
       }
     },
     "adimadimmatematikessizbirgorselrehber": {
-      "firstPublisher": "TÜBİTAK Yayınları (TÜBİTAK Popüler Bilim Kitapları)",
-      "originalLanguage": "tr",
+      "originalLanguage": "en",
       "stage1": {
-        "reviewer": "claude-stage1-o-016",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-016 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.dr.com.tr/kitap/adim-adim-matematik-essiz-bir-gorsel-solen/murat-sahin/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-egitim-etkinlik/urunno=0002179307001",
@@ -5799,19 +5798,33 @@
           {
             "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=Murat%20%C5%9Eahin%20T%C3%9CB%C4%B0TAK%20matematik",
             "type": "retailer"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Ad%C4%B1m+ad%C4%B1m+matematik+e%C5%9Fsiz+bir+g%C3%B6rsel+rehber&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?q=help+your+kids+with+math+vorderman&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date&limit=5",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-016",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-016 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.kitapsepeti.com/arama?q=9786053125594",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.co.uk/servlet/SearchResults?an=vorderman&tn=help+your+kids+with+maths&yrh=2011",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "originalTitle": "Help Your Kids with Maths: A Unique Step-by-Step Visual Guide",
+      "firstPublicationYear": 2010
     },
     "psych101": {
       "firstPublicationYear": 2012,
@@ -20713,25 +20726,44 @@
     "kopegiyledolasankadinotuzyedisecmeoyku": {
       "originalLanguage": "ru",
       "stage1": {
-        "reviewer": "claude-stage1-o-003",
-        "checkedAt": "2026-10-21",
+        "reviewer": "claude-stage1-o-003 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://catalog.khas.edu.tr/bib/42964",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=otuz%20yedi%20se%C3%A7me%20%C3%B6yk%C3%BC",
+            "type": "retailer"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Lady_with_the_Dog",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-003",
-        "checkedAt": "2026-10-21",
+        "reviewer": "claude-stage2-o-003 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.biyografiler.com/kitap/kopegiyle-dolasan-kadin--(ciltsiz)-otuz-yedi-secme-oyku",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://fantlab.ru/work152860",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://znanierussia.ru/articles/%D0%94%D0%B0%D0%BC%D0%B0_%D1%81_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D0%BA%D0%BE%D0%B9_(%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7)",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "originalTitle": "Дама с собачкой",
+      "firstPublicationYear": 1899,
+      "firstPublisher": "Русская мысль (Russkaya Mysl)"
     },
     "managementtasksresponsibilitiespractices": {
       "firstPublisher": "Harper & Row",
@@ -21097,25 +21129,51 @@
     "burokrasiveotorite": {
       "originalLanguage": "de",
       "stage1": {
-        "reviewer": "claude-stage1-m-001",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-m-001 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://de.wikipedia.org/wiki/Wirtschaft_und_Gesellschaft",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://de.wikipedia.org/wiki/Wirtschaft_und_Gesellschaft",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.biyografiler.com/kitap/burokrasi-ve-otorite",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-m-001",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-m-001 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://katalog.hacettepe.edu.tr/client/en_US/default/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:515030/one",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://krimdok.uni-tuebingen.de/Record/1697812430?lng=en",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.deutsche-digitale-bibliothek.de/item/RV3D2QSSUP22ACNEJXZ7VFXPNK5ZWIO4?lang=en",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://cdn.mohrsiebeck.com/10,e628f42a9d408ab917fc012b610556.pdf",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.textlog.de/7311.html",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "originalTitle": "Wirtschaft und Gesellschaft",
+      "firstPublisher": "J. C. B. Mohr (Paul Siebeck)"
     },
     "finansciolmayanlaricinfinans": {
       "firstPublicationYear": 2002,
@@ -21521,8 +21579,8 @@
     "bedenyuzyapisivekarakter": {
       "originalLanguage": "tr",
       "stage1": {
-        "reviewer": "claude-stage1-r-004",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-r-004 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.kitapyurdu.com/kitap/beden-ve-yuz-yapisi-ile-karakter-analizi/22549.html",
@@ -21531,12 +21589,20 @@
           {
             "url": "https://katalog.bilecik.edu.tr/bib/22846",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Alt%C4%B1nk%C3%B6pr%C3%BC+karakter+beden&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=beden+y%C3%BCz+yap%C4%B1s%C4%B1+ve+karakter+alt%C4%B1nk%C3%B6pr%C3%BC",
+            "type": "retailer"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-r-004",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-r-004 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.bkmkitap.com/beden-ve-yuz-yapisi-ile-karakter-analizi",
@@ -21549,9 +21615,18 @@
           {
             "url": "https://www.ikrakitap.com/beden-yuz-yapisi-karakter",
             "type": "retailer"
+          },
+          {
+            "url": "https://dergipark.org.tr/en/pub/aded/article/331260",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.idefix.com/insani-tanima-sanati-beden-ve-yuz-yapisi-ile-karakter-analizi-p-217751",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublisher": "Hayat Yayınları"
     },
     "ilmodernoprincipe": {
       "firstPublicationYear": 1949,
@@ -21683,8 +21758,8 @@
       "originalLanguage": "el",
       "originalTitle": "Ῥητορική",
       "stage1": {
-        "reviewer": "claude-stage1-r-004",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-r-004 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Rhetoric_(Aristotle)",
@@ -21693,12 +21768,20 @@
           {
             "url": "https://www.iskultur.com.tr/retorik",
             "type": "publisher"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Greek",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-r-004",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-r-004 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/",
@@ -21707,9 +21790,19 @@
           {
             "url": "https://capone.mtsu.edu/jcomas/rhetoric/aristotle_terms.html",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.lotsearch.net/lot/rhetores-graeci-rhetores-in-hoc-volumine-habentur-hi-aphthonii-22771396",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.christies.com.cn/lot/lot-1779768",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1508,
+      "firstPublisher": "Aldus Manutius"
     },
     "saleseffectivenesstraining": {
       "firstPublicationYear": 1993,
@@ -22313,8 +22406,8 @@
     "herseyseninlebaslar": {
       "originalLanguage": "tr",
       "stage1": {
-        "reviewer": "claude-stage1-p-003",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-p-003 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://katalog.bilecik.edu.tr/bib/18834",
@@ -22323,12 +22416,16 @@
           {
             "url": "https://www.milliyet.com.tr/yazarlar/melih-asik/her-sey-seninle-1208001",
             "type": "official"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Her+%C5%9Fey+seninle+ba%C5%9Flar+Sekman&tokat_search_field=1&order=0",
+            "type": "library-catalog"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-p-003",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-p-003 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.biyografiler.com/kimdir/mumin-sekman",
@@ -22337,9 +22434,15 @@
           {
             "url": "https://www.dr.com.tr/search?q=9786051067315",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=her+%C5%9Fey+seninle+ba%C5%9Flar+m%C3%BCmin+sekman",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "originalTitle": "Her Şey Seninle Başlar",
+      "firstPublisher": "Alfa Yayınları"
     },
     "birguntekbasina": {
       "firstPublicationYear": 1974,
@@ -22373,8 +22476,8 @@
       "firstPublisher": "Kronik Kitap",
       "originalLanguage": "tr",
       "stage1": {
-        "reviewer": "claude-stage1-p-003",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-p-003 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://catalog.khas.edu.tr/bib/20927",
@@ -22383,19 +22486,28 @@
           {
             "url": "https://openlibrary.org/isbn/9789752430303",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Halil+Kut+Pa%C5%9Fa+Din%C3%A7&tokat_search_field=1&order=0",
+            "type": "library-catalog"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-p-003",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-p-003 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.dr.com.tr/search?q=9789752430303",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kutul-amarenin-muzaffer-komutani-halil-kut-pasa/449270.html",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "originalTitle": "Kûtü'l Amâre'nin Muzaffer Komutanı Halil Kut Paşa"
     },
     "shibumi": {
       "firstPublicationYear": 1979,
@@ -22636,8 +22748,8 @@
     "devitabeatadebrevitatevitae": {
       "originalLanguage": "la",
       "stage1": {
-        "reviewer": "claude-stage1-p-005",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-p-005 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.iskultur.com.tr/mutlu-yasam-uzerine-yasamin-kisaligi-uzerine.aspx",
@@ -22646,12 +22758,16 @@
           {
             "url": "https://en.wikipedia.org/wiki/De_Vita_Beata",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+            "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-p-005",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-p-005 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://resolve.cambridge.org/core/journals/journal-of-roman-studies/article/de-brevitate-vitae/0F6A48C15F0B8D6BEEDC553094461AF0",
@@ -22660,25 +22776,35 @@
           {
             "url": "https://intertextual.bible/book/seneca-on-the-happy-life",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.treccani.it/enciclopedia/mattia-moravo_(Dizionario-Biografico)/",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1475,
+      "firstPublisher": "Matthias Moravus"
     },
     "deira": {
       "originalLanguage": "la",
       "stage1": {
-        "reviewer": "claude-stage1-p-005",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage1-p-005 + claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/De_Ira",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Editio_princeps",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-p-005",
-        "checkedAt": "2026-10-22",
+        "reviewer": "claude-stage2-p-005 + claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://classicalstudies.org/self-divided-dialogical-self-senecas-de-ira",
@@ -22691,9 +22817,15 @@
           {
             "url": "https://reference.org/facts/De_Ira/try7S3Bc",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.treccani.it/enciclopedia/mattia-moravo_(Dizionario-Biografico)/",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1475,
+      "firstPublisher": "Matthias Moravus"
     },
     "howtobeastoic": {
       "firstPublicationYear": 2017,
@@ -27157,6 +27289,496 @@
           },
           {
             "url": "https://valsec.barnesandnoble.com/w/what-should-i-do-with-my-life/po-bronson/1102391958",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "birseftalibinseftali": {
+      "originalTitle": "یک هلو هزار هلو",
+      "originalLanguage": "fa",
+      "firstPublicationYear": 1969,
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://fa.wikipedia.org/wiki/%DB%8C%DA%A9_%D9%87%D9%84%D9%88_%D9%87%D8%B2%D8%A7%D8%B1_%D9%87%D9%84%D9%88",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Samad_Behrangi",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://fidibo.com/book/1908-%DA%A9%D8%AA%D8%A7%D8%A8-%DB%8C%DA%A9-%D9%87%D9%84%D9%88-%D9%87%D8%B2%D8%A7%D8%B1-%D9%87%D9%84%D9%88",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.iranketab.ir/book/6259-a-peach-and-a-thousand-peaches",
+            "type": "retailer"
+          },
+          {
+            "url": "https://taaghche.com/audiobook/253572/یک-هلو-و-هزار-هلو",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "ezopmasallari": {
+      "originalTitle": "Αἰσώπου μῦθοι",
+      "originalLanguage": "el",
+      "firstPublicationYear": 1478,
+      "firstPublisher": "Bonus Accursius (printed by B. & J. A. de Honate, Milan)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Editio_princeps",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://data.cerl.org/istc/ia00098000",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a10",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://archive.org/details/mythoiaisopoyfab00unse",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "buyuksorularkitabi": {
+      "originalTitle": "Big Questions from Little People: Answered by Some Very Big People",
+      "originalLanguage": "en",
+      "firstPublicationYear": 2012,
+      "firstPublisher": "Faber and Faber",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=isbn:9780571288519&fields=key,title,publish_date,publisher,edition_key&limit=3",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://lovereading4kids.co.uk/book/8220/Big-Questions-From-Little-People-Answered-By-Some-Very-Big-People-by-Gemma-Elwin-Harris.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://openlibrary.org/search.json?q=big+questions+from+little+people+harris&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.alumni.cam.ac.uk/books/big-questions-little-people-aid-nspcc",
+            "type": "official"
+          },
+          {
+            "url": "https://www.bol.com/nl/nl/p/big-questions-from-little-people/9200000009907915/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/book/show/15820073",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "bigideasforcuriousminds": {
+      "originalLanguage": "en",
+      "firstPublisher": "The School of Life Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=big+ideas+for+curious+minds&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn,language&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.netgalley.co.uk/catalog/book/152476",
+            "type": "retailer"
+          },
+          {
+            "url": "https://dauntbooks.co.uk/shop/books/big-ideas-for-curious-minds/",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.abebooks.com/9781999747145/Big-Ideas-Curious-Minds-Introduction-1999747143/plp",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "okkesotoparkta": {
+      "originalTitle": "Ökkeş Otoparkta",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=%C3%96kke%C5%9F+otoparkta&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/okkes-otoparkta--92502",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/okkes-serisi-9-kitap-takim-lunaparkta-kurt-avinda-balik-avinda-kapici-isportaci-otoparkta-macta-dolmuscu-denizde-muzaffer-izgu-kitap48390317.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/book/show/9232932",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "zikkiminkoku": {
+      "originalTitle": "Zıkkımın Kökü",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://tr.wikipedia.org/wiki/Muzaffer_%C4%B0zg%C3%BC",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://tr.wikipedia.org/wiki/Z%C4%B1kk%C4%B1m%C4%B1n_K%C3%B6k%C3%BC_(roman)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Z%C4%B1kk%C4%B1m%C4%B1n+K%C3%B6k%C3%BC+%C4%B0zg%C3%BC&tokat_search_field=1&order=1",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.goodreads.com/book/show/9232932",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/zikkimin-koku--1829",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "patkarikaturokulu": {
+      "originalTitle": "Pat Karikatür Okulu",
+      "firstPublicationYear": 2010,
+      "firstPublisher": "Günışığı Kitaplığı",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.gunisigikitapligi.com/books/gulumseten-oykuler-dizisi/pat-karikatur-okulu/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Pat+karikat%C3%BCr+okulu&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.idefix.com/pat-karikatur-okulu-p-184074",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.biyografiler.com/kimdir/behic-ak",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.nadirkitap.com/pat-karikatur-okulu-37-baski-behic-ak-kitap48366526.html",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "dunyacocuklakardes": {
+      "originalTitle": "Dünya Çocukla Kardeş",
+      "firstPublicationYear": 2021,
+      "firstPublisher": "Turkuvaz Çocuk",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=D%C3%BCnya+%C3%A7ocukla+karde%C5%9F+%C5%9Eirin&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.milligazete.com.tr/dunya-cocuklari-siir-atlasi",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=d%C3%BCnya%20%C3%A7ocukla%20karde%C5%9F",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/yazar/mustafa-ruhi-sirin-19057",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "velininkurabiyesi": {
+      "originalTitle": "Veli'nin Kurabiyesi",
+      "firstPublicationYear": 2003,
+      "firstPublisher": "Uçanbalık Yayınları",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Veli%27nin+kurabiyesi&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=ayla%20%C3%A7%C4%B1naro%C4%9Flu%20kurabiye",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=veli%27nin+kurabiyesi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.biyografiler.com/kimdir/ayla-cinaroglu/kitaplari",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "intelligentthinking": {
+      "firstPublicationYear": 2018,
+      "firstPublisher": "Independently published",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=intelligent+thinking+bathla&fields=key,title,subtitle,author_name,first_publish_year,publisher,publish_date,isbn&limit=5",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bookswagon.com/book/intelligent-thinking-som-bathla/9781790330676",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/work/editions/69858917-intelligent-thinking-overcome-thinking-errors-learn-advanced-technique",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "hzaliislamindogusuveilkayriliklar": {
+      "originalTitle": "Hz. Ali – Muaviye Çatışması: İslam'ın Doğuşu ve İlk Ayrılıklar",
+      "firstPublisher": "Pencere Yayınları",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Hz.+Ali+%C3%87al%C4%B1%C5%9Flar+ayr%C4%B1l%C4%B1klar&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.biyografiler.com/kimdir/oral-calislar/kitaplari",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=muaviye+%C3%A7at%C4%B1%C5%9Fmas%C4%B1+oral+%C3%A7al%C4%B1%C5%9Flar",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "elestirelokuma": {
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Ele%C5%9Ftirel+okuma+%C3%96zdemir+Emin&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=ele%C5%9Ftirel+okuma+emin+%C3%B6zdemir",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=ele%C5%9Ftirel+okuma+%C3%B6zdemir&fields=key,title,author_name,first_publish_year,publisher,publish_year,isbn&limit=10",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "dusunmeninalfabesi": {
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=D%C3%BC%C5%9F%C3%BCnmenin+alfabesi&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=d%C3%BC%C5%9F%C3%BCnmenin+alfabesi+yasin+ramazan",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=d%C3%BC%C5%9F%C3%BCnmenin%20alfabesi",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "orneklerlekolayekonomi": {
+      "originalLanguage": "tr",
+      "firstPublicationYear": 2012,
+      "firstPublisher": "Remzi Kitabevi",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=%C3%B6rneklerle+kolay+ekonomi",
+            "type": "retailer"
+          },
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=%C3%96rneklerle+kolay+ekonomi&tokat_search_field=1&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://kureansiklopedi.com/tr/detay/orneklerle-kolay-ekonomi-kitap-7350d",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.mahfiegilmez.com/search?q=%C3%96rneklerle+Kolay+Ekonomi",
+            "type": "author"
+          },
+          {
+            "url": "https://www.remzi.com.tr/kitap/orneklerle-kolay-ekonomi-3745/",
+            "type": "publisher"
+          }
+        ]
+      }
+    },
+    "makeitstickthescienceofsuccessfullearning": {
+      "originalLanguage": "en",
+      "firstPublicationYear": 2014,
+      "firstPublisher": "The Belknap Press of Harvard University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=make+it+stick+science+of+successful+learning&fields=key,title,author_name,first_publish_year,publisher,publish_date,isbn&limit=3",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-4-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/9780674729018/Make-Stick-Science-Successful-Learning-0674729013/plp",
             "type": "retailer"
           }
         ]
