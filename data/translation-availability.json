@@ -9561,6 +9561,55 @@
           "Müge Çavdar"
         ]
       }
+    },
+    "storyfactor": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hikayenin-gucu/106635.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.google.com/books/feeds/volumes?q=isbn:9789944383707",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL35649918M.json",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=hikayenin+g%C3%BCc%C3%BC+simmons&tokat_search_field=1&order=0&command=Tara",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/etkileme-ve-ikna-sanatinda-hikayenin-gucu-annette-simmons-kitap50256576.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=annette+simmons",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hikayenin Gücü",
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9789944383707",
+        "translators": [
+          "Gökçesu Tamer"
+        ]
+      }
     }
   }
 }
