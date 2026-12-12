@@ -5802,6 +5802,22 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/areas-sociologicalimagination.jpg": {
+   "bookId": "sociologicalimagination",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11614458/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/areas-whatishistory.jpg": {
    "bookId": "whatishistory",
    "from": {

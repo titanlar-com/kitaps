@@ -93985,7 +93985,9 @@
       "title": "The Sociological Imagination",
       "titleTr": "Sosyolojik Tahayyül",
       "author": "C. Wright Mills",
-      "aliases": [],
+      "aliases": [
+        "Sosyolojik Tahayyül"
+      ],
       "years": [
         1959
       ],
@@ -94015,8 +94017,33 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "en",
-      "sourceIssue": {
-        "note": "Türkçe baskı adayı: Sosyolojik Tahayyül (Hil Yayın, çeviren Ömer Küçük, ISBN 9786057017574). İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı."
+      "verifiedEdition": {
+        "title": "Sosyolojik Tahayyül",
+        "isbn": "9786057017574",
+        "publisher": "HİL YAYINLARI",
+        "translators": [
+          "Ömer Küçük"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/sosyolojik-tahayyul/628637.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=9786057017574&tokat_search_field=4&order=0&command=Tara",
+        "secondSourceType": "library-catalog",
+        "checkedAt": "2026-12-12",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve Ulusal Toplu Katalog aynı ISBN'i (9786057017574) gösteriyor. Katalog kaydı eserin özgün adını “The sociological imagination” olarak yazıyor. Çevirmen Ömer Küçük'tür. İkinci aşamada D&R ve BKM sayfaları da yayınevini ve ISBN'i doğruladı."
+      },
+      "cover": {
+        "src": "covers/areas-sociologicalimagination.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11614458/wi:500/wh:23481fc45",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/sosyolojik-tahayyul/628637.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Sosyolojik Tahayyül",
+        "author": "C. Wright Mills",
+        "publisher": "HİL YAYINLARI",
+        "isbn": "9786057017574",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
       },
       "translationResearch": {
         "status": "available",
