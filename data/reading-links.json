@@ -1236,6 +1236,191 @@
     ],
     "verdict": "rewritten"
    }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whoismichaelovitz",
+    "disneywar"
+   ],
+   "reason": "Ovitz'in anısı, Disney başkanlığını ve kovulmasını kendi gözünden anlatır. DisneyWar aynı yılları Eisner'in yönetimi üzerinden anlatır.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/DisneyWar",
+     "https://www.supersummary.com/disneywar/summary/",
+     "https://www.hollywoodreporter.com/news/james-andrew-miller-caas-michael-ovitz-writes-a-memoir-writes-history-1147121",
+     "https://en.wikipedia.org/wiki/Michael_Ovitz"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.washingtonindependentreviewofbooks.com/bookreview/who-is-michael-ovitz",
+     "https://www.publishersweekly.com/9780684809939"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "reset",
+   "then": "brotopia",
+   "why": "Reset, Pao'nun Kleiner Perkins şirketine açtığı cinsiyet ayrımcılığı davasını anlatır. Brotopia aynı sorunu bütün Silikon Vadisi'nde inceler.",
+   "next": "Brotopia, Pao davasının merkezindeki Kleiner Perkins gibi şirketlerin içini gösterir. Silikon Vadisi'ndeki erkek kültürünün neden sürdüğünü sorar.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780399591013",
+     "https://www.penguinrandomhouse.com/books/547571/brotopia-by-emily-chang/9780735213548"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.npr.org/sections/alltechconsidered/2017/09/19/551810814/silicon-valley-s-ellen-pao-tackles-sex-discrimination-workplace-diversity-in-mem",
+     "https://www.penguin.com.au/books/brotopia-9780525540175",
+     "https://en.wikipedia.org/wiki/Brotopia"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "brazillionaires",
+    "billionaireraj"
+   ],
+   "reason": "Brazillionaires, Brezilya'da milyarderlerin servetini siyasetle nasıl büyüttüğünü anlatır. Billionaire Raj aynı soruyu Hindistan'daki milyarderler için sorar.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://cdn-2.timesofoman.com/article/13056-how-the-megarich-soak-brazil",
+     "https://libraryjournal.com/review/brazillionaires-wealth-power-decadence-and-hope-in-an-american-country",
+     "https://en.wikipedia.org/wiki/The_Billionaire_Raj",
+     "https://www.pressreader.com/uk/the-oldie/20190327/285812899753487"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.wfae.org/npr-arts-life/2016-08-08/brazillionaires-tracks-an-economic-collapse-through-the-eyes-of-the-rich",
+     "https://ig.ft.com/sites/business-book-award/books/2018/shortlist/the-billlionaire-raj-by-james-crabtree/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "elonmusk-ashleevance",
+   "then": "elonmusk-walterisaacson",
+   "why": "Vance, Musk'ın erken yıllarını, Tesla ve SpaceX'i 2015'e kadar anlatır. Isaacson iki yıl Musk'ın yanında kalarak hikâyeyi 2023'e taşır.",
+   "next": "Isaacson, Musk'ı iki yıl boyunca yakından izledi. Vance'in bıraktığı 2015'ten sonraki yılları anlatır.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://spectator.com/article/the-new-elon-musk-biography-lacks-a-clear-vision/",
+     "https://www.thenationalnews.com/arts/book-review-ashlee-vance-s-elon-musk-biography-portrays-a-driven-but-tough-tech-innovator-1.103215"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Elon_Musk:_Tesla,_SpaceX,_and_the_Quest_for_a_Fantastic_Future",
+     "https://en.wikipedia.org/wiki/Elon_Musk_(Isaacson_book)"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "sonsofwichita",
+   "then": "kochland",
+   "why": "Sons of Wichita, Koch ailesini ve kardeşlerin 1980'deki şirket kavgasını anlatır. Kochland aynı şirketin nasıl para kazandığını ve gücünü inceler.",
+   "next": "Kochland, Koch Industries'in parasını nasıl kazandığını anlatır. Aile hikâyesinin arkasındaki şirketi ve siyasi gücünü gösterir.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hachettebookgroup.com/titles/daniel-schulman/sons-of-wichita/9781455518746/",
+     "https://www.mprnews.org/story/2019/08/13/npr-books-kochland-explores-the-money-stream-of-the-famous-brother-duo"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sons_of_Wichita",
+     "https://en.wikipedia.org/wiki/Kochland"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "volcker",
+   "then": "ageofturbulence",
+   "why": "Volcker 1979'da ABD merkez bankası Fed'in başkanı oldu ve enflasyonu düşürdü. Greenspan 1987'de onun yerine geçti.",
+   "next": "Greenspan 1987'de Volcker'ın yerine ABD merkez bankasının başkanı oldu. Türbülans Çağı, onun on sekiz yıllık başkanlığını kendi ağzından anlatır.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.bostonreview.net/articles/jonathan-david-kirshner-hard-money-man/",
+     "https://www.reaganlibrary.gov/research/speeches/060287c",
+     "https://en.wikipedia.org/wiki/The_Age_of_Turbulence",
+     "https://www.powells.com/biblio/17-9780143114161-2"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hoover.org/research/when-volcker-ruled",
+     "https://www.federalreservehistory.org/people/alan-greenspan"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fortunesfool",
+    "howmusicgotfree"
+   ],
+   "reason": "Fortune's Fool, Bronfman'ın Universal ve Warner Music'te plak işini nasıl yönettiğini anlatır. How Music Got Free, aynı yıllarda müziğin internette nasıl bedava olduğunu anlatır.",
+   "batch": "bag-2",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.hypebot.com/tuesday-fortunes-fool-edgar-bronfman-jr-wmg-an-industry-in-crisis.md",
+     "https://en.wikipedia.org/wiki/How_Music_Got_Free"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-2",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/fred-goodman/fortunes-fool/",
+     "https://bestclassicbands.com/music-got-free-book-review-7-6-15/"
+    ],
+    "verdict": "rewritten"
+   }
   }
  ]
 }

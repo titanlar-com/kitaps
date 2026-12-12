@@ -6524,7 +6524,12 @@
         "after": []
       },
       "ageofturbulence": {
-        "before": [],
+        "before": [
+          {
+            "id": "volcker",
+            "reason": "Volcker 1979'da ABD merkez bankası Fed'in başkanı oldu ve enflasyonu düşürdü. Greenspan 1987'de onun yerine geçti."
+          }
+        ],
         "after": [
           {
             "id": "manwhoknew",
@@ -6615,6 +6620,129 @@
           {
             "id": "ageofsurveillancecapitalism",
             "reason": "If Then, Google ve Facebook'tan önce seçmen verisi toplayan Simulmatics şirketini anlatır. Zuboff bugün şirketlerin insan davranışını tahmin edip yönlendirmesini inceler."
+          }
+        ]
+      },
+      "whoismichaelovitz": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "disneywar",
+            "reason": "Ovitz'in anısı, Disney başkanlığını ve kovulmasını kendi gözünden anlatır. DisneyWar aynı yılları Eisner'in yönetimi üzerinden anlatır."
+          }
+        ]
+      },
+      "disneywar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whoismichaelovitz",
+            "reason": "Ovitz'in anısı, Disney başkanlığını ve kovulmasını kendi gözünden anlatır. DisneyWar aynı yılları Eisner'in yönetimi üzerinden anlatır."
+          }
+        ]
+      },
+      "brotopia": {
+        "before": [
+          {
+            "id": "reset",
+            "reason": "Reset, Pao'nun Kleiner Perkins şirketine açtığı cinsiyet ayrımcılığı davasını anlatır. Brotopia aynı sorunu bütün Silikon Vadisi'nde inceler."
+          }
+        ],
+        "after": []
+      },
+      "reset": {
+        "before": [],
+        "after": [
+          {
+            "id": "brotopia",
+            "reason": "Brotopia, Pao davasının merkezindeki Kleiner Perkins gibi şirketlerin içini gösterir. Silikon Vadisi'ndeki erkek kültürünün neden sürdüğünü sorar."
+          }
+        ]
+      },
+      "brazillionaires": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "billionaireraj",
+            "reason": "Brazillionaires, Brezilya'da milyarderlerin servetini siyasetle nasıl büyüttüğünü anlatır. Billionaire Raj aynı soruyu Hindistan'daki milyarderler için sorar."
+          }
+        ]
+      },
+      "billionaireraj": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "brazillionaires",
+            "reason": "Brazillionaires, Brezilya'da milyarderlerin servetini siyasetle nasıl büyüttüğünü anlatır. Billionaire Raj aynı soruyu Hindistan'daki milyarderler için sorar."
+          }
+        ]
+      },
+      "elonmusk-walterisaacson": {
+        "before": [
+          {
+            "id": "elonmusk-ashleevance",
+            "reason": "Vance, Musk'ın erken yıllarını, Tesla ve SpaceX'i 2015'e kadar anlatır. Isaacson iki yıl Musk'ın yanında kalarak hikâyeyi 2023'e taşır."
+          }
+        ],
+        "after": []
+      },
+      "elonmusk-ashleevance": {
+        "before": [],
+        "after": [
+          {
+            "id": "elonmusk-walterisaacson",
+            "reason": "Isaacson, Musk'ı iki yıl boyunca yakından izledi. Vance'in bıraktığı 2015'ten sonraki yılları anlatır."
+          }
+        ]
+      },
+      "kochland": {
+        "before": [
+          {
+            "id": "sonsofwichita",
+            "reason": "Sons of Wichita, Koch ailesini ve kardeşlerin 1980'deki şirket kavgasını anlatır. Kochland aynı şirketin nasıl para kazandığını ve gücünü inceler."
+          }
+        ],
+        "after": []
+      },
+      "sonsofwichita": {
+        "before": [],
+        "after": [
+          {
+            "id": "kochland",
+            "reason": "Kochland, Koch Industries'in parasını nasıl kazandığını anlatır. Aile hikâyesinin arkasındaki şirketi ve siyasi gücünü gösterir."
+          }
+        ]
+      },
+      "volcker": {
+        "before": [],
+        "after": [
+          {
+            "id": "ageofturbulence",
+            "reason": "Greenspan 1987'de Volcker'ın yerine ABD merkez bankasının başkanı oldu. Türbülans Çağı, onun on sekiz yıllık başkanlığını kendi ağzından anlatır."
+          }
+        ]
+      },
+      "fortunesfool": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "howmusicgotfree",
+            "reason": "Fortune's Fool, Bronfman'ın Universal ve Warner Music'te plak işini nasıl yönettiğini anlatır. How Music Got Free, aynı yıllarda müziğin internette nasıl bedava olduğunu anlatır."
+          }
+        ]
+      },
+      "howmusicgotfree": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "fortunesfool",
+            "reason": "Fortune's Fool, Bronfman'ın Universal ve Warner Music'te plak işini nasıl yönettiğini anlatır. How Music Got Free, aynı yıllarda müziğin internette nasıl bedava olduğunu anlatır."
           }
         ]
       }
