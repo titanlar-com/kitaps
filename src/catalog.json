@@ -1006,6 +1006,10 @@
       "adimadimmatematikessizbirgorselrehber": "Çocuğunuzla birlikte matematiği temelden ileri düzeye adım adım çalışmak için okuyun. Kitaptaki sözlük ve tablolar matematik terimlerini ve işaretlerini kolayca öğrenmenize yardım eder.",
       "littlehistoryofscience": "Bilimin eski Yunan filozoflarından bugüne nasıl geliştiğini kısa bir yolculukla görmek için okuyun. Bynum, Einstein gibi bilim insanlarının dünyayı anlamak için nasıl merak edip araştırdığını anlatır.",
       "makeitstickthescienceofsuccessfullearning": "Öğrendiklerinizi daha uzun süre akılda tutmanın yollarını görmek için okuyun. Yazarlar tekrar okumak yerine kendinizi sınamayı ve tekrarları zamana yaymayı önerir.",
+      "incidentattwentymile": "Vahşi Batı efsanesine daha karanlık ve gerçekçi bakan bir kovboy romanı için okuyun. Wyoming'de sönmekte olan küçük bir kasaba, bir dağ fırtınası sırasında kuşatılır.",
+      "summerofkatya": "Yarısı aşk, yarısı korku olan bir hikâyenin gerilimini yaşamak için okuyun. 1914'te Fransa'nın Bask kırsalında genç doktor Jean-Marc, geçmişinde sır taşıyan Katya'ya tutulur.",
+      "main": "Değişen bir polis teşkilatında eski usul çalışan bir komiserin dünyasını görmek için okuyun. Komiser LaPointe, Montreal'deki Main sokağını sert ama şefkatli bir elle korur.",
+      "hotnightinthecity": "Trevanian'ın farklı türlerdeki ustalığını kısa öykülerle tanımak için okuyun. Kitaptaki 13 öykü ince bir alay ve geçmişe saygıyla birbirine bağlanır.",
       "caseforgoodjobs": "Çalışanlara iyi işler sunmanın bir maliyet değil, operasyon kararlarıyla birlikte müşteriye ve kârlılığa yarayan bir strateji olabileceğini görmek için oku.",
       "purplecow": "Sıradan bir ürünü daha çok reklamla öne çıkarmaya çalışmak yerine, kendisi konuşulacak kadar dikkat çekici bir ürün tasarlamak için oku.",
       "buildingasecondbrain": "Okuduğunu, not aldığını ve düşündüğünü güvenilir bir dış sistemde toplayıp işine dönüştürmek için oku.",
@@ -16848,6 +16852,30 @@
         {
           "label": "Kitap tanıtımı · Open Library",
           "url": "https://openlibrary.org/works/OL17879515W"
+        }
+      ],
+      "incidentattwentymile": [
+        {
+          "label": "Kitap tanıtımı · Trevanian.com",
+          "url": "https://www.trevanian.com/books/incident.htm"
+        }
+      ],
+      "summerofkatya": [
+        {
+          "label": "Kitap tanıtımı · Trevanian.com",
+          "url": "https://www.trevanian.com/books/katya.htm"
+        }
+      ],
+      "main": [
+        {
+          "label": "Kitap tanıtımı · Trevanian.com",
+          "url": "https://www.trevanian.com/books/main.htm"
+        }
+      ],
+      "hotnightinthecity": [
+        {
+          "label": "Kitap tanıtımı · Trevanian.com",
+          "url": "https://www.trevanian.com/books/hotnight.htm"
         }
       ],
       "thinkingsociologically": [
