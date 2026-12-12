@@ -343,6 +343,8 @@ for path,origin,mark,tag in REVIEWS:
  review_links.extend((origin,link) for link in review.get('links',[]))
 shelf=reviews.get('shelf')
 review_links.extend(('foundations',link) for link in foundations.get('links',[]))
+# Links found by the two-stage research of books that had none (data/reading-links.json).
+review_links.extend(('readinglinks',link) for link in read('data/reading-links.json')['links'])
 # This source contains ten ordered recommendations. Two already exist in the
 # foundational collection, so membership is merged instead of duplicating the
 # work. The supplied order remains editorial metadata, never a fixed score.

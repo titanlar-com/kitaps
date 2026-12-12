@@ -1,0 +1,1241 @@
+{
+ "note": "Okuma bağları iki ayrı araştırma aşamasından geçti. Birinci aşama bağı önerdi ve kaynak gösterdi. İkinci aşama bağı başka kaynaklarla denetledi. Reddedilen bağlar burada yok.",
+ "links": [
+  {
+   "type": "sequence",
+   "first": "goodtogreat",
+   "then": "builttolast",
+   "why": "Collins, İyi'den Mükemmel Şirkete kitabını bu kitabın öncesi olarak görür. İyi'den Mükemmel Şirkete, iyi bir şirketin nasıl mükemmel olduğunu anlatır.",
+   "next": "Collins bu kitabı Kalıcı Olmak'ın öncesi sayar. Kalıcı Olmak, büyük şirketlerin başarıyı uzun yıllar nasıl koruduğunu inceler.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.readinggroupguides.com/reviews/good-to-great-why-some-companies-make-the-leapand-others-dont/praise",
+     "https://wikipedia.com/wiki/Built_to_Last:_Successful_Habits_of_Visionary_Companies"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.litcharts.com/lit/good-to-great/chapter-9",
+     "https://www.jimcollins.com/books.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "builttolast",
+   "then": "howthemightyfall",
+   "why": "Kalıcı Olmak, büyük şirketleri uzun yıllar ayakta tutan alışkanlıkları inceler. Bu kitap, aynı yazarın şirketlerin düşüşünü anlatan sonraki kitabıdır.",
+   "next": "Kalıcı Olmak'ta örnek gösterilen bazı şirketler sonra zorlandı. How the Mighty Fall, büyük şirketlerin beş aşamada nasıl düştüğünü anlatır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://wikipedia.com/wiki/Built_to_Last:_Successful_Habits_of_Visionary_Companies",
+     "https://www.jimcollins.com/concepts/five-stages-of-decline.html",
+     "https://jimcollins.com/books/how-the-mighty-fall.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.thedailybeast.com/good-to-not-so-great-how-companies-fail",
+     "https://www.penguin.co.uk/books/407695/how-the-mighty-fall-by-jim-collins/9781847940421"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "builttolast",
+   "then": "greatbychoice",
+   "why": "Kalıcı Olmak her başarılı şirketi daha zayıf bir rakiple karşılaştırır. Bu kitap aynı karşılaştırma yöntemini belirsiz ve kaotik dönemlere uygular.",
+   "next": "Collins bu karşılaştırma yöntemini Mükemmeli Seçmek'te yeniden kullanır. Belirsizlik ve kaos içinde öne çıkan şirketleri rakipleriyle karşılaştırır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://wikipedia.com/wiki/Built_to_Last:_Successful_Habits_of_Visionary_Companies",
+     "https://www.ischool.berkeley.edu/research/publications/2011/great-choice-uncertainty-chaos-and-luck-why-some-thrive-despite-them-all"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.jimcollins.com/books.html",
+     "https://www.jimcollins.com/books/great-by-choice.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "insearchofexcellence",
+   "then": "thrivingonchaos",
+   "why": "Mükemmeli Arayış, 43 mükemmel şirketi örnek alır. Peters bu kitapta mükemmelliğin sürekli değişim gerektirdiğini söyler.",
+   "next": "Peters beş yıl sonra mükemmellik fikrini yeniden ele aldı. Thriving on Chaos, mükemmel şirketin sürekli değişmesi gerektiğini savunur.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/In_Search_of_Excellence",
+     "https://www.publishersweekly.com/9780394567846"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tompeters.com/writing/books/",
+     "https://www.kirkusreviews.com/book-reviews/a/tom-peters-2/thriving-on-chaos-handbook-for-a-management-rev/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "thrivingonchaos",
+   "then": "reimagine",
+   "why": "Thriving on Chaos, 1987'de kaosu bir fırsat olarak görmeyi önerir. Bu kitap, aynı yazarın 2003'teki sarsıntılı iş dünyasına bakışıdır.",
+   "next": "Peters değişim konusuna 2003'te Re-imagine! ile döndü. Kitap, Enron ve 11 Eylül sonrası değişen iş dünyasını anlatır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tom_Peters",
+     "https://www.publishersweekly.com/9780789496478"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tompeters.com/writing/books/",
+     "https://www.writerswrite.com/features/tom-peters-110120032"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "insearchofexcellence",
+   "then": "littlebigthings",
+   "why": "Mükemmeli Arayış mükemmelliği büyük şirketlerde arar. Peters bu kitapta mükemmelliği 163 küçük ve günlük öneriyle anlatır.",
+   "next": "Peters 2010'da mükemmellik konusunu küçük adımlarla ele aldı. The Little BIG Things, mükemmelliğe giden 163 kısa yolu sıralar.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/In_Search_of_Excellence",
+     "https://tompeters.com/writing/books/little-big-things/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.rmmagazine.com/articles/article/2010/04/01/-The-Little-Big-Things-163-Ways-To-Pusue-Excellence-"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "practiceofmanagement",
+   "then": "managementtasksresponsibilitiespractices",
+   "why": "Yönetim Uygulaması 1954'te yönetimi öğretilebilir bir alan hâline getirdi. Bu 1973 kitabı, Drucker'ın önceki fikirlerini yeni konularla bir araya getirir.",
+   "next": "Drucker 1973'te önceki fikirlerini yeni konularla genişletti. Kitap, yönetimi yöneticinin yapması gereken görevler üzerinden anlatır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/practice-management",
+     "https://www.kirkusreviews.com/book-reviews/peter-f-drucker/management-tasks-responsibilities-practices/print",
+     "https://books.google.com/books/about/Management_Tasks_Responsibilities_Practi.html?id=jpdqAAAAMAAJ"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ebsco.com/research-starters/history/drucker-examines-managerial-roles/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "essentialdrucker",
+   "then": "managementtasksresponsibilitiespractices",
+   "why": "Temel Drucker, yazarın on kitabından 26 seçme bölüm sunar. Bu bölümlerin dördü bu kitaptan alınmıştır.",
+   "next": "Bu seçkinin dört bölümü Management: Tasks, Responsibilities, Practices kitabından gelir. Bu bölümlerin tam hâli o kitaptadır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.powells.com/book/the-essential-drucker-9780060093655",
+     "https://neuaxis.mod.gov.my/neuaxis/Record/0000096154/TOC"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://studylib.net/doc/27695650/the-essential-drucker"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "firstbreakalltherules",
+   "then": "12",
+   "why": "Önce Bütün Kuralları Yıkın, iyi yönetimi on iki basit soruya indirger. Bu kitap her soruya ayrı bir bölüm ayırır.",
+   "next": "Gallup bu kitabın devamını 12 adıyla yayımladı. 12, iyi yönetimin on iki öğesini ayrı bölümlerde anlatır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://wikipedia.com/wiki/First,_Break_All_the_Rules",
+     "https://www.gallup.com/press/176450/elements-great-managing.aspx"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://law-journals-books.vlex.com/vid/12-the-elements-of-great-managing-55160983",
+     "https://www.getabstract.com/en/summary/12/10485"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "firstbreakalltherules",
+   "then": "nowdiscoveryourstrengths",
+   "why": "İki kitap da Buckingham'ın Gallup'taki araştırmalarına dayanır. Bu kitapta odak, kişinin kendi güçlü yönleridir.",
+   "next": "Buckingham iki yıl sonra kişinin güçlü yönlerine odaklandı. Now, Discover Your Strengths 34 güçlü yön teması ve bir test sunar.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://news.gallup.com/businessjournal/547/the-strengths-revolution.aspx",
+     "https://www.simonandschuster.ca/books/Now-Discover-Your-Strengths/Gallup/9780743201148"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Marcus_Buckingham",
+     "https://leadershipnow.com/leadershop/0114-0.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "nowdiscoveryourstrengths",
+   "then": "strengthsfinder20",
+   "why": "Now, Discover Your Strengths ilk StrengthsFinder testini tanıttı. Bu kitap testin yenilenmiş sürümünü sunar.",
+   "next": "StrengthsFinder 2.0, bu kitaptaki testin yenilenmiş sürümünü sunar. Yeni sürüm 2007'de çıktı.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://news.gallup.com/businessjournal/26755/Strengths-Next-Generation.aspx"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/CliftonStrengths",
+     "https://leadershipnow.com/leadershop/0114-0.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "psychologicalsafetyandlearningbehaviorinworkteams",
+   "then": "teaming",
+   "why": "Edmondson'un 1999 makalesi, takımda risk almanın güvenli olduğu inancını tanımladı. Teaming bu psikolojik güvenlik konusuna ayrı bir bölüm ayırır.",
+   "next": "Teaming, bu makaledeki psikolojik güvenlik fikrini takım çalışmasına taşır. Kitabın dördüncü bölümü bu konuyu işler.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Amy_Edmondson",
+     "https://www.oreilly.com/library/view/teaming-how-organizations/9781118216767/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.wiley.com/en-us/Teaming%3A+How+Organizations+Learn%2C+Innovate%2C+and+Compete+in+the+Knowledge+Economy-p-9780787970932",
+     "https://dash.harvard.edu/handle/1/37968728"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "teaming",
+   "then": "fearlessorganization",
+   "why": "Teaming, psikolojik güvenliği takım çalışmasının bir parçası olarak işler. Bu kitap, liderlerin bu güveni kurması için somut yollar önerir.",
+   "next": "Edmondson psikolojik güvenliği 2018'de ayrı bir kitapta ele aldı. The Fearless Organization, liderlere bu güveni kurmanın yollarını gösterir.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.oreilly.com/library/view/teaming-how-organizations/9781118216767/",
+     "https://www.schweitzer-online.de/ebook/Edmondson/Fearless-Organization/9781119477266/A48533594"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.wiley.com/en-us/Teaming%3A+How+Organizations+Learn%2C+Innovate%2C+and+Compete+in+the+Knowledge+Economy-p-9780787970932",
+     "https://www.wiley.com/en-us/The+Fearless+Organization%3A+Creating+Psychological+Safety+in+the+Workplace+for+Learning%2C+Innovation%2C+and+Growth-p-9781119477242"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "gettingstartedinconsulting",
+   "then": "valuebasedfees",
+   "why": "Getting Started in Consulting işe başlamayı, pazarlamayı ve ücret belirlemeyi anlatır. Bu kitap aynı yazarın yalnız ücrete ayrılmış kitabıdır.",
+   "next": "Weiss ücret konusunu ayrı bir kitapta ele alır. Value-Based Fees ücreti harcanan saate değil, müşterinin gördüğü değere bağlar.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.blinkist.com/books/getting-started-in-consulting-en",
+     "https://www.getabstract.com/en/summary/value-based-fees/43481"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://personalmba.com/review/getting-started-in-consulting/",
+     "https://personalmba.com/review/value-based-fees/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "gettingstartedinconsulting",
+    "secretsofconsulting"
+   ],
+   "reason": "İki kitap da danışmanın müşteri bulmasını ve ücret belirlemesini anlatır. Weiss işin ticari yanına, Weinberg ise insan ilişkilerine odaklanır.",
+   "batch": "bag-1",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.blinkist.com/books/getting-started-in-consulting-en",
+     "https://personalmba.com/review/secrets-of-consulting"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-1",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/1893713.Getting_Started_in_Consulting",
+     "https://leanpub.com/thesecretsofconsulting"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "pooreconomics",
+    "scarcity"
+   ],
+   "reason": "Poor Economics yoksulların eğitim, sağlık ve birikim kararlarını sahada inceler. Scarcity yoksulluğun insanın düşünme gücünü nasıl daralttığını anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Poor_Economics",
+     "https://en.wikipedia.org/wiki/Scarcity_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/abhijit-v-banerjee/poor-economics/",
+     "https://www.kirkusreviews.com/book-reviews/sendhil-mullainathan/scarcity/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "triumphofthecity",
+    "riseofthecreativeclass"
+   ],
+   "reason": "Florida şehirlerin büyümesini yaratıcı sınıfla açıklar. Glaeser şehir politikasını yalnız bu sınıfa göre kurmaya karşı çıkar.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Rise_of_the_Creative_Class",
+     "https://cp-dr.com/articles/node-2935",
+     "https://www.hks.harvard.edu/publications/review-creative-class"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/glaeser/files/book_review_of_richard_floridas_the_rise_of_the_creative_class.pdf"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "worldisflat",
+   "then": "thatusedtobeus",
+   "why": "The World Is Flat küreselleşmenin dünyayı nasıl düzleştirdiğini anlatır. That Used To Be Us bunu Amerika'nın dört büyük sorunundan biri sayar.",
+   "next": "Friedman burada küreselleşmeyi Amerika'nın öbür sorunlarıyla birlikte ele alır. Kitap bilişim devrimi, bütçe açıkları ve enerji tüketimini de inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_World_Is_Flat",
+     "https://en.wikipedia.org/wiki/That_Used_to_Be_Us"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://us.macmillan.com/books/9781250013729/thatusedtobeus/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "nextconvergence",
+    "breakoutnations"
+   ],
+   "reason": "Spence yoksul ülkelerin zengin ülkelere yetişmeye başladığını savunur. Sharma yükselen piyasalardaki hızlı büyümenin bittiğini ve az ülkenin sıçrayacağını söyler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.imf.org/external/pubs/ft/fandd/2011/03/books.htm",
+     "https://www.penguin.co.uk/books/183609/breakout-nations/9780241957813.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Michael_Spence",
+     "https://en.wikipedia.org/wiki/Ruchir_Sharma"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "faultlines",
+    "houseofdebt"
+   ],
+   "reason": "İki kitap da 2008 krizini hane borcu ve konut kredisiyle açıklar. Rajan bu kolay kredinin arkasında artan gelir eşitsizliğini görür.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fault_Lines:_How_Hidden_Fractures_Still_Threaten_the_World_Economy",
+     "https://en.wikipedia.org/wiki/House_of_Debt"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://press.uchicago.edu/ucp/books/book/chicago/H/bo20832545.html",
+     "https://ig.ft.com/sites/business-book-award/books/2010/winner/fault-lines-by-raghuram-rajan/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "trilliondollarmeltdown",
+    "faultlines"
+   ],
+   "reason": "Morris büyük kredi çöküşünü kolay para ve karmaşık kredi ürünleriyle açıklar. Rajan kolay konut kredisinin arkasında artan eşitsizliği görür.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Charles_R._Morris",
+     "https://en.wikipedia.org/wiki/Fault_Lines:_How_Hidden_Fractures_Still_Threaten_the_World_Economy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://spearswms.com/luxury/art-culture/the-trillion-dollar-meltdown-easy-money-high-rollers-and-the-great-credit-crash/",
+     "https://ig.ft.com/sites/business-book-award/books/2010/winner/fault-lines-by-raghuram-rajan/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "endofthefreemarket",
+    "beijingrules"
+   ],
+   "reason": "Bremmer devletlerin büyük şirketleri ve sermayeyi siyasi kazanç için kullandığını anlatır. Beijing Rules Çin'in kârı siyasi boyun eğmeye bağladığını gösterir.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_End_of_the_Free_Market",
+     "https://www.cfr.org/blog/review-beijing-rules-how-china-weaponized-its-economy-confront-world"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9781591843016",
+     "https://www.kirkusreviews.com/book-reviews/bethany-allen/beijing-rules/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "rationaloptimist",
+    "factfulness"
+   ],
+   "reason": "Ridley refahın ticaret ve uzmanlaşmayla arttığını savunur. Factfulness dünyanın sanıldığından iyi durumda olduğunu verilerle gösterir.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Rational_Optimist",
+     "https://en.wikipedia.org/wiki/Factfulness"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/the-rational-optimist-by-matt-ridley/",
+     "https://ig.ft.com/sites/business-book-award/books/2018/longlist/factfulness-by-hans-rosling-and-ola-rosling-and-anna-rosling-roennlund/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "rationaloptimist",
+    "asplendidexchange"
+   ],
+   "reason": "Ridley uygarlığın kaynağını insanların takas ve ticaret eğiliminde görür. A Splendid Exchange ticaretin Mezopotamya'dan bugüne tarihini anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Rational_Optimist",
+     "https://en.wikipedia.org/wiki/A_Splendid_Exchange"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/the-rational-optimist-by-matt-ridley/",
+     "https://www.kirkusreviews.com/book-reviews/william-j-bernstein/a-splendid-exchange/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whatworks-hamishmcrae",
+    "fix"
+   ],
+   "reason": "McRae İrlanda ve Londra gibi dünyadan yirmi başarılı örneği inceler. Tepperman on ülkenin eşitsizlik ve yolsuzluk gibi sorunları nasıl çözdüğünü anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.business-standard.com/article/beyond-business/-what-works-doesn-t-111010600036_1.html",
+     "https://www.publishersweekly.com/9781101902981"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/what-works-by-hamish-mcrae/",
+     "https://ig.ft.com/sites/business-book-award/books/2016/longlist/the-fix-by-jonathan-tepperman/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "emergingmarketscentury",
+   "then": "smartestplacesonearth",
+   "why": "Van Agtmael önce yükselen piyasa şirketlerinin öne geçtiğini savunmuştu. Bu kitapta yeniliğin Batı'nın eski sanayi bölgelerine döndüğünü söyler.",
+   "next": "Yazar sonraki kitabında kendi görüşünü tersine çevirir. Yenilik artık Amerika ve Kuzey Avrupa'nın eski sanayi bölgelerinde doğar.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://booktopia.com.au/prod9781847370310.html",
+     "https://www.brookings.edu/articles/from-rustbelts-to-the-smartest-places-on-earth"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/antoine-van-agtmael/the-smartest-places-on-earth/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "yourmoneyoryourlife",
+    "millionairenextdoor"
+   ],
+   "reason": "İki kitap da gelirden az harcamayı ve parasal bağımsızlığı öne çıkarır. Millionaire Next Door bunu servet biriktirenlerin alışkanlıklarıyla gösterir.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Your_Money_or_Your_Life",
+     "https://en.wikipedia.org/wiki/The_Millionaire_Next_Door"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.moneycrashers.com/financial-independence-books/",
+     "https://bookriot.com/fire-financial-books/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "worldlyphilosophers",
+   "then": "capitalismsocialismanddemocracy",
+   "why": "Heilbroner'ın kitabında Schumpeter'e ayrılmış bir bölüm vardır. Bu bölüm okuru Schumpeter'in kendi eserine hazırlar.",
+   "next": "Heilbroner'ın Schumpeter bölümünden sonra yazarın kendi kitabı okunabilir. Schumpeter burada kapitalizmin ayakta kalıp kalamayacağını tartışır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Worldly_Philosophers",
+     "https://en.wikipedia.org/wiki/Capitalism,_Socialism_and_Democracy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://econpapers.repec.org/RePEc:aea:jecper:v:7:y:1993:i:3:p:87-96"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "dieprotestantischeethikunddergeistdeskapitalismus",
+   "then": "wirtschaftundgesellschaft",
+   "why": "Protestan Etiği, Kalvinistlerin tutumlu ve çalışkan yaşamının kapitalizmi nasıl beslediğini anlatır. Wirtschaft und Gesellschaft, Weber'in ölümünden sonra basılan ana eseridir.",
+   "next": "Weber'in kısa ve ünlü kitabından sonra geniş ana eserine geçilir. Wirtschaft und Gesellschaft dini, ekonomiyi ve siyaseti birlikte inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Protestant_Ethic_and_the_Spirit_of_Capitalism",
+     "https://en.wikipedia.org/wiki/Economy_and_Society"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://plato.stanford.edu/entries/weber/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "chinashakestheworld",
+    "chinainc"
+   ],
+   "reason": "İki kitap da Çin'in hızlı yükselişinin Amerika için ne anlama geldiğini sorar. Kynge bu yükselişin sorunlu geleceğine de bakar.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/a/james-kynge-2/china-shakes-the-world/",
+     "https://www.kirkusreviews.com/book-reviews/ted-c-fishman/china-inc/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2006/winner/china-shakes-the-world-by-james-kynge/",
+     "https://www.npr.org/2005/02/12/4497020/book-takes-look-at-china-inc"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "freakonomics",
+    "nakedeconomics"
+   ],
+   "reason": "İki kitap da insan davranışını ödül ve cezanın etkisiyle açıklar. Naked Economics bunu temelden anlatır, Freakonomics suç gibi konulara uygular.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Freakonomics",
+     "https://en.wikipedia.org/wiki/Naked_Economics"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.litcharts.com/lit/freakonomics/themes/incentives",
+     "https://valsec.barnesandnoble.com/w/naked-economics/charles-wheelan/1101994562"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "balancedscorecard",
+   "then": "strategymaps",
+   "why": "Balanced Scorecard performansı dört alanda ölçmeyi önerir. Kaplan ve Norton sonraki çalışmalarında bu ölçüleri strateji haritasıyla birbirine bağlar.",
+   "next": "Kaplan ve Norton ölçü kartından sonra strateji haritasını geliştirir. Harita, ölçüler arasındaki bağları görünür kılar.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Balanced_scorecard"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbswk.hbs.edu/archive/mapping-your-corporate-strategy"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "1873",
+   "then": "lordsoffinance",
+   "why": "1873, Rothschild'leri ve ilk büyük bunalımı anlatır. Lords of Finance tarihte sonra gelen Büyük Bunalım'a giden yolu anlatır.",
+   "next": "Ahamed'in öbür kitabı tarihte sonraki çöküşü anlatır. Orada dört merkez bankacısının hikâyesi Büyük Bunalım'a uzanır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/liaquat-ahamed/1873/",
+     "https://en.wikipedia.org/wiki/Lords_of_Finance"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/shortlist/1873-by-liaquat-ahamed/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lordsoffinance",
+    "alchemists"
+   ],
+   "reason": "Lords of Finance dört merkez bankacısının Büyük Bunalım'a giden yolunu anlatır. The Alchemists üç merkez bankacısının 2008 krizine verdiği yanıtı anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lords_of_Finance",
+     "https://www.kirkusreviews.com/book-reviews/neil-irwin/the-alchemists/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.centralbanking.com/central-banks/financial-stability/2328741/book-notes-the-alchemists-three-central-bankers-and-a-world-on-fire"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "alchemists",
+    "afterthemusicstopped"
+   ],
+   "reason": "İki kitap da 2008 krizine verilen yanıtı inceler. Irwin merkez bankacılarına, Blinder krizin tamamına ve sonraki işlere bakar.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/neil-irwin/the-alchemists/",
+     "https://www.kirkusreviews.com/book-reviews/alan-s-blinder/after-the-music-stopped/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.archive.org/web/20130125170205/http://www.us.penguingroup.com/nf/Book/BookDisplay/0,,9781594205309,00.html",
+     "https://en.wikipedia.org/wiki/Alan_Blinder"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "ademonofourowndesign",
+   "then": "afterthemusicstopped",
+   "why": "Bookstaber 2008'den önce finans sisteminin karmaşıklık yüzünden kırılgan olduğunu yazmıştı. Blinder bu krizi ve verilen yanıtı anlatır.",
+   "next": "Bookstaber'ın kitabı 2008 krizini önceden sezmesiyle bilinir. Blinder bu krizi, verilen yanıtı ve sonrasını anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Richard_Bookstaber",
+     "https://www.kirkusreviews.com/book-reviews/alan-s-blinder/after-the-music-stopped/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.wiley.com/en-us/shop/general-finance-investments/a-demon-of-our-own-design-markets-hedge-funds-and-the-perils-of-financial-innovation-p-9780470393758",
+     "https://web.archive.org/web/20130125170205/http://www.us.penguingroup.com/nf/Book/BookDisplay/0,,9781594205309,00.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "allthedevilsarehere",
+    "afterthemusicstopped"
+   ],
+   "reason": "İki kitap da 2008 finans krizini anlatır. McLean ve Nocera krizin gizli tarihine, Blinder krize verilen yanıta odaklanır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bethany_McLean",
+     "https://www.kirkusreviews.com/book-reviews/alan-s-blinder/after-the-music-stopped/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/longlist/all-the-devils-are-here-by-bethany-mclean-and-joe-nocera/",
+     "https://web.archive.org/web/20130125170205/http://www.us.penguingroup.com/nf/Book/BookDisplay/0,,9781594205309,00.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "flashcrash",
+    "flashboys"
+   ],
+   "reason": "Flash Crash, hızlı alım satım yapan bilgisayarlara karşı savaşan bir borsacıyı anlatır. Flash Boys bu hızlı alım satımın piyasayı nasıl hileli hale getirdiğini inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/2010_flash_crash",
+     "https://en.wikipedia.org/wiki/Flash_Boys"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2020/longlist/flash-crash-by-liam-vaughan/",
+     "https://ig.ft.com/sites/business-book-award/books/2014/longlist/flash-boys-by-michael-lewis/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "makingithappen",
+    "bankthatlivedalittle"
+   ],
+   "reason": "Making It Happen, Fred Goodwin'in RBS'ini ve İngiliz ekonomisini sarsan çöküşü anlatır. Augar, Barclays'in serbest piyasa çağındaki öyküsünü anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fred_Goodwin",
+     "https://en.wikipedia.org/wiki/Philip_Augar"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://spectator.com/article/was-abn-amro-a-deal-too-far-for-fred-the-shred/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "amanforallmarkets",
+    "moremoneythangod"
+   ],
+   "reason": "İki kitap da piyasayı yenmeye çalışan yatırımcıları anlatır. Thorp kendi öyküsünü, Mallaby ise hedge fon denen özel yatırım fonlarının tarihini anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/edward-o-thorp/a-man-for-all-markets/",
+     "https://www.kirkusreviews.com/book-reviews/sebastian-mallaby/more-money-than-god/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2010/shortlist/more-money-than-god-by-sebastian-mallaby/",
+     "https://en.wikipedia.org/wiki/Edward_Thorp"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hedgehogging",
+    "moremoneythangod"
+   ],
+   "reason": "Hedgehogging, hedge fon denen özel yatırım fonlarını bir yöneticinin günlüğünden anlatır. More Money Than God bu fonların tarihini ve doğurduğu yeni seçkinleri anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Barton_Biggs",
+     "https://www.kirkusreviews.com/book-reviews/sebastian-mallaby/more-money-than-god/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.npr.org/2006/02/20/5221329/barton-biggs-shines-a-light-on-hedge-funds",
+     "https://ig.ft.com/sites/business-book-award/books/2010/shortlist/more-money-than-god-by-sebastian-mallaby/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "blackedge",
+    "billionairesapprentice"
+   ],
+   "reason": "İki kitap da savcı Preet Bharara'nın gizli bilgiyle borsada kazananlara açtığı davaları anlatır. Black Edge SAC Capital fonunu, Raghavan ise Galleon fonunu inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/sheelah-kolhatkar/black-edge/",
+     "https://www.kirkusreviews.com/book-reviews/anita-raghavan/the-billionaires-apprentice/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.npr.org/2017/02/07/513896351/black-edge-recounts-the-biggest-insider-trading-scandal-in-history",
+     "https://ig.ft.com/sites/business-book-award/books/2013/shortlist/the-billionaire-s-apprentice-by-anita-raghavan/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "ageofturbulence",
+   "then": "manwhoknew",
+   "why": "The Age of Turbulence, Greenspan'in Fed başkanlığından sonra yazdığı anısıdır. Mallaby aynı hayatı dışarıdan, bir biyografi yazarı olarak anlatır.",
+   "next": "Greenspan'in kendi anlatısından sonra dışarıdan yazılmış biyografisi okunabilir. Mallaby eski Fed başkanının hayatını ve dönemini inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Age_of_Turbulence",
+     "https://www.kirkusreviews.com/book-reviews/sebastian-mallaby/the-man-who-knew/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2016/winner/the-man-who-knew-by-sebastian-mallaby/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "tradersgunsandmoney",
+   "then": "extrememoney",
+   "why": "Traders, Guns and Money, değeri başka varlıklara bağlı finans ürünlerinin dünyasını içeriden anlatır. Extreme Money aynı yazarın finansçıların risk tutkusu üzerine sonraki kitabıdır.",
+   "next": "Das türev denen finans ürünlerinden sonra finansçıların risk tutkusunu anlatır. Extreme Money 'evrenin efendileri' denen güçlü finansçıları inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Satyajit_Das"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2011/longlist/extreme-money-by-satyajit-das/",
+     "https://www.npr.org/sections/money/2011/01/28/129708297/deep-read-traders-guns-money"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hyperscale",
+    "empireofai"
+   ],
+   "reason": "İki kitap da büyük teknoloji şirketlerini birer imparatorluk olarak görür. Hyperscale dev veri merkezlerine, Empire of AI ise OpenAI'a odaklanır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/paris-marx/hyperscale/",
+     "https://en.wikipedia.org/wiki/Empire_of_AI"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/longlist/hyperscale-by-paris-marx/",
+     "https://ig.ft.com/sites/business-book-award/books/2025/longlist/empire-of-ai-by-karen-hao/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "infinitymachine",
+    "empireofai"
+   ],
+   "reason": "İki kitap da önde gelen bir yapay zekâ laboratuvarının içini anlatır. Mallaby Hassabis ve DeepMind'ı, Hao ise Sam Altman'ın OpenAI'ını anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/sebastian-mallaby/the-infinity-machine/",
+     "https://en.wikipedia.org/wiki/Empire_of_AI"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/winner/the-infinity-machine-by-sebastian-mallaby/",
+     "https://ig.ft.com/sites/business-book-award/books/2025/longlist/empire-of-ai-by-karen-hao/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "projectmaven",
+    "thisishowtheytellmetheworldends"
+   ],
+   "reason": "İki kitap da Amerikan devletinin yeni teknolojiyi özel sektörden alıp silaha çevirmesini anlatır. Manson yapay zekâyı, Perlroth ise bilgisayar açıklarını inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kirkusreviews.com/book-reviews/katrina-manson/project-maven/",
+     "https://www.kirkusreviews.com/book-reviews/nicole-perlroth/this-is-how-they-tell-me-the-world-ends/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2026/shortlist/project-maven-by-katrina-manson/",
+     "https://ig.ft.com/sites/business-book-award/books/2021/winner/this-is-how-they-tell-me-the-world-ends-by-nicole-perlroth/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "everythingstore",
+   "then": "everythingwar",
+   "why": "The Everything Store Amazon'un kuruluşunu ve büyümesini anlatır. The Everything War şirketin dokunduğu her alanı denetleme çabasını inceler.",
+   "next": "Amazon'un yükselişinden sonra şirketin rakiplerine karşı tutumu gelir. Mattioli Amazon'daki acımasız ve yasayı hiçe sayan kültürü anlatır.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Everything_Store",
+     "https://www.kirkusreviews.com/book-reviews/dana-mattioli/the-everything-war/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2024/longlist/the-everything-war-by-dana-mattioli/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "ifthen",
+    "ageofsurveillancecapitalism"
+   ],
+   "reason": "If Then, Google ve Facebook'tan önce seçmen verisi toplayan Simulmatics şirketini anlatır. Zuboff bugün şirketlerin insan davranışını tahmin edip yönlendirmesini inceler.",
+   "batch": "bag-3",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Simulmatics_Corporation",
+     "https://en.wikipedia.org/wiki/The_Age_of_Surveillance_Capitalism"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-3",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/if-then-by-jill-lepore/",
+     "https://ig.ft.com/sites/business-book-award/books/2019/shortlist/the-age-of-surveillance-capitalism-by-shoshana-zuboff/"
+    ],
+    "verdict": "rewritten"
+   }
+  }
+ ]
+}
