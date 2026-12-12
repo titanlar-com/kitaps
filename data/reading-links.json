@@ -5769,6 +5769,1670 @@
     ],
     "verdict": "accepted"
    }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "toughcalls",
+    "onlytheparanoidsurvive"
+   ],
+   "reason": "Grove, şirketin temelini değiştiren kırılma anlarını anlatır. Martin, AT&T'nin telekom savaşlarında böyle bir kırılmayı nasıl yaşadığını içeriden anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://spectrum.ieee.org/sorry-wrong-numbers",
+     "https://publishersweekly.com/978-0-8144-7243-9",
+     "https://en.wikipedia.org/wiki/Andrew_Grove"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.shortform.com/blog/only-the-paranoid-survive-book/",
+     "https://www.gsb.stanford.edu/faculty-research/case-studies/us-telecommunications-industry-1996-1999-b",
+     "https://blackwells.co.uk/bookshop/product/Tough-Calls-by-Dick-Martin/9780814472439"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whymostthingsfail",
+    "creativedestruction"
+   ],
+   "reason": "İki kitap da şirketlerin neden uzun yaşamadığını sorar. Ormerod şirket ölümünü tür yok oluşuna benzetir, Foster ile Kaplan şirket ömrünü ölçer.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Why_Most_Things_Fail",
+     "https://www-users.york.ac.uk/~ss44/books/pages/o/PaulOrmerod.htm",
+     "https://hbswk.hbs.edu/archive/creative-destruction-why-companies-that-are-built-to-last-underperform-the-market-and-how-to-successfully-transform-them"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jasoncollins.blog/posts/ormerods-why-most-things-fail.html",
+     "https://prospectmagazine.co.uk/culture/56843/evolutionary-economics"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whymostthingsfail",
+    "generalsystemantics"
+   ],
+   "reason": "İki kitap da başarısızlığı istisna değil, olağan durum sayar. Ormerod ekonomide şirket ölümlerini, Gall karmaşık sistemlerin bozulma yollarını inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Why_Most_Things_Fail",
+     "https://en.wikipedia.org/wiki/Systemantics"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780375424052",
+     "https://uia.org/archive/why-systems-fail"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "boulevardofbrokendreams",
+   "then": "innovationinrealplaces",
+   "why": "Lerner, devletin girişimciliği destekleme programlarının çoğu kez başarısız olduğunu gösterir. Breznitz bunun yerine Silikon Vadisi'ni kopyalamayan bir yol önerir.",
+   "next": "Lerner'in eleştirdiği programlardan sonra Breznitz bir seçenek sunar. Bölgelerin kendi güçleriyle büyüyebileceğini savunur.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://press.princeton.edu/node/51663",
+     "https://www.journals.uchicago.edu/doi/10.1086/668239",
+     "https://www.timeshighereducation.com/news/want-be-innovation-hot-spot-dont-copy-siliconvalley",
+     "https://ssir.org/books/reviews/entry/the_next_silicon_valley"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://mitpressbookstore.mit.edu/book/9780691154534",
+     "https://blackwells.co.uk/bookshop/product/Innovation-in-Real-Places-by-Dan-Breznitz/9780197508114"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "syrup",
+    "nwecametotheend"
+   ],
+   "reason": "İki roman da pazarlama ve reklam dünyasını alaya alır. Şurup bir kola kampanyasını, öbürü Chicago'daki bir reklam ajansını anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Syrup_(novel)",
+     "https://kirkusreviews.com/book-reviews/max-barry/syrup/print",
+     "https://publishersweekly.com/9780316016384"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.npr.org/2007/04/23/9775501/an-agency-escapee-takes-aim-at-the-ad-biz",
+     "https://csmonitor.com/2007/0306/p13s02-bogn.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "marketing",
+    "thisismarketing"
+   ],
+   "reason": "İki kitap da pazarlamayı bağırmak değil, müşteriyle anlamlı bağ kurmak sayar. Jiwa hikâyeye, Godin en küçük uygun kitleye odaklanır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.blinkist.com/en/books/marketing-a-love-story-en",
+     "https://www.penguin.co.uk/books/311779/this-is-marketing-by-godin-seth/9780241370155",
+     "https://seths.blog/tim"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/work/quotes/42860487",
+     "https://www.audible.com.au/pd/Marketing-A-Love-Story-Audiobook/B01AWPQKQ0"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "talk",
+    "humorseriously"
+   ],
+   "reason": "Brooks iyi sohbetin dört ilkesinden birini mizah sayar. Aaker ile Bagdonas iş hayatında mizahın gücünü araştırır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/708473/talk-by-alison-wood-brooks/",
+     "https://penguinrandomhouse.com/books/611544/humor-seriously-by-jennifer-aaker-and-naomi-bagdonas"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://nextbigideaclub.com/magazine/end-awkward-small-talk-using-5-conversation-hacks-bookbite/54197/bb_alison-wood-_mix/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "swimwiththesharkswithoutbeingeatenalive",
+    "nevereatalone"
+   ],
+   "reason": "İki kitap da işte başarıyı insan ilişkilerine bağlar. Mackay müşteriyi 66 soruyla tanımayı, Ferrazzi başkasına yardım ederek bağ kurmayı önerir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.inc.com/harvey-mackay/66-ways-to-know-your-customer-your-real-customer.html",
+     "https://en.wikipedia.org/wiki/Harvey_Mackay",
+     "https://publishersweekly.com/9780385512053"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://blackwells.co.uk/bookshop/HK/product/Never-Eat-Alone-by-Keith-Ferrazzi-Tahl-Raz/9780385512060"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "servantasleader",
+   "then": "leadershipisanart",
+   "why": "Greenleaf hizmetkâr lider kavramını 1970'te ortaya koydu. De Pree de lideri sonunda hizmet eden kişi sayar.",
+   "next": "De Pree hizmet eden lider fikrini bir mobilya şirketini yönetme deneyimiyle anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Robert_K._Greenleaf",
+     "https://www.kirkusreviews.com/book-reviews/max-de-pree/leadership-is-an-art/",
+     "https://blogs.georgefox.edu/dlgp/other-centered-leadership/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://comment.org/the-legacy-of-max-de-pree/",
+     "https://www.supersummary.com/leadership-is-an-art/summary"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "leadershipchallenge",
+    "onbecomingaleader"
+   ],
+   "reason": "İki kitap da liderliğin doğuştan gelmediğini, öğrenildiğini savunur. Kouzes ile Posner beş davranış sayar, Bennis kendini tanımayı öne alır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Leadership_Challenge",
+     "https://leadershipchallenge.com/Research/Five-Practices.aspx",
+     "https://en.wikipedia.org/wiki/Warren_Bennis",
+     "https://www.inc.com/will-yakowicz/7-leadership-lessons-from-late-warren-bennis.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbswk.hbs.edu/item/what-is-warren-benniss-legacy",
+     "https://www.scu.edu/business/management/research/scholarship/leaders-are-born-and-so-are-you-.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "controlyourdestinyorsomeoneelsewill",
+    "whosayselephantscantdance"
+   ],
+   "reason": "İki kitap da dev bir Amerikan şirketinin baştan değişimini anlatır. Biri Welch'in GE'sini, öbürü Gerstner'in IBM'ini işler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://money.cnn.com/magazines/fortune/fortune_archive/1993/01/25/77396/index.htm",
+     "https://leadershipnow.com/leadershop/3738-6.html",
+     "https://publishersweekly.com/9780060523794",
+     "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/lou-gerstners-turnaround-tales-at-ibm/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.librarything.com/work/425167",
+     "https://everand.com/book/486493881/Control-Your-Destiny-or-Someone-Else-Will-How-Jack-Welch-Created-400-Billion-of-Value-By-Transforming-GE"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "storyfactor",
+    "madetostick"
+   ],
+   "reason": "Simmons etkilemek için altı tür hikâye anlatmayı önerir. Heath kardeşler hikâyeyi akılda kalan fikrin altı ilkesinden biri sayar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.librarything.com/work/1344640",
+     "https://yourstory.com/2015/08/whoever-tells-the-best-story-wins-annette-simmons-book-review",
+     "https://en.wikipedia.org/wiki/Made_to_Stick"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.getabstract.com/en/summary/the-story-factor/6082",
+     "https://libcat.scu.edu/Record/b1713965/Details"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "onlytheparanoidsurvive",
+    "innovatorsdilemma"
+   ],
+   "reason": "Grove, Christensen'in kitabını on yılda okuduğu en önemli kitap saydı. İki kitap da şirketi yıkabilecek teknoloji değişimlerini inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fortune.com/2020/01/24/clayton-christensen-the-innovators-dilemma/",
+     "https://www.technologyreview.com/2020/01/29/276036/the-man-who-changed-how-we-think-about-disruptionand-got-disrupted-himself/",
+     "https://en.wikipedia.org/wiki/Andrew_Grove"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.fool.com/portfolios/rulemaker/1999/rulemaker991119.htm",
+     "https://community.cadence.com/cadence_blogs_8/b/breakfast-bytes/posts/clayton-christensen-died-last-week"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "discoveringthesoulofservice",
+    "loyaltyrules"
+   ],
+   "reason": "İki kitap da kalıcı başarıyı çalışan ve müşteriyle güvene dayalı ilişkiye bağlar. İkisi de Enterprise Rent-A-Car'ı örnek gösterir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://hbswk.hbs.edu/archive/discovering-the-soul-of-service",
+     "https://www.simonandschuster.ca/books/Discovering-the-Soul-of-Service/Leonard-L-Berry/9780684845111",
+     "https://hbswk.hbs.edu/archive/loyalty-rules-how-today-s-leaders-build-lasting-relationships",
+     "https://www.publishersweekly.com/9781578512058"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://openlibrary.org/books/OL18163227M/Loyalty_rules!",
+     "https://bain.com/insights/books/loyalty-rules/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "momentsoftruth",
+    "discoveringthesoulofservice"
+   ],
+   "reason": "İki kitap da hizmet şirketinin başarısını müşteriyle kurulan ilişkide arar. Carlzon kısa müşteri karşılaşmalarını, Berry güvene dayalı ilişkileri öne çıkarır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jan_Carlzon",
+     "https://www.kirkusreviews.com/book-reviews/jan-carlzon/moments-of-truth/",
+     "https://hbswk.hbs.edu/archive/discovering-the-soul-of-service"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://umbrex.com/resources/frameworks/marketing-frameworks/moments-of-truth-framework-jan-carlzon/",
+     "https://customerservicemanager.com/moments-of-truth-exploring-jan-carlzons-enduring-vision"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "positioning",
+   "then": "zag",
+   "why": "Ries ile Trout, markanın müşterinin aklında bir yer edinmesini anlatır. Neumeier bu fikri fark yaratmanın temeli sayar ve üzerine kurar.",
+   "next": "Neumeier, ilk üç sıranın dışında kalan markaya yeni kategori açmasını önerir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Positioning_(marketing)",
+     "https://grahammann.net/book-notes/positioning-al-ries-jack-trout",
+     "https://www.oreilly.com/library/view/zag-the-number-one/0321426770/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.slideshare.net/slideshow/zag-marty-neumeier/249518595",
+     "https://www.slideshare.net/slideshow/zag-marty-neumeier/249518595"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "crossingthechasm",
+    "tippingpoint"
+   ],
+   "reason": "Gladwell, Moore'un öncülerle çoğunluk arasındaki büyük fark görüşünü aktarır. İki kitap da yeni bir ürünün çoğunluğa nasıl yayıldığını inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Crossing_the_Chasm",
+     "https://www.litcharts.com/lit/the-tipping-point/chapter-six-case-study-rumors-sneakers-and-the-power-of-translation"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/notes/6001566-the-tipping-point/112939818-goke-pelemo?page=4"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "secretsofclosingthesale",
+   "then": "spinselling",
+   "why": "Ziglar satışı kapatma yöntemlerini öğretir. Rackham bu tür yöntemlerin büyük satışlarda işe yarayıp yaramadığını araştırmayla sınar.",
+   "next": "Rackham, küçük satış yöntemlerinin büyük satışlarda işe yaramadığını 35.000 görüşmeyle gösterir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/338931/zig-ziglars-secrets-of-closing-the-sale-by-zig-ziglar/9780425081020",
+     "https://www.routledge.com/SPIN-Selling-1st-Edition/Rackham/p/book/9780566076893",
+     "https://en.wikipedia.org/wiki/Neil_Rackham"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://books.google.com/books/about/SPIN_Selling.html?id=eOGwcJ4NYncC",
+     "https://www.cience.com/programmable-revenue/issue-18/neil-rackham-spin-selling/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whywebuy",
+    "experienceeconomy"
+   ],
+   "reason": "İki kitap da satın almayı ürünün ötesinde, müşterinin yaşadığı ortama bağlar. Underhill mağazada müşteriyi gözlemler, Pine ile Gilmore deneyim sahnelemeyi önerir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780684849133",
+     "https://www.npr.org/2004/05/06/1874933/retail-anthropologist-paco-underhill",
+     "https://en.wikipedia.org/wiki/Experience_economy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.practicalecommerce.com/underhill-whybuy",
+     "https://www.kirkusreviews.com/book-reviews/paco-underhill/why-we-buy/print"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "permissionmarketing",
+   "then": "purplecow",
+   "why": "Godin önce reklamla rahatsız etmek yerine insanların iznini almayı anlatır. Mor İnek'te bu izni, konuşulmaya değer ürünle kurulan döngüye bağlar.",
+   "next": "Mor İnek, izin alma fikrini konuşulmaya değer ürün yapma fikriyle birleştirir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Seth_Godin",
+     "https://en.wikipedia.org/wiki/Purple_Cow:_Transform_Your_Business_by_Being_Remarkable"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Seth_Godin"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "purplecow",
+    "zag"
+   ],
+   "reason": "Neumeier, Zag kitabının sonundaki okuma listesinde Mor İnek'i önerir. İki kitap da kalabalık pazarda sıradan kalmanın en büyük tehlike olduğunu söyler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Purple_Cow:_Transform_Your_Business_by_Being_Remarkable",
+     "https://www.oreilly.com/library/view/zag-the-number-one/0321426770/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.slideshare.net/slideshow/zag-marty-neumeier/249518595"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "permissionmarketing",
+   "then": "thisismarketing",
+   "why": "Godin 1999'da izinle pazarlamayı ortaya koydu. İşte Pazarlama'da güven ve izin kazanmayı küçük bir kitleye hizmetle birleştirir.",
+   "next": "Godin, izinle pazarlama fikrini yıllar sonra İşte Pazarlama'da daha geniş bir çerçeveye taşır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Seth_Godin",
+     "https://www.penguin.co.uk/books/311779/this-is-marketing-by-godin-seth/9780241370155",
+     "https://seths.blog/tim"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.shortform.com/blog/this-is-marketing-seth-godin/",
+     "https://de.wikipedia.org/wiki/Seth_Godin"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whattheceowantsyoutoknow",
+    "greatgameofbusiness"
+   ],
+   "reason": "İki kitap da çalışanlara şirketin nasıl para kazandığını öğretmeyi önerir. Charan seyyar satıcı örneği verir, Stack şirketin hesaplarını çalışanlara açar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.actionablebooks.com/summaries/what-the-ceo-wants-you-to-know",
+     "https://commoncog.com/what-the-ceo-wants-you-to-know/",
+     "https://strategy-business.com/article/20088",
+     "https://www.greatgame.com/books/the-great-game-of-business"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Open-book_management"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "outofthecrisis",
+   "then": "teamhandbook",
+   "why": "Deming kalite için yönetimin 14 ilkesini koyar. Scholtes'in kitabı bu öğretiyi ekiplerle kaliteyi iyileştirme işine taşır.",
+   "next": "Scholtes, Deming'in kalite öğretisini ekip çalışmasının günlük araçlarıyla birleştirir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.industryweek.com/quality/lessons-management-demings-14-points-transformation",
+     "https://catalog.hathitrust.org/Record/002505133",
+     "https://www.librarything.com/work/220915"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://library.holycross.edu/Record/b1300796/Description",
+     "https://www.abebooks.com/9780962226403/Team-Handbook-Use-Teams-Improve-0962226408/plp"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hpway",
+    "builttolast"
+   ],
+   "reason": "Collins, Kalıcı Olmak için HP'yi inceledi ve Packard'ın kitabına önsöz yazdı. İki kitap da şirketi ilkeler üzerine kurmayı anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jimcollins.com/article_topics/articles/the-hp-way.html",
+     "https://en.wikipedia.org/wiki/The_HP_Way"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.everand.com/book/726338375/The-HP-Way-How-Bill-Hewlett-and-I-Built-Our-Company"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hpway",
+    "abusinessanditsbeliefs"
+   ],
+   "reason": "İki kitapta da kurucu kuşaktan bir yönetici şirketinin değerlerini anlatır. Packard HP'nin, Watson Jr. IBM'in ilkelerini yazar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jimcollins.com/article_topics/articles/the-hp-way.html",
+     "https://www.ibm.com/history/business-beliefs"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.everand.com/book/726338375/The-HP-Way-How-Bill-Hewlett-and-I-Built-Our-Company"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "abusinessanditsbeliefs",
+   "then": "whosayselephantscantdance",
+   "why": "Watson Jr. IBM'in üç temel inancını 1963'te anlatır. Gerstner otuz yıl sonra aynı şirketin kültürünü değiştirmeye çalışır.",
+   "next": "Gerstner, Watson Jr.'ın anlattığı şirketi 1990'larda kurtarırken kültürü değiştirmenin en zor iş olduğunu söyler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ibm.com/history/business-beliefs",
+     "https://publishersweekly.com/9780060523794",
+     "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/lou-gerstners-turnaround-tales-at-ibm/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://booklife.com/download-excerpt/binary-data/PROJECT/excerpt/000/001/1045-1.pdf"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "samwalton",
+   "then": "walmarteffect",
+   "why": "Walton, Walmart'ı küçük bir dükkândan nasıl büyüttüğünü kendisi anlatır. Fishman sonra bu şirketin tedarikçilere ve ekonomiye etkisini inceler.",
+   "next": "Fishman, Walton'un kurduğu şirketin düşük fiyat baskısının tedarikçileri nasıl etkilediğini inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://corporate.walmart.com/about/sam-walton/10-rules-for-building-a-better-business",
+     "https://supersummary.com/sam-walton-made-in-america/summary",
+     "https://en.wikipedia.org/wiki/The_Wal-Mart_Effect"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/978-1-59420-076-2",
+     "https://www.npr.org/2006/01/31/5181097/understanding-the-wal-mart-effect"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "force",
+    "spinselling"
+   ],
+   "reason": "İki kitap da şirketlere yapılan satışı gerçek satış ekipleri üzerinden inceler. Dorsey bir Xerox satış ekibini bir yıl izler, Rackham 35.000 satış görüşmesini inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ebook.de/de/product/2906346/david_dorsey_the_force.html",
+     "https://en.wikipedia.org/wiki/Neil_Rackham"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780679410300"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "moneyball",
+   "then": "undoingproject",
+   "why": "Lewis, Kahneman ile Tversky'yi Moneyball hakkında yazılan bir eleştiriden öğrendi. Bu kitap, beyzbolda gördüğü yanlış yargıların kökenini anlatır.",
+   "next": "Lewis, Moneyball'daki yanlış oyuncu seçimlerinin kökenini sonra Kahneman ile Tversky'nin hikâyesinde arar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://kirkusreviews.com/book-reviews/michael-lewis/the-undoing-project/print",
+     "https://news.harvard.edu/gazette/story/2016/12/the-duo-who-upended-intuition",
+     "https://www.irishtimes.com/culture/books/the-undoing-project-a-friendship-that-changed-our-minds-review-1.2910304"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.newyorker.com/books/page-turner/the-two-friends-who-changed-how-we-think-about-how-we-think"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "outofcontrol",
+   "then": "newrulesfortheneweconomy",
+   "why": "Kelly, Kontrolden Çıkış'ta merkezi olmayan sürü sistemlerini anlatır. Bu kitapta sürü ve ağ fikrini ekonominin yeni kurallarına uygular.",
+   "next": "Kelly, sürü fikrini dört yıl sonra ağ ekonomisinin kurallarına uygular.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Out_of_Control_(Kelly_book)",
+     "https://kk.org/outofcontrol/ch2-f.html",
+     "https://people.well.com/user/kk/NewRules/New%20Rules%20toc.html",
+     "https://www.publishersweekly.com/9780670881116"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www-users.york.ac.uk/~ss44/books/pages/k/KevinKelly.htm"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "wisdomofcrowds",
+    "psychologiedesfoules"
+   ],
+   "reason": "İki kitap da kalabalığın nasıl düşündüğünü inceler. Le Bon kalabalıktaki insanın kolayca etkilendiğini, Surowiecki bağımsız kalan kalabalığın iyi karar verebildiğini anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds",
+     "https://en.wikipedia.org/wiki/The_Crowd:_A_Study_of_the_Popular_Mind"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.timeshighereducation.com/books/delusions-of-the-masses/190278.article"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "100bestbusinessbooksofalltime",
+    "personalmbamastertheartofbusiness"
+   ],
+   "reason": "İki kitap da en iyi iş kitaplarından derlenmiş bir okuma rehberidir. Covert ile Sattersten yüz kitabı özetler, Kaufman okuma listesinin özünü tek kitapta toplar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://penguinrandomhouse.com/books/536326/the-100-best-business-books-of-all-time-by-jack-covert-and-todd-sattersten-with-sally-haldorson/",
+     "https://personalmba.com/best-business-books/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://poetsandquants.com/2010/10/04/books-josh-kaufman-wants-you-to-read/",
+     "https://joshkaufman.net/myths-misunderstandings/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "strategyconceptandprocess",
+    "riseandfallofstrategicplanning"
+   ],
+   "reason": "Hax ile Majluf, şirketler için biçimsel bir strateji planlama süreci önerir. Mintzberg ise strateji yapmanın biçimsel planlamaya indirgenemeyeceğini savunur.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://libcat.library.tamu.edu/Record/in00001057376",
+     "https://thinkers50.com/blog/mintzberg-on-strategic-planning/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Henry_Mintzberg"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tomorrowsorganization",
+    "designingtheglobalcorporation"
+   ],
+   "reason": "Galbraith iki kitapta da büyük şirketin nasıl örgütleneceğini anlatır. Biri ağ biçimli ve küresel örgütü, diğeri küresel şirketin yapısını işler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0787940046,descCd-tableOfContents.html",
+     "https://ceo.usc.edu/1998/01/30/tomorrows-organization-crafting-winning-capabilities-in-a-dynamic-world/",
+     "https://jaygalbraith.com/?p=42"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jay_R._Galbraith"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "theoryofthegrowthofthefirm",
+   "then": "corporatestrategy",
+   "why": "Penrose şirketin büyümesini elindeki kaynaklara bağladı. Collis ile Montgomery bu kaynak temelli görüşle kurumsal stratejiyi anlatır.",
+   "next": "Collis ile Montgomery, Penrose'un kökünü attığı kaynak temelli görüşü kurumsal stratejiye uygular.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://typeset.io/pdf/edith-penrose-s-contribution-to-the-resource-based-view-of-174b3j2rtf.pdf",
+     "https://www.lavoisier.fr/livre/economie/corporate-strategy-a-resource-based-approach-2nd-ed/collis/descriptif_1029155"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Resource-based_view"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "hbrs10mustreadsonstrategy",
+    "oncompetition"
+   ],
+   "reason": "İki kitapta da Porter'ın \"Strateji Nedir?\" makalesi yer alır. Biri farklı yazarların makalelerini, diğeri yalnız Porter'ın yazılarını toplar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://newsouthbooks.com.au/books/hbrs-10-must-reads-on-strategy-including-featured-article-what-is-strategy-by-michael-e-porter",
+     "https://www.oreilly.com/library/view/-/9781422155622/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://mitpressbookstore.mit.edu/book/9781422126967"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "competitivestrategy",
+   "then": "oncompetition",
+   "why": "Porter beş rekabet gücünü Rekabet Stratejisi'nde anlattı. Bu derleme o fikri ve sonraki strateji makalelerini bir araya getirir.",
+   "next": "Porter'ın beş rekabet gücü ve sonraki strateji makaleleri Rekabet Üzerine'de toplanır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.simonandschuster.ca/books/Competitive-Strategy/Michael-E-Porter/9780684841489",
+     "https://toc.uni.li/FLMF018999.pdf"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://mitpressbookstore.mit.edu/book/9781422126967"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "strategyandthebusinesslandscape",
+    "strategicoperations"
+   ],
+   "reason": "İki kitap da Harvard İşletme Okulu'ndaki bir dersin kitabıdır ve Pisano ikisinin de yazarıdır. Biri rekabet stratejisini, diğeri üretim stratejisini anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://buresund.nu/books/strategy-and-the-business-landscape",
+     "https://gpisano.com/book/strategic-operations/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://catalog.hathitrust.org/Record/007143681"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "humanequation",
+    "greatgameofbusiness"
+   ],
+   "reason": "Pfeffer'in önerdiği uygulamalardan biri, şirketin mali bilgisini çalışanlarla paylaşmaktır. Stack bu paylaşımı açık defter yönetimiyle uygular.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ssir.org/images/articles/2005SP_feature_pfeffer.pdf",
+     "https://strategy-business.com/article/20088"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://cmr.berkeley.edu/1998/02/40-2-seven-practices-of-successful-organizations/",
+     "https://en.wikipedia.org/wiki/Open-book_management"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "अरथशसतरarthasastra",
+    "ilprincipe"
+   ],
+   "reason": "İki kitap da hükümdara devleti nasıl yöneteceğini öğretir. Max Weber, Arthaşastra'nın yanında Prens'in zararsız kaldığını yazdı.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arthashastra"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://dc2.philarchive.org/rec/BOEMMC",
+     "https://muse.jhu.edu/article/40432"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "strategythelogicofwarandpeace",
+    "grandstrategyoftheromanempirefromthefirstcenturyadtothethird"
+   ],
+   "reason": "İki kitabı da Edward Luttwak yazdı. Biri Roma'nın sınırlarını nasıl savunduğunu, diğeri savaşta ve barışta stratejinin mantığını inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Edward_Luttwak"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Edward_Luttwak"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "トヨタ生産方式のie的考察",
+    "toyotaproductionsystem"
+   ],
+   "reason": "İki kitap da Toyota Üretim Sistemi'ni anlatır. Ohno sistemin babası sayılır, Shingo ise 1955'ten beri Toyota'da endüstri mühendisliği dersi verdi.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Shigeo_Shingo",
+     "https://en.wikipedia.org/wiki/Taiichi_Ohno"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Shigeo_Shing%C5%8D",
+     "https://de.wikipedia.org/wiki/Taiichi_%C5%8Cno"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "businessmodelgeneration",
+   "then": "valuepropositiondesign",
+   "why": "İş Modeli Üretimi, iş modelini dokuz kutulu bir tuvalle anlatır. Bu kitap o kutulardan biri olan değer önerisini ayrıntılı işler.",
+   "next": "Osterwalder, tuvalin değer önerisi kutusunu dört yıl sonra ayrı bir kitapta ayrıntılı anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Business_Model_Canvas",
+     "https://en.wikipedia.org/wiki/Alexander_Osterwalder"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.strategyzer.com/library/value-proposition-design",
+     "https://de.wikipedia.org/wiki/Business_Model_Canvas"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "disciplinedentrepreneurship",
+    "leanstartup"
+   ],
+   "reason": "Aulet, önsözünde Ries'in kitabını yararlandığı kaynaklar arasında sayar. Ries hızlı denemeyi, Aulet 24 adımlık bir yolu önerir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bill_Aulet",
+     "https://en.wikipedia.org/wiki/Lean_startup"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.oreilly.com/library/view/disciplined-entrepreneurship-24/9781118692288/05_preface.html",
+     "https://www.bentley.edu/centers/entrepreneurship-hub/entrepreneurship-frameworks"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "reflectivepractitioner",
+    "sciencesoftheartificial"
+   ],
+   "reason": "Schön, Simon'ın tasarımı bir problem çözme bilimi sayan görüşünü eleştirir. Schön'e göre uzman, işi yaparken düşünür ve sorunun ne olduğunu da kendisi belirler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial",
+     "https://en.wikipedia.org/wiki/Donald_Sch%C3%B6n"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://jmkorhonen.github.io/notes/theory-design-as-problem-solving",
+     "https://link.springer.com/chapter/10.1007/978-3-319-06889-3_7"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "saleseffectivenesstraining",
+    "nonviolentcommunication"
+   ],
+   "reason": "İki kitabın yazarı da Carl Rogers'la çalışmış bir psikologdur. Gordon dikkatle dinlemeyi satıcılara da öğretir, Rosenberg şiddetsiz iletişimi anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Thomas_Gordon_(psychologist)",
+     "https://en.wikipedia.org/wiki/Marshall_Rosenberg"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Thomas_Gordon_(Psychologe)",
+     "https://de.wikipedia.org/wiki/Marshall_B._Rosenberg"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "influenceofseapoweruponhistory16601783",
+    "democraticidealsandrealityastudyinthepoliticsofreconstruction"
+   ],
+   "reason": "Mahan büyük güç olmak için denizde güçlü olmayı öne çıkarır. Mackinder ise Avrasya karasını denetlemenin daha önemli olduğunu savunur.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Influence_of_Sea_Power_upon_History",
+     "https://en.wikipedia.org/wiki/Halford_Mackinder"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Heartland-Theorie"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "democraticidealsandrealityastudyinthepoliticsofreconstruction",
+    "grandchessboardamericanprimacyanditsgeostrategicimperatives"
+   ],
+   "reason": "Brzezinski, Avrasya üzerine yazarken Mackinder'in Kalp Bölgesi kuramını kullanır. İki kitap da Avrasya'yı dünya gücünün anahtarı sayar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Grand_Chessboard",
+     "https://en.wikipedia.org/wiki/Halford_Mackinder"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Die_einzige_Weltmacht"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "siyasatnama",
+    "ilprincipe"
+   ],
+   "reason": "İki kitap da hükümdarlara öğüt veren \"prenslere ayna\" türünün örneğidir. Siyasetname bu türün Farsça, Prens ise Avrupa'daki en bilinen örneğidir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mirrors_for_princes"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/F%C3%BCrstenspiegel"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "profitfromthecore",
+   "then": "beyondthecore",
+   "why": "Zook ilk kitapta uzun süre kârlı büyüyen şirketlerin ana işine odaklandığını bulur. Bu devam kitabında ana işin yanındaki alanlara nasıl açılacağını anlatır.",
+   "next": "Zook, ana işini tam kullanan şirketin yakın alanlara nasıl büyüyeceğini devam kitabında anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chris_Zook"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.bain.com/insights/books/beyond-the-core/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "matchmakerstheneweconomicsofmultisidedplatforms",
+    "platformrevolution"
+   ],
+   "reason": "İki kitap da iki tarafı buluşturan platform şirketlerini anlatır. Platform Devrimi'nin yazarları Parker ile Van Alstyne, bu pazar kuramının öncülerindendir.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Two-sided_market"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://ilp.mit.edu/node/25125"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fortuneatthebottomofthepyramid",
+    "competingforthefuture"
+   ],
+   "reason": "İki kitabın da yazarı C. K. Prahalad'dır. Prahalad, Hamel'le stratejiyi yazdıktan on yıl sonra yoksulları kârlı bir pazar olarak ele aldı.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/C._K._Prahalad"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/C._K._Prahalad"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "openinnovationthenewimperativeforcreatingandprofitingfromtechnology",
+    "democratizinginnovation"
+   ],
+   "reason": "İki kitap da yeniliğin yalnız şirketin içinden gelmediğini gösterir. Chesbrough dışarıdaki fikirleri, von Hippel kullanıcıların yaptığı yenilikleri anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Open_innovation"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Open_Innovation"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "administrativebehaviorastudyofdecisionmakingprocessesinadministrativeorganization",
+   "then": "marketsandhierarchiesanalysisandantitrustimplications",
+   "why": "Williamson, Herbert Simon'ın öğrencisiydi. Bu kitapta Simon'ın sınırlı akılcılık fikrini şirket ile pazar arasındaki seçimi açıklamakta kullanır.",
+   "next": "Simon'ın öğrencisi Williamson, sınırlı akılcılık fikrini şirketin sınırlarını açıklamakta kullanır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Oliver_E._Williamson"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/biographical/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "exitvoiceandloyaltyresponsestodeclineinfirmsorganizationsandstates",
+    "loyaltyrules"
+   ],
+   "reason": "İki kitap da müşterinin ve çalışanın neden kalıp neden gittiğini inceler. Hirschman ayrılma ile itiraz arasındaki seçimi, Reichheld bağlılığı artırmanın yollarını anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty",
+     "https://hbswk.hbs.edu/archive/loyalty-rules-how-today-s-leaders-build-lasting-relationships"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://conference-board.org/blog/postdetail.cfm?post=1447",
+     "https://bain.com/insights/books/loyalty-rules/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "factoryphysicsfoundationsofmanufacturingmanagement",
+    "goal"
+   ],
+   "reason": "İki kitap da fabrikadaki üretim akışını iyileştirmeyi anlatır. Goldratt bunu darboğazları anlatan bir romanla, Hopp ile Spearman bilimsel bir yöntemle yapar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Goal_(novel)",
+     "https://en.wikipedia.org/wiki/Factory_Physics"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Theory_of_Constraints",
+     "https://www.academia.edu/40538608/Factory_Physics"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "mythicalmanmonthessaysonsoftwareengineering",
+    "peoplewareproductiveprojectsandteams"
+   ],
+   "reason": "İki kitap da yazılım projelerinin neden geciktiğini ve ekiplerin nasıl yönetileceğini anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+     "https://en.wikipedia.org/wiki/Peopleware:_Productive_Projects_and_Teams"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.pearson.com/en-gb/subject-catalog/p/peopleware-productive-projects-and-teams/P200000000214/9780133440737"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "uptheorganization",
+    "virandoapropriamesa"
+   ],
+   "reason": "İki kitabı da şirketini dönüştüren bir yönetici yazdı. Townsend kararların en alt kademede alınmasını, Semler şirkette demokrasiyi savunur.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Robert_Townsend_(author)",
+     "https://en.wikipedia.org/wiki/Ricardo_Semler"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://signalvnoise.com/posts/945-excerpts-from-ricardo-semlers-book-maverick-the-success-behind-the-worlds-most-unusual-workplace",
+     "https://www.eweek.com/fr/enterprise-apps/ricardo-semler-set-them-free/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "virandoapropriamesa",
+    "reinventingorganizations"
+   ],
+   "reason": "İki kitap da kararları çalışanlara bırakan şirket yönetimini anlatır. Semler kendi şirketi Semco'yu, Laloux farklı örnek şirketleri inceler.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ricardo_Semler",
+     "https://en.wikipedia.org/wiki/Reinventing_Organizations"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://medium.com/@fredlaloux/in-many-ways-i-believe-this-is-all-just-the-beginning-a697a33a555b"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "disneywar",
+   "then": "rideofalifetime",
+   "why": "Stewart, Eisner'in Disney'deki yirmi yılını anlatır. Eisner'den sonra göreve gelen Iger, bu kitapta Disney'in başındaki on beş yılını anlatır.",
+   "next": "Eisner'den sonra Disney'in başına geçen Iger, kendi on beş yılını anılarında anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/DisneyWar",
+     "https://en.wikipedia.org/wiki/Bob_Iger"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Bob_Iger"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "workingbackwards",
+    "everythingstore"
+   ],
+   "reason": "İki kitap da Amazon'un nasıl büyüdüğünü anlatır. Stone bir gazeteci gözüyle Bezos'u, Bryar ile Carr şirketin iç yönetim yöntemlerini anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Everything_Store",
+     "https://workingbackwards.com/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.jmduke.com/posts/working-backwards.md",
+     "https://www.publishersweekly.com/978-1-250-26759-7"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "principleslifeandwork",
+    "norulesrules"
+   ],
+   "reason": "İki kitap da bir kurucunun kendi şirket kültürünü anlatır. Dalio süssüz ve açık geri bildirimi, Hastings özgürlüğü ve açık sözlülüğü öne çıkarır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Principles_(Dalio_book)",
+     "https://en.wikipedia.org/wiki/Erin_Meyer"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tomtunguz.com/no-rules-rules/",
+     "https://www.shortform.com/blog/no-rules-rules-review/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "highgrowthhandbook",
+    "ampitup"
+   ],
+   "reason": "İki kitap da hızla büyüyen şirketleri yönetmeyi anlatır. Gil büyüme dönemindeki zorlukları, Slootman başkalarının kurduğu şirketleri büyütme deneyimini yazar.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Elad_Gil",
+     "https://en.wikipedia.org/wiki/Frank_Slootman"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://growth.eladgil.com/",
+     "https://www.tomtunguz.com/amp-it-up/index.md"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "ogilvyonadvertising",
+    "positioning"
+   ],
+   "reason": "Bazı yazarlar konumlandırma fikrini ilk Ogilvy'nin kullandığını söyler. Ogilvy reklamcılığı, Ries ile Trout markanın akıldaki yerini anlatır.",
+   "batch": "bag-9",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Positioning_(marketing)",
+     "https://en.wikipedia.org/wiki/David_Ogilvy_(businessman)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-9",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Positionierung_(Marketing)"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }
