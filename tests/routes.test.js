@@ -43,6 +43,9 @@ test('a corrected author credit keeps the book’s shared URL',()=>{
  assert.equal(smartChoices.author,'John S. Hammond, Ralph L. Keeney & Howard Raiffa');
  assert.equal(decodeRoute('?book=smart-choices-by-john-s-hammond-et-al',catalog).book,'smartchoices');
  assert.equal(decodeRoute('?book=the-economist-numbers-guide-by-richard-stuteley',catalog).book,'economistnumbersguide');
+ // The FT longlist spells the co-author "Julie"; the book and its Turkish edition name Julia Kirby.
+ assert.equal(catalog.books.find(b=>b.id==='standingonthesun').author,'Christopher Meyer & Julia Kirby');
+ assert.equal(decodeRoute('?book=standing-on-the-sun-by-christopher-meyer-julie-kirby',catalog).book,'standingonthesun');
 });
 test('translation absence is never inferred from an original cover or translated title',()=>{
  assert.equal(translationStatus({titleTr:'Türkçe bir ad',cover:{language:'en'}}).status,'unverified');

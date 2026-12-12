@@ -44180,8 +44180,8 @@
     {
       "id": "standingonthesun",
       "title": "Standing on the Sun",
-      "titleTr": "",
-      "author": "Christopher Meyer, Julie Kirby",
+      "titleTr": "Güneşe Basmak: Dışarıda Kapitalizmin Yükselişi İş Dünyasını Nasıl Değiştirecek",
+      "author": "Christopher Meyer & Julia Kirby",
       "aliases": [],
       "years": [
         2012
@@ -44218,10 +44218,56 @@
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
       },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Julia+Kirby&tokat_search_field=3&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786054029600&tokat_search_field=4&order=0&detailed=1&page=1",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://1000kitap.com/kitap/gunese-basmak--206600",
+              "type": "bibliographic"
+            },
+            {
+              "url": "https://www.nadirkitap.com/gunese-basmak-disarida-kapitalizmin-yukselisi-is-dunyasini-nasil-degistirecek-christopher-meyer-julia-kirby-kitap28847362.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=G%C3%BCne%C5%9Fe+Basmak",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Güneşe Basmak: Dışarıda Kapitalizmin Yükselişi İş Dünyasını Nasıl Değiştirecek",
+          "publisher": "Türkiye Metal Sanayicileri Sendikası (MESS)",
+          "isbn": "9786054029600",
+          "translators": [
+            "Pınar Şengözer"
+          ]
+        }
+      },
       "originalLanguage": "en",
       "originalPublisher": "Harvard Business Review Press",
       "originalTitle": "Standing on the Sun",
       "addedAt": "2026-09-26",
+      "slugAuthor": "Christopher Meyer, Julie Kirby",
       "collectionIds": [
         "ft"
       ],
@@ -44767,7 +44813,7 @@
     {
       "id": "quest",
       "title": "The Quest",
-      "titleTr": "",
+      "titleTr": "Enerjinin Geleceği: Petrol, Doğalgaz, Elektrik",
       "author": "Daniel Yergin",
       "aliases": [],
       "years": [
@@ -44805,6 +44851,55 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/enerjinin-gelecegi-2-cilt/352239.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Enerjinin+gelece%C4%9Fi+Yergin&tokat_search_field=1&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786053221807&tokat_search_field=4&order=0&detailed=1&page=1",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://1000kitap.com/kitap/enerjinin-gelecegi-2-kitap-takim--163115",
+              "type": "bibliographic"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/enerjinin-gelecegi-2-kitap-takim/arastirma-tarih/tarih/dunya-tarihi/urunno=0000000618220",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.amazon.com.tr/Enerjinin-Gelece%C4%9Fi-2-Kitap-Tak%C4%B1m/dp/6053221805",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Enerjinin Geleceği: Petrol, Doğalgaz, Elektrik",
+          "publisher": "Optimist Kitap",
+          "isbn": "9786053221807",
+          "translators": [
+            "Ümit Şensoy"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Penguin Press",
@@ -46164,7 +46259,7 @@
     {
       "id": "rationaloptimist",
       "title": "The Rational Optimist",
-      "titleTr": "",
+      "titleTr": "Akılcı İyimser: Refahın Evrimi",
       "author": "Matt Ridley",
       "aliases": [],
       "years": [
@@ -46202,6 +46297,67 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786054787005&tokat_search_field=4&order=0&detailed=1&page=2",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/akilci-iyimser-refahin-evrimi/315034.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/akilci-iyimser-refahin-evrimi/721422.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Ak%C4%B1lc%C4%B1+iyimser+Ridley&tokat_search_field=1&command=Tara",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/Kitap/Akilci-Iyimser-Refahin-Evrimi/Edebiyat/Anlati/urunno=0000000456849",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.rakitap.com/urun/akilci-iyimser-refahin-evrimi-matt-ridley-9786054787005",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/akilci-iyimser-refahin-evrimi-1-baski-matt-ridley-kitap44817138.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/akilci-iyimser-refahin-evrimi/bilim/populer-bilim/urunno=0002176325001",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.bkmkitap.com/akilci-iyimser",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Akılcı İyimser: Refahın Evrimi",
+          "publisher": "Boğaziçi Üniversitesi Yayınevi",
+          "isbn": "9786054787005",
+          "translators": [
+            "Mehmet Doğan"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalTitle": "The Rational Optimist",
@@ -48839,7 +48995,7 @@
     {
       "id": "richistan",
       "title": "Richistan",
-      "titleTr": "",
+      "titleTr": "Zenginistan: Varlıkları En Çok Hissedilen Ama En Az Tanınan İnsanların Sıra Dışı Hayatları",
       "author": "Robert Frank",
       "aliases": [],
       "years": [
@@ -48876,6 +49032,55 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Zenginistan&tokat_search_field=2&command=Tara",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/zenginistan/123716.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786051110349&tokat_search_field=4&order=0&detailed=1&page=2",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/zenginistan/robert-frank/arastirma-tarih/sosyoloji/urunno=0000000289123",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/zenginistan-robert-frank-kitap48053140.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/zenginistan-robert-frank-kitap49046003.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Zenginistan: Varlıkları En Çok Hissedilen Ama En Az Tanınan İnsanların Sıra Dışı Hayatları",
+          "publisher": "Doğan Kitap",
+          "isbn": "9786051110349",
+          "translators": [
+            "Ayfer Ünalan"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Crown Publishers",
@@ -50320,7 +50525,7 @@
     {
       "id": "search",
       "title": "The Search",
-      "titleTr": "",
+      "titleTr": "Google'ın Büyülü Öyküsü: Google Dünya Kültürüne Nasıl Yön Verdi ve İş Kurallarını Nasıl Yeniden Yazdı",
       "author": "John Battelle",
       "aliases": [],
       "years": [
@@ -50357,6 +50562,51 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=John+Battelle&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/googlein-buyulu-oykusu/85965.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/googlein-buyulu-oykusu/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000218632",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/google-in-buyulu-oykusu-john-battelle-kitap49012392.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/google-in-buyulu-oykusu-john-battelle-kitap36074702.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Google'ın Büyülü Öyküsü: Google Dünya Kültürüne Nasıl Yön Verdi ve İş Kurallarını Nasıl Yeniden Yazdı",
+          "publisher": "Pegasus Yayınları",
+          "isbn": "9789944326148",
+          "translators": [
+            "Barış Satılmış"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Portfolio",
@@ -56621,7 +56871,7 @@
     {
       "id": "smartestguysintheroom",
       "title": "The Smartest Guys in the Room",
-      "titleTr": "",
+      "titleTr": "Gümüş Kurşun: Enron'un İnanılmaz Yükselişi ve Önlenemeyen Çöküşü",
       "author": "Bethany McLean and Peter Elkind",
       "aliases": [],
       "years": [
@@ -56659,6 +56909,51 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9789758535392&tokat_search_field=4&order=0&detailed=1&page=4",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/gumus-kursun-enronun-inanilmaz-yukselisi-ve-onlenemeyen-cokusu/65269.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Bethany+McLean&tokat_search_field=3&command=Tara&language%5b%5d=tur",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/gumus-kursun/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000170359",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/gumus-kursun-enron-un-inanilmaz-yukselisi-ve-onlenemeyen-cokusu-bethany-mclean-peter-elkind-kitap31748087.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Gümüş Kurşun: Enron'un İnanılmaz Yükselişi ve Önlenemeyen Çöküşü",
+          "publisher": "Scala Yayıncılık",
+          "isbn": "9789758535392",
+          "translators": [
+            "Canan Feyyat"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Portfolio",
