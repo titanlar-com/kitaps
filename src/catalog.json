@@ -7524,6 +7524,749 @@
             "reason": "İki kitap da alışılmış düşünceden çıkıp yeni fikir bulmayı öğretir. Von Oech düşünceyi kilitleyen alışkanlıkları, Michalko fikir üretme tekniklerini anlatır."
           }
         ]
+      },
+      "allavibarnibullerbyn": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emililonneberga",
+            "reason": "İki kitabı da Astrid Lindgren yazdı. İkisi de İsveç'in Småland bölgesinde, köy yerinde geçer."
+          }
+        ]
+      },
+      "emililonneberga": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "allavibarnibullerbyn",
+            "reason": "İki kitabı da Astrid Lindgren yazdı. İkisi de İsveç'in Småland bölgesinde, köy yerinde geçer."
+          }
+        ]
+      },
+      "karlssonpataket": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "pippilangstrump",
+            "reason": "İki kitabı da Astrid Lindgren yazdı. Karlsson da Pippi de yaramazlık yapmayı seven kahramanlardır."
+          }
+        ]
+      },
+      "pippilangstrump": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "karlssonpataket",
+            "reason": "İki kitabı da Astrid Lindgren yazdı. Karlsson da Pippi de yaramazlık yapmayı seven kahramanlardır."
+          }
+        ]
+      },
+      "miominmio": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ronjarovardotter",
+            "reason": "Mio, Astrid Lindgren'in büyülü bir ülkede geçen ilk romanıdır. Lindgren 1981'de Ronja ile bu türe yeniden döndü."
+          }
+        ]
+      },
+      "ronjarovardotter": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "miominmio",
+            "reason": "Mio, Astrid Lindgren'in büyülü bir ülkede geçen ilk romanıdır. Lindgren 1981'de Ronja ile bu türe yeniden döndü."
+          }
+        ]
+      },
+      "emilunddiedetektive": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gizliyedilerserisi",
+            "reason": "Emil ve Dedektifler'de Berlinli çocuklar birlik olup bir hırsızı izler. Gizli Yediler'de de yedi çocuk gizli bir kulüp kurup gizem çözer."
+          }
+        ]
+      },
+      "gizliyedilerserisi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emilunddiedetektive",
+            "reason": "Emil ve Dedektifler'de Berlinli çocuklar birlik olup bir hırsızı izler. Gizli Yediler'de de yedi çocuk gizli bir kulüp kurup gizem çözer."
+          }
+        ]
+      },
+      "palutcaifiuk": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "ucansinif",
+            "reason": "Pal Sokağı Çocukları'nda çocuklar boş arsayı rakip çeteye karşı savunur. Uçan Sınıf'ta yatılı okul öğrencileri rakip okulun çocuklarıyla kartopu savaşı yapar."
+          }
+        ]
+      },
+      "ucansinif": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "palutcaifiuk",
+            "reason": "Pal Sokağı Çocukları'nda çocuklar boş arsayı rakip çeteye karşı savunur. Uçan Sınıf'ta yatılı okul öğrencileri rakip okulun çocuklarıyla kartopu savaşı yapar."
+          },
+          {
+            "id": "hababamsinifi",
+            "reason": "İki kitap da yatılı okuldaki bir sınıfın öğrencilerini ve öğretmenlerini anlatır. Hababam Sınıfı bu yaşamı güldürerek eleştirir."
+          }
+        ]
+      },
+      "hababamsinifi": {
+        "before": [
+          {
+            "id": "bacaksizkamyonsurucusu",
+            "reason": "Rıfat Ilgaz, Bacaksız kitaplarını çocuklar için yazdı. Hababam Sınıfı, aynı yazarın lise öğrencilerini anlatan güldürü romanıdır."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "ucansinif",
+            "reason": "İki kitap da yatılı okuldaki bir sınıfın öğrencilerini ve öğretmenlerini anlatır. Hababam Sınıfı bu yaşamı güldürerek eleştirir."
+          }
+        ]
+      },
+      "jamesandthegiantpeach": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "bfg",
+            "reason": "İki kitabı da Roald Dahl yazdı. İkisinde de yetim bir çocuk, büyülü bir yolculukla mutsuz hayatından kurtulur."
+          }
+        ]
+      },
+      "bfg": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "jamesandthegiantpeach",
+            "reason": "İki kitabı da Roald Dahl yazdı. İkisinde de yetim bir çocuk, büyülü bir yolculukla mutsuz hayatından kurtulur."
+          }
+        ]
+      },
+      "peterandwendy": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "marypoppins",
+            "reason": "Eleştirmenler Peter Pan'ı, Mary Poppins'e örnek olan eski kitaplardan sayar. İki kitapta da Londra'daki bir ailenin çocukları büyülü maceralar yaşar."
+          }
+        ]
+      },
+      "marypoppins": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "peterandwendy",
+            "reason": "Eleştirmenler Peter Pan'ı, Mary Poppins'e örnek olan eski kitaplardan sayar. İki kitapta da Londra'daki bir ailenin çocukları büyülü maceralar yaşar."
+          }
+        ]
+      },
+      "ozbuyucusu": {
+        "before": [
+          {
+            "id": "aliceharikalardiyarinda",
+            "reason": "Baum, Oz Büyücüsü'nü yazarken Alice Harikalar Diyarında'dan çok etkilendi. Dorothy'yi, çocukların Alice gibi kendini yakın bulacağı bir kahraman yaptı."
+          },
+          {
+            "id": "andersenmasallari",
+            "reason": "Baum, Oz Büyücüsü'nün girişinde Grimm ve Andersen masallarını anar. Bu eski masalların yerine, korkutucu yerleri olmayan yeni bir masal yazmak ister."
+          }
+        ],
+        "after": []
+      },
+      "aliceharikalardiyarinda": {
+        "before": [],
+        "after": [
+          {
+            "id": "ozbuyucusu",
+            "reason": "Oz Büyücüsü'nde Kansaslı Dorothy bir kasırgayla büyülü bir ülkeye düşer ve eve dönmenin yolunu arar."
+          }
+        ]
+      },
+      "heidi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "secretgarden",
+            "reason": "Heidi'de dağ havası ve dostluk, tekerlekli sandalyedeki Klara'yı yeniden yürütür. Gizli Bahçe'de Mary'nin bulduğu bahçe, yürüyemeyen Colin'i iyileştirir."
+          }
+        ]
+      },
+      "secretgarden": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "heidi",
+            "reason": "Heidi'de dağ havası ve dostluk, tekerlekli sandalyedeki Klara'yı yeniden yürütür. Gizli Bahçe'de Mary'nin bulduğu bahçe, yürüyemeyen Colin'i iyileştirir."
+          },
+          {
+            "id": "pollyanna",
+            "reason": "İki kitapta da yetim bir kız yeni evine gelir ve aileyi iyiye değiştirir. Pollyanna bunu sevinç oyunuyla, Mary bir bahçeyi canlandırarak yapar."
+          }
+        ]
+      },
+      "pollyanna": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "secretgarden",
+            "reason": "İki kitapta da yetim bir kız yeni evine gelir ve aileyi iyiye değiştirir. Pollyanna bunu sevinç oyunuyla, Mary bir bahçeyi canlandırarak yapar."
+          }
+        ]
+      },
+      "railwaychildren": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "littlewomen",
+            "reason": "Demiryolu Çocukları'nda baba haksız yere hapse girer ve aile köye taşınır. Küçük Kadınlar'da da baba evden uzaktayken anne dört kızıyla evi çevirir."
+          }
+        ]
+      },
+      "littlewomen": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "railwaychildren",
+            "reason": "Demiryolu Çocukları'nda baba haksız yere hapse girer ve aile köye taşınır. Küçük Kadınlar'da da baba evden uzaktayken anne dört kızıyla evi çevirir."
+          }
+        ]
+      },
+      "treasureisland": {
+        "before": [
+          {
+            "id": "robinsoncrusoe",
+            "reason": "Stevenson, Define Adası'ndaki papağanın Robinson Crusoe'dan geldiğini kendisi söyledi. Define Adası da ıssız adada yalnız kalmış bir adamı anlatır."
+          }
+        ],
+        "after": []
+      },
+      "robinsoncrusoe": {
+        "before": [],
+        "after": [
+          {
+            "id": "treasureisland",
+            "reason": "Define Adası'nda genç Jim, bir hazine haritası yüzünden korsanlarla aynı adaya düşer."
+          }
+        ]
+      },
+      "whitefang": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "savasati",
+            "reason": "Beyaz Diş, yarı kurt bir köpeğin insanlar arasındaki sert yaşamını çoğunlukla onun gözünden anlatır. Savaş Atı da savaşa götürülen Joey'nin öyküsünü atın kendi ağzından anlatır."
+          }
+        ]
+      },
+      "savasati": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "whitefang",
+            "reason": "Beyaz Diş, yarı kurt bir köpeğin insanlar arasındaki sert yaşamını çoğunlukla onun gözünden anlatır. Savaş Atı da savaşa götürülen Joey'nin öyküsünü atın kendi ağzından anlatır."
+          }
+        ]
+      },
+      "voyageaucentredelaterre": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "vingtmillelieuessouslesmers",
+            "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. İkisinde de bir bilim insanı, bilinmeyen bir dünyaya yolculuk eder."
+          }
+        ]
+      },
+      "vingtmillelieuessouslesmers": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "voyageaucentredelaterre",
+            "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. İkisinde de bir bilim insanı, bilinmeyen bir dünyaya yolculuk eder."
+          },
+          {
+            "id": "letourdumondeenquatrevingtsjours",
+            "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. Fogg dünyayı karadan ve denizden, Nemo suyun altından dolaşır."
+          }
+        ]
+      },
+      "letourdumondeenquatrevingtsjours": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "vingtmillelieuessouslesmers",
+            "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. Fogg dünyayı karadan ve denizden, Nemo suyun altından dolaşır."
+          }
+        ]
+      },
+      "lionthewitchandthewardrobe": {
+        "before": [
+          {
+            "id": "hobbitorthereandbackagain",
+            "reason": "Tolkien ile C. S. Lewis, Oxford'daki aynı yazar topluluğundandı. Lewis, Narnia'yı Hobbit'ten yıllar sonra yazdı."
+          }
+        ],
+        "after": []
+      },
+      "hobbitorthereandbackagain": {
+        "before": [],
+        "after": [
+          {
+            "id": "lionthewitchandthewardrobe",
+            "reason": "Aslan, Cadı ve Dolap'ta dört kardeş bir dolaptan geçip büyülü Narnia ülkesine girer."
+          }
+        ]
+      },
+      "windinthewillows": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "winniethepooh",
+            "reason": "Winnie the Pooh'nun yazarı A. A. Milne, Söğütlerdeki Rüzgâr'ı 1929'da tiyatro oyununa çevirdi. İki kitapta da hayvan dostlar bir arada maceralar yaşar."
+          }
+        ]
+      },
+      "winniethepooh": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "windinthewillows",
+            "reason": "Winnie the Pooh'nun yazarı A. A. Milne, Söğütlerdeki Rüzgâr'ı 1929'da tiyatro oyununa çevirdi. İki kitapta da hayvan dostlar bir arada maceralar yaşar."
+          }
+        ]
+      },
+      "leavventuredipinocchio": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "konradoderdaskindausderkonservenbuchse",
+            "reason": "Pinokyo'da tahta bir kukla, iyi davranmayı öğrenerek gerçek bir çocuk olur. Konrad'da ise fabrikada yapılan çocuk, fazla uslu olduğu için arkadaş bulmakta zorlanır."
+          }
+        ]
+      },
+      "konradoderdaskindausderkonservenbuchse": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "leavventuredipinocchio",
+            "reason": "Pinokyo'da tahta bir kukla, iyi davranmayı öğrenerek gerçek bir çocuk olur. Konrad'da ise fabrikada yapılan çocuk, fazla uslu olduğu için arkadaş bulmakta zorlanır."
+          }
+        ]
+      },
+      "fableschoisies": {
+        "before": [
+          {
+            "id": "ezopmasallari",
+            "reason": "La Fontaine'in 1668'deki ilk masal kitapları büyük ölçüde Ezop'tan uyarlandı. Önce Ezop'u okuyan, La Fontaine'in neyi değiştirdiğini görür."
+          }
+        ],
+        "after": []
+      },
+      "ezopmasallari": {
+        "before": [],
+        "after": [
+          {
+            "id": "fableschoisies",
+            "reason": "La Fontaine Masalları, Ezop'un masallarını alıp Fransızca serbest şiirle yeniden anlatır."
+          }
+        ]
+      },
+      "grimmmasallari": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "andersenmasallari",
+            "reason": "Grimm Kardeşler, halkın anlattığı eski masalları toplayıp yazdı. Andersen ise 1835'ten başlayarak çocuklar için kendi yazdığı masalları yayımladı."
+          }
+        ]
+      },
+      "andersenmasallari": {
+        "before": [],
+        "after": [
+          {
+            "id": "ozbuyucusu",
+            "reason": "Oz Büyücüsü'nde Dorothy, eve dönebilmek için büyülü Oz ülkesinde kötü cadıyı yenmelidir."
+          }
+        ],
+        "companions": [
+          {
+            "id": "grimmmasallari",
+            "reason": "Grimm Kardeşler, halkın anlattığı eski masalları toplayıp yazdı. Andersen ise 1835'ten başlayarak çocuklar için kendi yazdığı masalları yayımladı."
+          }
+        ]
+      },
+      "happyprince": {
+        "before": [
+          {
+            "id": "givingtree",
+            "reason": "Cömert Ağaç'ta ağaç, sevdiği çocuğa elmalarını, dallarını ve gövdesini verir. Mutlu Prens aynı verme konusunu daha uzun bir masalla işler."
+          }
+        ],
+        "after": []
+      },
+      "givingtree": {
+        "before": [],
+        "after": [
+          {
+            "id": "happyprince",
+            "reason": "Mutlu Prens'te bir heykel, yakutunu, safirlerini ve altın yapraklarını yoksullara dağıtır."
+          }
+        ]
+      },
+      "wherethewildthingsare": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "haroldandthepurplecrayon",
+            "reason": "Harold'ın yazarı Crockett Johnson, genç Maurice Sendak'a yol gösterdi. İki kitapta da bir çocuk hayal gücüyle yolculuğa çıkar ve odasına döner."
+          }
+        ]
+      },
+      "haroldandthepurplecrayon": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "wherethewildthingsare",
+            "reason": "Harold'ın yazarı Crockett Johnson, genç Maurice Sendak'a yol gösterdi. İki kitapta da bir çocuk hayal gücüyle yolculuğa çıkar ve odasına döner."
+          }
+        ]
+      },
+      "godnattalfonsaberg": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "goodnightmoon",
+            "reason": "İyi Geceler Alfons'ta Alfons yatmamak için babasından su, oyuncak ayı gibi şeyler ister. İyi Geceler Ay'da küçük tavşan uyumadan önce odasındaki her şeye iyi geceler der."
+          }
+        ]
+      },
+      "goodnightmoon": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "godnattalfonsaberg",
+            "reason": "İyi Geceler Alfons'ta Alfons yatmamak için babasından su, oyuncak ayı gibi şeyler ister. İyi Geceler Ay'da küçük tavşan uyumadan önce odasındaki her şeye iyi geceler der."
+          }
+        ]
+      },
+      "elmer": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "derregenbogenfisch",
+            "reason": "İki kitapta da renkli ve farklı bir hayvan, ötekilere benzemeyi dener. Elmer sonunda farkıyla sevilir, Gökkuşağı Balığı ise pullarını dağıtıp ötekilere benzer."
+          }
+        ]
+      },
+      "derregenbogenfisch": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "elmer",
+            "reason": "İki kitapta da renkli ve farklı bir hayvan, ötekilere benzemeyi dener. Elmer sonunda farkıyla sevilir, Gökkuşağı Balığı ise pullarını dağıtıp ötekilere benzer."
+          }
+        ]
+      },
+      "jonathanlivingstonseagull": {
+        "before": [
+          {
+            "id": "kucukkarabalik",
+            "reason": "Küçük Kara Balık'ta küçük bir balık, güvenli dereden ayrılıp denize kadar gider. Martı Jonathan da sürüsünden ayrılan bir martının özgürlük arayışını anlatır."
+          }
+        ],
+        "after": []
+      },
+      "kucukkarabalik": {
+        "before": [],
+        "after": [
+          {
+            "id": "jonathanlivingstonseagull",
+            "reason": "Martı Jonathan Livingston'da bir martı, sürü dışlasa da uçmayı ve özgürlüğü öğrenmeye çalışır."
+          }
+        ],
+        "companions": [
+          {
+            "id": "birseftalibinseftali",
+            "reason": "Küçük Kara Balık ile Bir Şeftali Bin Şeftali, Samed Behrengi'nin çocuk öyküleridir. Behrengi bu öykülerde adalet, eşitlik ve haksızlığa direnme düşüncesini işler."
+          }
+        ]
+      },
+      "calikusu": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "hetachterhuis",
+            "reason": "Çalıkuşu, öğretmen olan genç Feride'nin hatıra defteri biçiminde yazılmış bir romandır. Anne Frank'ın Hatıra Defteri ise saklanan bir kızın gerçek günlüğüdür."
+          }
+        ]
+      },
+      "hetachterhuis": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "calikusu",
+            "reason": "Çalıkuşu, öğretmen olan genç Feride'nin hatıra defteri biçiminde yazılmış bir romandır. Anne Frank'ın Hatıra Defteri ise saklanan bir kızın gerçek günlüğüdür."
+          }
+        ]
+      },
+      "birseftalibinseftali": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "kucukkarabalik",
+            "reason": "Küçük Kara Balık ile Bir Şeftali Bin Şeftali, Samed Behrengi'nin çocuk öyküleridir. Behrengi bu öykülerde adalet, eşitlik ve haksızlığa direnme düşüncesini işler."
+          }
+        ]
+      },
+      "dedekorkutcocukuyarlamasi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "anadolumasallari",
+            "reason": "Eflatun Cem Güney, Türk halk hikâyelerini ve masallarını derleyip yeniden yazdı. Dede Korkut Masalları ile Anadolu Masalları onun bu çalışmasının iki kitabıdır."
+          }
+        ]
+      },
+      "anadolumasallari": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "dedekorkutcocukuyarlamasi",
+            "reason": "Eflatun Cem Güney, Türk halk hikâyelerini ve masallarını derleyip yeniden yazdı. Dede Korkut Masalları ile Anadolu Masalları onun bu çalışmasının iki kitabıdır."
+          },
+          {
+            "id": "keloglanmasallarifolk",
+            "reason": "Anadolu Masalları, Eflatun Cem Güney'in derlediği halk masallarıdır. Keloğlan ise bu masal geleneğinde, zayıf görünüp aklıyla zorlukları yenen kahramandır."
+          }
+        ]
+      },
+      "keloglanmasallarifolk": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "anadolumasallari",
+            "reason": "Anadolu Masalları, Eflatun Cem Güney'in derlediği halk masallarıdır. Keloğlan ise bu masal geleneğinde, zayıf görünüp aklıyla zorlukları yenen kahramandır."
+          },
+          {
+            "id": "nasreddinhocafikralarifolk",
+            "reason": "Nasreddin Hoca, kısa ve güldüren fıkraların halk kahramanıdır. Keloğlan ise halk masallarında zayıf görünüp kurnazlığıyla güçlüleri yenen bir gençtir."
+          }
+        ]
+      },
+      "nasreddinhocafikralarifolk": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "keloglanmasallarifolk",
+            "reason": "Nasreddin Hoca, kısa ve güldüren fıkraların halk kahramanıdır. Keloğlan ise halk masallarında zayıf görünüp kurnazlığıyla güçlüleri yenen bir gençtir."
+          }
+        ]
+      },
+      "sekerportakali": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "zikkiminkoku",
+            "reason": "Şeker Portakalı, yazarın çocukluğundan izler taşıyan, yoksul bir ailedeki Zezé'nin öyküsüdür. Zıkkımın Kökü'nde Muzaffer İzgü, Adana'da yoksulluk içinde geçen kendi çocukluğunu anlatır."
+          }
+        ]
+      },
+      "zikkiminkoku": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "sekerportakali",
+            "reason": "Şeker Portakalı, yazarın çocukluğundan izler taşıyan, yoksul bir ailedeki Zezé'nin öyküsüdür. Zıkkımın Kökü'nde Muzaffer İzgü, Adana'da yoksulluk içinde geçen kendi çocukluğunu anlatır."
+          }
+        ]
+      },
+      "bacaksizkamyonsurucusu": {
+        "before": [],
+        "after": [
+          {
+            "id": "hababamsinifi",
+            "reason": "Hababam Sınıfı, bir lisede öğrencilerle öğretmenlerin yaşadıklarını güldürerek anlatır."
+          }
+        ]
+      },
+      "vapurlarisevencocuk": {
+        "before": [
+          {
+            "id": "gokdelenegirenbulut",
+            "reason": "Gökdelene Giren Bulut, Behiç Ak'ın kent yaşamını anlatan ilk resimli kitaplarındandır. Vapurları Seven Çocuk, aynı yazarın bu konuyu daha uzun anlatan öyküsüdür."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "patkarikaturokulu",
+            "reason": "İki kitap da Behiç Ak'ın Gülümseten Öyküler dizisindendir. Vapurları Seven Çocuk betonlaşan İstanbul'u, Pat Karikatür Okulu ad takılan bir sınıfı anlatır."
+          }
+        ]
+      },
+      "patkarikaturokulu": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "vapurlarisevencocuk",
+            "reason": "İki kitap da Behiç Ak'ın Gülümseten Öyküler dizisindendir. Vapurları Seven Çocuk betonlaşan İstanbul'u, Pat Karikatür Okulu ad takılan bir sınıfı anlatır."
+          }
+        ]
+      },
+      "gokdelenegirenbulut": {
+        "before": [],
+        "after": [
+          {
+            "id": "vapurlarisevencocuk",
+            "reason": "Vapurları Seven Çocuk'ta cesur bir çocuk, İstanbul'un betona dönmesine karşı çıkar."
+          }
+        ]
+      },
+      "postaylagelendenizkabugu": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yasasincharfikardesligi",
+            "reason": "İki kitabı da Behiç Ak yazdı. Biri tablete dalan Sude'yi, öteki her şeyin tüketildiği dünyaya direnen Ali'yi anlatır."
+          }
+        ]
+      },
+      "yasasincharfikardesligi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "postaylagelendenizkabugu",
+            "reason": "İki kitabı da Behiç Ak yazdı. Biri tablete dalan Sude'yi, öteki her şeyin tüketildiği dünyaya direnen Ali'yi anlatır."
+          }
+        ]
+      },
+      "lepetitnicolas": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "asterixlegaulois",
+            "reason": "Küçük Pıtırcık ile Galyalı Asteriks'i aynı yazar, René Goscinny yazdı. Biri 1950'lerin Fransız okul çocuğunu, öteki Romalılara direnen bir Galya köyünü anlatır."
+          }
+        ]
+      },
+      "asterixlegaulois": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lepetitnicolas",
+            "reason": "Küçük Pıtırcık ile Galyalı Asteriks'i aynı yazar, René Goscinny yazdı. Biri 1950'lerin Fransız okul çocuğunu, öteki Romalılara direnen bir Galya köyünü anlatır."
+          }
+        ]
+      },
+      "cocukkalbi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "simdikicocuklarharika",
+            "reason": "Çocuk Kalbi, Enrico'nun bir okul yılı boyunca tuttuğu günlüktür. Şimdiki Çocuklar Harika'da Ahmet ile Zeynep, okulu ve ailelerini birbirine mektuplarla anlatır."
+          }
+        ]
+      },
+      "simdikicocuklarharika": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "cocukkalbi",
+            "reason": "Çocuk Kalbi, Enrico'nun bir okul yılı boyunca tuttuğu günlüktür. Şimdiki Çocuklar Harika'da Ahmet ile Zeynep, okulu ve ailelerini birbirine mektuplarla anlatır."
+          }
+        ]
+      },
+      "pourdevraietpourdefaux": {
+        "before": [
+          {
+            "id": "lajusticeetlinjustice",
+            "reason": "Adalet ve Haksızlık, Çıtır Çıtır Felsefe dizisinin 2. kitabıdır. Gerçekten ve Yalancıktan, aynı dizinin 3. kitabı olarak onu izler."
+          }
+        ],
+        "after": [
+          {
+            "id": "cequonsaitetcequonnesaitpas",
+            "reason": "Bildiklerimiz ve Bilmediklerimiz, dizinin sonraki kitaplarından biridir ve bilginin sınırını sorar."
+          }
+        ]
+      },
+      "lajusticeetlinjustice": {
+        "before": [],
+        "after": [
+          {
+            "id": "pourdevraietpourdefaux",
+            "reason": "Gerçekten ve Yalancıktan, dizinin sonraki kitabıdır ve gerçekle uydurmanın farkını sorar."
+          }
+        ]
+      },
+      "cequonsaitetcequonnesaitpas": {
+        "before": [
+          {
+            "id": "pourdevraietpourdefaux",
+            "reason": "Gerçekten ve Yalancıktan, Çıtır Çıtır Felsefe dizisinin 3. kitabıdır. Bildiklerimiz ve Bilmediklerimiz, aynı dizinin 6. kitabıdır."
+          }
+        ],
+        "after": []
       }
     },
     "sources": {

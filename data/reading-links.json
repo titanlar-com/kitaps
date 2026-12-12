@@ -1979,6 +1979,1033 @@
     ],
     "verdict": "rewritten"
    }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "allavibarnibullerbyn",
+    "emililonneberga"
+   ],
+   "reason": "İki kitabı da Astrid Lindgren yazdı. İkisi de İsveç'in Småland bölgesinde, köy yerinde geçer.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Six_Bullerby_Children",
+     "https://en.wikipedia.org/wiki/Emil_i_L%C3%B6nneberga"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://sv.wikipedia.org/wiki/Alla_vi_barn_i_Bullerbyn",
+     "https://sv.wikipedia.org/wiki/Emil_i_L%C3%B6nneberga"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "karlssonpataket",
+    "pippilangstrump"
+   ],
+   "reason": "İki kitabı da Astrid Lindgren yazdı. Karlsson da Pippi de yaramazlık yapmayı seven kahramanlardır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Karlsson-on-the-Roof",
+     "https://en.wikipedia.org/wiki/Pippi_Longstocking"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://sv.wikipedia.org/wiki/Karlsson_p%C3%A5_taket",
+     "https://sv.wikipedia.org/wiki/Pippi_L%C3%A5ngstrump"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "miominmio",
+    "ronjarovardotter"
+   ],
+   "reason": "Mio, Astrid Lindgren'in büyülü bir ülkede geçen ilk romanıdır. Lindgren 1981'de Ronja ile bu türe yeniden döndü.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mio,_My_Son",
+     "https://en.wikipedia.org/wiki/Ronja,_the_Robber%27s_Daughter"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://sv.wikipedia.org/wiki/Mio_min_Mio"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "emilunddiedetektive",
+    "gizliyedilerserisi"
+   ],
+   "reason": "Emil ve Dedektifler'de Berlinli çocuklar birlik olup bir hırsızı izler. Gizli Yediler'de de yedi çocuk gizli bir kulüp kurup gizem çözer.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Emil_and_the_Detectives",
+     "https://en.wikipedia.org/wiki/The_Secret_Seven"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Emil_und_die_Detektive",
+     "https://www.enidblyton.net/secret-seven/about-the-secret-seven.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "palutcaifiuk",
+    "ucansinif"
+   ],
+   "reason": "Pal Sokağı Çocukları'nda çocuklar boş arsayı rakip çeteye karşı savunur. Uçan Sınıf'ta yatılı okul öğrencileri rakip okulun çocuklarıyla kartopu savaşı yapar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Paul_Street_Boys",
+     "https://en.wikipedia.org/wiki/The_Flying_Classroom"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Die_Jungen_der_Paulstra%C3%9Fe",
+     "https://de.wikipedia.org/wiki/Das_fliegende_Klassenzimmer"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "ucansinif",
+    "hababamsinifi"
+   ],
+   "reason": "İki kitap da yatılı okuldaki bir sınıfın öğrencilerini ve öğretmenlerini anlatır. Hababam Sınıfı bu yaşamı güldürerek eleştirir.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Flying_Classroom",
+     "https://tr.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1_(roman)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Das_fliegende_Klassenzimmer",
+     "https://1000kitap.com/kitap/hababam-sinifi--203370",
+     "https://www.evrensel.net/haber/285940/rifat-ilgazin-olumsuz-yapiti-hababam-sinifi-60-yasinda"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "jamesandthegiantpeach",
+    "bfg"
+   ],
+   "reason": "İki kitabı da Roald Dahl yazdı. İkisinde de yetim bir çocuk, büyülü bir yolculukla mutsuz hayatından kurtulur.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/James_and_the_Giant_Peach",
+     "https://en.wikipedia.org/wiki/The_BFG"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Roald_Dahl"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "peterandwendy",
+    "marypoppins"
+   ],
+   "reason": "Eleştirmenler Peter Pan'ı, Mary Poppins'e örnek olan eski kitaplardan sayar. İki kitapta da Londra'daki bir ailenin çocukları büyülü maceralar yaşar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peter_and_Wendy",
+     "https://en.wikipedia.org/wiki/Mary_Poppins_(book_series)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ebsco.com/research-starters/history/mary-poppins-series-p-l-travers/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "aliceharikalardiyarinda",
+   "then": "ozbuyucusu",
+   "why": "Baum, Oz Büyücüsü'nü yazarken Alice Harikalar Diyarında'dan çok etkilendi. Dorothy'yi, çocukların Alice gibi kendini yakın bulacağı bir kahraman yaptı.",
+   "next": "Oz Büyücüsü'nde Kansaslı Dorothy bir kasırgayla büyülü bir ülkeye düşer ve eve dönmenin yolunu arar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz",
+     "https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://praxeology.net/baum-fairy-tales.htm"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "heidi",
+    "secretgarden"
+   ],
+   "reason": "Heidi'de dağ havası ve dostluk, tekerlekli sandalyedeki Klara'yı yeniden yürütür. Gizli Bahçe'de Mary'nin bulduğu bahçe, yürüyemeyen Colin'i iyileştirir.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Heidi",
+     "https://en.wikipedia.org/wiki/The_Secret_Garden"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ebsco.com/research-starters/literature-and-writing/secret-garden-frances-hodgson-burnett/",
+     "https://booksforkeeps.co.uk/article/take-up-thy-bed-and-walk-or-how-to-be-a-good-girl/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "secretgarden",
+    "pollyanna"
+   ],
+   "reason": "İki kitapta da yetim bir kız yeni evine gelir ve aileyi iyiye değiştirir. Pollyanna bunu sevinç oyunuyla, Mary bir bahçeyi canlandırarak yapar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Secret_Garden",
+     "https://en.wikipedia.org/wiki/Pollyanna"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.encyclopedia.com/children/academic-and-educational-journals/pollyanna-glad-book"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "railwaychildren",
+    "littlewomen"
+   ],
+   "reason": "Demiryolu Çocukları'nda baba haksız yere hapse girer ve aile köye taşınır. Küçük Kadınlar'da da baba evden uzaktayken anne dört kızıyla evi çevirir.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Railway_Children",
+     "https://en.wikipedia.org/wiki/Little_Women"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://reactormag.com/adventures-in-railroads-the-railway-children/",
+     "https://www.ebsco.com/research-starters/literature-and-writing/little-women-louisa-may-alcott/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "robinsoncrusoe",
+   "then": "treasureisland",
+   "why": "Stevenson, Define Adası'ndaki papağanın Robinson Crusoe'dan geldiğini kendisi söyledi. Define Adası da ıssız adada yalnız kalmış bir adamı anlatır.",
+   "next": "Define Adası'nda genç Jim, bir hazine haritası yüzünden korsanlarla aynı adaya düşer.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+     "https://en.wikipedia.org/wiki/Treasure_Island"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/files/492/492-h/492-h.htm"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "whitefang",
+    "savasati"
+   ],
+   "reason": "Beyaz Diş, yarı kurt bir köpeğin insanlar arasındaki sert yaşamını çoğunlukla onun gözünden anlatır. Savaş Atı da savaşa götürülen Joey'nin öyküsünü atın kendi ağzından anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/White_Fang",
+     "https://en.wikipedia.org/wiki/War_Horse_(novel)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.ebsco.com/research-starters/literature-and-writing/white-fang-jack-london/",
+     "https://booksforkeeps.co.uk/article/a-story-from-the-archive-the-writing-of-war-horse/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "voyageaucentredelaterre",
+    "vingtmillelieuessouslesmers"
+   ],
+   "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. İkisinde de bir bilim insanı, bilinmeyen bir dünyaya yolculuk eder.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth",
+     "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Voyages_extraordinaires"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "letourdumondeenquatrevingtsjours",
+    "vingtmillelieuessouslesmers"
+   ],
+   "reason": "İki kitap da Jules Verne'in Olağanüstü Yolculuklar dizisindendir. Fogg dünyayı karadan ve denizden, Nemo suyun altından dolaşır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
+     "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Voyages_extraordinaires"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "hobbitorthereandbackagain",
+   "then": "lionthewitchandthewardrobe",
+   "why": "Tolkien ile C. S. Lewis, Oxford'daki aynı yazar topluluğundandı. Lewis, Narnia'yı Hobbit'ten yıllar sonra yazdı.",
+   "next": "Aslan, Cadı ve Dolap'ta dört kardeş bir dolaptan geçip büyülü Narnia ülkesine girer.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Hobbit",
+     "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Inklings_(Literatur)"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "windinthewillows",
+    "winniethepooh"
+   ],
+   "reason": "Winnie the Pooh'nun yazarı A. A. Milne, Söğütlerdeki Rüzgâr'ı 1929'da tiyatro oyununa çevirdi. İki kitapta da hayvan dostlar bir arada maceralar yaşar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows",
+     "https://en.wikipedia.org/wiki/Winnie-the-Pooh_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/A._A._Milne"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "leavventuredipinocchio",
+    "konradoderdaskindausderkonservenbuchse"
+   ],
+   "reason": "Pinokyo'da tahta bir kukla, iyi davranmayı öğrenerek gerçek bir çocuk olur. Konrad'da ise fabrikada yapılan çocuk, fazla uslu olduğu için arkadaş bulmakta zorlanır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio",
+     "https://de.wikipedia.org/wiki/Konrad_oder_Das_Kind_aus_der_Konservenb%C3%BCchse"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://alma.se/en/laureates/christine-nostlinger"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "ezopmasallari",
+   "then": "fableschoisies",
+   "why": "La Fontaine'in 1668'deki ilk masal kitapları büyük ölçüde Ezop'tan uyarlandı. Önce Ezop'u okuyan, La Fontaine'in neyi değiştirdiğini görür.",
+   "next": "La Fontaine Masalları, Ezop'un masallarını alıp Fransızca serbest şiirle yeniden anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+     "https://en.wikipedia.org/wiki/La_Fontaine%27s_Fables"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Fables_de_La_Fontaine"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "grimmmasallari",
+    "andersenmasallari"
+   ],
+   "reason": "Grimm Kardeşler, halkın anlattığı eski masalları toplayıp yazdı. Andersen ise 1835'ten başlayarak çocuklar için kendi yazdığı masalları yayımladı.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Grimms%27_Fairy_Tales",
+     "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Kunstm%C3%A4rchen"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "andersenmasallari",
+   "then": "ozbuyucusu",
+   "why": "Baum, Oz Büyücüsü'nün girişinde Grimm ve Andersen masallarını anar. Bu eski masalların yerine, korkutucu yerleri olmayan yeni bir masal yazmak ister.",
+   "next": "Oz Büyücüsü'nde Dorothy, eve dönebilmek için büyülü Oz ülkesinde kötü cadıyı yenmelidir.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz",
+     "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://praxeology.net/baum-fairy-tales.htm"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "givingtree",
+   "then": "happyprince",
+   "why": "Cömert Ağaç'ta ağaç, sevdiği çocuğa elmalarını, dallarını ve gövdesini verir. Mutlu Prens aynı verme konusunu daha uzun bir masalla işler.",
+   "next": "Mutlu Prens'te bir heykel, yakutunu, safirlerini ve altın yapraklarını yoksullara dağıtır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Giving_Tree",
+     "https://en.wikipedia.org/wiki/The_Happy_Prince_and_Other_Tales"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://cyberleninka.ru/article/n/societal-issues-and-conditions-in-the-stories-the-happy-prince-and-the-giving-tree-a-sociocultural-criticism"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "wherethewildthingsare",
+    "haroldandthepurplecrayon"
+   ],
+   "reason": "Harold'ın yazarı Crockett Johnson, genç Maurice Sendak'a yol gösterdi. İki kitapta da bir çocuk hayal gücüyle yolculuğa çıkar ve odasına döner.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Where_the_Wild_Things_Are",
+     "https://en.wikipedia.org/wiki/Harold_and_the_Purple_Crayon"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.denverartmuseum.org/en/wild-things-exhibition-guide-chapter-2"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "godnattalfonsaberg",
+    "goodnightmoon"
+   ],
+   "reason": "İyi Geceler Alfons'ta Alfons yatmamak için babasından su, oyuncak ayı gibi şeyler ister. İyi Geceler Ay'da küçük tavşan uyumadan önce odasındaki her şeye iyi geceler der.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Good_Night,_Alfie_Atkins",
+     "https://en.wikipedia.org/wiki/Goodnight_Moon"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/22011990"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "elmer",
+    "derregenbogenfisch"
+   ],
+   "reason": "İki kitapta da renkli ve farklı bir hayvan, ötekilere benzemeyi dener. Elmer sonunda farkıyla sevilir, Gökkuşağı Balığı ise pullarını dağıtıp ötekilere benzer.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Elmer_the_Patchwork_Elephant",
+     "https://en.wikipedia.org/wiki/The_Rainbow_Fish"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguin.co.uk/discover/childrens-articles/7-books-that-celebrate-difference",
+     "https://library.fresnostate.edu/find/teacher-resource/critical-literacy/the-rainbow-fish"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "kucukkarabalik",
+   "then": "jonathanlivingstonseagull",
+   "why": "Küçük Kara Balık'ta küçük bir balık, güvenli dereden ayrılıp denize kadar gider. Martı Jonathan da sürüsünden ayrılan bir martının özgürlük arayışını anlatır.",
+   "next": "Martı Jonathan Livingston'da bir martı, sürü dışlasa da uçmayı ve özgürlüğü öğrenmeye çalışır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Little_Black_Fish",
+     "https://en.wikipedia.org/wiki/Jonathan_Livingston_Seagull"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Mart%C4%B1_Jonathan_Livingston",
+     "https://tr.wikipedia.org/wiki/Samed_Behrengi"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "calikusu",
+    "hetachterhuis"
+   ],
+   "reason": "Çalıkuşu, öğretmen olan genç Feride'nin hatıra defteri biçiminde yazılmış bir romandır. Anne Frank'ın Hatıra Defteri ise saklanan bir kızın gerçek günlüğüdür.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/%C3%87al%C4%B1ku%C5%9Fu_(roman)",
+     "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.turkedebiyati.org/calikusu/",
+     "https://www.annefrank.org/en/anne-frank/diary/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "kucukkarabalik",
+    "birseftalibinseftali"
+   ],
+   "reason": "Küçük Kara Balık ile Bir Şeftali Bin Şeftali, Samed Behrengi'nin çocuk öyküleridir. Behrengi bu öykülerde adalet, eşitlik ve haksızlığa direnme düşüncesini işler.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Samed_Behrengi",
+     "https://en.wikipedia.org/wiki/The_Little_Black_Fish"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/yazar/samed-behrengi/8670.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "dedekorkutcocukuyarlamasi",
+    "anadolumasallari"
+   ],
+   "reason": "Eflatun Cem Güney, Türk halk hikâyelerini ve masallarını derleyip yeniden yazdı. Dede Korkut Masalları ile Anadolu Masalları onun bu çalışmasının iki kitabıdır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Eflatun_Cem_G%C3%BCney"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.biyografya.com/tr/biographies/eflatun-cem-guney-35a677b5"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "anadolumasallari",
+    "keloglanmasallarifolk"
+   ],
+   "reason": "Anadolu Masalları, Eflatun Cem Güney'in derlediği halk masallarıdır. Keloğlan ise bu masal geleneğinde, zayıf görünüp aklıyla zorlukları yenen kahramandır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Eflatun_Cem_G%C3%BCney",
+     "https://tr.wikipedia.org/wiki/Kelo%C4%9Flan"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.biyografya.com/tr/biographies/eflatun-cem-guney-35a677b5",
+     "https://www.istiklal.com.tr/editorun-sectikleri/nasrettin-hoca-gercek-mi-keloglan-gercek-mi-1082245h"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "nasreddinhocafikralarifolk",
+    "keloglanmasallarifolk"
+   ],
+   "reason": "Nasreddin Hoca, kısa ve güldüren fıkraların halk kahramanıdır. Keloğlan ise halk masallarında zayıf görünüp kurnazlığıyla güçlüleri yenen bir gençtir.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Nasreddin",
+     "https://tr.wikipedia.org/wiki/Kelo%C4%9Flan"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.istiklal.com.tr/editorun-sectikleri/nasrettin-hoca-gercek-mi-keloglan-gercek-mi-1082245h"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "sekerportakali",
+    "zikkiminkoku"
+   ],
+   "reason": "Şeker Portakalı, yazarın çocukluğundan izler taşıyan, yoksul bir ailedeki Zezé'nin öyküsüdür. Zıkkımın Kökü'nde Muzaffer İzgü, Adana'da yoksulluk içinde geçen kendi çocukluğunu anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/%C5%9Eeker_Portakal%C4%B1",
+     "https://tr.wikipedia.org/wiki/Z%C4%B1kk%C4%B1m%C4%B1n_K%C3%B6k%C3%BC_(roman)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://1000kitap.com/gonderi/92254491"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "bacaksizkamyonsurucusu",
+   "then": "hababamsinifi",
+   "why": "Rıfat Ilgaz, Bacaksız kitaplarını çocuklar için yazdı. Hababam Sınıfı, aynı yazarın lise öğrencilerini anlatan güldürü romanıdır.",
+   "next": "Hababam Sınıfı, bir lisede öğrencilerle öğretmenlerin yaşadıklarını güldürerek anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/R%C4%B1fat_Ilgaz",
+     "https://tr.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1_(roman)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://kureansiklopedi.com/tr/detay/rifat-ilgaz-860a7"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "vapurlarisevencocuk",
+    "patkarikaturokulu"
+   ],
+   "reason": "İki kitap da Behiç Ak'ın Gülümseten Öyküler dizisindendir. Vapurları Seven Çocuk betonlaşan İstanbul'u, Pat Karikatür Okulu ad takılan bir sınıfı anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://gunisigikitapligi.com/kitaplar/gulumseten-oykuler-dizisi/vapurlari-seven-cocuk/",
+     "https://gunisigikitapligi.com/kitaplar/gulumseten-oykuler-dizisi/pat-karikatur-okulu/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/yazar/behic-ak/236.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "gokdelenegirenbulut",
+   "then": "vapurlarisevencocuk",
+   "why": "Gökdelene Giren Bulut, Behiç Ak'ın kent yaşamını anlatan ilk resimli kitaplarındandır. Vapurları Seven Çocuk, aynı yazarın bu konuyu daha uzun anlatan öyküsüdür.",
+   "next": "Vapurları Seven Çocuk'ta cesur bir çocuk, İstanbul'un betona dönmesine karşı çıkar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://gunisigikitapligi.com/kitaplar/gokdelene-giren-bulut-2/",
+     "https://gunisigikitapligi.com/kitaplar/gulumseten-oykuler-dizisi/vapurlari-seven-cocuk/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/yazar/behic-ak/236.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "postaylagelendenizkabugu",
+    "yasasincharfikardesligi"
+   ],
+   "reason": "İki kitabı da Behiç Ak yazdı. Biri tablete dalan Sude'yi, öteki her şeyin tüketildiği dünyaya direnen Ali'yi anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://gunisigikitapligi.com/kitaplar/postayla-gelen-deniz-kabugu/",
+     "https://gunisigikitapligi.com/kitaplar/yasasin-c-harfi-kardesligi/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.kitapyurdu.com/yazar/behic-ak/236.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "lepetitnicolas",
+    "asterixlegaulois"
+   ],
+   "reason": "Küçük Pıtırcık ile Galyalı Asteriks'i aynı yazar, René Goscinny yazdı. Biri 1950'lerin Fransız okul çocuğunu, öteki Romalılara direnen bir Galya köyünü anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Le_Petit_Nicolas",
+     "https://en.wikipedia.org/wiki/Asterix_the_Gaul"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Ren%C3%A9_Goscinny"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "cocukkalbi",
+    "simdikicocuklarharika"
+   ],
+   "reason": "Çocuk Kalbi, Enrico'nun bir okul yılı boyunca tuttuğu günlüktür. Şimdiki Çocuklar Harika'da Ahmet ile Zeynep, okulu ve ailelerini birbirine mektuplarla anlatır.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Heart_(novel)",
+     "https://tr.wikipedia.org/wiki/%C5%9Eimdiki_%C3%87ocuklar_Harika"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://it.wikipedia.org/wiki/Cuore_(romanzo)",
+     "https://www.goodreads.com/book/show/10453574"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "lajusticeetlinjustice",
+   "then": "pourdevraietpourdefaux",
+   "why": "Adalet ve Haksızlık, Çıtır Çıtır Felsefe dizisinin 2. kitabıdır. Gerçekten ve Yalancıktan, aynı dizinin 3. kitabı olarak onu izler.",
+   "next": "Gerçekten ve Yalancıktan, dizinin sonraki kitabıdır ve gerçekle uydurmanın farkını sorar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Michel_Puech"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nadirkitap.com/citir-citir-felsefe-adalet-ve-haksizlik-brigitte-labbe-michel-puech-kitap47668150.html",
+     "https://www.nadirkitap.com/citir-citir-felsefe-serisi-3-gercekten-ve-yalanciktan-brigitte-labbe-michel-puech-kitap48385946.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "pourdevraietpourdefaux",
+   "then": "cequonsaitetcequonnesaitpas",
+   "why": "Gerçekten ve Yalancıktan, Çıtır Çıtır Felsefe dizisinin 3. kitabıdır. Bildiklerimiz ve Bilmediklerimiz, aynı dizinin 6. kitabıdır.",
+   "next": "Bildiklerimiz ve Bilmediklerimiz, dizinin sonraki kitaplarından biridir ve bilginin sınırını sorar.",
+   "batch": "bag-7",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Michel_Puech"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-7",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nadirkitap.com/citir-citir-felsefe-serisi-3-gercekten-ve-yalanciktan-brigitte-labbe-michel-puech-kitap48385946.html",
+     "https://catalogue.bnf.fr/ark:/12148/cb471145752"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }
