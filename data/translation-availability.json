@@ -9446,6 +9446,121 @@
           "Ümit Şensoy"
         ]
       }
+    },
+    "deepsurvival": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://okuyanus.com.tr/urun/hayatta-kalmak/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hayatta-kalmak-kim-yasar-kim-olur-neden/774088.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/hayatta-kalmak/laurence-gonzales/basvuru/psikoloji-bilimi/urunno=0002251108001",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786255634917",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hayatta Kalmak - Kim Yaşar, Kim Ölür, Neden?",
+        "publisher": "OKUYAN US YAYINLARI",
+        "isbn": "9786255634917",
+        "translators": [
+          "Elif Kayurtar"
+        ]
+      }
+    },
+    "deira": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/ofke-uzerine/627064.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=9786258123111&tokat_search_field=4&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/ofke-uzerine/felsefe/felsefe-bilimi/urunno=0002002196001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Öfke Üzerine",
+        "publisher": "DOĞU BATI YAYINLARI",
+        "isbn": "9786258123111",
+        "translators": [
+          "A. Doğucan Hanegelioğlu"
+        ]
+      }
+    },
+    "disciplinedentrepreneurship": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/disciplined-entrepreneurship-basarili-startup-icin-24-adim/381887.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=9786052202029&tokat_search_field=4&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.dr.com.tr/kitap/disciplined-entrepreneurship/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000673785",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Disciplined Entrepreneurship - Başarılı Startup İçin 24 Adım",
+        "publisher": "TÜRK HAVA YOLLARI YAYINLARI",
+        "isbn": "9786052202029",
+        "translators": [
+          "Müge Çavdar"
+        ]
+      }
     }
   }
 }

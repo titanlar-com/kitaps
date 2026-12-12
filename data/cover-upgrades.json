@@ -11847,6 +11847,15 @@
    },
    "status": "kept"
   },
+  "covers/stoic-deira.jpg": {
+   "bookId": "deira",
+   "from": {
+    "width": 736,
+    "effective": 736,
+    "watermark": true
+   },
+   "status": "kept"
+  },
   "covers/stoic-devitabeata.jpg": {
    "bookId": "devitabeatadebrevitatevitae",
    "from": {

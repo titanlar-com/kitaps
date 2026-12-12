@@ -28,7 +28,10 @@ test('the four virtues and the three questions are kept with the collection',()=
 test('the advised İş Bankası edition of the Enchiridion is the one shown, and unverified ones say why',()=>{
  assert.equal(displayTitle(byId.enchiridion),'Enkheiridion');
  assert.equal(translationStatus(byId.enchiridion).status,'available');
- for(const key of ['deira','howtobeastoic']){
+ // De ira's Doğu Batı edition was confirmed by two research stages on 12 December 2026.
+ assert.equal(displayTitle(byId[resolve('deira')]),'Öfke Üzerine');
+ assert.equal(translationStatus(byId[resolve('deira')]).status,'available');
+ for(const key of ['howtobeastoic']){
   const book=byId[resolve(key)];
   assert.ok(book.sourceIssue?.note,key);
   assert.notEqual(translationStatus(book).status,'available',key);

@@ -14982,7 +14982,7 @@
     {
       "id": "deepsurvival",
       "title": "Deep Survival",
-      "titleTr": "",
+      "titleTr": "Hayatta Kalmak - Kim Yaşar, Kim Ölür, Neden?",
       "author": "Laurence Gonzales",
       "aliases": [],
       "years": [
@@ -15020,6 +15020,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://okuyanus.com.tr/urun/hayatta-kalmak/",
+              "type": "publisher"
+            },
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hayatta-kalmak-kim-yasar-kim-olur-neden/774088.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/hayatta-kalmak/laurence-gonzales/basvuru/psikoloji-bilimi/urunno=0002251108001",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.bkmkitap.com/arama?q=9786255634917",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hayatta Kalmak - Kim Yaşar, Kim Ölür, Neden?",
+          "publisher": "OKUYAN US YAYINLARI",
+          "isbn": "9786255634917",
+          "translators": [
+            "Elif Kayurtar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "W. W. Norton & Company",
@@ -65795,7 +65836,7 @@
     {
       "id": "disciplinedentrepreneurship",
       "title": "Disciplined Entrepreneurship",
-      "titleTr": "",
+      "titleTr": "Disciplined Entrepreneurship - Başarılı Startup İçin 24 Adım",
       "author": "Bill Aulet",
       "aliases": [],
       "years": [
@@ -65826,6 +65867,43 @@
       "tags": [],
       "sourceIssue": {
         "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/disciplined-entrepreneurship-basarili-startup-icin-24-adim/381887.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786052202029&tokat_search_field=4&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/disciplined-entrepreneurship/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0000000673785",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Disciplined Entrepreneurship - Başarılı Startup İçin 24 Adım",
+          "publisher": "TÜRK HAVA YOLLARI YAYINLARI",
+          "isbn": "9786052202029",
+          "translators": [
+            "Müge Çavdar"
+          ]
+        }
       },
       "originalTitle": "Disciplined Entrepreneurship",
       "originalLanguage": "en",
@@ -91847,9 +91925,11 @@
     {
       "id": "deira",
       "title": "De ira",
-      "titleTr": "",
+      "titleTr": "Öfke Üzerine",
       "author": "Seneca",
-      "aliases": [],
+      "aliases": [
+        "Öfke Üzerine"
+      ],
       "years": [
         1475
       ],
@@ -91884,8 +91964,70 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "la",
-      "sourceIssue": {
-        "note": "Türkçe baskı adayı: Öfke Üzerine (Doğu Batı Yayınları, çeviren A. Doğucan Hanegelioğlu, ISBN 9786258123111); öneride Nurcan Kızık Ünal çevirisi anılıyor. İkinci, bağımsız bir kaynakta görülemediği için doğrulanmış sayılmadı."
+      "verifiedEdition": {
+        "title": "Öfke Üzerine",
+        "isbn": "9786258123111",
+        "publisher": "Doğu Batı Yayınları",
+        "translators": [
+          "A. Doğucan Hanegelioğlu"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ofke-uzerine/627064.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://toplukatalog.tr/?cwid=2&keyword=9786258123111&tokat_search_field=4&order=0",
+        "secondSourceType": "library-catalog",
+        "checkedAt": "2026-12-12",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com, toplukatalog.tr ve dr.com.tr aynı ISBN'i (9786258123111) gösteriyor. Yayınevi: Doğu Batı Yayınları. Çevirmen: A. Doğucan Hanegelioğlu. Öneride anılan Nurcan Kızık Ünal çevirisi ikinci bir kaynakta doğrulanamadı."
+      },
+      "cover": {
+        "src": "covers/stoic-deira.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11832255",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ofke-uzerine/627064.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Öfke Üzerine",
+        "author": "Seneca",
+        "publisher": "Doğu Batı Yayınları",
+        "isbn": "9786258123111",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/ofke-uzerine/627064.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9786258123111&tokat_search_field=4&order=0",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://www.dr.com.tr/kitap/ofke-uzerine/felsefe/felsefe-bilimi/urunno=0002002196001",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Öfke Üzerine",
+          "publisher": "DOĞU BATI YAYINLARI",
+          "isbn": "9786258123111",
+          "translators": [
+            "A. Doğucan Hanegelioğlu"
+          ]
+        }
       },
       "originalPublisher": "Matthias Moravus",
       "originalTitle": "De ira",
