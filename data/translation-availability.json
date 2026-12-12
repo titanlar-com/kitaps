@@ -10084,6 +10084,47 @@
           "Ebru Kızıldağ"
         ]
       }
+    },
+    "scarcity": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=Mullainathan&tokat_search_field=1&language%5b%5d=tur&order=0",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitlik-cok-aza-sahip-olmanin-baska-anlamlari-sendhil-mullainathan-eldar-shafir-kitap46177916.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kitlik-cok-aza-sahip-olmanin-baska-anlamlari/525284.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=Mullainathan",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Kıtlık: Çok Aza Sahip Olmanın Başka Anlamları",
+        "publisher": "Tubitak",
+        "isbn": "9786053123040",
+        "translators": [
+          "Özge Özgür"
+        ]
+      }
     }
   }
 }
