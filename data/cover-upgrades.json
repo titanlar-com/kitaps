@@ -10954,6 +10954,22 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/originals-fullcatastropheliving.jpg": {
+   "bookId": "fullcatastropheliving",
+   "from": {
+    "width": 500,
+    "effective": 250,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11439782/wi:1600",
+    "hashDistance": 4
+   }
+  },
   "covers/originals-grit.jpg": {
    "bookId": "grit",
    "from": {

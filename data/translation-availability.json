@@ -9648,6 +9648,159 @@
           "Nazan Arıbaş Erbil"
         ]
       }
+    },
+    "fragilebydesign": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/kirilgan-tasarim-bankacilik-krizleri-ve-kredi-kitliginin-siyasi-kokenleri/457201.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=K%C4%B1r%C4%B1lgan+Tasar%C4%B1m&tokat_search_field=2&order=0&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Kırılgan Tasarım: Bankacılık Krizleri ve Kredi Kıtlığının Siyasi Kökenleri",
+        "publisher": "Koç Üniversitesi Yayınları",
+        "isbn": "9786052116302",
+        "translators": [
+          "Yasin Emre Kara"
+        ]
+      }
+    },
+    "freakonomics": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://freakonomics.com/2006/07/how-sexy-is-freakonomics/",
+            "type": "author"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/gorunmeyen-ekonomi-dunya-gercekte-nasil-isliyor/83169.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=G%C3%B6r%C3%BCnmeyen+ekonomi&tokat_search_field=2&order=0&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Görünmeyen Ekonomi: Dünya Gerçekte Nasıl İşliyor?",
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004516",
+        "translators": [
+          "Süreyya Evren Türkeli"
+        ]
+      }
+    },
+    "fullcatastropheliving": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/mindfulnessin-iyilestirici-gucu/589169.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.goodreads.com/book/show/59568007",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=9786254434044&tokat_search_field=4&order=0&detailed=1&page=1",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.bkmkitap.com/arama?q=9786254434044",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/mindfulnessn-iyilestici-gucu--288710",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Mindfulness'in İyileştirici Gücü",
+        "publisher": "Diyojen Yayıncılık",
+        "isbn": "9786254434044",
+        "translators": [
+          "Feray Tarımtay",
+          "Gökçe Demirci"
+        ]
+      }
+    },
+    "houseofhuawei": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/huawei-cinin-en-guclu-sirketinin-gizli-tarihi/718366.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/search?q=Eva%20Dou",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://toplukatalog.tr/?cwid=2&keyword=9786050849257&tokat_search_field=4&order=0&detailed=1&page=1",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Huawei: Çin'in En Güçlü Şirketinin Gizli Tarihi",
+        "publisher": "Timaş Yayınları",
+        "isbn": "9786050849257",
+        "translators": [
+          "Yasin Konyalı"
+        ]
+      }
     }
   }
 }

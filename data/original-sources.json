@@ -546,7 +546,36 @@
    ],
    "reason": "Kabat-Zinn’in bir hastanede kurduğu farkındalığa dayalı stres azaltma programının kitabı; kavramın en güvenilir kaynağı.",
    "year": 1990,
-   "issue": "Türkçe baskı adayı: Mindfulness’in İyileştirici Gücü (Diyojen Yayıncılık, ISBN 9786254434044). Alt başlığı ve sayfa sayısı bu esere işaret ediyor, ancak özgün adı gösteren bağımsız bir kaynak bulunamadığı için doğrulanmış sayılmadı. Kapak da bu yüzden eklenmedi."
+   "titleTr": "Mindfulness'in İyileştirici Gücü",
+   "edition": {
+    "title": "Mindfulness'in İyileştirici Gücü",
+    "isbn": "9786254434044",
+    "publisher": "Diyojen Yayıncılık",
+    "translators": [
+     "Feray Tarımtay",
+     "Gökçe Demirci"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mindfulnessin-iyilestirici-gucu/589169.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://toplukatalog.tr/?cwid=2&keyword=9786254434044&tokat_search_field=4&order=0&detailed=1&page=1",
+    "secondSourceType": "library-catalog",
+    "checkedAt": "2026-12-12",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve Ulusal Toplu Katalog aynı ISBN'i (9786254434044) ve Diyojen Yayıncılık yayınevini gösteriyor. Çevirmenler Feray Tarımtay ve Gökçe Demirci. Türkçe alt başlık, Full Catastrophe Living kitabının alt başlığının birebir çevirisi. Sayfa sayısı da genişletilmiş baskıya uyuyor. İkinci aşama, birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğruladı."
+   },
+   "cover": {
+    "src": "covers/originals-fullcatastropheliving.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11439782/wi:500/wh:850e02448",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mindfulnessin-iyilestirici-gucu/589169.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Mindfulness'in İyileştirici Gücü",
+    "author": "Jon Kabat-Zinn",
+    "publisher": "Diyojen Yayıncılık",
+    "isbn": "9786254434044",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "mcmindfulness",
