@@ -10043,6 +10043,47 @@
           "Levent Göktem"
         ]
       }
+    },
+    "positioning": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/konumlandirma/al-ries/basvuru/is-ekonomi-hukuk/hukuk/urunno=0000000558685",
+            "type": "retailer"
+          },
+          {
+            "url": "https://toplukatalog.tr/?_f=1&the_page=&cwid=2&keyword=Konumland%C4%B1rma%20Ries&tokat_search_field=1&order=0&command=Tara",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-k",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bkmkitap.com/konumlandirma-positioning",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Konumland%C4%B1rma+Ries",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Konumlandırma: Tüketici Zihnini Fethetme Savaşı",
+        "publisher": "MediaCat Yayıncılık",
+        "isbn": "9786054584376",
+        "translators": [
+          "Ebru Kızıldağ"
+        ]
+      }
     }
   }
 }
