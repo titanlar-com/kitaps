@@ -38752,7 +38752,7 @@
     {
       "id": "thankyouforbeinglate",
       "title": "Thank You for Being Late",
-      "titleTr": "",
+      "titleTr": "Geciktiğin İçin Teşekkür Ederim: Çılgıncasına Hızlı Bir Çağda Ayakta Kalma Rehberi",
       "author": "Thomas Friedman",
       "aliases": [],
       "years": [
@@ -38790,6 +38790,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=9789757004769&tokat_search_field=4&order=0&detailed=1&page=2",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=Friedman%20Thomas&tokat_search_field=3&command=Tara&language%5b%5d=tur&order=6",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/geciktigin-icin-tesekkur-ederim/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001744059001",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/geciktigin-icin-tesekkur-ederim-cilgincasina-hizli-bir-cagda-ayakta-kalma-rehberi-thomas-l-friedman-kitap46473041.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Geciktiğin İçin Teşekkür Ederim: Çılgıncasına Hızlı Bir Çağda Ayakta Kalma Rehberi",
+          "publisher": "Boyner Yayınları",
+          "isbn": "9789757004769",
+          "translators": [
+            "Zafer Akın"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Farrar, Straus and Giroux",
@@ -47274,7 +47315,7 @@
     {
       "id": "thistimeisdifferent",
       "title": "This Time is Different",
-      "titleTr": "",
+      "titleTr": "Bu Defa Farklı: Finansal Çılgınlığın 800 Yıllık Tarihi",
       "author": "Carmen Reinhart, Kenneth Rogoff",
       "aliases": [],
       "years": [
@@ -47312,6 +47353,43 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=Reinhart+Carmen&tokat_search_field=3&language%5b%5d=tur&order=6&detailed=1&page=4",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.nadirkitap.com/bu-defa-farkli-finansal-cilginligin-800-yillik-tarihi-carmen-m-reinhart-kenneth-s-rogoff-kitap39235390.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/kitapara_sonuc.php?kelime=Bu+defa+farkl%C4%B1+Reinhart",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Bu Defa Farklı: Finansal Çılgınlığın 800 Yıllık Tarihi",
+          "publisher": "NTV Yayınları",
+          "isbn": "9786055813925",
+          "translators": [
+            "Levent Konyar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "Princeton University Press",
@@ -47432,7 +47510,7 @@
     {
       "id": "whenmarketscollide",
       "title": "When Markets Collide",
-      "titleTr": "",
+      "titleTr": "Piyasalar Çarpışınca: Küresel Ekonomik Değişim Çağı İçin Yatırım Stratejileri",
       "author": "Mohamed El-Erian",
       "aliases": [],
       "years": [
@@ -47469,6 +47547,47 @@
         "language": "en",
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://toplukatalog.tr/?cwid=2&keyword=El-Erian&tokat_search_field=3&language%5b%5d=tur&order=6&detailed=1&page=9",
+              "type": "library-catalog"
+            },
+            {
+              "url": "https://toplukatalog.tr/?_f=1&cwid=2&keyword=El-Erian&tokat_search_field=3&command=Tara&language%5b%5d=tur&order=6",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-k",
+          "checkedAt": "2026-12-12",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/piyasalar-carpisinca/egitim-basvuru/is-ekonomi-hukuk/ekonomi/urunno=0000000287655",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/piyasalar-carpisinca-kuresel-ekonomik-degisim-cagi-icin-yatirim-stratejileri-mohamed-a-el-erian-kitap40154361.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Piyasalar Çarpışınca: Küresel Ekonomik Değişim Çağı İçin Yatırım Stratejileri",
+          "publisher": "Scala Yayıncılık",
+          "isbn": "9789758535620",
+          "translators": [
+            "Şehnaz Tahir Gürçağlar"
+          ]
+        }
       },
       "originalLanguage": "en",
       "originalPublisher": "McGraw-Hill",
