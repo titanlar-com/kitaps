@@ -51,3 +51,17 @@ test('unresolved source records remain visible and explain why a cover is absent
  for(const b of catalog.books.filter(b=>b.format)){assert.ok(['article','essay'].includes(b.format),b.id);assert.ok(b.publication?.venue,b.id);assert.equal(b.cover,undefined,b.id)}
  assert.equal(translationStatus({verifiedEdition:{originalLanguage:'tr'}}).label,'Türkçe eser');
 });
+test('Mary Poppins shows the first book of the series in its Kelime Yayınları edition',()=>{
+ // The publisher's blurb opens the first book: Katie Nanna leaves and Mary Poppins takes the job.
+ const book=books.marypoppins;
+ assert.equal(book.verifiedEdition?.isbn,'9786054435456');
+ assert.equal(book.cover?.isbn,'9786054435456');
+ assert.equal(book.cover?.language,'tr');
+ assert.equal(book.sourceIssue,undefined);
+ assert.equal(translationStatus(book).status,'available');
+});
+test('every Turkish edition found by the two research stages has a valid ISBN',()=>{
+ // Three records once kept a 13-digit ISBN without its 978 prefix, which no check digit accepts.
+ const records=read('../data/translation-availability.json').records;
+ for(const [id,record] of Object.entries(records)){const isbn=record.edition?.isbn;if(isbn)assert.ok(validIsbn(isbn),id+' '+isbn)}
+});

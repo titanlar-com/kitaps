@@ -22510,18 +22510,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Six Sigma Way : How GE, Motorola, and Other Top Companies are Honing Their Performance: The Key to Successful Improvement",
-        "author": "Peter Pande",
-        "publisher": "McGraw-Hill",
-        "isbn": "9780071733779",
-        "imageUrl": "https://covers.openlibrary.org/b/id/6435582-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL24310445M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/679bc2975f5fcdaf.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-sixsigmaway.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000139816-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/six-sigma-yolu/peter-s-pande/egitim-ve-sinav-kitaplari/akademik-kitaplar/isletme-is-idaresi/urunno=0000000139816",
+        "sourceName": "dr.com.tr",
+        "title": "Six Sigma Yolu",
+        "author": "Peter S. Pande, Robert P. Neuman and Roland R. Cavanagh",
+        "publisher": "Klan Yayınları",
+        "isbn": "9789756388006",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -24913,18 +24913,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Deep Survival",
+        "src": "covers/tr-deepsurvival.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12332363/wi:500/wh:0228cc52d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatta-kalmak-kim-yasar-kim-olur-neden/774088.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hayatta Kalmak - Kim Yaşar, Kim Ölür, Neden?",
         "author": "Laurence Gonzales",
-        "publisher": "W. W. Norton & Company",
-        "isbn": "9780393052763",
-        "imageUrl": "https://covers.openlibrary.org/b/id/247808-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL7451863M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/f7b44052a94cc629.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OKUYAN US YAYINLARI",
+        "isbn": "9786255634917",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -24978,11 +24978,6 @@
         "pmba:6"
       ],
       "pageCounts": {
-        "9780393052763": {
-          "pages": 302,
-          "sourceUrl": "https://openlibrary.org/isbn/9780393052763",
-          "sourceName": "Open Library"
-        },
         "9786255634917": {
           "pages": 380,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatta-kalmak-kim-yasar-kim-olur-neden/774088.html",
@@ -27832,18 +27827,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "How to lie with statistics.",
-        "author": "Darrell Huff, Irving Geis",
-        "publisher": "Norton",
-        "isbn": "",
-        "imageUrl": "https://covers.openlibrary.org/b/id/13115835-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL6138576M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/d919644f31ec2898.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-howtoliewithstatistics.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11904535/wi:500/wh:99f57f888",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/istatistik-ile-nasil-yalan-soylenir/489899.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İstatistik ile Nasıl Yalan Söylenir?",
+        "author": "Darrell Huff",
+        "publisher": "Urzeni Yayıncılık",
+        "isbn": "9786257221207",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -28778,18 +28773,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Innovation and Entrepreneurship",
-        "author": "Peter F. Drucker",
-        "publisher": "Louisiana State University Press",
-        "isbn": "9780060913601",
-        "imageUrl": "https://covers.openlibrary.org/b/id/5397438-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL7284228M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/c8fd503935808b56.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-innovationandentrepreneurship.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:2876435/wi:500/wh:20f84174c",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/inovasyon-ve-girisimcilik-uygulama-ve-ilkeler/413356.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İnovasyon ve Girişimcilik - Uygulama ve İlkeler",
+        "author": "Peter Drucker",
+        "publisher": "Optimist Yayım Dağıtım",
+        "isbn": "9786053223382",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -28842,11 +28837,6 @@
         "yonetim-kuruculari:nasil-yonetilir"
       ],
       "pageCounts": {
-        "9780060913601": {
-          "pages": 277,
-          "sourceUrl": "https://openlibrary.org/isbn/9780060913601",
-          "sourceName": "Open Library"
-        },
         "9786053223382": {
           "pages": 310,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/inovasyon-ve-girisimcilik-uygulama-ve-ilkeler/413356.html",
@@ -29250,18 +29240,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "I will teach you to be rich",
+        "src": "covers/tr-iwillteachyoutoberich.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11923727/wi:500/wh:26cc93e2d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/nasil-zengin-olunur/690201.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Nasıl Zengin Olunur?",
         "author": "Ramit Sethi",
-        "publisher": "Workman Pub.",
-        "isbn": "9780761147480",
-        "imageUrl": "https://covers.openlibrary.org/b/id/6305971-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL23002222M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/b5ed64bb343d0fa8.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Epsilon Yayınevi",
+        "isbn": "9786254145858",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -29308,11 +29298,6 @@
         "pmba:24"
       ],
       "pageCounts": {
-        "9780761147480": {
-          "pages": 272,
-          "sourceUrl": "https://openlibrary.org/isbn/9780761147480",
-          "sourceName": "Open Library"
-        },
         "9786254145858": {
           "pages": 392,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/nasil-zengin-olunur/690201.html",
@@ -29511,18 +29496,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "A guide to the good life",
-        "author": "William Braxton Irvine",
-        "publisher": "Oxford University Press",
-        "isbn": "9780195374612",
-        "imageUrl": "https://covers.openlibrary.org/b/id/14949190-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL16698683M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/be213b57a1c6453a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-aguidetothegoodlife.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001969189001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/guzel-yasam-kilavuzu-antik-stoaci-sevinc-sanati/william-b-irvine/felsefe/felsefe-bilimi/urunno=0001969189001",
+        "sourceName": "dr.com.tr",
+        "title": "Güzel Yaşam Kılavuzu: Antik Stoacı Sevinç Sanatı",
+        "author": "William B. Irvine",
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "isbn": "9786254059384",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -29578,11 +29563,6 @@
         "pmba:25"
       ],
       "pageCounts": {
-        "9780195374612": {
-          "pages": 326,
-          "sourceUrl": "https://openlibrary.org/isbn/9780195374612",
-          "sourceName": "Open Library"
-        },
         "9786254059384": {
           "pages": 296,
           "sourceUrl": "https://www.dr.com.tr/kitap/guzel-yasam-kilavuzu-antik-stoaci-sevinc-sanati/william-b-irvine/felsefe/felsefe-bilimi/urunno=0001969189001",
@@ -30775,17 +30755,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "House of Huawei",
+        "src": "covers/tr-houseofhuawei.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12058355/wi:500/wh:49ba53b90",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/huawei-cinin-en-guclu-sirketinin-gizli-tarihi/718366.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Huawei: Çin'in En Güçlü Şirketinin Gizli Tarihi",
         "author": "Eva Dou",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2025/shortlist/house-of-huawei-by-eva-dou",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8244899539-2hcy5.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/bf7701404b0f5f53.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Timaş Yayınları",
+        "isbn": "9786050849257",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31082,17 +31063,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Empire of AI",
+        "src": "covers/tr-empireofai.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12282664/wi:500/wh:227252ede",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yapay-zeka-imparatorlugu/765091.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yapay Zeka İmparatorluğu",
         "author": "Karen Hao",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2025/longlist/empire-of-ai-by-karen-hao",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8246051376-8vmmh.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/9f29bae633cf85b1.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786052189825",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31184,17 +31166,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Enshittification",
+        "src": "covers/tr-enshittification.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12293053/wi:500/wh:d4ae7c606",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ensitifikasyon/767587.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Enşitifikasyon",
         "author": "Cory Doctorow",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2025/longlist/enshittification-by-cory-doctorow",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8245431281-klozf.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/1307e07246faaad8.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Okuyan Us Yayın",
+        "isbn": "9786255634825",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31386,17 +31369,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Genius Myth",
+        "src": "covers/tr-geniusmyth.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12178887/wi:500/wh:fe800d676",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/deha-denen-mit-isyancilarin-canavarlarin-ve-kural-tanimazlarin-tehlikeli-cazibesi/746439.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Deha Denen Mit - İsyancıların, Canavarların ve Kural Tanımazların Tehlikeli Cazibesi",
         "author": "Helen Lewis",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2025/longlist/the-genius-myth-by-helen-lewis",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8244899686-x2kr7.png?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/cf5bd80c91f8307f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Yapı Kredi Yayınları",
+        "isbn": "9789750867613",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31582,17 +31566,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Supremacy",
+        "src": "covers/tr-supremacy.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12268421/wi:500/wh:3c7d15f34",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ustunluk-yapay-zeka-chatgpt-ve-dunyanin-kaderini-degistirecek-yaris/761995.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Üstünlük & Yapay Zeka, ChatGPT ve Dünyanın Kaderini Değiştirecek Yarış",
         "author": "Parmy Olson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2024/winner/supremacy-by-parmy-olson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8276867938-j6whz.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/3c480afbd481c8a0.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Phoenix Yayınevi",
+        "isbn": "9786057789853",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31731,17 +31716,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Corporation in the Twenty-First Century",
+        "src": "covers/tr-corporationinthetwentyfirstcentury.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12175468/wi:500/wh:065fe0c71",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/21inci-yuzyil-sirketi/745523.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "21'inci Yüzyıl Şirketi",
         "author": "John Kay",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2024/shortlist/the-corporation-in-the-twenty-first-century-by-john-kay",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8276868172-zurzq.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/b7a2478c969de430.webp",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786254345524",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -31877,17 +31863,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Tribal",
+        "src": "covers/tr-tribal.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12259692/wi:500/wh:b07344dcc",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kabile-bizi-ayiran-kulturel-icguduler-bir-araya-gelmemizi-de-saglayabilir-mi/760404.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kabile: Bizi Ayıran Kültürel İçgüdüler Bir Araya Gelmemizi de Sağlayabilir mi?",
         "author": "Michael Morris",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2024/shortlist/tribal-by-michael-morris",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fig.ft.com%2Fimages%2F8276789416-zpff5.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/cf758e2c8d9dbad8.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Domingo Yayınevi",
+        "isbn": "9786051984391",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -32562,17 +32549,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Right Kind of Wrong",
+        "src": "covers/tr-rightkindofwrong.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12320289/wi:500/wh:6cece833f",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hata-yap-dogru-yap/772288.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hata Yap Doğru Yap",
         "author": "Amy Edmondson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/winner/right-kind-of-wrong-by-amy-edmondson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8308406242-amn8o.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/20f8a9edd918a97e.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9786255813107",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -32711,17 +32699,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
+        "src": "covers/tr-elonmusk-walterisaacson.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11988133/wi:500/wh:c897cc957",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/elon-musk/703743.html",
+        "sourceName": "kitapyurdu.com",
         "title": "Elon Musk",
         "author": "Walter Isaacson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/shortlist/elon-musk-by-walter-isaacson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8304879209-aidff.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/c60e95db4467b72a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Nepal Kitap",
+        "isbn": "9786256149397",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -32962,17 +32951,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Coming Wave",
+        "src": "covers/tr-comingwave.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11900835/wi:500/wh:fe3221688",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yaklasan-dalga-teknoloji-guc-ve-21yuzyilin-en-buyuk-ikilemi/684522.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yaklaşan Dalga - Teknoloji, Güç ve 21.Yüzyılın En Büyük İkilemi",
         "author": "Mustafa Suleyman, Michael Bhaskar",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/shortlist/the-coming-wave-by-mustafa-suleyman-and-michael-bhaskar",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8308403317-frz1x.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/03a44f99365dea65.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Doğan Kitap",
+        "isbn": "9786256666504",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -33159,17 +33149,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Blood in the Machine",
+        "src": "covers/tr-bloodinthemachine.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11922374/wi:500/wh:06d43f367",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/makinedeki-kan-buyuk-teknolojiye-isyanin-kokenleri/689680.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Makinedeki Kan & Büyük Teknolojiye İsyanın Kökenleri",
         "author": "Brian Merchant",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/longlist/blood-in-the-machine-by-brian-merchant",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8308404740-gb68s.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/581ce94dcad0a279.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Elma Yayınevi",
+        "isbn": "9786257112932",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -33357,17 +33348,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Power and Progress",
+        "src": "covers/tr-powerandprogress.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11796664/wi:500/wh:466295541",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/iktidar-ve-teknoloji/664866.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İktidar ve Teknoloji",
         "author": "Daron Acemoglu, Simon Johnson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/longlist/power-and-progress-by-daron-acemoglu-and-simon-johnson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8308512572-pn8oi.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/5d49d7e51458afdf.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Doğan Kitap",
+        "isbn": "9786256570207",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -33462,17 +33454,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Case for Good Jobs",
+        "src": "covers/tr-caseforgoodjobs.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0002151245001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/iyi-isler-uygulamasi/basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0002151245001",
+        "sourceName": "dr.com.tr",
+        "title": "İyi İşler Uygulaması",
         "author": "Zeynep Ton",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2023/longlist/the-case-for-good-jobs-by-zeynep-ton",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fft-ig-images-prod.s3-website-eu-west-1.amazonaws.com%2Fv1%2F8308343165-4rih4.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/feaf0cd119a70dcd.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "The Kitap",
+        "isbn": "9786256182080",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -34584,17 +34577,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Empire Of Pain",
+        "src": "covers/tr-empireofpain.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11977465/wi:500/wh:64b36fb7f",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/aci-imparatorlugu-sackler-hanedaninin-gizli-tarihi/701490.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Acı İmparatorluğu: Sackler Hanedanı'nın Gizli Tarihi",
         "author": "Patrick Radden Keefe",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2021/shortlist/empire-of-pain-by-patrick-radden-keefe",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Empire_Of_Pain.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/77fc80c0083f6af6.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Domingo Yayınevi",
+        "isbn": "9786051983608",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -34787,17 +34781,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The New Climate War",
+        "src": "covers/tr-newclimatewar.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11641230/wi:500/wh:b2089d20d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yeni-iklim-savasi/634479.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yeni İklim Savaşı",
         "author": "Michael Mann",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2021/shortlist/the-new-climate-war-by-michael-mann",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_New_Climate_War.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e9e297dd1936cc33.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Şira Yayınları",
+        "isbn": "9786057977410",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -34881,17 +34876,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The World for Sale",
+        "src": "covers/tr-worldforsale.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12249597/wi:500/wh:97c7339e5",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/satilik-dunya-para-guc-ve-yeryuzu-kaynaklarini-takas-eden-tuccarlar/758612.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Satılık Dünya & Para, Güç ve Yeryüzü Kaynaklarını Takas Eden Tüccarlar",
         "author": "Javier Blas, Jack Farchy",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2021/shortlist/the-world-for-sale-by-javier-blas-and-jack-farchy",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_World_For_Sale.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/62d8ce7363de5d86.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Turkuvaz Kitap",
+        "isbn": "9786256548114",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35081,17 +35077,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Net Positive",
+        "src": "covers/tr-netpositive.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11679762/wi:500/wh:b9869fcce",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/net-pozitif/642312.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Net Pozitif",
         "author": "Paul Polman, Andrew Winston",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2021/longlist/net-positive-by-paul-polman-and-andrew-winston",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Net_Positive.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/ed6f9701caff9f46.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9786258177671",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35522,17 +35519,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "No Filter",
+        "src": "covers/tr-nofilter.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11433568/wi:500/wh:22ef00dac",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/filtresiz-instagram-is-dunyasini-sohreti-ve-kulturu-nasil-donusturdu/586552.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Filtresiz: Instagram İş Dünyasını, Şöhreti ve Kültürü Nasıl Dönüştürdü",
         "author": "Sarah Frier",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/winner/no-filter-by-sarah-frier",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/No_Filter.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/0a6a44128a869b8b.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Nova Kitap",
+        "isbn": "9786057454089",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35616,17 +35614,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "A World Without Work",
+        "src": "covers/tr-aworldwithoutwork.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11375688/wi:500/wh:f92dea22e",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/calisilmayan-bir-dunya/574170.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Çalışılmayan Bir Dünya",
         "author": "Daniel Susskind",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/a-world-without-work-by-daniel-susskind",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/A_World_Without_Work.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/a9a15cd2d0d4be20.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786257804073",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35708,17 +35707,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Deaths of Despair",
+        "src": "covers/tr-deathsofdespair.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11850951/wi:500/wh:fb39f7ae1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/umutsuzluktan-olmek-ve-kapitalizmin-gelecegi/674986.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Umutsuzluktan Ölmek ve Kapitalizmin Geleceği",
         "author": "Angus Deaton, Anne Case",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/deaths-of-despair-by-angus-deaton-and-anne-case",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Deaths_of_Despair_and_the_Future_of_Capitalism.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/36b69201daff314f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Dergah Yayınları",
+        "isbn": "9786256839151",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35854,17 +35854,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "No Rules Rules",
+        "src": "covers/tr-norulesrules.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11799428/wi:500/wh:b8d702452",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kuralsizlik-kuraldir-netflix-ve-kultur-degisimi/665304.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kuralsızlık Kuraldır: Netflix ve Kültür Değişimi",
         "author": "Reed Hastings, Erin Meyer",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/no-rules-rules-by-reed-hastings-and-erin-meyer",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/No_Rules_Rules.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/51d07dccfd987516.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "CEO Plus",
+        "isbn": "9786258026115",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -35948,17 +35949,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Reimagining Capitalism",
+        "src": "covers/tr-reimaginingcapitalism.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11611682/wi:500/wh:d214a97c8",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kaos-icindeki-dunyada-kapitalizmi-yeniden-tasarlamak/628036.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kaos İçindeki Dünyada Kapitalizmi Yeniden Tasarlamak",
         "author": "Rebecca Henderson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/shortlist/reimagining-capitalism-by-rebecca-henderson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Reimagining_Capitalism.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/20eeaebc73b18286.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Timaş Yayınları",
+        "isbn": "9786050845938",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -36253,17 +36255,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Samsung Rising",
+        "src": "covers/tr-samsungrising.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11612596/wi:500/wh:d28f5c96f",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/samsungun-yukselisis/628276.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Samsung'un Yükselişi",
         "author": "Geoffrey Cain",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2020/longlist/samsung-rising-by-geoffrey-cain",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Samsung_Rising.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/7a793126fcc01eff.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Nova Kitap",
+        "isbn": "9786258489477",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -36559,17 +36562,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Invisible Women",
+        "src": "covers/tr-invisiblewomen.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001912120001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/gorunmez-kadinlar/egitim-basvuru/aile-cocuk/kadin-erkek-iliskisi/urunno=0001912120001",
+        "sourceName": "dr.com.tr",
+        "title": "Görünmez Kadınlar",
         "author": "Caroline Criado Perez",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2019/winner/invisible-women-by-caroline-criado-perez",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Invisible_Women.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/a120f84769b2481b.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Epsilon Yayınevi",
+        "isbn": "9786051738796",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -36706,17 +36710,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Range",
+        "src": "covers/tr-range.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001891324001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/cok-yonlu-basari-icin-neden-cok-seyle-ilgilenmeliyiz/david-epstein/egitim-basvuru/kisisel-gelisim/urunno=0001891324001",
+        "sourceName": "dr.com.tr",
+        "title": "Çok Yönlü: Başarı İçin Neden Çok Şeyle İlgilenmeliyiz?",
         "author": "David Epstein",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2019/shortlist/range-by-david-epstein",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Range.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/d4367c04f8cf8a02.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Mundi (Can Yayınları)",
+        "isbn": "9786050671353",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -36804,17 +36809,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Age of Surveillance Capitalism",
+        "src": "covers/tr-ageofsurveillancecapitalism.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11459326/wi:500/wh:49b470297",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/gozetleme-kapitalizmi-cagi/594488.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Gözetleme Kapitalizmi Çağı: Ürünün \"Sen\" Olduğu Çağda İnsanın Geleceği İçin Savaş",
         "author": "Shoshana Zuboff",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2019/shortlist/the-age-of-surveillance-capitalism-by-shoshana-zuboff",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_The_Age_of_Surveillance_Capitalism.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/405e16937876af3d.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Okuyan Us Yayınevi",
+        "isbn": "9786257344234",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -37286,17 +37292,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Human Compatible",
+        "src": "covers/tr-humancompatible.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11439701/wi:500/wh:e49c681c2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/insanlik-icin-yapay-zeka-yapay-zeka-ve-kontrol-problemi/589125.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İnsanlık için Yapay Zeka: Yapay Zeka ve Kontrol Problemi",
         "author": "Stuart Russell",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2019/longlist/human-compatible-by-stuart-russell",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Human_Compatible.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e9e84d2d48ff9aa0.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Buzdağı Yayınları",
+        "isbn": "9786050624830",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -37379,18 +37386,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Loonshots: How to Nurture the Crazy Ideas That Win Wars, Cure Diseases, and Transform Industries",
+        "src": "covers/tr-loonshots.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11261744/wi:500/wh:7ceb8462c",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/cilgin-fikirler-savaslar-kazandiran-hastaliklari-iyilestiren-ve-sektorleri-donusturen-cilginca-fikirleri-beslemenin-yollari/550343.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Çılgın Fikirler: Savaşlar Kazandıran, Hastalıkları İyileştiren ve Sektörleri Dönüştüren Çılgınca Fikirleri Beslemenin Yolları",
         "author": "Safi Bahcall",
-        "publisher": "St. Martin's Press",
-        "isbn": "9781250185969",
-        "imageUrl": "https://covers.openlibrary.org/b/id/8518798-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL26840260M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/b462b96b20806424.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Panama Yayıncılık",
+        "isbn": "9786057739452",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -37440,11 +37447,6 @@
         "ft:7"
       ],
       "pageCounts": {
-        "9781250185969": {
-          "pages": 368,
-          "sourceUrl": "https://openlibrary.org/isbn/9781250185969",
-          "sourceName": "Open Library"
-        },
         "9786057739452": {
           "pages": 448,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/cilgin-fikirler-savaslar-kazandiran-hastaliklari-iyilestiren-ve-sektorleri-donusturen-cilginca-fikirleri-beslemenin-yollari/550343.html",
@@ -37587,17 +37589,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Big Nine",
+        "src": "covers/tr-bignine.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11455177/wi:500/wh:5bc46b062",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/dokuz-dunya-devi-teknoloji-devleri-ve-onlarin-dusunen-makineleri-insanligi-nasil-tahrip-edebilir/592714.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Dokuz Dünya Devi: Teknoloji Devleri ve Onların Düşünen Makineleri İnsanlığı Nasıl Tahrip Edebilir?",
         "author": "Amy Webb",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2019/longlist/the-big-nine-by-amy-webb",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_The_Big_Nine.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/7840c1a5fc68daa9.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Kronik Kitap",
+        "isbn": "9786257631433",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -37688,17 +37691,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Bad Blood",
+        "src": "covers/tr-badblood.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11226517/wi:500/wh:1e04dae52",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kotu-kan-bir-silikon-vadisi-girisimindeki-sirlar-ve-yalanlar/541559.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kötü Kan: Bir Silikon Vadisi Girişimindeki Sırlar ve Yalanlar",
         "author": "John Carreyrou",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2018/winner/bad-blood-by-john-carreyrou",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Bad_Blood.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/3ff365394af401ae.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Buzdağı Yayınları",
+        "isbn": "9786056902499",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38001,17 +38005,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Value of Everything",
+        "src": "covers/tr-valueofeverything.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11265935/wi:500/wh:1b818fe31",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/her-seyin-degeri-kuresel-ekonomide-uretenler-ve-el-koyanlar/552446.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Her Şeyin Değeri: Küresel Ekonomide Üretenler ve El Koyanlar",
         "author": "Mariana Mazzucato",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2018/shortlist/the-value-of-everything-by-mariana-mazzucato",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_The_Value_of_Everything.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/9072d94fb58d4519.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Koç Üniversitesi Yayınları",
+        "isbn": "9786057685421",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38148,17 +38153,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Brotopia",
+        "src": "covers/tr-brotopia.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11129202/wi:500/wh:d41953c26",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/brotopya/534445.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Brotopya",
         "author": "Emily Chang",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2018/longlist/brotopia-by-emily-chang",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Brotopia.jpg ?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e73d726fbf009e2f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9786052314326",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38242,17 +38248,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Crashed",
+        "src": "covers/tr-crashed.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11396536/wi:500/wh:9ae8b0032",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/cokus-finansal-krizlerle-dolu-bir-on-yil-dunyayi-nasil-degistirdi/578095.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Çöküş: Finansal Krizlerle Dolu Bir On Yıl Dünyayı Nasıl Değiştirdi?",
         "author": "Adam Tooze",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2018/longlist/crashed-by-adam-tooze",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Crashed.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/aaa1d8cf2ca5c674.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "VakıfBank Kültür Yayınları",
+        "isbn": "9786057947949",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38393,17 +38400,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Factfulness",
+        "src": "covers/tr-factfulness.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:9899445/wi:500/wh:c053e5777",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/factfulness-dunya-hakkinda-yanilmamizin-on-nedeni-ve-neden-her-sey-aslinda-sandiginizdan-daha-iyi-ciltli/516260.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Factfulness: Dünya Hakkında Yanılmamızın On Nedeni ve Neden Her Şey Aslında Sandığınızdan Daha İyi",
         "author": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2018/longlist/factfulness-by-hans-rosling-and-ola-rosling-and-anna-rosling-roennlund",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Factfulness.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/3d3c1740bce201d0.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Pegasus Yayınları",
+        "isbn": "9786052997451",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38853,18 +38861,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Great Leveler",
+        "src": "covers/tr-greatleveler.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11827334/wi:500/wh:ae73a42ac",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-duzleyici-tas-devrinden-bugune-siddet-ve-esitsizligin-tarihi/670287.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Büyük Düzleyici: Taş Devri'nden Bugüne Şiddet ve Eşitsizliğin Tarihi",
         "author": "Walter Scheidel",
-        "publisher": "Princeton University Press",
-        "isbn": "9780691183251",
-        "imageUrl": "https://covers.openlibrary.org/b/id/8835555-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL27372366M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/c1df7e352c4865c1.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Fol Kitap",
+        "isbn": "9786256584266",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -38911,11 +38919,6 @@
         "ft:9"
       ],
       "pageCounts": {
-        "9780691183251": {
-          "pages": 528,
-          "sourceUrl": "https://openlibrary.org/isbn/9780691183251",
-          "sourceName": "Open Library"
-        },
         "9786256584266": {
           "pages": 696,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-duzleyici-tas-devrinden-bugune-siddet-ve-esitsizligin-tarihi/670287.html",
@@ -39162,17 +39165,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Doughnut Economics",
+        "src": "covers/tr-doughnuteconomics.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:9658170/wi:500/wh:63cd4b008",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/simit-ekonomisi-21yuzyil-iktisatcisi-gibi-dusunmenin-yedi-yolu/512660.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Simit Ekonomisi: 21.Yüzyıl İktisatçısı Gibi Düşünmenin Yedi Yolu",
         "author": "Kate Raworth",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2017/longlist/doughnut-economics-by-kate-raworth",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Doughnut_Economics.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e2347ffca2b77ef2.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Tellekt",
+        "isbn": "9789750740978",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -39312,17 +39316,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Grave New World",
-        "author": "Stephen King",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2017/longlist/grave-new-world-by-stephen-king",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Grave_New_World.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/d4b0a6a9c0cc34d3.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-gravenewworld.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:8180423/wi:500/wh:3fbaed80b",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kuresellesmenin-sonu-kasvetli-yeni-dunya-tarihin-nihai-savasi/494816.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Küreselleşmenin Sonu & Kasvetli Yeni Dünya, Tarihin Nihai Savaşı",
+        "author": "Stephen D. King",
+        "publisher": "Profil Kitap",
+        "isbn": "9786057525383",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -39407,17 +39412,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Hit Refresh",
+        "src": "covers/tr-hitrefresh.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:5660496/wi:500/wh:61acb6141",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yenile/455326.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yenile",
         "author": "Satya Nadella, Greg Shaw, Jill Tracie Nichols",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2017/longlist/hit-refresh-by-satya-nadella-and-greg-shaw-and-jill-tracie-nichols",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Hit_Refresh.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/a57d5d11ce72f535.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "CEO PLUS",
+        "isbn": "9786050950236",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -39454,7 +39460,7 @@
         "edition": {
           "title": "Yenile",
           "publisher": "CEO PLUS",
-          "isbn": "6050950236",
+          "isbn": "9786050950236",
           "translators": []
         }
       },
@@ -39559,17 +39565,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Thank You for Being Late",
+        "src": "covers/tr-thankyouforbeinglate.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001744059001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/geciktigin-icin-tesekkur-ederim/egitim-basvuru/is-ekonomi-hukuk/yonetim-is-gelistirme-kalite/urunno=0001744059001",
+        "sourceName": "dr.com.tr",
+        "title": "Geciktiğin İçin Teşekkür Ederim: Çılgıncasına Hızlı Bir Çağda Ayakta Kalma Rehberi",
         "author": "Thomas Friedman",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2017/longlist/thank-you-for-being-late-by-thomas-friedman",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Thank_You_For_Being_Late.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e314f66fb1f5ff4f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004769",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -39903,17 +39910,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Alibaba",
+        "src": "covers/tr-alibaba.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:3737761/wi:500/wh:886f65569",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/alibaba-jack-manin-evi/425247.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Alibaba Jack Ma'nın Evi",
         "author": "Duncan Clark",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2016/shortlist/alibaba-by-duncan-clark",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Alibaba.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/6114ee9a8a627345.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "CEO PLUS",
+        "isbn": "9786050942224",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -40723,17 +40731,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Rise of the Robots",
+        "src": "covers/tr-riseoftherobots.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:5917310/wi:500/wh:3cfc5416b",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/robotlarin-yukselisi-yapay-zeka-ve-issiz-bir-gelecek-tehlikesi/460808.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Robotların Yükselişi Yapay Zeka ve İşsiz Bir Gelecek Tehlikesi",
         "author": "Martin Ford",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/winner/the-rise-of-the-robots-by-martin-ford",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Rise_Of_Robots.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/56e948bdc4e992bb.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Kronik Kitap",
+        "isbn": "9789752430525",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -40870,17 +40879,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "How Music Got Free",
+        "src": "covers/tr-howmusicgotfree.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11129350/wi:500/wh:9a52797d7",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/bedava-muzik-bir-mucit-bir-patron-ve-bir-hirsiz-muzik-endustrisini-nasil-altust-etti/533775.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Bedava Müzik - Bir Mucit, Bir Patron ve Bir Hırsız Müzik Endüstrisini Nasıl Altüst Etti?",
         "author": "Stephen Witt",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/shortlist/how-music-got-free-by-stephen-witt",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/How_Music_Got_Free.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/c65d46bab3288b15.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Mundi",
+        "isbn": "9786056956157",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41020,17 +41030,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Misbehaving",
+        "src": "covers/tr-misbehaving.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:10074343/wi:500/wh:9fc4428a1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/akilli-insanlarin-mantiksiz-kararlari/518802.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Akıllı İnsanların Mantıksız Kararları",
         "author": "Richard Thaler",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/shortlist/misbehaving-by-richard-thaler",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Misbehaving.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/2dfaf9699e73b47e.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Pegasus Yayınları",
+        "isbn": "9786052997932",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41276,17 +41287,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Elon Musk",
+        "src": "covers/tr-elonmusk-ashleevance.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11250860/wi:500/wh:a60571ad3",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/elon-musk-tesla-spacex-ve-muhtesem-gelecegin-pesinde/391704.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Elon Musk & Tesla, Spacex ve Muhteşem Geleceğin Peşinde",
         "author": "Ashlee Vance",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/longlist/elon-musk-by-ashlee-vance",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Elon_Musk.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/197728071bf08bef.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Buzdağı Yayınları",
+        "isbn": "9786056685842",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41368,17 +41380,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Hall of Mirrors",
+        "src": "covers/tr-hallofmirrors.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000725065-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/aynali-salon/barry-eichengreen/egitim-ve-sinav-kitaplari/akademik-kitaplar/iktisat-ekonomi/urunno=0000000725065",
+        "sourceName": "dr.com.tr",
+        "title": "Aynalı Salon",
         "author": "Barry Eichengreen",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/longlist/hall-of-mirrors-by-barry-eichengreen",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Hall_Of_Mirrors.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/0c779906857f7168.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Efil Yayınevi",
+        "isbn": "9786054160747",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41461,17 +41474,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Leadership BS",
+        "src": "covers/tr-leadershipbs.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11588091/wi:500/wh:76a0264c3",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/liderlik-efsaneler-ve-gercekler/622944.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Liderlik : Efsaneler ve Gerçekler",
         "author": "Jeffrey Pfeffer",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/longlist/leadership-bs-by-jeffrey-pfeffer",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Leadership.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/4ae35ae4be6341ea.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "PETA KİTAP YAYINCILIK",
+        "isbn": "9786257232333",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41566,17 +41580,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Phishing for Phools",
+        "src": "covers/tr-phishingforphools.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:3157041/wi:500/wh:329928ae2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/sazan-avi-manipulasyon-ve-hile-ekonomisi/416849.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Sazan Avı & Manipülasyon ve Hile Ekonomisi",
         "author": "George Akerlof, Robert Shiller",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2015/longlist/phishing-for-phools-by-george-akerlof-and-robert-shiller",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Phishing_For_Phools.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/76dad6428c16e6f6.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9786054584949",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41878,17 +41893,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Capital in the Twenty-First Century",
+        "src": "covers/tr-capitalinthetwentyfirstcentury.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:980631/wi:500/wh:beed28f9c",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yirmi-birinci-yuzyilda-kapital-ciltli/351496.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yirmi Birinci Yüzyılda Kapital",
         "author": "Thomas Piketty",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/winner/capital-in-the-twenty-first-century-by-thomas-piketty",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Capital_in_the_First_Century.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/223a67562655808d.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "isbn": "9786053322771",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -41976,17 +41992,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Creativity, Inc",
+        "src": "covers/tr-creativityinc.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1141639/wi:500/wh:9c9fc9698",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yaraticilik-as/387378.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yaratıcılık A.Ş.",
         "author": "Ed Catmull, Amy Wallace",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/shortlist/creativity-inc-by-ed-catmull-and-amy-wallace",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Creativity_Inc.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/50660b3970c8addd.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Doğan Novus",
+        "isbn": "9786050932607",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -42228,17 +42245,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Second Machine Age",
+        "src": "covers/tr-secondmachineage.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1107253/wi:500/wh:d7b27f672",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/the-second-machine-age-akilli-teknolojiler-devrinde-calisma-ilerleme-ve-refah/374370.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İkinci Makine Çağı - Akıllı Teknolojiler Devrinde Çalışma, İlerleme ve Refah",
         "author": "Erik Brynjolfsson, Andrew McAfee",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/shortlist/the-second-machine-age-by-erik-brynjolfsson-and-andrew-mcafee",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Second_Machine_Age.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/28ddd975391045d5.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Türk Hava Yolları Yayınları",
+        "isbn": "9786052202067",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -42378,17 +42396,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Flash Boys",
+        "src": "covers/tr-flashboys.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:2405890/wi:500/wh:d3bdb4071",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hizli-cocuklar-bir-wall-street-isyani/360879.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hızlı Çocuklar - Bir Wall Street İsyanı",
         "author": "Michael Lewis",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/longlist/flash-boys-by-michael-lewis",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Flash_Boys.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/95af6d4305b92045.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9786054650453",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -42474,17 +42493,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Fragile by Design",
+        "src": "covers/tr-fragilebydesign.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:5730879/wi:500/wh:e4bbf08e9",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kirilgan-tasarim-bankacilik-krizleri-ve-kredi-kitliginin-siyasi-kokenleri/457201.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kırılgan Tasarım: Bankacılık Krizleri ve Kredi Kıtlığının Siyasi Kökenleri",
         "author": "Charles Calomiris, Stephen Haber",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/longlist/fragile-by-design-by-charles-calomiris-and-stephen-haber",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Fragile_by_Design.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/725cb16b4e029d1d.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Koç Üniversitesi Yayınları",
+        "isbn": "9786052116302",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -42842,17 +42862,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Hard Thing About Hard Things",
+        "src": "covers/tr-hardthingabouthardthings.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:10150076/wi:500/wh:9a6ab85fc",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/zor-seyler-hakkinda-her-sey/520008.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Zor Şeyler Hakkında Her Şey",
         "author": "Ben Horowitz",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/longlist/the-hard-thing-about-hard-things-by-ben-horowitz",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Hard_Thing_About_Hard_Things.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/4e9ee81781ee460b.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "CEO PLUS",
+        "isbn": "6050967296",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -42953,17 +42974,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Innovators",
+        "src": "covers/tr-innovators.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:3164442/wi:500/wh:dbda2d21a",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/gelecegi-kesfedenler-dijital-cagin-biyografisi/416958.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Geleceği Keşfedenler & Dijital Çağın Biyografisi",
         "author": "Walter Isaacson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2014/longlist/the-innovators-by-walter-isaacson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Innovators.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/8fcf5bf61d61ca10.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Domingo Yayınevi",
+        "isbn": "9786054729852",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43057,17 +43079,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Everything Store",
+        "src": "covers/tr-everythingstore.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:2957155/wi:500/wh:db2a2cfab",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/aradigin-her-sey-jeff-bezos-ve-amazon-cagi/414224.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Aradığın Her Şey: Jeff Bezos ve Amazon Çağı",
         "author": "Brad Stone",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2013/winner/the-everything-store-by-brad-stone",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Everything_Store.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/cbcb3ae45b34e3c9.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Pegasus",
+        "isbn": "9786052990742",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43154,17 +43177,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Big Data",
+        "src": "covers/tr-bigdata.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:87442/wi:500/wh:b44b554f7",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-veri-yasama-calisma-ve-dusunme-seklimizi-donusturecek-bir-devrim/306144.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Büyük Veri: Yaşama, Çalışma ve Düşünme Şeklimizi Dönüştürecek Bir Devrim",
         "author": "Viktor Mayer-Schönberger, Kenneth Cukier",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2013/shortlist/big-data-by-viktor-mayer-schoenberger-and-kenneth-cukier",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Big_Data.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/83dca450f3858b58.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Paloma Yayınları",
+        "isbn": "9786058597013",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43266,17 +43290,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Lean in: Women, Work, and the Will to Lead",
+        "src": "covers/tr-leanin.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:168728/wi:500/wh:c283f24cc",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/lean-in-sinirlarini-zorla-kadinlar-is-ve-liderlik-istegi/328503.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Lean In: Sınırlarını Zorla & Kadınlar, İş ve Liderlik İsteği",
         "author": "Sheryl Sandberg",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/lean-in-sheryl-sandberg-9780385349949",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780385349949.jpg?v=1727185680&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Knopf Publishing Group",
-        "isbn": "9780385349949",
-        "src": "covers/26252f753035882f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "CEO PLUS",
+        "isbn": "9786050918441",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43325,11 +43350,6 @@
         "hundred:1"
       ],
       "pageCounts": {
-        "9780385349949": {
-          "pages": 228,
-          "sourceUrl": "https://openlibrary.org/isbn/9780385349949",
-          "sourceName": "Open Library"
-        },
         "9786050918441": {
           "pages": 281,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/lean-in-sinirlarini-zorla-kadinlar-is-ve-liderlik-istegi/328503.html",
@@ -43579,17 +43599,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Give and Take",
+        "src": "covers/tr-giveandtake.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:9541471/wi:500/wh:e07eae444",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/vermek-ve-almak/340857.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Vermek ve Almak",
         "author": "Adam Grant",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2013/longlist/give-and-take-by-adam-grant",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Give_and_Take.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/76b78deb65ce7424.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MODUS KİTAP",
+        "isbn": "9786058651876",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43775,17 +43796,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Scarcity",
+        "src": "covers/tr-scarcity.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:10499582/wi:500/wh:28df40ce1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kitlik-cok-aza-sahip-olmanin-baska-anlamlari/525284.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kıtlık: Çok Aza Sahip Olmanın Başka Anlamları",
         "author": "Sendhil Mullainathan, Eldar Shafir",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2013/longlist/scarcity-by-sendhil-mullainathan-and-eldar-shafir",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Scarcity.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/a237d9e8c8ace666.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Tubitak",
+        "isbn": "9786053123040",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -43875,17 +43897,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The End of Competitive Advantage",
+        "src": "covers/tr-endofcompetitiveadvantage.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:89149/wi:500/wh:937f02eab",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/rekabet-avantajinin-sonu/333663.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Rekabet Avantajının Sonu",
         "author": "Rita Gunther McGrath",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2013/longlist/the-end-of-competitive-advantage-by-rita-gunther-mcgrath",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_End_of_Competitive_Advantage.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/38bfaedd06858e72.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "6055090333",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -44450,17 +44473,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "What Money Can't Buy",
+        "src": "covers/tr-whatmoneycantbuy.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1133243/wi:500/wh:250e65520",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/paranin-satin-alamayacagi-seyler/384333.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Paranın Satın Alamayacağı Şeyler",
         "author": "Michael Sandel",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2012/shortlist/what-money-can-t-buy-by-michael-sandel",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/What_Money_Cant_Buy.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/d297f13e089799ec.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "EKSİ KİTAPLAR",
+        "isbn": "9786059305006",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -44705,17 +44729,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Abundance",
+        "src": "covers/tr-abundance-peterdiamandisstevenkotler.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:81905/wi:500/wh:71a1b582c",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/bolluk-gelecek-cok-daha-guzel-olacak/307775.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Bolluk: Gelecek Çok Daha Güzel Olacak",
         "author": "Peter Diamandis, Steven Kotler",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2012/longlist/abundance-by-peter-diamandis-and-steven-kotler",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Abundance.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/535fb18b1dc36fdf.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786054538973",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -44906,17 +44931,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Makers",
+        "src": "covers/tr-makers.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:84960/wi:500/wh:413e71490",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/gelecegi-uretenler/341108.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Geleceği Üretenler",
         "author": "Chris Anderson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2012/longlist/makers-by-chris-anderson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Makers.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/5f20001d81197076.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055090371",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -46116,17 +46142,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Grand Pursuit",
+        "src": "covers/tr-grandpursuit.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:183864/wi:500/wh:1bc2db1f2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-dusunenler-ekonomi-dehalarinin-oykuleri/293372.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Büyük Düşünenler: Ekonomi Dehalarının Öyküleri",
         "author": "Sylvia Nasar",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2011/longlist/grand-pursuit-by-sylvia-nasar",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Grand_Pursuit.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/465c7bfe6b34cd57.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752116290",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -46528,17 +46555,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Art of Choosing",
+        "src": "covers/tr-artofchoosing.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1112025/wi:500/wh:6b0e6456d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/secme-sanati/376356.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Seçme Sanatı",
         "author": "Sheena Iyengar",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2010/shortlist/the-art-of-choosing-by-sheena-iyengar",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Art_of_Choosing.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/46cabad0cbb358e5.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Say Yayınları",
+        "isbn": "9786050204704",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -46622,17 +46650,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Big Short",
+        "src": "covers/tr-bigshort.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:194324/wi:500/wh:2e56ad2ac",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/buyuk-acik-kiyamet-carkinin-icinde/248395.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Büyük Açık: Kıyamet Çarkının İçinde",
         "author": "Michael Lewis",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2010/shortlist/the-big-short-by-michael-lewis",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Big_Short.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/0e6b6396400bf1b0.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "SCALA YAYINCILIK",
+        "isbn": "9786257191142",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -47212,17 +47241,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Rational Optimist",
+        "src": "covers/tr-rationaloptimist.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:5300807/wi:500/wh:36a06e6d2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/akilci-iyimser-refahin-evrimi/315034.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Akılcı İyimser: Refahın Evrimi",
         "author": "Matt Ridley",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2010/longlist/the-rational-optimist-by-matt-ridley",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Rational_Optimist.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/50aba3380a689b25.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boğaziçi Üniversitesi Yayınevi",
+        "isbn": "9786054787005",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -47384,17 +47414,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "What Works",
+        "src": "covers/tr-whatworks-hamishmcrae.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:196788/wi:500/wh:942a695b7",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/cozum-bulma-sanati/254157.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Çözüm Bulma Sanatı: Dünyanın En İyi Kuruluş ve Topluluklarının Sırları",
         "author": "Hamish McRae",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2010/longlist/what-works-by-hamish-mcrae",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/What_Works.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/b207e0de84124032.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055655792",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -47534,17 +47565,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Animal Spirits",
+        "src": "covers/tr-animalspirits.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:211678/wi:500/wh:c044c0897",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayvansal-guduler/143088.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hayvansal Güdüler",
         "author": "George Akerlof, Robert Shiller",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2009/shortlist/animal-spirits-by-george-akerlof-and-robert-shiller",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Animal_Spirits.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e6af21ba4f45e38f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "SCALA YAYINCILIK",
+        "isbn": "9786059248464",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -47895,17 +47927,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Free",
+        "src": "covers/tr-free.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:139492/wi:500/wh:56a6faabf",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/bedava/243168.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Bedava",
         "author": "Chris Anderson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2009/longlist/free-by-chris-anderson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Free.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e2c40cdd85a68e21.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055655525",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -48097,17 +48130,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Supercorp",
+        "src": "covers/tr-supercorp.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:177413/wi:500/wh:5ec6fd9e1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/super-sirket/253521.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Süper Şirket",
         "author": "Rosabeth Moss Kanter",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2009/longlist/supercorp-by-rosabeth-moss-kanter",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Supercorp.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/a918347f6c9045b2.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055655808",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -48442,17 +48476,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "When Markets Collide",
+        "src": "covers/tr-whenmarketscollide.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000287655-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/piyasalar-carpisinca/egitim-basvuru/is-ekonomi-hukuk/ekonomi/urunno=0000000287655",
+        "sourceName": "dr.com.tr",
+        "title": "Piyasalar Çarpışınca: Küresel Ekonomik Değişim Çağı İçin Yatırım Stratejileri",
         "author": "Mohamed El-Erian",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2008/winner/when-markets-collide-by-mohamed-el-erian",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/When_Markets_Collide.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/e28d6978c0bd94d5.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9789758535620",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -48849,17 +48884,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Here Comes Everybody",
+        "src": "covers/tr-herecomeseverybody.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:32905/wi:500/wh:f782db189",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/herkes-orgut-internet-gruplarinin-gucu/144121.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Herkes Örgüt & İnternet Gruplarının Gücü",
         "author": "Clay Shirky",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2008/longlist/here-comes-everybody-by-clay-shirky",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Here_Comes_Everybody.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/5f584cbdfbe1d7cf.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "9786055655167",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -48892,7 +48928,7 @@
         "edition": {
           "title": "Herkes Örgüt & İnternet Gruplarının Gücü",
           "publisher": "OPTİMİST KİTAP",
-          "isbn": "6055655167",
+          "isbn": "9786055655167",
           "translators": [
             "Pınar Şiraz"
           ]
@@ -49316,17 +49352,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "What They Teach You at Harvard Business School",
+        "src": "covers/tr-whattheyteachyouatharvardbusinessschool.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:32370/wi:500/wh:19c92298a",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/harvard-business-schoolda-size-ne-ogretirler-kapitalizmin-mutfaginda-gecirdigim-iki-yil/142528.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Harvard Business School'da Size Ne Öğretirler? Kapitalizmin Mutfağında Geçirdiğim İki Yıl",
         "author": "Philip Delves Broughton",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2008/longlist/what-they-teach-you-at-harvard-business-school-by-philip-delves-broughton",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/What_they_teach_you_at_Harvard_business_school.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/ed5071935da56a0d.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055655150",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -49572,17 +49609,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Age of Turbulence",
+        "src": "covers/tr-ageofturbulence.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:190665/wi:500/wh:ca8223da5",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/turbulans-cagi/112036.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Türbülans Çağı",
         "author": "Alan Greenspan",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/shortlist/the-age-of-turbulence-by-alan-greenspan",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Age_of_Turbulence.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/2ae3623eca24e1ec.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004561",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -49666,17 +49704,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Black Swan",
+        "src": "covers/tr-blackswan.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:8488/wi:500/wh:26b6bdb76",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/siyah-kugu-olasiliksiz-gorunenin-etkisi/114313.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Siyah Kuğu - Olasılıksız Görünenin Etkisi",
         "author": "Nassim Nicholas Taleb",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/shortlist/the-black-swan-by-nassim-nicholas-taleb",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Black_Swan.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/dd194c69d2877ce5.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "VARLIK YAYINLARI",
+        "isbn": "9789754344141",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -49764,17 +49803,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Wikinomics",
+        "src": "covers/tr-wikinomics.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:4018/wi:500/wh:a9b48eafc",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/vikinomi/102742.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Vikinomi",
         "author": "Don Tapscott, Anthony Williams",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/shortlist/wikinomics-by-don-tapscott-and-anthony-williams",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Wikinomics.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/c1ea30cae2da89cc.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9789944383615",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50067,17 +50107,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Richistan",
+        "src": "covers/tr-richistan.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:26325/wi:500/wh:8912a72ad",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/zenginistan/123716.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Zenginistan: Varlıkları En Çok Hissedilen Ama En Az Tanınan İnsanların Sıra Dışı Hayatları",
         "author": "Robert Frank",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/longlist/richistan-by-robert-frank",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Richistan.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/7e0c45dd7a25a2e6.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Doğan Kitap",
+        "isbn": "9786051110349",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50281,17 +50322,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Future of Management",
+        "src": "covers/tr-futureofmanagement.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:6611/wi:500/wh:3eee762b9",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yonetimin-gelecegi-ciltli/108586.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yönetimin Geleceği",
         "author": "Gary Hamel",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/longlist/the-future-of-management-by-gary-hamel",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Future_of_Management.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/72890754a4b586cc.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "9789756589953",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50324,7 +50366,7 @@
         "edition": {
           "title": "Yönetimin Geleceği",
           "publisher": "OPTİMİST KİTAP",
-          "isbn": "9756589953",
+          "isbn": "9789756589953",
           "translators": [
             "Fezal Gülfidan"
           ]
@@ -50377,17 +50419,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Then We Came to the End",
+        "src": "covers/tr-nwecametotheend.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:4922/wi:500/wh:64452bdc2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ve-isimiz-bitti/112117.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Ve İşimiz Bitti",
         "author": "Joshua Ferris",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2007/longlist/then-we-came-to-the-end-by-joshua-ferris",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Then_We_Came_to_the_End.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/03927d8d393dea3a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "SİREN YAYINLARI",
+        "isbn": "9786055903008",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50530,17 +50573,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Small Giants",
+        "src": "covers/tr-smallgiants.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:4491/wi:500/wh:24a9b4c57",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kucuk-devler/104260.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Küçük Devler",
         "author": "Bo Burlingham",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2006/shortlist/small-giants-by-bo-burlingham",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Small_Giants.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/4e6d81632918b945.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "LEDO YAYINCILIK",
+        "isbn": "9789756110140",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50676,17 +50720,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Long Tail",
+        "src": "covers/tr-longtail.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:71125/wi:500/wh:953cfe05a",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/uzun-kuyruk/104953.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Uzun Kuyruk",
         "author": "Chris Anderson",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2006/shortlist/the-long-tail-by-chris-anderson",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Long_Tail.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/15920f3bfd55d1c2.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9789944186537",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50777,17 +50822,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Wal-Mart Effect",
+        "src": "covers/tr-walmarteffect.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:136127/wi:500/wh:e5e6ebafc",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/walmart-etkisi/98508.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Wal-Mart Etkisi",
         "author": "Charles Fishman",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2006/shortlist/the-wal-mart-effect-by-charles-fishman",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Wal_Mart_Effect.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/5a3c968c68b784fe.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MARTI YAYINLARI",
+        "isbn": "9789758461714",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -50942,17 +50988,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Hedgehogging",
+        "src": "covers/tr-hedgehogging.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11303649/wi:500/wh:2058beade",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hedge-cambazlari/561095.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hedge Cambazları: Yatırım Dünyasından Altın Deneyimler",
         "author": "Barton Biggs",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2006/longlist/hedgehogging-by-barton-biggs",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Hedgehogging.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/c0dff97f0722f26b.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9786257191081",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -51043,17 +51090,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Myself and Other More Important Matters",
+        "src": "covers/tr-myselfandothermoreimportantmatters.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:114446/wi:500/wh:dc6c8e0ae",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ben-kalender-mesrebim/243855.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Ben Kalender Meşrebim",
         "author": "Charles Handy",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2006/longlist/myself-and-other-more-important-matters-by-charles-handy",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Myself_and_other_more_important_matters.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/51d7a7090755af2f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Optimist Kitap",
+        "isbn": "9786055655563",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -51400,17 +51448,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The World is Flat",
+        "src": "covers/tr-worldisflat.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:141554/wi:500/wh:339b365a8",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/dunya-duzduryirmi-birinci-yuzyilin-kisa-tarihi/78433.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Dünya Düzdür: Yirmi Birinci Yüzyılın Kısa Tarihi",
         "author": "Thomas Friedman",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2005/winner/the-world-is-flat-by-thomas-friedman",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_world_is_flat.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/0a03a89badc796de.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004509",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -51605,17 +51654,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Freakonomics",
+        "src": "covers/tr-freakonomics.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:103745/wi:500/wh:52720a4e0",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/gorunmeyen-ekonomi-dunya-gercekte-nasil-isliyor/83169.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Görünmeyen Ekonomi: Dünya Gerçekte Nasıl İşliyor?",
         "author": "Steven Levitt, Stephen Dubner",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2005/shortlist/freakonomics-by-steven-levitt-and-stephen-dubner",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Freakonomics.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/8afe589b6b0fd519.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004516",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -51701,17 +51751,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Search",
+        "src": "covers/tr-search.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:290767/wi:500/wh:4b6e73382",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/googlein-buyulu-oykusu/85965.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Google'ın Büyülü Öyküsü: Google Dünya Kültürüne Nasıl Yön Verdi ve İş Kurallarını Nasıl Yeniden Yazdı",
         "author": "John Battelle",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2005/shortlist/the-search-by-john-battelle",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Search.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/4a1aec28615b5914.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Pegasus Yayınları",
+        "isbn": "9789944326148",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -51858,17 +51909,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Bonjour Laziness",
+        "src": "covers/tr-bonjourlaziness.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:146110/wi:500/wh:6e6216c3c",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/merhaba-tembellik/79594.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Merhaba Tembellik",
         "author": "Corinne Maier",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2005/longlist/bonjour-laziness-by-corinne-maier",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/Bonjour_Laziness.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/1f2778cc6a89d667.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "TURKUVAZ KİTAP",
+        "isbn": "9789759174286",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53330,17 +53382,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Flow: The Psychology of Optimal Experience",
+        "src": "covers/tr-flow.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11608199/wi:500/wh:b3023689a",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/akis-mutluluk-bilimi/424705.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Akış: Mutluluk Bilimi",
         "author": "Mihaly Csikszentmihalyi",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/flow-mihaly-csikszentmihalyi-9780061339202",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780061339202.jpg?v=1727183757&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Harper Perennial",
-        "isbn": "9780061339202",
-        "src": "covers/2545262ec5f50b3d.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Buzdağı Yayınları",
+        "isbn": "9786056685873",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53393,11 +53446,6 @@
         "ozgun-kaynaklar:psikoloji"
       ],
       "pageCounts": {
-        "9780061339202": {
-          "pages": 336,
-          "sourceUrl": "https://openlibrary.org/isbn/9780061339202",
-          "sourceName": "Open Library"
-        },
         "9786056685873": {
           "pages": 416,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/akis-mutluluk-bilimi/424705.html",
@@ -53434,17 +53482,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Gifts of Imperfection: Let Go of Who You Think You're Supposed to Be and Embrace Who You Are",
+        "src": "covers/tr-giftsofimperfection.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:119491/wi:500/wh:9eb64f286",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/mukemmel-olmamanin-hediyeleri-olmaniz-gerektigini-ousundugunuz-kisiyi-birakin-oldugunuz-kisiyi-kucaklayin/294002.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Mükemmel Olmamanın Hediyeleri: Olmanız Gerektiğini Düşündüğünüz Kişiyi Bırakın, Olduğunuz Kişiyi Kucaklayın",
         "author": "Brené Brown",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/gifts-of-imperfection-brene-brown-9781592858491",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/dedd2bd50373137488e5ae6a52a14e34.jpg?v=1730920530&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Hazelden Publishing & Educational Services",
-        "isbn": "9781592858491",
-        "src": "covers/c6b110d0856e42f5.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Butik Yayıncılık",
+        "isbn": "9786055524302",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53493,11 +53542,6 @@
         "hundred:0"
       ],
       "pageCounts": {
-        "9781592858491": {
-          "pages": 137,
-          "sourceUrl": "https://openlibrary.org/isbn/9781592858491",
-          "sourceName": "Open Library"
-        },
         "9786055524302": {
           "pages": 184,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/mukemmel-olmamanin-hediyeleri-olmaniz-gerektigini-ousundugunuz-kisiyi-birakin-oldugunuz-kisiyi-kucaklayin/294002.html",
@@ -53536,17 +53580,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Swim with the Sharks Without Being Eaten Alive: Outsell, Outmanage, Outmotivate, and Outnegotiate Your Competition",
-        "author": "Harvey B MacKay",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/swim-with-the-sharks-without-being-eaten-alive-harvey-b-mackay-9780060742812",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780060742812.jpg?v=1729586630&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Harper Business",
-        "isbn": "9780060742812",
-        "src": "covers/6efa639a816d6f52.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-swimwiththesharkswithoutbeingeatenalive.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11836952/wi:500/wh:24aaad844",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/is-hayatinda-kopekbaliklariyla-yuzmek/17045.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İş Hayatında Köpekbalıklarıyla Yüzmek",
+        "author": "Harvey B. Mackay",
+        "publisher": "Epsilon Yayınevi",
+        "isbn": "9789753310079",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53774,18 +53819,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The First 90 Days",
-        "author": "Michael D. Watkins",
-        "publisher": "Harvard Business School Press",
-        "isbn": "9781591391104",
-        "imageUrl": "https://covers.openlibrary.org/b/id/863960-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL8854513M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/fb469c0dc89a90f3.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-first90days.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:973841/wi:500/wh:6369a755f",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ilk-90-gun-gecis-donemindeki-yoneticiler-icin-kanitlanmis-stratejiler/350002.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "İlk 90 Gün: Geçiş Dönemindeki Yöneticiler İçin Kanıtlanmış Stratejiler",
+        "author": "Michael Watkins",
+        "publisher": "Optimist Kitap",
+        "isbn": "9786052202159",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53835,11 +53880,6 @@
         "yonetici-adayi:program"
       ],
       "pageCounts": {
-        "9781591391104": {
-          "pages": 208,
-          "sourceUrl": "https://openlibrary.org/isbn/9781591391104",
-          "sourceName": "Open Library"
-        },
         "9786052202159": {
           "pages": 287,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/ilk-90-gun-gecis-donemindeki-yoneticiler-icin-kanitlanmis-stratejiler/350002.html",
@@ -53876,17 +53916,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Oh, the Places You'll Go!",
-        "author": "Dr Seuss",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/oh-the-places-youll-go-dr-seuss-9780679805274",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780679805274.jpg?v=1729590105&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Random House Books for Young Readers",
-        "isbn": "9780679805274",
-        "src": "covers/f5d6d2afaa2cb8b1.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-ohtheplacesyoullgo.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001819566001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/ah-nerelere-gideceksin-bir-bilsen/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0001819566001",
+        "sourceName": "dr.com.tr",
+        "title": "Ah Nerelere Gideceksin Bir Bilsen!",
+        "author": "Dr. Seuss/Theodore Geisel",
+        "publisher": "Epsilon Yayınevi",
+        "isbn": "9786051735863",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -53931,11 +53972,6 @@
         "hundred:0"
       ],
       "pageCounts": {
-        "9780679805274": {
-          "pages": 48,
-          "sourceUrl": "https://openlibrary.org/isbn/9780679805274",
-          "sourceName": "Open Library"
-        },
         "9786051735863": {
           "pages": 48,
           "sourceUrl": "https://openlibrary.org/isbn/9786051735863",
@@ -54150,17 +54186,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Leadership Challenge",
-        "author": "James M Kouzes and Barry Z Posner",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/leadership-challenge-james-m-kouzes-9780787984915",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780787984915.jpg?v=1729577437&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Jossey-Bass",
-        "isbn": "9780787984915",
-        "src": "covers/3d77ff707e003b02.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-leadershipchallenge.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:5679978/wi:500/wh:428b56a3e",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/olaganustu-liderlik-sirketlerde-buyuk-isler-basarmak/337857.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Olağanüstü Liderlik & Şirketlerde Büyük İşler Başarmak",
+        "author": "James M. Kouzes and Barry Z. Posner",
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9786054584451",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -54210,11 +54247,6 @@
         "hundred:1"
       ],
       "pageCounts": {
-        "9780787984915": {
-          "pages": 416,
-          "sourceUrl": "https://openlibrary.org/isbn/9780787984915",
-          "sourceName": "Open Library"
-        },
         "9786054584451": {
           "pages": 372,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/olaganustu-liderlik-sirketlerde-buyuk-isler-basarmak/337857.html",
@@ -54369,18 +54401,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Control Your Destiny or Someone Else Will",
-        "author": "Noel M. Tichy, Stratford Sherman",
-        "publisher": "Collins",
-        "isbn": "9780060937386",
-        "imageUrl": "https://covers.openlibrary.org/b/id/41474-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL7285357M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/81517d8d34254fc8.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-controlyourdestinyorsomeoneelsewill.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:267911/wi:500/wh:a4e4a4844",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/sirketinizin-kaderini-degistirin/31616.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Şirketinizin Kaderini Değiştirin",
+        "author": "Noel M. Tichy ve Stratford Sherman",
+        "publisher": "FORM YAYINLARI",
+        "isbn": "9757701416",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -54424,11 +54456,6 @@
         "hundred:1"
       ],
       "pageCounts": {
-        "9780060937386": {
-          "pages": 704,
-          "sourceUrl": "https://openlibrary.org/isbn/9780060937386",
-          "sourceName": "Open Library"
-        },
         "9789757701415": {
           "pages": 392,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/sirketinizin-kaderini-degistirin/31616.html",
@@ -54522,18 +54549,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The story factor",
+        "src": "covers/tr-storyfactor.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:71308/wi:500/wh:ada9d55aa",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hikayenin-gucu/106635.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hikayenin Gücü",
         "author": "Annette Simmons",
-        "publisher": "Basic Books",
-        "isbn": "0738206717",
-        "imageUrl": "https://covers.openlibrary.org/b/id/465395-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL3573086M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/830055ccdc796e9c.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MEDİACAT KİTAPLARI",
+        "isbn": "9789944383707",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -54595,11 +54622,6 @@
         "hundred:1"
       ],
       "pageCounts": {
-        "9780738206714": {
-          "pages": 272,
-          "sourceUrl": "https://openlibrary.org/isbn/9780738206714",
-          "sourceName": "Open Library"
-        },
         "9789944383707": {
           "pages": 262,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/hikayenin-gucu/106635.html",
@@ -54902,17 +54924,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Who Says Elephants Can't Dance?: Leading a Great Enterprise Through Dramatic Change",
-        "author": "Louis V Gerstner Jr",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/who-says-elephants-cant-dance-louis-v-gerstner-9780060523800",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780060523800.jpg?v=1729586605&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Harper Business",
-        "isbn": "9780060523800",
-        "src": "covers/ba95f006fbe4fe7a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-whosayselephantscantdance.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:97691/wi:500/wh:7c53ce894",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kim-demis-filler-dans-edemez/58947.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kim Demiş Filler Dans Edemez",
+        "author": "Louis V. Gerstner, Jr.",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752104419",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -54964,11 +54987,6 @@
         "yoneticinin-okuma-alanlari:biyografi"
       ],
       "pageCounts": {
-        "9780060523800": {
-          "pages": 292,
-          "sourceUrl": "https://openlibrary.org/isbn/9780060523800",
-          "sourceName": "Open Library"
-        },
         "9789752104419": {
           "pages": 422,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/kim-demis-filler-dans-edemez/58947.html",
@@ -55222,17 +55240,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Positioning: The Battle for Your Mind, 20th Anniversary Edition (Anniversary)",
+        "src": "covers/tr-positioning.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000558685-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/konumlandirma/al-ries/basvuru/is-ekonomi-hukuk/hukuk/urunno=0000000558685",
+        "sourceName": "dr.com.tr",
+        "title": "Konumlandırma: Tüketici Zihnini Fethetme Savaşı",
         "author": "Al Ries and Jack Trout",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/positioning-al-ries-9780071359160",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780071359160.jpg?v=1727184937&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "McGraw-Hill Companies",
-        "isbn": "9780071359160",
-        "src": "covers/9894d298307e2bc9.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Yayıncılık",
+        "isbn": "9786054584376",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -55286,11 +55305,6 @@
         "hundred:3"
       ],
       "pageCounts": {
-        "9780071359160": {
-          "pages": 246,
-          "sourceUrl": "https://openlibrary.org/isbn/9780071359160",
-          "sourceName": "Open Library"
-        },
         "9786054584376": {
           "pages": 256,
           "sourceUrl": "https://openlibrary.org/isbn/9786054584376",
@@ -55484,17 +55498,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Zag: The #1 Strategy of High-Performance Brands",
+        "src": "covers/tr-zag.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:6087/wi:500/wh:5f77e3ef1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/zak-basarili-markalarin-1-numarali-stratejisi/103619.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Zak / Başarılı Markaların 1 Numaralı Stratejisi",
         "author": "Marty Neumeier",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/zag-marty-neumeier-9780321426772",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780321426772.jpg?v=1729573092&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "New Riders Publishing",
-        "isbn": "9780321426772",
-        "src": "covers/611e8e8080805f9a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "SİSTEM YAYINCILIK",
+        "isbn": "9789753224802",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -55548,11 +55563,6 @@
         "hundred:3"
       ],
       "pageCounts": {
-        "9780321426772": {
-          "pages": 178,
-          "sourceUrl": "https://openlibrary.org/isbn/9780321426772",
-          "sourceName": "Open Library"
-        },
         "9789753224802": {
           "pages": 192,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/zak-basarili-markalarin-1-numarali-stratejisi/103619.html",
@@ -55734,17 +55744,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "How to Become a Rainmaker: The Rules for Getting and Keeping Customers and Clients",
-        "author": "Jeffrey J Fox",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/how-to-become-a-rainmaker-jeffrey-j-fox-9780786865956",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780786865956.jpg?v=1729590309&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Grand Central Publishing",
-        "isbn": "9780786865956",
-        "src": "covers/a08039910040ab77.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-howtobecomearainmaker.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:98282/wi:500/wh:bbd15808d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yagmurcu-olmaya-giden-yol/60240.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yağmurcu Olmaya Giden Yol",
+        "author": "Jeffrey J. Fox",
+        "publisher": "Nokta Kitap",
+        "isbn": "975882337X",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -55798,11 +55809,6 @@
         "hundred:3"
       ],
       "pageCounts": {
-        "9780786865956": {
-          "pages": 192,
-          "sourceUrl": "https://openlibrary.org/isbn/9780786865956",
-          "sourceName": "Open Library"
-        },
         "9789758823376": {
           "pages": 149,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/yagmurcu-olmaya-giden-yol/60240.html",
@@ -55839,17 +55845,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Why We Buy: The Science of Shopping--Updated and Revised for the Internet, the Global Consumer, and Beyond (Updated, Revised)",
+        "src": "covers/tr-whywebuy.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:22030/wi:500/wh:49eb4e890",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/neden-satin-aliriz/266723.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Neden Satın Alırız?",
         "author": "Paco Underhill",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/why-we-buy-paco-underhill-9781416595243",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9781416595243.jpg?v=1729581176&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Simon & Schuster",
-        "isbn": "9781416595243",
-        "src": "covers/8bc3b14a4a590955.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "9786054538171",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -55911,11 +55918,6 @@
         "hundred:3"
       ],
       "pageCounts": {
-        "9781416595243": {
-          "pages": 320,
-          "sourceUrl": "https://openlibrary.org/isbn/9781416595243",
-          "sourceName": "Open Library"
-        },
         "9786054538171": {
           "pages": 357,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/neden-satin-aliriz/266723.html",
@@ -56058,18 +56060,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Purple Cow",
+        "src": "covers/tr-purplecow.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11329998/wi:500/wh:c541b3d41",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/mor-inek/147044.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Mor İnek",
         "author": "Seth Godin",
-        "publisher": "Portfolio Hardcover",
-        "isbn": "9781591840213",
-        "imageUrl": "https://covers.openlibrary.org/b/id/866008-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL8858131M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/b1edd75a1d7ff574.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9786055755461",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -56135,11 +56137,6 @@
         "raf-degerlendirmesi:oncelikli"
       ],
       "pageCounts": {
-        "9781591840213": {
-          "pages": 160,
-          "sourceUrl": "https://openlibrary.org/isbn/9781591840213",
-          "sourceName": "Open Library"
-        },
         "9786055755461": {
           "pages": 208,
           "sourceUrl": "https://openlibrary.org/isbn/9786055755461",
@@ -56272,18 +56269,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Little Red Book of Selling",
+        "src": "covers/tr-littleredbookofselling.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:125614/wi:500/wh:ce89fa496",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/satisin-kucuk-kirmizi-kitabi/84497.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Satışın Küçük Kırmızı Kitabı",
         "author": "Jeffrey Gitomer",
-        "publisher": "Bard Press",
-        "isbn": "9781885167606",
-        "imageUrl": "https://covers.openlibrary.org/b/id/931984-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL8703016M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/fc8485d45351bbf1.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Sistem Yayıncılık",
+        "isbn": "9789753224390",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -56341,11 +56338,6 @@
         "hundred:3"
       ],
       "pageCounts": {
-        "9781885167606": {
-          "pages": 220,
-          "sourceUrl": "https://openlibrary.org/isbn/9781885167606",
-          "sourceName": "Open Library"
-        },
         "9789753224390": {
           "pages": 216,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/satisin-kucuk-kirmizi-kitabi/84497.html",
@@ -56615,17 +56607,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Balanced Scorecard",
-        "author": "Robert S Kaplan and David P Norton",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/balanced-scorecard-robert-s-kaplan-9780875846514",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780875846514.jpg?v=1729590608&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Harvard Business Review Press",
-        "isbn": "9780875846514",
-        "src": "covers/3d17f3923421f349.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-balancedscorecard.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1106614/wi:500/wh:6fbde9ed0",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/blanced-scorecard-sirket-stratejisini-eyleme-donusturmek/373845.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Blanced Scorecard & Şirket Stratejisini Eyleme Dönüştürmek",
+        "author": "Robert S. Kaplan and David P. Norton",
+        "publisher": "AURA KİTAPLARI",
+        "isbn": "9786051032863",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -56683,11 +56676,6 @@
         "hundred:4"
       ],
       "pageCounts": {
-        "9780875846514": {
-          "pages": 322,
-          "sourceUrl": "https://openlibrary.org/isbn/9780875846514",
-          "sourceName": "Open Library"
-        },
         "9786051032863": {
           "pages": 392,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/blanced-scorecard-sirket-stratejisini-eyleme-donusturmek/373845.html",
@@ -56725,18 +56713,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "What the CEO Wants You to Know ",
+        "src": "covers/tr-whattheceowantsyoutoknow.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:107913/wi:500/wh:9c1175ad1",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ceo-sirlari/83096.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "CEO Sırları",
         "author": "Ram Charan",
-        "publisher": "Crown Business",
-        "isbn": "9780609608395",
-        "imageUrl": "https://covers.openlibrary.org/b/id/390620-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL7585818M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/cb70abc8045ca1ba.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Pegasus Yayınları",
+        "isbn": "9789944326094",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -56786,11 +56774,6 @@
         "hundred:4"
       ],
       "pageCounts": {
-        "9780609608395": {
-          "pages": 141,
-          "sourceUrl": "https://openlibrary.org/isbn/9780609608395",
-          "sourceName": "Open Library"
-        },
         "9789944326094": {
           "pages": 160,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/ceo-sirlari/83096.html",
@@ -57608,17 +57591,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way",
+        "src": "covers/tr-losingmyvirginity.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:270857/wi:500/wh:87fcfd147",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/richard-branson/68030.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Richard Branson",
         "author": "Richard Branson",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/losing-my-virginity-richard-branson-9780307720740",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780307720740.jpg?v=1729572851&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Crown Currency",
-        "isbn": "9780307720740",
-        "src": "covers/15b5783d2003c15f.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "ELİPS KİTAP",
+        "isbn": "9789758651542",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -57676,11 +57660,6 @@
         "hundred:6"
       ],
       "pageCounts": {
-        "9780307720740": {
-          "pages": 588,
-          "sourceUrl": "https://openlibrary.org/isbn/9780307720740",
-          "sourceName": "Open Library"
-        },
         "9789758651542": {
           "pages": 447,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/richard-branson/68030.html",
@@ -57778,17 +57757,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Art of the Start 2.0: The Time-Tested, Battle-Hardened Guide for Anyone Starting Anything (Revised)",
+        "src": "covers/tr-artofthestart20.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1195727/wi:500/wh:432a9785d",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kendi-isini-kurmak-isteyen-girisimcinin-el-kitabi/114527.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kendi İşini Kurmak İsteyen Girişimcinin El Kitabı",
         "author": "Guy Kawasaki",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/art-of-the-start-20-guy-kawasaki-9781591847847",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9781591847847.jpg?v=1729584923&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Portfolio",
-        "isbn": "9781591847847",
-        "src": "covers/2049710e81e05f7a.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "MediaCat Kitapları",
+        "isbn": "9789944383837",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -57839,11 +57819,6 @@
         "hundred:7"
       ],
       "pageCounts": {
-        "9781591847847": {
-          "pages": 326,
-          "sourceUrl": "https://openlibrary.org/isbn/9781591847847",
-          "sourceName": "Open Library"
-        },
         "9789944383837": {
           "pages": 360,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/kendi-isini-kurmak-isteyen-girisimcinin-el-kitabi/114527.html",
@@ -58122,17 +58097,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Smartest Guys in the Room: The Amazing Rise and Scandalous Fall of Enron",
+        "src": "covers/tr-smartestguysintheroom.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:106351/wi:500/wh:b4314f4cb",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/gumus-kursun-enronun-inanilmaz-yukselisi-ve-onlenemeyen-cokusu/65269.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Gümüş Kurşun: Enron'un İnanılmaz Yükselişi ve Önlenemeyen Çöküşü",
         "author": "Bethany McLean and Peter Elkind",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/smartest-guys-in-the-room-bethany-mclean-9781591846604",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9781591846604.jpg?v=1729584841&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Portfolio",
-        "isbn": "9781591846604",
-        "src": "covers/45a97a5c6ff9256b.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Scala Yayıncılık",
+        "isbn": "9789758535392",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -58190,11 +58166,6 @@
         "hundred:8"
       ],
       "pageCounts": {
-        "9781591846604": {
-          "pages": 480,
-          "sourceUrl": "https://openlibrary.org/isbn/9781591846604",
-          "sourceName": "Open Library"
-        },
         "9789758535392": {
           "pages": 588,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/gumus-kursun-enronun-inanilmaz-yukselisi-ve-onlenemeyen-cokusu/65269.html",
@@ -58619,17 +58590,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "A Whack on the Side of the Head: How You Can Be More Creative",
-        "author": "Roger von Oech",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/whack-on-the-side-of-the-head-roger-von-oech-9780446674553",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780446674553.jpg?v=1729588467&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Warner Books (NY)",
-        "isbn": "9780446674553",
-        "src": "covers/8939d24885290798.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-awhackonthesideofthehead.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:288377/wi:500/wh:ea7e66420",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/beyninizi-kamcilayin/136553.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Beyninizi Kamçılayın",
+        "author": "Roger Von Oech",
+        "publisher": "KORİDOR YAYINCILIK",
+        "isbn": "9786054188208",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -58677,11 +58649,6 @@
         "hundred:9"
       ],
       "pageCounts": {
-        "9780446674553": {
-          "pages": 232,
-          "sourceUrl": "https://openlibrary.org/isbn/9780446674553",
-          "sourceName": "Open Library"
-        },
         "9786054188208": {
           "pages": 280,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/beyninizi-kamcilayin/136553.html",
@@ -58718,17 +58685,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Art of Possibility: Transforming Professional and Personal Life (REV)",
+        "src": "covers/tr-artofpossibility.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:86724/wi:500/wh:864735aef",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yasam-sanatinda-ustalasmak-donusum-icin-hayat-dersleri/290886.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yaşam Sanatında Ustalaşmak: Dönüşüm İçin Hayat Dersleri",
         "author": "Rosamund Stone Zander and Benjamin Zander",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/art-of-possibility-rosamund-stone-zander-9780142001103",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780142001103.jpg?v=1727184982&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Penguin Books",
-        "isbn": "9780142001103",
-        "src": "covers/f35fea6bf6e662e0.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "OPTİMİST KİTAP",
+        "isbn": "9786054538706",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -58778,11 +58746,6 @@
         "hundred:9"
       ],
       "pageCounts": {
-        "9780142001103": {
-          "pages": 224,
-          "sourceUrl": "https://openlibrary.org/isbn/9780142001103",
-          "sourceName": "Open Library"
-        },
         "9786054538706": {
           "pages": 236,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/yasam-sanatinda-ustalasmak-donusum-icin-hayat-dersleri/290886.html",
@@ -58819,17 +58782,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Thinkertoys: A Handbook of Creative-Thinking Techniques (Revised)",
+        "src": "covers/tr-thinkertoys.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1176994/wi:500/wh:a121928b9",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/dahilerin-oynadigi-oyunlar/393850.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Dahilerin Oynadığı Oyunlar",
         "author": "Michael Michalko",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/thinkertoys-michael-michalko-9781580087735",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9781580087735.jpg?v=1729584225&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Ten Speed Press",
-        "isbn": "9781580087735",
-        "src": "covers/c4bc0a15002dd0e6.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "KORİDOR YAYINCILIK",
+        "isbn": "9786059702102",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -58887,11 +58851,6 @@
         "hundred:9"
       ],
       "pageCounts": {
-        "9781580087735": {
-          "pages": 394,
-          "sourceUrl": "https://openlibrary.org/isbn/9781580087735",
-          "sourceName": "Open Library"
-        },
         "9786059702102": {
           "pages": 488,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/dahilerin-oynadigi-oyunlar/393850.html",
@@ -59106,17 +59065,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Wisdom of Crowds: Why the Many Are Smarter Than the Few and How Collective Wisdom Shapes Business, Economies, Societies and Nations",
+        "src": "covers/tr-wisdomofcrowds.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:32101/wi:500/wh:4538496a7",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kitlelerin-bilgeligi/141969.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kitlelerin Bilgeliği",
         "author": "James Surowiecki",
-        "sourceUrl": "https://www.porchlightbooks.com/collections/100-best-business-books-of-all-time/products/wisdom-of-crowds-james-surowiecki-9780385503860",
-        "imageUrl": "https://www.porchlightbooks.com/cdn/shop/files/9780385503860.jpg?v=1729588268&width=360",
-        "sourceName": "Porchlight Books",
-        "publisher": "Doubleday Books",
-        "isbn": "9780385503860",
-        "src": "covers/a647c516b33f455c.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Varlık Yayınları",
+        "isbn": "9789754343717",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -59166,11 +59126,6 @@
         "hundred:10"
       ],
       "pageCounts": {
-        "9780385503860": {
-          "pages": 320,
-          "sourceUrl": "https://openlibrary.org/isbn/9780385503860",
-          "sourceName": "Open Library"
-        },
         "9789754343717": {
           "pages": 304,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/kitlelerin-bilgeligi/141969.html",
@@ -60099,18 +60054,18 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "Strategy Maps",
-        "author": "Robert S. Kaplan (Open Library lists Kaplan; co-author David P. Norton)",
-        "publisher": "Harvard Business School Press",
-        "isbn": "9781591391340",
-        "sourceUrl": "https://openlibrary.org/books/OL8854524M",
-        "imageUrl": "https://covers.openlibrary.org/b/id/863973-L.jpg",
-        "src": "covers/0eb043515642f807.jpg",
-        "language": "en",
-        "sourceName": "Open Library",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified",
-        "verification": "ISBN and image ID matched to the cited edition record"
+        "src": "covers/tr-strategymaps.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:290729/wi:500/wh:1636cb246",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/strateji-haritalari/85618.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Strateji Haritaları",
+        "author": "Robert S. Kaplan ve David P. Norton",
+        "publisher": "Alfa Yayınları",
+        "isbn": "9789752977563",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -60159,11 +60114,6 @@
         "mit:3"
       ],
       "pageCounts": {
-        "9781591391340": {
-          "pages": 324,
-          "sourceUrl": "https://openlibrary.org/isbn/9781591391340",
-          "sourceName": "Open Library"
-        },
         "9789752977563": {
           "pages": 444,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/strateji-haritalari/85618.html",
@@ -62525,18 +62475,18 @@
       ],
       "tags": [],
       "cover": {
-        "title": "Playing to win",
-        "author": "A. G. Lafley",
-        "publisher": "Harvard Business Review Press",
-        "isbn": "9781422187395",
-        "imageUrl": "https://covers.openlibrary.org/b/id/15099873-M.jpg?default=false",
-        "sourceUrl": "https://openlibrary.org/books/OL27143899M",
-        "sourceName": "Open Library",
-        "verification": "Title, author and English edition cover matched",
-        "src": "covers/071f70734289e2de.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "src": "covers/tr-playingtowin.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11406768/wi:500/wh:60aa99aa2",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/kazanmak-icin-oynamak-strateji-nasil-yaratilir-ve-uygulanir/580333.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Kazanmak İçin Oynamak: Strateji Nasıl Yaratılır ve Uygulanır",
+        "author": "A. G. Lafley, Roger L. Martin",
+        "publisher": "Modus Kitap",
+        "isbn": "9786056825149",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -62589,11 +62539,6 @@
         "entrepreneurship-curriculum:strategy"
       ],
       "pageCounts": {
-        "9781422187395": {
-          "pages": 260,
-          "sourceUrl": "https://openlibrary.org/isbn/9781422187395",
-          "sourceName": "Open Library"
-        },
         "9786056825149": {
           "pages": 320,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/kazanmak-icin-oynamak-strateji-nasil-yaratilir-ve-uygulanir/580333.html",
@@ -75264,6 +75209,20 @@
         "robinson-crusoe-cocuk-uyarlamasi-daniel-defoe"
       ],
       "tags": [],
+      "cover": {
+        "src": "covers/tr-robinsoncrusoecocukuyarlamasi.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0001699806001-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/robinson-crusoe/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-klasik/urunno=0001699806001",
+        "sourceName": "dr.com.tr",
+        "title": "Robinson Crusoe",
+        "author": "Daniel Defoe",
+        "publisher": "İş Bankası Kültür Yayınları",
+        "isbn": "9786053329947",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
+      },
       "sourceIssue": {
         "note": "Kaynak belirli bir çocuk uyarlamasını seçmiyor. Uyarlayan, çevirmen ve yaş grubu baskıya göre değiştiği için belirli bir kapağa bağlanmadı."
       },
@@ -77630,8 +77589,19 @@
       ],
       "legacyKeys": [],
       "tags": [],
-      "sourceIssue": {
-        "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
+      "cover": {
+        "src": "covers/tr-disciplinedentrepreneurship.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:1127746/wi:500/wh:2a026bf01",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/disciplined-entrepreneurship-basarili-startup-icin-24-adim/381887.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Disciplined Entrepreneurship - Başarılı Startup İçin 24 Adım",
+        "author": "Bill Aulet",
+        "publisher": "TÜRK HAVA YOLLARI YAYINLARI",
+        "isbn": "9786052202029",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı",
+        "matchMethod": "isbn-on-source-page"
       },
       "translationResearch": {
         "status": "available",
@@ -86342,8 +86312,33 @@
       "tags": [],
       "originalLanguage": "en",
       "childAge": "8–10",
-      "sourceIssue": {
-        "note": "Dizinin ilk kitabının (1934) Nilgün Erzik çevirisi, Remzi Kitabevi baskısı (ISBN 9789751406934) yalnız bir kitabevinde görüldü; satın almadan önce künyeyi kontrol et. Kelime Yayınları'nın Mary Poppins ciltleri dizinin sonraki kitaplarıdır."
+      "verifiedEdition": {
+        "title": "Mary Poppins: Gökten İnen Dadı",
+        "isbn": "9786054435456",
+        "publisher": "Kelime Yayınları",
+        "translators": [
+          "Gamze Bozkurt"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/mary-poppins/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-klasik/urunno=0000000378258",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-12",
+        "basis": "two-site check",
+        "note": "Bu baskı dizinin ilk kitabıdır. Kitapyurdu'daki tanıtım ilk kitabın açılışını anlatır: Katie Dadı gider ve Mary Poppins işi kabul eder. D&R da baskıyı dizinin ilk kitabı olarak gösterir. Remzi Kitabevi'nin Nilgün Erzik çevirisi (ISBN 9789751406934) yalnız bir kitabevinde görüldü."
+      },
+      "cover": {
+        "src": "covers/children-marypoppins.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11486086/wi:500/wh:966508952",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Mary Poppins: Gökten İnen Dadı",
+        "author": "P. L. Travers",
+        "publisher": "Kelime Yayınları",
+        "isbn": "9786054435456",
+        "language": "tr",
+        "checkedAt": "2026-12-12",
+        "scope": "Türkçe baskı kapağı"
       },
       "translationResearch": {
         "status": "available",

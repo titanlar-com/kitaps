@@ -31,8 +31,10 @@ describe('EditionSummary', () => {
   });
 
   it('shows the source list’s trusted translation instead of “not verified”', () => {
-    // Without its researched edition (found on 12 December 2026), only the source list names Playing to Win's translation.
-    const { translationResearch, ...fromSourceList } = book('playingtowin');
+    // Without its researched edition (found on 12 December 2026) and that edition's
+    // cover, only the source list names Playing to Win's translation.
+    const { translationResearch, cover, ...fromSourceList } = book('playingtowin');
+    expect(cover?.isbn).toBe(translationResearch?.edition?.isbn);
     expect(translationResearch?.status).toBe('available');
     renderWithTheme(<EditionSummary book={fromSourceList}/>);
     expect(screen.getByText(/Meriç Aydonat/)).toBeTruthy();

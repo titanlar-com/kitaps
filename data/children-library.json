@@ -1995,7 +1995,34 @@
    "title": "Mary Poppins",
    "originalLanguage": "en",
    "year": 1934,
-   "issue": "Dizinin ilk kitabının (1934) Nilgün Erzik çevirisi, Remzi Kitabevi baskısı (ISBN 9789751406934) yalnız bir kitabevinde görüldü; satın almadan önce künyeyi kontrol et. Kelime Yayınları'nın Mary Poppins ciltleri dizinin sonraki kitaplarıdır."
+   "edition": {
+    "title": "Mary Poppins: Gökten İnen Dadı",
+    "isbn": "9786054435456",
+    "publisher": "Kelime Yayınları",
+    "translators": [
+     "Gamze Bozkurt"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/mary-poppins/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-klasik/urunno=0000000378258",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-12",
+    "basis": "two-site check",
+    "note": "Bu baskı dizinin ilk kitabıdır. Kitapyurdu'daki tanıtım ilk kitabın açılışını anlatır: Katie Dadı gider ve Mary Poppins işi kabul eder. D&R da baskıyı dizinin ilk kitabı olarak gösterir. Remzi Kitabevi'nin Nilgün Erzik çevirisi (ISBN 9789751406934) yalnız bir kitabevinde görüldü."
+   },
+   "cover": {
+    "src": "covers/children-marypoppins.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11486086/wi:500/wh:966508952",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/mary-poppins-gokten-inen-dadi/265460.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Mary Poppins: Gökten İnen Dadı",
+    "author": "P. L. Travers",
+    "publisher": "Kelime Yayınları",
+    "isbn": "9786054435456",
+    "language": "tr",
+    "checkedAt": "2026-12-12",
+    "scope": "Türkçe baskı kapağı"
+   }
   },
   {
    "key": "demiryolu",

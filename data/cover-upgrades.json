@@ -150,14 +150,6 @@
     "hashDistance": 1
    }
   },
-  "covers/03927d8d393dea3a.jpg": {
-   "bookId": "nwecametotheend",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/0398a69bab9138e4.jpg": {
    "bookId": "sourcesofpower",
    "from": {
@@ -165,21 +157,6 @@
     "effective": 319
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/03a44f99365dea65.jpg": {
-   "bookId": "comingwave",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1865,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308403317-frz1x.jpg",
-    "hashDistance": 2
-   }
   },
   "covers/047c29f8620111e1.jpg": {
    "bookId": "marketingmetrics",
@@ -288,21 +265,6 @@
     "hashDistance": 0
    }
   },
-  "covers/071f70734289e2de.jpg": {
-   "bookId": "playingtowin",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 337,
-    "effective": 337,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/15099873-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/073e6ebc8cb0382d.jpg": {
    "bookId": "gizliyedilerserisi",
    "from": {
@@ -342,14 +304,6 @@
     "hashDistance": 1
    }
   },
-  "covers/0a03a89badc796de.jpg": {
-   "bookId": "worldisflat",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/0a1fe8e6240c51c7.jpg": {
    "bookId": "futureofcompetition",
    "from": {
@@ -373,21 +327,6 @@
     "hashDistance": 0
    }
   },
-  "covers/0a6a44128a869b8b.jpg": {
-   "bookId": "nofilter",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1298,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/No_Filter.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/0a8691119b9c6b2b.jpg": {
    "bookId": "amanforallmarkets",
    "from": {
@@ -403,21 +342,6 @@
     "effective": 128
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/0c779906857f7168.jpg": {
-   "bookId": "hallofmirrors",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Hall_Of_Mirrors.jpg",
-    "hashDistance": 0
-   }
   },
   "covers/0cd34f0122e2ca90.jpg": {
    "bookId": "managingacrossborders",
@@ -473,34 +397,11 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/0e6b6396400bf1b0.jpg": {
-   "bookId": "bigshort",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 747,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Big_Short.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/0e9a59f412ce8e69.jpg": {
    "bookId": "1windfall",
    "from": {
     "width": 430,
     "effective": 430
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/0eb043515642f807.jpg": {
-   "bookId": "strategymaps",
-   "from": {
-    "width": 330,
-    "effective": 330
    },
    "status": "kept-no-larger-copy"
   },
@@ -598,21 +499,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/1307e07246faaad8.jpg": {
-   "bookId": "enshittification",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 682,
-    "effective": 682,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8245431281-klozf.jpg",
-    "hashDistance": 2
-   }
-  },
   "covers/132146ad2f12dcb9.jpg": {
    "bookId": "makingthingshappen",
    "from": {
@@ -689,22 +575,6 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:131650/wi:1600",
     "hashDistance": 1
    }
-  },
-  "covers/15920f3bfd55d1c2.jpg": {
-   "bookId": "longtail",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/15b5783d2003c15f.jpg": {
-   "bookId": "losingmyvirginity",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/161621e7de7ce9f0.jpg": {
    "bookId": "adatwistbiliminsani",
@@ -811,21 +681,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/874927-L.jpg?default=false",
     "hashDistance": 1
-   }
-  },
-  "covers/197728071bf08bef.jpg": {
-   "bookId": "elonmusk-ashleevance",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Elon_Musk.jpg",
-    "hashDistance": 0
    }
   },
   "covers/1a058dd9fe198974.jpg": {
@@ -1019,14 +874,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/1f2778cc6a89d667.jpg": {
-   "bookId": "bonjourlaziness",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/1f5266794102ae69.jpg": {
    "bookId": "humorseriously",
    "from": {
@@ -1075,14 +922,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/2049710e81e05f7a.jpg": {
-   "bookId": "artofthestart20",
-   "from": {
-    "width": 263,
-    "effective": 263
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/20cf0baa75b210d9.jpg": {
    "bookId": "accidentalgenius",
    "from": {
@@ -1096,36 +935,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/9544779-L.jpg?default=false",
     "hashDistance": 0
-   }
-  },
-  "covers/20eeaebc73b18286.jpg": {
-   "bookId": "reimaginingcapitalism",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 861,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Reimagining_Capitalism.jpg",
-    "hashDistance": 3
-   }
-  },
-  "covers/20f8a9edd918a97e.jpg": {
-   "bookId": "rightkindofwrong",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1107,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308406242-amn8o.jpg",
-    "hashDistance": 2
    }
   },
   "covers/212286de107cc564.jpg": {
@@ -1166,21 +975,6 @@
     "effective": 300
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/223a67562655808d.jpg": {
-   "bookId": "capitalinthetwentyfirstcentury",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 500,
-    "effective": 500,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Capital_in_the_First_Century.jpg",
-    "hashDistance": 3
-   }
   },
   "covers/22b23d690fa6c866.jpg": {
    "bookId": "nietzsche",
@@ -1307,14 +1101,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/2545262ec5f50b3d.jpg": {
-   "bookId": "flow",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/25913795cdf8d600.jpg": {
    "bookId": "whyyourworldisabouttogetawholelotsmaller",
    "from": {
@@ -1344,14 +1130,6 @@
    "from": {
     "width": 400,
     "effective": 280
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/26252f753035882f.jpg": {
-   "bookId": "leanin",
-   "from": {
-    "width": 360,
-    "effective": 360
    },
    "status": "kept-no-larger-copy"
   },
@@ -1416,14 +1194,6 @@
     "hashDistance": 0
    }
   },
-  "covers/28ddd975391045d5.jpg": {
-   "bookId": "secondmachineage",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/2961250e3a3583ac.jpg": {
    "bookId": "wayofthewarriorthewayofthesamuraitheartofwarthebookoffiverings",
    "from": {
@@ -1478,14 +1248,6 @@
     "hashDistance": 1
    }
   },
-  "covers/2ae3623eca24e1ec.jpg": {
-   "bookId": "ageofturbulence",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/2b45fc5b2e6cd2d5.jpg": {
    "bookId": "moneytoburn",
    "from": {
@@ -1531,21 +1293,6 @@
     "effective": 360
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/2dfaf9699e73b47e.jpg": {
-   "bookId": "misbehaving",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Misbehaving.jpg",
-    "hashDistance": 4
-   }
   },
   "covers/2e11d39daf569809.jpg": {
    "bookId": "competitiveadvantageofnations",
@@ -1836,21 +1583,6 @@
     "hashDistance": 0
    }
   },
-  "covers/36b69201daff314f.jpg": {
-   "bookId": "deathsofdespair",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1312,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Deaths_of_Despair_and_the_Future_of_Capitalism.jpg",
-    "hashDistance": 1
-   }
-  },
   "covers/3836a4a38fa329d0.jpg": {
    "bookId": "unionatlantic",
    "from": {
@@ -1865,14 +1597,6 @@
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Union_Atlantic.jpg",
     "hashDistance": 1
    }
-  },
-  "covers/38bfaedd06858e72.jpg": {
-   "bookId": "endofcompetitiveadvantage",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/39964ce34b7b35a5.jpg": {
    "bookId": "endoffood",
@@ -1959,21 +1683,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/3c480afbd481c8a0.jpg": {
-   "bookId": "supremacy",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 665,
-    "effective": 665,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8276867938-j6whz.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/3d11ec3264285e1f.jpg": {
    "bookId": "dialektikderaufklarung",
    "from": {
@@ -1989,30 +1698,6 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:37927/wi:1600",
     "hashDistance": 1
    }
-  },
-  "covers/3d17f3923421f349.jpg": {
-   "bookId": "balancedscorecard",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/3d3c1740bce201d0.jpg": {
-   "bookId": "factfulness",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/3d77ff707e003b02.jpg": {
-   "bookId": "leadershipchallenge",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/3ded0e7101c8e55f.jpg": {
    "bookId": "direct",
@@ -2054,14 +1739,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/3ff365394af401ae.jpg": {
-   "bookId": "badblood",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/4013638aa6343591.jpg": {
    "bookId": "yourfacebelongstous",
    "from": {
@@ -2091,21 +1768,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:115897/wi:1600",
     "hashDistance": 4
-   }
-  },
-  "covers/405e16937876af3d.jpg": {
-   "bookId": "ageofsurveillancecapitalism",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1667,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_The_Age_of_Surveillance_Capitalism.jpg",
-    "hashDistance": 2
    }
   },
   "covers/40e06d5fd4eac86d.jpg": {
@@ -2307,14 +1969,6 @@
     "hashDistance": 0
    }
   },
-  "covers/45a97a5c6ff9256b.jpg": {
-   "bookId": "smartestguysintheroom",
-   "from": {
-    "width": 267,
-    "effective": 267
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/4617e3756cbe65fe.jpg": {
    "bookId": "luckyloser",
    "from": {
@@ -2345,27 +1999,11 @@
     "hashDistance": 0
    }
   },
-  "covers/465c7bfe6b34cd57.jpg": {
-   "bookId": "grandpursuit",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/467e0905930fcef0.jpg": {
    "bookId": "innovatorsdilemma",
    "from": {
     "width": 353,
     "effective": 353
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/46cabad0cbb358e5.jpg": {
-   "bookId": "artofchoosing",
-   "from": {
-    "width": 400,
-    "effective": 400
    },
    "status": "kept-no-larger-copy"
   },
@@ -2521,14 +2159,6 @@
     "hashDistance": 0
    }
   },
-  "covers/4a1aec28615b5914.jpg": {
-   "bookId": "search",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/4ab10ad4898d01ce.jpg": {
    "bookId": "howthemightyfall",
    "from": {
@@ -2544,21 +2174,6 @@
     "effective": 360
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/4ae35ae4be6341ea.jpg": {
-   "bookId": "leadershipbs",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Leadership.jpg",
-    "hashDistance": 0
-   }
   },
   "covers/4b103a147f67e547.jpg": {
    "bookId": "hirewithyourhead",
@@ -2670,22 +2285,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/4e6d81632918b945.jpg": {
-   "bookId": "smallgiants",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/4e9ee81781ee460b.jpg": {
-   "bookId": "hardthingabouthardthings",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/4fbae5ee765c3ecd.jpg": {
    "bookId": "asplendidexchange",
    "from": {
@@ -2724,29 +2323,6 @@
     "hashDistance": 4
    }
   },
-  "covers/50660b3970c8addd.jpg": {
-   "bookId": "creativityinc",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/50aba3380a689b25.jpg": {
-   "bookId": "rationaloptimist",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1084,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Rational_Optimist.jpg",
-    "hashDistance": 1
-   }
-  },
   "covers/51817ded78a83918.jpg": {
    "bookId": "wisdomoffinance",
    "from": {
@@ -2761,22 +2337,6 @@
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_The_Wisdom_of_Finance.jpg",
     "hashDistance": 1
    }
-  },
-  "covers/51d07dccfd987516.jpg": {
-   "bookId": "norulesrules",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/51d7a7090755af2f.jpg": {
-   "bookId": "myselfandothermoreimportantmatters",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/520b93cc1f023923.jpg": {
    "bookId": "descartes",
@@ -2823,21 +2383,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/535fb18b1dc36fdf.jpg": {
-   "bookId": "abundance-peterdiamandisstevenkotler",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 500,
-    "effective": 500,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Abundance.jpg",
-    "hashDistance": 0
-   }
   },
   "covers/53bf0bef94e6fea1.jpg": {
    "bookId": "thomashobbes",
@@ -2900,21 +2445,6 @@
     "hashDistance": 1
    }
   },
-  "covers/56e948bdc4e992bb.jpg": {
-   "bookId": "riseoftherobots",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Rise_Of_Robots.jpg",
-    "hashDistance": 1
-   }
-  },
   "covers/5745a990d1ae1761.jpg": {
    "bookId": "traction",
    "from": {
@@ -2950,21 +2480,6 @@
     "effective": 1476,
     "source": "kaynağın büyük kopyası",
     "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308512077-7ckrj.jpg",
-    "hashDistance": 0
-   }
-  },
-  "covers/581ce94dcad0a279.jpg": {
-   "bookId": "bloodinthemachine",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1841,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308404740-gb68s.jpg",
     "hashDistance": 0
    }
   },
@@ -3024,14 +2539,6 @@
   },
   "covers/5a18c03fd052fe12.jpg": {
    "bookId": "commonwealth",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/5a3c968c68b784fe.jpg": {
-   "bookId": "walmarteffect",
    "from": {
     "width": 400,
     "effective": 400
@@ -3129,21 +2636,6 @@
     "hashDistance": 1
    }
   },
-  "covers/5d49d7e51458afdf.jpg": {
-   "bookId": "powerandprogress",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1365,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308512572-pn8oi.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/5d6488479c60a8c6.jpg": {
    "bookId": "newrulesfortheneweconomy",
    "from": {
@@ -3235,29 +2727,6 @@
     "hashDistance": 0
    }
   },
-  "covers/5f20001d81197076.jpg": {
-   "bookId": "makers",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/5f584cbdfbe1d7cf.jpg": {
-   "bookId": "herecomeseverybody",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1201,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Here_Comes_Everybody.jpg",
-    "hashDistance": 5
-   }
-  },
   "covers/5f7bf7912c0becce.jpg": {
    "bookId": "toughcalls",
    "from": {
@@ -3281,34 +2750,11 @@
     "hashDistance": 0
    }
   },
-  "covers/6114ee9a8a627345.jpg": {
-   "bookId": "alibaba",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 480,
-    "effective": 480,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Alibaba.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/611c040aa4ccadca.jpg": {
    "bookId": "powerstolead",
    "from": {
     "width": 400,
     "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/611e8e8080805f9a.jpg": {
-   "bookId": "zag",
-   "from": {
-    "width": 264,
-    "effective": 264
    },
    "status": "kept-no-larger-copy"
   },
@@ -3325,21 +2771,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/178304-L.jpg?default=false",
     "hashDistance": 0
-   }
-  },
-  "covers/62d8ce7363de5d86.jpg": {
-   "bookId": "worldforsale",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 674,
-    "effective": 674,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_World_For_Sale.jpg",
-    "hashDistance": 2
    }
   },
   "covers/62f8c5cbb2daa795.jpg": {
@@ -3477,21 +2908,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/How_Markets_Fail.jpg",
     "hashDistance": 0
-   }
-  },
-  "covers/679bc2975f5fcdaf.jpg": {
-   "bookId": "sixsigmaway",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 375,
-    "effective": 375,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/6435582-L.jpg?default=false",
-    "hashDistance": 2
    }
   },
   "covers/67ec45d9f71d46d3.jpg": {
@@ -3674,14 +3090,6 @@
     "hashDistance": 1
    }
   },
-  "covers/6efa639a816d6f52.jpg": {
-   "bookId": "swimwiththesharkswithoutbeingeatenalive",
-   "from": {
-    "width": 267,
-    "effective": 267
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/6f1964184169ebe7.jpg": {
    "bookId": "momentsoftruth",
    "from": {
@@ -3780,22 +3188,6 @@
     "hashDistance": 0
    }
   },
-  "covers/725cb16b4e029d1d.jpg": {
-   "bookId": "fragilebydesign",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/72890754a4b586cc.jpg": {
-   "bookId": "futureofmanagement",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/73377fe493e0f608.jpg": {
    "bookId": "talk",
    "from": {
@@ -3882,29 +3274,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/76b78deb65ce7424.jpg": {
-   "bookId": "giveandtake",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/76dad6428c16e6f6.jpg": {
-   "bookId": "phishingforphools",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Phishing_For_Phools.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/77b3f1f5dba80997.jpg": {
    "bookId": "totalleadership",
    "from": {
@@ -3919,29 +3288,6 @@
     "url": "https://covers.openlibrary.org/b/id/2815119-L.jpg?default=false",
     "hashDistance": 1
    }
-  },
-  "covers/77fc80c0083f6af6.jpg": {
-   "bookId": "empireofpain",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 665,
-    "effective": 665,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Empire_Of_Pain.jpg",
-    "hashDistance": 1
-   }
-  },
-  "covers/7840c1a5fc68daa9.jpg": {
-   "bookId": "bignine",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/78de2ce3a641e2e7.jpg": {
    "bookId": "foundersdilemmas",
@@ -4024,21 +3370,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/6566284-L.jpg?default=false",
     "hashDistance": 0
-   }
-  },
-  "covers/7a793126fcc01eff.jpg": {
-   "bookId": "samsungrising",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1173,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Samsung_Rising.jpg",
-    "hashDistance": 2
    }
   },
   "covers/7acd4ac119b0eb23.jpg": {
@@ -4133,14 +3464,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/7e0c45dd7a25a2e6.jpg": {
-   "bookId": "richistan",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/7e6f40d680db4f66.jpg": {
    "bookId": "strategyofconflict",
    "from": {
@@ -4218,36 +3541,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/81517d8d34254fc8.jpg": {
-   "bookId": "controlyourdestinyorsomeoneelsewill",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 315,
-    "effective": 315,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/41474-L.jpg?default=false",
-    "hashDistance": 0
-   }
-  },
-  "covers/830055ccdc796e9c.jpg": {
-   "bookId": "storyfactor",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 298,
-    "effective": 298,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/465395-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/831d55af31a59bc3.jpg": {
    "bookId": "questionsofcharacter",
    "from": {
@@ -4269,21 +3562,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://asset.kitapsepeti.com/einstein-yasami-ve-evreni-969807-35-B.jpg",
     "hashDistance": 1
-   }
-  },
-  "covers/83dca450f3858b58.jpg": {
-   "bookId": "bigdata",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 500,
-    "effective": 500,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Big_Data.jpg",
-    "hashDistance": 0
    }
   },
   "covers/840cb785ab17fa5d.jpg": {
@@ -4455,14 +3733,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/8939d24885290798.jpg": {
-   "bookId": "awhackonthesideofthehead",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/8986e0e0e2c4c560.jpg": {
    "bookId": "bravenewworld",
    "from": {
@@ -4493,14 +3763,6 @@
     "hashDistance": 0
    }
   },
-  "covers/8afe589b6b0fd519.jpg": {
-   "bookId": "freakonomics",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/8b8a4b985623a544.jpg": {
    "bookId": "孫子兵法sunzibingfa",
    "from": {
@@ -4515,14 +3777,6 @@
     "url": "https://asset.kitapsepeti.com/savas-sanati-103813-197574-10-B.png",
     "hashDistance": 0
    }
-  },
-  "covers/8bc3b14a4a590955.jpg": {
-   "bookId": "whywebuy",
-   "from": {
-    "width": 260,
-    "effective": 260
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/8bf328bef3857f91.jpg": {
    "bookId": "newpower",
@@ -4637,29 +3891,6 @@
    "from": {
     "width": 360,
     "effective": 360
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/8fcf5bf61d61ca10.jpg": {
-   "bookId": "innovators",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1625,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Innovators.jpg",
-    "hashDistance": 0
-   }
-  },
-  "covers/9072d94fb58d4519.jpg": {
-   "bookId": "valueofeverything",
-   "from": {
-    "width": 400,
-    "effective": 400
    },
    "status": "kept-no-larger-copy"
   },
@@ -4844,14 +4075,6 @@
     "hashDistance": 0
    }
   },
-  "covers/95af6d4305b92045.jpg": {
-   "bookId": "flashboys",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/95c4e740f41a3199.webp": {
    "bookId": "influenceempire",
    "from": {
@@ -4918,21 +4141,6 @@
     "effective": 1600,
     "source": "kaynağın büyük kopyası",
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:11372687/wi:1600",
-    "hashDistance": 0
-   }
-  },
-  "covers/9894d298307e2bc9.jpg": {
-   "bookId": "positioning",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 512,
-    "effective": 512,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://www.porchlightbooks.com/cdn/shop/files/9780071359160.jpg?v=1727184937",
     "hashDistance": 0
    }
   },
@@ -5104,21 +4312,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/9f29bae633cf85b1.jpg": {
-   "bookId": "empireofai",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 665,
-    "effective": 665,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8246051376-8vmmh.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/9f807132510453aa.jpg": {
    "bookId": "jeanjacquesrousseau",
    "from": {
@@ -5164,14 +4357,6 @@
     "hashDistance": 2
    }
   },
-  "covers/a08039910040ab77.jpg": {
-   "bookId": "howtobecomearainmaker",
-   "from": {
-    "width": 267,
-    "effective": 267
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/a1070b1374962f3b.jpg": {
    "bookId": "losingthesignal",
    "from": {
@@ -5208,21 +4393,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/668084-L.jpg?default=false",
     "hashDistance": 1
-   }
-  },
-  "covers/a120f84769b2481b.jpg": {
-   "bookId": "invisiblewomen",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 502,
-    "effective": 502,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Invisible_Women.jpg",
-    "hashDistance": 4
    }
   },
   "covers/a157442a2d0ef473.jpg": {
@@ -5272,14 +4442,6 @@
   },
   "covers/a20790a438f9ad0b.jpg": {
    "bookId": "billiondollarwhale",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/a237d9e8c8ace666.jpg": {
-   "bookId": "scarcity",
    "from": {
     "width": 400,
     "effective": 400
@@ -5348,22 +4510,6 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:19656/wi:1600",
     "hashDistance": 0
    }
-  },
-  "covers/a57d5d11ce72f535.jpg": {
-   "bookId": "hitrefresh",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/a647c516b33f455c.jpg": {
-   "bookId": "wisdomofcrowds",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/a6483a908dd59022.jpg": {
    "bookId": "firstbreakalltherules",
@@ -5489,14 +4635,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/a918347f6c9045b2.jpg": {
-   "bookId": "supercorp",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/a94591221c2586e9.jpg": {
    "bookId": "greatescape",
    "from": {
@@ -5504,21 +4642,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/a9a15cd2d0d4be20.jpg": {
-   "bookId": "aworldwithoutwork",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1667,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/A_World_Without_Work.jpg",
-    "hashDistance": 0
-   }
   },
   "covers/aa5978224f7ab7ae.jpg": {
    "bookId": "makingsenseofbehavior",
@@ -5537,14 +4660,6 @@
   },
   "covers/aa989fb5854f4ae4.jpg": {
    "bookId": "endofthefreemarket",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/aaa1d8cf2ca5c674.jpg": {
-   "bookId": "crashed",
    "from": {
     "width": 400,
     "effective": 400
@@ -5880,21 +4995,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/b1edd75a1d7ff574.jpg": {
-   "bookId": "purplecow",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 336,
-    "effective": 336,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/866008-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/b1fad20a11b97565.jpg": {
    "bookId": "conspiracyoffools",
    "from": {
@@ -5902,21 +5002,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/b207e0de84124032.jpg": {
-   "bookId": "whatworks-hamishmcrae",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 497,
-    "effective": 497,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/What_Works.jpg",
-    "hashDistance": 0
-   }
   },
   "covers/b2aab8de038d4986.jpg": {
    "bookId": "fifthdiscipline",
@@ -5972,21 +5057,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/b462b96b20806424.jpg": {
-   "bookId": "loonshots",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 329,
-    "effective": 329,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/8518798-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/b492dfe3c3a200a0.jpg": {
    "bookId": "tolkien",
    "from": {
@@ -6011,21 +5081,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/b5ed64bb343d0fa8.jpg": {
-   "bookId": "iwillteachyoutoberich",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 333,
-    "effective": 333,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/6305971-L.jpg?default=false",
-    "hashDistance": 0
-   }
-  },
   "covers/b65817967898aacb.jpg": {
    "bookId": "selfdirectedbehavior",
    "from": {
@@ -6041,21 +5096,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/b7a2478c969de430.webp": {
-   "bookId": "corporationinthetwentyfirstcentury",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 673,
-    "effective": 673,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8276868172-zurzq.jpg",
-    "hashDistance": 4
-   }
   },
   "covers/b8cc9b49dd93df7d.jpg": {
    "bookId": "spidernetwork",
@@ -6126,14 +5166,6 @@
     "url": "https://covers.openlibrary.org/b/id/307081-L.jpg?default=false",
     "hashDistance": 0
    }
-  },
-  "covers/ba95f006fbe4fe7a.jpg": {
-   "bookId": "whosayselephantscantdance",
-   "from": {
-    "width": 260,
-    "effective": 260
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/bb06092f75149bb0.jpg": {
    "bookId": "lexusandtheolivetree",
@@ -6296,21 +5328,6 @@
     "hashDistance": 0
    }
   },
-  "covers/be213b57a1c6453a.jpg": {
-   "bookId": "aguidetothegoodlife",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 270,
-    "effective": 270,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/14949190-L.jpg?default=false",
-    "hashDistance": 0
-   }
-  },
   "covers/be439e7835a5b553.jpg": {
    "bookId": "tribes",
    "from": {
@@ -6381,21 +5398,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/bf7701404b0f5f53.jpg": {
-   "bookId": "houseofhuawei",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 647,
-    "effective": 647,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8244899539-2hcy5.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/bf966779f015032e.jpg": {
    "bookId": "thinkinginsystems",
    "from": {
@@ -6427,14 +5429,6 @@
     "hashDistance": 0
    }
   },
-  "covers/c0dff97f0722f26b.jpg": {
-   "bookId": "hedgehogging",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/c1aa94f3431abf3b.jpg": {
    "bookId": "indispensable",
    "from": {
@@ -6457,36 +5451,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/c1df7e352c4865c1.jpg": {
-   "bookId": "greatleveler",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 328,
-    "effective": 328,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/8835555-L.jpg?default=false",
-    "hashDistance": 0
-   }
-  },
-  "covers/c1ea30cae2da89cc.jpg": {
-   "bookId": "wikinomics",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 500,
-    "effective": 500,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Wikinomics.jpg",
-    "hashDistance": 2
-   }
   },
   "covers/c22e8fdf12796657.jpg": {
    "bookId": "endofpower",
@@ -6550,14 +5514,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/c4bc0a15002dd0e6.jpg": {
-   "bookId": "thinkertoys",
-   "from": {
-    "width": 323,
-    "effective": 323
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/c58d995d1d05040e.jpg": {
    "bookId": "innovationinrealplaces",
    "from": {
@@ -6603,21 +5559,6 @@
     "hashDistance": 4
    }
   },
-  "covers/c60e95db4467b72a.jpg": {
-   "bookId": "elonmusk-walterisaacson",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 994,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8304879209-aidff.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/c6563f42b920c81f.jpg": {
    "bookId": "leadthefield",
    "from": {
@@ -6630,36 +5571,6 @@
     "effective": 275,
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/480191-L.jpg?default=false",
-    "hashDistance": 0
-   }
-  },
-  "covers/c65d46bab3288b15.jpg": {
-   "bookId": "howmusicgotfree",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 800,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/How_Music_Got_Free.jpg",
-    "hashDistance": 2
-   }
-  },
-  "covers/c6b110d0856e42f5.jpg": {
-   "bookId": "giftsofimperfection",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 432,
-    "effective": 432,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://www.porchlightbooks.com/cdn/shop/files/dedd2bd50373137488e5ae6a52a14e34.jpg?v=1730920530",
     "hashDistance": 0
    }
   },
@@ -6699,14 +5610,6 @@
    "from": {
     "width": 320,
     "effective": 320
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/c8fd503935808b56.jpg": {
-   "bookId": "innovationandentrepreneurship",
-   "from": {
-    "width": 128,
-    "effective": 128
    },
    "status": "kept-no-larger-copy"
   },
@@ -6811,29 +5714,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/cb70abc8045ca1ba.jpg": {
-   "bookId": "whattheceowantsyoutoknow",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 307,
-    "effective": 307,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/390620-L.jpg?default=false",
-    "hashDistance": 2
-   }
-  },
-  "covers/cbcb3ae45b34e3c9.jpg": {
-   "bookId": "everythingstore",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/cc62f2f468aa31c9.jpg": {
    "bookId": "powerofhabit",
    "from": {
@@ -6917,29 +5797,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:42789/wi:1600",
     "hashDistance": 0
-   }
-  },
-  "covers/cf5bd80c91f8307f.jpg": {
-   "bookId": "geniusmyth",
-   "from": {
-    "width": 400,
-    "effective": 340
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/cf758e2c8d9dbad8.jpg": {
-   "bookId": "tribal",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1838,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/images/8276789416-zpff5.jpg",
-    "hashDistance": 3
    }
   },
   "covers/children-actirtil.jpg": {
@@ -7380,6 +6237,22 @@
     "watermark": true
    },
    "status": "kept"
+  },
+  "covers/children-marypoppins.jpg": {
+   "bookId": "marypoppins",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11486086/wi:1600",
+    "hashDistance": 0
+   }
   },
   "covers/children-merkez.jpg": {
    "bookId": "voyageaucentredelaterre",
@@ -8077,14 +6950,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/d297f13e089799ec.jpg": {
-   "bookId": "whatmoneycantbuy",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/d2e64632bedff9bb.jpg": {
    "bookId": "uptheorganization",
    "from": {
@@ -8117,21 +6982,6 @@
     "hashDistance": 1
    }
   },
-  "covers/d4367c04f8cf8a02.jpg": {
-   "bookId": "range",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1664,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Range.jpg",
-    "hashDistance": 2
-   }
-  },
   "covers/d48297447f146d6f.jpg": {
    "bookId": "cocuklaricinyunanmitolojisi",
    "from": {
@@ -8146,14 +6996,6 @@
     "url": "https://www.hachettechildrens.co.uk/wp-content/uploads/2019/05/hbg-title-orchard-greek-myths-200.jpg?w=1600",
     "hashDistance": 0
    }
-  },
-  "covers/d4b0a6a9c0cc34d3.jpg": {
-   "bookId": "gravenewworld",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/d56a3805b896ada3.jpg": {
    "bookId": "draytonandmackenzie",
@@ -8300,21 +7142,6 @@
     "hashDistance": 2
    }
   },
-  "covers/d919644f31ec2898.jpg": {
-   "bookId": "howtoliewithstatistics",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 256,
-    "effective": 256,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/13115835-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/d9321d00da5311f4.jpg": {
    "bookId": "whymostthingsfail",
    "from": {
@@ -8419,14 +7246,6 @@
   },
   "covers/dce1c496c0b7d488.jpg": {
    "bookId": "cultoftheamateur",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/dd194c69d2877ce5.jpg": {
-   "bookId": "blackswan",
    "from": {
     "width": 400,
     "effective": 400
@@ -8554,52 +7373,6 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/e2347ffca2b77ef2.jpg": {
-   "bookId": "doughnuteconomics",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 649,
-    "effective": 649,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Doughnut_Economics.jpg",
-    "hashDistance": 0
-   }
-  },
-  "covers/e28d6978c0bd94d5.jpg": {
-   "bookId": "whenmarketscollide",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/e2c40cdd85a68e21.jpg": {
-   "bookId": "free",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/e314f66fb1f5ff4f.jpg": {
-   "bookId": "thankyouforbeinglate",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 667,
-    "effective": 667,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Thank_You_For_Being_Late.jpg",
-    "hashDistance": 4
-   }
   },
   "covers/e360eaa598b87bfc.jpg": {
    "bookId": "endofleadership",
@@ -8752,14 +7525,6 @@
     "hashDistance": 0
    }
   },
-  "covers/e6af21ba4f45e38f.jpg": {
-   "bookId": "animalspirits",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/e6cbfe98029c6777.jpg": {
    "bookId": "newbusinessroadtest",
    "from": {
@@ -8789,14 +7554,6 @@
     "url": "https://asset.kitapsepeti.com/budha-803604-41-B.jpg",
     "hashDistance": 0
    }
-  },
-  "covers/e73d726fbf009e2f.jpg": {
-   "bookId": "brotopia",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
   },
   "covers/e74676475d5a9b9d.jpg": {
    "bookId": "ageofunreason",
@@ -8891,21 +7648,6 @@
     "hashDistance": 1
    }
   },
-  "covers/e9e297dd1936cc33.jpg": {
-   "bookId": "newclimatewar",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 669,
-    "effective": 669,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_New_Climate_War.jpg",
-    "hashDistance": 0
-   }
-  },
   "covers/e9e47bee6ac78670.jpg": {
    "bookId": "showmethenumbers",
    "from": {
@@ -8919,21 +7661,6 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://covers.openlibrary.org/b/id/14573131-L.jpg?default=false",
     "hashDistance": 0
-   }
-  },
-  "covers/e9e84d2d48ff9aa0.jpg": {
-   "bookId": "humancompatible",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1102,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Cover_Human_Compatible.jpg",
-    "hashDistance": 1
    }
   },
   "covers/eab2f08e65df9eed.jpg": {
@@ -9036,29 +7763,6 @@
     "effective": 237
    },
    "status": "kept-no-larger-copy"
-  },
-  "covers/ed5071935da56a0d.jpg": {
-   "bookId": "whattheyteachyouatharvardbusinessschool",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
-  "covers/ed6f9701caff9f46.jpg": {
-   "bookId": "netpositive",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 689,
-    "effective": 689,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Net_Positive.jpg",
-    "hashDistance": 2
-   }
   },
   "covers/ed761aed2f76453d.jpg": {
    "bookId": "gettingtoyes",
@@ -9232,14 +7936,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/f35fea6bf6e662e0.jpg": {
-   "bookId": "artofpossibility",
-   "from": {
-    "width": 264,
-    "effective": 264
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/f399f9f53d132e3a.jpg": {
    "bookId": "boom-russellgold",
    "from": {
@@ -9285,21 +7981,6 @@
     "hashDistance": 1
    }
   },
-  "covers/f5d6d2afaa2cb8b1.jpg": {
-   "bookId": "ohtheplacesyoullgo",
-   "from": {
-    "width": 360,
-    "effective": 360
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 491,
-    "effective": 491,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://www.porchlightbooks.com/cdn/shop/files/9780679805274.jpg?v=1729590105",
-    "hashDistance": 0
-   }
-  },
   "covers/f7225af5d379a10b.jpg": {
    "bookId": "bloodandoil",
    "from": {
@@ -9312,21 +7993,6 @@
     "effective": 922,
     "source": "kaynağın büyük kopyası",
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Blood_and_Oil.jpg",
-    "hashDistance": 1
-   }
-  },
-  "covers/f7b44052a94cc629.jpg": {
-   "bookId": "deepsurvival",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 312,
-    "effective": 312,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/247808-L.jpg?default=false",
     "hashDistance": 1
    }
   },
@@ -9469,21 +8135,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/fb469c0dc89a90f3.jpg": {
-   "bookId": "first90days",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 332,
-    "effective": 332,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/863960-L.jpg?default=false",
-    "hashDistance": 1
-   }
-  },
   "covers/fb65580b6910c176.jpg": {
    "bookId": "prophecy",
    "from": {
@@ -9551,21 +8202,6 @@
     "effective": 328,
     "source": "Amazon",
     "url": "https://m.media-amazon.com/images/P/1500619213.01._SCLZZZZZZZ_.jpg"
-   }
-  },
-  "covers/fc8485d45351bbf1.jpg": {
-   "bookId": "littleredbookofselling",
-   "from": {
-    "width": 180,
-    "effective": 180
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 313,
-    "effective": 313,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://covers.openlibrary.org/b/id/931984-L.jpg?default=false",
-    "hashDistance": 0
    }
   },
   "covers/fcc016788132c63f.jpg": {
@@ -9656,21 +8292,6 @@
     "effective": 654,
     "source": "kaynağın büyük kopyası",
     "url": "https://ig.ft.com/static/sites/business-book-of-the-year/covers/Wilful_Blindness.jpg",
-    "hashDistance": 1
-   }
-  },
-  "covers/feaf0cd119a70dcd.jpg": {
-   "bookId": "caseforgoodjobs",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1400,
-    "source": "kaynağın büyük kopyası",
-    "url": "http://ft-ig-images-prod.s3-website-eu-west-1.amazonaws.com/v1/8308343165-4rih4.jpg",
     "hashDistance": 1
    }
   },
@@ -12010,6 +10631,276 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/tr-abundance-peterdiamandisstevenkotler.jpg": {
+   "bookId": "abundance-peterdiamandisstevenkotler",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-ageofsurveillancecapitalism.jpg": {
+   "bookId": "ageofsurveillancecapitalism",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-ageofturbulence.jpg": {
+   "bookId": "ageofturbulence",
+   "from": {
+    "width": 500,
+    "effective": 250,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:190665/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-aguidetothegoodlife.jpg": {
+   "bookId": "aguidetothegoodlife",
+   "from": {
+    "width": 242,
+    "effective": 242
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 487,
+    "effective": 487,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001969189001-1.jpg",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-alibaba.jpg": {
+   "bookId": "alibaba",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:3737761/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-animalspirits.jpg": {
+   "bookId": "animalspirits",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:211678/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-artofchoosing.jpg": {
+   "bookId": "artofchoosing",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-artofpossibility.jpg": {
+   "bookId": "artofpossibility",
+   "from": {
+    "width": 500,
+    "effective": 300,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:86724/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-artofthestart20.jpg": {
+   "bookId": "artofthestart20",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1195727/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-awhackonthesideofthehead.jpg": {
+   "bookId": "awhackonthesideofthehead",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-aworldwithoutwork.jpg": {
+   "bookId": "aworldwithoutwork",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11375688/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-badblood.jpg": {
+   "bookId": "badblood",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11226517/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-balancedscorecard.jpg": {
+   "bookId": "balancedscorecard",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-bigdata.jpg": {
+   "bookId": "bigdata",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:87442/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-bignine.jpg": {
+   "bookId": "bignine",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11455177/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-bigshort.jpg": {
+   "bookId": "bigshort",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-blackswan.jpg": {
+   "bookId": "blackswan",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:8488/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-bloodinthemachine.jpg": {
+   "bookId": "bloodinthemachine",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11922374/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-bonjourlaziness.jpg": {
+   "bookId": "bonjourlaziness",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-brotopia.jpg": {
+   "bookId": "brotopia",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11129202/wi:1600",
+    "hashDistance": 2
+   }
+  },
   "covers/tr-businessmodelgeneration.jpg": {
    "bookId": "businessmodelgeneration",
    "from": {
@@ -12025,6 +10916,217 @@
     "hashDistance": 1
    }
   },
+  "covers/tr-capitalinthetwentyfirstcentury.jpg": {
+   "bookId": "capitalinthetwentyfirstcentury",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-caseforgoodjobs.jpg": {
+   "bookId": "caseforgoodjobs",
+   "from": {
+    "width": 242,
+    "effective": 242
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 484,
+    "effective": 484,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0002151245001-1.jpg",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-comingwave.jpg": {
+   "bookId": "comingwave",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11900835/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-controlyourdestinyorsomeoneelsewill.jpg": {
+   "bookId": "controlyourdestinyorsomeoneelsewill",
+   "from": {
+    "width": 500,
+    "effective": 250,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:267911/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-corporationinthetwentyfirstcentury.jpg": {
+   "bookId": "corporationinthetwentyfirstcentury",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-crashed.jpg": {
+   "bookId": "crashed",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11396536/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-creativityinc.jpg": {
+   "bookId": "creativityinc",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1141639/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-deathsofdespair.jpg": {
+   "bookId": "deathsofdespair",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11850951/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-deepsurvival.jpg": {
+   "bookId": "deepsurvival",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12332363/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-disciplinedentrepreneurship.jpg": {
+   "bookId": "disciplinedentrepreneurship",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-doughnuteconomics.jpg": {
+   "bookId": "doughnuteconomics",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:9658170/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-elonmusk-ashleevance.jpg": {
+   "bookId": "elonmusk-ashleevance",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11250860/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-elonmusk-walterisaacson.jpg": {
+   "bookId": "elonmusk-walterisaacson",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11988133/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-empireofai.jpg": {
+   "bookId": "empireofai",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-empireofpain.jpg": {
+   "bookId": "empireofpain",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11977465/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/tr-enchiridion.jpg": {
    "bookId": "enchiridion",
    "from": {
@@ -12032,6 +11134,548 @@
     "effective": 1105
    },
    "status": "kept"
+  },
+  "covers/tr-endofcompetitiveadvantage.jpg": {
+   "bookId": "endofcompetitiveadvantage",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-enshittification.jpg": {
+   "bookId": "enshittification",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-everythingstore.jpg": {
+   "bookId": "everythingstore",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:2957155/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-factfulness.jpg": {
+   "bookId": "factfulness",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:9899445/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-first90days.jpg": {
+   "bookId": "first90days",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-flashboys.jpg": {
+   "bookId": "flashboys",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:2405890/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-flow.jpg": {
+   "bookId": "flow",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11608199/wi:1600",
+    "hashDistance": 5
+   }
+  },
+  "covers/tr-fragilebydesign.jpg": {
+   "bookId": "fragilebydesign",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:5730879/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-freakonomics.jpg": {
+   "bookId": "freakonomics",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-free.jpg": {
+   "bookId": "free",
+   "from": {
+    "width": 500,
+    "effective": 300,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:139492/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-futureofmanagement.jpg": {
+   "bookId": "futureofmanagement",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-geniusmyth.jpg": {
+   "bookId": "geniusmyth",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12178887/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-giftsofimperfection.jpg": {
+   "bookId": "giftsofimperfection",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:119491/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-giveandtake.jpg": {
+   "bookId": "giveandtake",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:9541471/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-grandpursuit.jpg": {
+   "bookId": "grandpursuit",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-gravenewworld.jpg": {
+   "bookId": "gravenewworld",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:8180423/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-greatleveler.jpg": {
+   "bookId": "greatleveler",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11827334/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-hallofmirrors.jpg": {
+   "bookId": "hallofmirrors",
+   "from": {
+    "width": 326,
+    "effective": 326
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-hardthingabouthardthings.jpg": {
+   "bookId": "hardthingabouthardthings",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-hedgehogging.jpg": {
+   "bookId": "hedgehogging",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-herecomeseverybody.jpg": {
+   "bookId": "herecomeseverybody",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:32905/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-hitrefresh.jpg": {
+   "bookId": "hitrefresh",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-houseofhuawei.jpg": {
+   "bookId": "houseofhuawei",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12058355/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-howmusicgotfree.jpg": {
+   "bookId": "howmusicgotfree",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11129350/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-howtobecomearainmaker.jpg": {
+   "bookId": "howtobecomearainmaker",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-howtoliewithstatistics.jpg": {
+   "bookId": "howtoliewithstatistics",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-humancompatible.jpg": {
+   "bookId": "humancompatible",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11439701/wi:1600",
+    "hashDistance": 6
+   }
+  },
+  "covers/tr-innovationandentrepreneurship.jpg": {
+   "bookId": "innovationandentrepreneurship",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:2876435/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-innovators.jpg": {
+   "bookId": "innovators",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:3164442/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-invisiblewomen.jpg": {
+   "bookId": "invisiblewomen",
+   "from": {
+    "width": 259,
+    "effective": 259
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 518,
+    "effective": 518,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001912120001-1.jpg",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-iwillteachyoutoberich.jpg": {
+   "bookId": "iwillteachyoutoberich",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11923727/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-leadershipbs.jpg": {
+   "bookId": "leadershipbs",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11588091/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-leadershipchallenge.jpg": {
+   "bookId": "leadershipchallenge",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:5679978/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-leanin.jpg": {
+   "bookId": "leanin",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:168728/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-littleredbookofselling.jpg": {
+   "bookId": "littleredbookofselling",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-longtail.jpg": {
+   "bookId": "longtail",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:71125/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-loonshots.jpg": {
+   "bookId": "loonshots",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-losingmyvirginity.jpg": {
+   "bookId": "losingmyvirginity",
+   "from": {
+    "width": 500,
+    "effective": 300,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:270857/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-makers.jpg": {
+   "bookId": "makers",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-misbehaving.jpg": {
+   "bookId": "misbehaving",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 960,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:10074343/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-myselfandothermoreimportantmatters.jpg": {
+   "bookId": "myselfandothermoreimportantmatters",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/tr-nakedeconomics.jpg": {
    "bookId": "nakedeconomics",
@@ -12041,6 +11685,80 @@
     "watermark": true
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/tr-netpositive.jpg": {
+   "bookId": "netpositive",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-newclimatewar.jpg": {
+   "bookId": "newclimatewar",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11641230/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-nofilter.jpg": {
+   "bookId": "nofilter",
+   "from": {
+    "width": 500,
+    "effective": 250,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-norulesrules.jpg": {
+   "bookId": "norulesrules",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11799428/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-nwecametotheend.jpg": {
+   "bookId": "nwecametotheend",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-ohtheplacesyoullgo.jpg": {
+   "bookId": "ohtheplacesyoullgo",
+   "from": {
+    "width": 284,
+    "effective": 284
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 568,
+    "effective": 568,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001819566001-1.jpg",
+    "hashDistance": 0
+   }
   },
   "covers/tr-oncompetition.jpg": {
    "bookId": "oncompetition",
@@ -12058,6 +11776,62 @@
     "hashDistance": 2
    }
   },
+  "covers/tr-phishingforphools.jpg": {
+   "bookId": "phishingforphools",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:3157041/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-playingtowin.jpg": {
+   "bookId": "playingtowin",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11406768/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-positioning.jpg": {
+   "bookId": "positioning",
+   "from": {
+    "width": 295,
+    "effective": 295
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-powerandprogress.jpg": {
+   "bookId": "powerandprogress",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11796664/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/tr-profitfirst.jpg": {
    "bookId": "profitfirst",
    "from": {
@@ -12066,6 +11840,326 @@
     "watermark": true
    },
    "status": "kept"
+  },
+  "covers/tr-purplecow.jpg": {
+   "bookId": "purplecow",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11329998/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-range.jpg": {
+   "bookId": "range",
+   "from": {
+    "width": 257,
+    "effective": 257
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 399,
+    "effective": 399,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001891324001-1.jpg",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-rationaloptimist.jpg": {
+   "bookId": "rationaloptimist",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:5300807/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-reimaginingcapitalism.jpg": {
+   "bookId": "reimaginingcapitalism",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11611682/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-richistan.jpg": {
+   "bookId": "richistan",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:26325/wi:1600",
+    "hashDistance": 5
+   }
+  },
+  "covers/tr-rightkindofwrong.jpg": {
+   "bookId": "rightkindofwrong",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12320289/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-riseoftherobots.jpg": {
+   "bookId": "riseoftherobots",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:5917310/wi:1600",
+    "hashDistance": 6
+   }
+  },
+  "covers/tr-robinsoncrusoecocukuyarlamasi.jpg": {
+   "bookId": "robinsoncrusoecocukuyarlamasi",
+   "from": {
+    "width": 264,
+    "effective": 264
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 350,
+    "effective": 350,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001699806001-1.jpg",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-samsungrising.jpg": {
+   "bookId": "samsungrising",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1120,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11612596/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-scarcity.jpg": {
+   "bookId": "scarcity",
+   "from": {
+    "width": 500,
+    "effective": 300,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:10499582/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-search.jpg": {
+   "bookId": "search",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:290767/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/tr-secondmachineage.jpg": {
+   "bookId": "secondmachineage",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1107253/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-sixsigmaway.jpg": {
+   "bookId": "sixsigmaway",
+   "from": {
+    "width": 259,
+    "effective": 259
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-smallgiants.jpg": {
+   "bookId": "smallgiants",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:4491/wi:1600",
+    "hashDistance": 4
+   }
+  },
+  "covers/tr-smartestguysintheroom.jpg": {
+   "bookId": "smartestguysintheroom",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-storyfactor.jpg": {
+   "bookId": "storyfactor",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:71308/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-strategymaps.jpg": {
+   "bookId": "strategymaps",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-supercorp.jpg": {
+   "bookId": "supercorp",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:177413/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-supremacy.jpg": {
+   "bookId": "supremacy",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-swimwiththesharkswithoutbeingeatenalive.jpg": {
+   "bookId": "swimwiththesharkswithoutbeingeatenalive",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11836952/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-thankyouforbeinglate.jpg": {
+   "bookId": "thankyouforbeinglate",
+   "from": {
+    "width": 303,
+    "effective": 303
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 607,
+    "effective": 607,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0001744059001-1.jpg",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-thinkertoys.jpg": {
+   "bookId": "thinkertoys",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1176994/wi:1600",
+    "hashDistance": 2
+   }
   },
   "covers/tr-thinkinginbets.jpg": {
    "bookId": "thinkinginbets",
@@ -12076,6 +12170,38 @@
    },
    "status": "kept"
   },
+  "covers/tr-tribal.jpg": {
+   "bookId": "tribal",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1360,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12259692/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-valueofeverything.jpg": {
+   "bookId": "valueofeverything",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11265935/wi:1600",
+    "hashDistance": 2
+   }
+  },
   "covers/tr-valuepropositiondesign.jpg": {
    "bookId": "valuepropositiondesign",
    "from": {
@@ -12083,6 +12209,171 @@
     "effective": 400
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/tr-walmarteffect.jpg": {
+   "bookId": "walmarteffect",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-whatmoneycantbuy.jpg": {
+   "bookId": "whatmoneycantbuy",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:1133243/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-whattheceowantsyoutoknow.jpg": {
+   "bookId": "whattheceowantsyoutoknow",
+   "from": {
+    "width": 500,
+    "effective": 425,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-whattheyteachyouatharvardbusinessschool.jpg": {
+   "bookId": "whattheyteachyouatharvardbusinessschool",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-whatworks-hamishmcrae.jpg": {
+   "bookId": "whatworks-hamishmcrae",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-whenmarketscollide.jpg": {
+   "bookId": "whenmarketscollide",
+   "from": {
+    "width": 262,
+    "effective": 223
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-whosayselephantscantdance.jpg": {
+   "bookId": "whosayselephantscantdance",
+   "from": {
+    "width": 500,
+    "effective": 210,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:97691/wi:1600",
+    "hashDistance": 5
+   }
+  },
+  "covers/tr-whywebuy.jpg": {
+   "bookId": "whywebuy",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/tr-wikinomics.jpg": {
+   "bookId": "wikinomics",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:4018/wi:1600",
+    "hashDistance": 1
+   }
+  },
+  "covers/tr-wisdomofcrowds.jpg": {
+   "bookId": "wisdomofcrowds",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:32101/wi:1600",
+    "hashDistance": 5
+   }
+  },
+  "covers/tr-worldforsale.jpg": {
+   "bookId": "worldforsale",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12249597/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/tr-worldisflat.jpg": {
+   "bookId": "worldisflat",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:141554/wi:1600",
+    "hashDistance": 3
+   }
+  },
+  "covers/tr-zag.jpg": {
+   "bookId": "zag",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:6087/wi:1600",
+    "hashDistance": 0
+   }
   }
  }
 }
