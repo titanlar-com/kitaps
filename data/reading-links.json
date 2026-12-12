@@ -12797,6 +12797,207 @@
     ],
     "verdict": "rewritten"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "rimbaud",
+   "then": "wickedmessengerbobdylanandthe1960s",
+   "why": "Bob Dylan, Rimbaud'nun şiirinden etkilendiğini söyledi. Robb'un kitabı bu şairin hayatını anlatır.",
+   "next": "Rimbaud'nun şiiri Bob Dylan'ı da etkiledi. Marqusee, Dylan'ın 1960'lardaki şarkılarını ve siyasetini inceler.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arthur_Rimbaud",
+     "https://openlibrary.org/works/OL2153948W/Rimbaud",
+     "https://journal.equinoxpub.com/PMH/article/view/13365",
+     "https://sevenstories.com/books/3858-wicked-messenger"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Arthur_Rimbaud",
+     "https://www.penguinrandomhouse.com/books/213893/wicked-messenger-by-mike-marqusee/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "sapiensabriefhistoryofhumankind",
+   "then": "hammurabi",
+   "why": "Sapiens, Hammurabi Yasası'nı insanları bir arada tutan hayali düzene örnek gösterir. Van De Mieroop bu yasayı koyan kralın hayatını anlatır.",
+   "next": "Harari, Hammurabi Yasası'yla büyük toplulukların ortak kurallarla işlediğini gösterir. Van De Mieroop'un kitabı bu kralın yasasını ve devletini ayrıntılı anlatır.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.litcharts.com/lit/sapiens/characters/hammurabi",
+     "https://openlibrary.org/works/OL1995216W/King_Hammurabi_of_Babylon"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://marxandfriends.substack.com/p/an-ideal-of-social-order"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "adatwistbiliminsani",
+   "then": "mariecuriebirbilimkadinininolaganustuyasamoykusu",
+   "why": "Ada Twist'in meraklı kahramanı fizikçi Marie Curie'den esinlenmiştir. Ève Curie, annesinin gerçek hayatını anlatır.",
+   "next": "Ada Twist'in kahramanına Marie Curie esin kaynağı olmuştur. Curie'nin kızı Ève, bu bilim insanının hayatını yazdı.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.abramsbooks.com/product/ada-twist-scientist_9781419721373/",
+     "https://en.wikipedia.org/wiki/%C3%88ve_Curie"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.girlmuseum.org/ada-twist-scientist/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "charlotteunsevgiagi",
+   "then": "taleofdespereaux",
+   "why": "Kate DiCamillo, Charlotte'un Sevgi Ağı'nın 60. yıl baskısına önsöz yazdı. DiCamillo önsözde White'ın dünyaya duyduğu sevgiyi över.",
+   "next": "Kate DiCamillo bu kitabın 60. yıl baskısına önsöz yazdı. DiCamillo'nun Despero'nun Öyküsü'nde küçük bir fare, bir prensesi kurtarmaya gider.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.thechildrensbookreview.com/charlottes-web-60th-anniversary/",
+     "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+     "https://en.wikipedia.org/wiki/The_Tale_of_Despereaux"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://booksofwonder.com/products/9780061124952"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "مقدمةابنخلدونmukaddime",
+   "then": "afrikalileo",
+   "why": "Leo, Afrika kitabında İbn Haldun'un yazılarından etkilendi. Mukaddime, devletlerin nasıl yükselip çöktüğünü anlatır.",
+   "next": "İbn Haldun, Afrikalı Leo'nun Afrika kitabını etkiledi. Davis, Leo'nun hayatını ve bu kitabı anlatır.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.timeshighereducation.com/books/bridge-over-the-faithful-sea/207989.article",
+     "https://en.wikipedia.org/wiki/Muqaddimah"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.lrb.co.uk/the-paper/v29/n03/robert-irwin/leo-s-silences"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "byzantiumthesurprisinglifeofamedievalempire",
+   "then": "theodora",
+   "why": "Herrin'in kitabında Ravenna mozaikleri üzerine bir bölüm var. Theodora'nın yaşarken yapılan tek resmi bu mozaiklerdedir.",
+   "next": "Herrin, Bizans'ı Ayasofya ve Ravenna mozaikleri gibi konularla anlatır. Potter, bu mozaiklerde görünen Theodora'nın hayatını anlatır.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Judith_Herrin",
+     "https://openlibrary.org/works/OL20012960W/Theodora"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://muse.jhu.edu/book/61918",
+     "https://www.lrb.co.uk/the-paper/v39/n09/josephine-quinn/goose-girl"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "personalhistory",
+    "snowball"
+   ],
+   "reason": "Schroeder, Buffett'ın Katharine Graham'la uzun dostluğunu anlatır. Graham ise anılarında Buffett'ı güvendiği mali danışman olarak gösterir.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.shortform.com/pdf/the-snowball-pdf-alice-schroeder",
+     "https://en.wikipedia.org/wiki/Personal_History"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.publishersweekly.com/9780394585857"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "theodora",
+    "sarahbernhardt"
+   ],
+   "reason": "Sarah Bernhardt 1884'te Sardou'nun oyununda İmparatoriçe Theodora'yı oynadı. Potter, oyunculuktan imparatoriçeliğe yükselen gerçek Theodora'nın hayatını anlatır.",
+   "batch": "bag-14",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sarah_Bernhardt",
+     "https://openlibrary.org/works/OL4126910W/Divine_Sarah_%2812%29",
+     "https://openlibrary.org/works/OL20012960W/Theodora"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-14",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Sarah_Bernhardt",
+     "https://www.lrb.co.uk/the-paper/v39/n09/josephine-quinn/goose-girl"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }

@@ -3117,7 +3117,13 @@
             "reason": "Değer yatırımı, güvenlik marjı ve piyasa davranışı için temel çerçeveyi verir."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "personalhistory",
+            "reason": "Schroeder, Buffett'ın Katharine Graham'la uzun dostluğunu anlatır. Graham ise anılarında Buffett'ı güvendiği mali danışman olarak gösterir."
+          }
+        ]
       },
       "outsiderseightunconventionalceosandtheirradicallyrationalblueprintforsuccess": {
         "before": [
@@ -4079,7 +4085,12 @@
       },
       "sapiensabriefhistoryofhumankind": {
         "before": [],
-        "after": [],
+        "after": [
+          {
+            "id": "hammurabi",
+            "reason": "Harari, Hammurabi Yasası'yla büyük toplulukların ortak kurallarla işlediğini gösterir. Van De Mieroop'un kitabı bu kralın yasasını ve devletini ayrıntılı anlatır."
+          }
+        ],
         "companions": [
           {
             "id": "durdurulamayaninsanlikdunyaninhakimiyetininasilelegecirdik",
@@ -4277,6 +4288,10 @@
           {
             "id": "konstantinospaleologos",
             "reason": "Bu temel okumadaki çerçeveyi katalogdaki bu eser üzerinde uygulayarak derinleştirebilirsin."
+          },
+          {
+            "id": "theodora",
+            "reason": "Herrin, Bizans'ı Ayasofya ve Ravenna mozaikleri gibi konularla anlatır. Potter, bu mozaiklerde görünen Theodora'nın hayatını anlatır."
           }
         ]
       },
@@ -10030,7 +10045,12 @@
       },
       "مقدمةابنخلدونmukaddime": {
         "before": [],
-        "after": [],
+        "after": [
+          {
+            "id": "afrikalileo",
+            "reason": "İbn Haldun, Afrikalı Leo'nun Afrika kitabını etkiledi. Davis, Leo'nun hayatını ve bu kitabı anlatır."
+          }
+        ],
         "companions": [
           {
             "id": "whatishistory",
@@ -14318,6 +14338,10 @@
           {
             "id": "cyranodebergerac",
             "reason": "Sarah Bernhardt, 1900'de New York'ta Cyrano de Bergerac oyununda Roxane rolünü oynadı."
+          },
+          {
+            "id": "theodora",
+            "reason": "Sarah Bernhardt 1884'te Sardou'nun oyununda İmparatoriçe Theodora'yı oynadı. Potter, oyunculuktan imparatoriçeliğe yükselen gerçek Theodora'nın hayatını anlatır."
           }
         ]
       },
@@ -14549,6 +14573,103 @@
           {
             "id": "alibaba",
             "reason": "Influence Empire, Tencent'in en büyük rakibi Alibaba ile kavgasını da anlatır. Alibaba, Jack Ma'nın kurduğu bu rakip şirketin hikâyesidir."
+          }
+        ]
+      },
+      "wickedmessengerbobdylanandthe1960s": {
+        "before": [
+          {
+            "id": "rimbaud",
+            "reason": "Bob Dylan, Rimbaud'nun şiirinden etkilendiğini söyledi. Robb'un kitabı bu şairin hayatını anlatır."
+          }
+        ],
+        "after": []
+      },
+      "rimbaud": {
+        "before": [],
+        "after": [
+          {
+            "id": "wickedmessengerbobdylanandthe1960s",
+            "reason": "Rimbaud'nun şiiri Bob Dylan'ı da etkiledi. Marqusee, Dylan'ın 1960'lardaki şarkılarını ve siyasetini inceler."
+          }
+        ]
+      },
+      "hammurabi": {
+        "before": [
+          {
+            "id": "sapiensabriefhistoryofhumankind",
+            "reason": "Sapiens, Hammurabi Yasası'nı insanları bir arada tutan hayali düzene örnek gösterir. Van De Mieroop bu yasayı koyan kralın hayatını anlatır."
+          }
+        ],
+        "after": []
+      },
+      "mariecuriebirbilimkadinininolaganustuyasamoykusu": {
+        "before": [
+          {
+            "id": "adatwistbiliminsani",
+            "reason": "Ada Twist'in meraklı kahramanı fizikçi Marie Curie'den esinlenmiştir. Ève Curie, annesinin gerçek hayatını anlatır."
+          }
+        ],
+        "after": []
+      },
+      "adatwistbiliminsani": {
+        "before": [],
+        "after": [
+          {
+            "id": "mariecuriebirbilimkadinininolaganustuyasamoykusu",
+            "reason": "Ada Twist'in kahramanına Marie Curie esin kaynağı olmuştur. Curie'nin kızı Ève, bu bilim insanının hayatını yazdı."
+          }
+        ]
+      },
+      "taleofdespereaux": {
+        "before": [
+          {
+            "id": "charlotteunsevgiagi",
+            "reason": "Kate DiCamillo, Charlotte'un Sevgi Ağı'nın 60. yıl baskısına önsöz yazdı. DiCamillo önsözde White'ın dünyaya duyduğu sevgiyi över."
+          }
+        ],
+        "after": []
+      },
+      "charlotteunsevgiagi": {
+        "before": [],
+        "after": [
+          {
+            "id": "taleofdespereaux",
+            "reason": "Kate DiCamillo bu kitabın 60. yıl baskısına önsöz yazdı. DiCamillo'nun Despero'nun Öyküsü'nde küçük bir fare, bir prensesi kurtarmaya gider."
+          }
+        ]
+      },
+      "afrikalileo": {
+        "before": [
+          {
+            "id": "مقدمةابنخلدونmukaddime",
+            "reason": "Leo, Afrika kitabında İbn Haldun'un yazılarından etkilendi. Mukaddime, devletlerin nasıl yükselip çöktüğünü anlatır."
+          }
+        ],
+        "after": []
+      },
+      "theodora": {
+        "before": [
+          {
+            "id": "byzantiumthesurprisinglifeofamedievalempire",
+            "reason": "Herrin'in kitabında Ravenna mozaikleri üzerine bir bölüm var. Theodora'nın yaşarken yapılan tek resmi bu mozaiklerdedir."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "sarahbernhardt",
+            "reason": "Sarah Bernhardt 1884'te Sardou'nun oyununda İmparatoriçe Theodora'yı oynadı. Potter, oyunculuktan imparatoriçeliğe yükselen gerçek Theodora'nın hayatını anlatır."
+          }
+        ]
+      },
+      "personalhistory": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "snowball",
+            "reason": "Schroeder, Buffett'ın Katharine Graham'la uzun dostluğunu anlatır. Graham ise anılarında Buffett'ı güvendiği mali danışman olarak gösterir."
           }
         ]
       }
