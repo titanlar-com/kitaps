@@ -11572,6 +11572,539 @@
     ],
     "verdict": "rewritten"
    }
+  },
+  {
+   "type": "sequence",
+   "first": "fantasticmrfox",
+   "then": "charlienincikolatafabrikasi",
+   "why": "Yaman Tilki, Roald Dahl'ın 96 sayfalık kısa bir kitabıdır. Charlie'nin Çikolata Fabrikası aynı yazarın daha uzun bir romanıdır.",
+   "next": "Charlie'de yoksul ama sabırlı Charlie, Wonka'nın fabrikasını gezer. Açgözlü çocuklar elenir, fabrika Charlie'ye kalır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fantastic_Mr_Fox",
+     "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/6693.Fantastic_Mr_Fox",
+     "https://www.goodreads.com/book/show/6310.Charlie_and_the_Chocolate_Factory",
+     "https://www.roalddahl.com/stories/fantastic-mr-fox"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "charlienincikolatafabrikasi",
+   "then": "matilda",
+   "why": "Charlie'nin Çikolata Fabrikası, Roald Dahl'ın 1964'te çıkan romanıdır. Matilda aynı yazarın 1988'de çıkan, daha uzun romanıdır.",
+   "next": "Matilda'da kitap okumayı çok seven zeki bir kız vardır. Matilda, kötü davranan büyüklere karşı durur.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory",
+     "https://en.wikipedia.org/wiki/Matilda_(novel)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodreads.com/book/show/6310.Charlie_and_the_Chocolate_Factory",
+     "https://www.goodreads.com/book/show/39988.Matilda"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "matilda",
+   "then": "animalfarm",
+   "why": "Matilda, kütüphanede okuduğu kitaplar arasında Hayvan Çiftliği'ni de okur. Bu kitabı Matilda'dan sonra okumak doğal bir adımdır.",
+   "next": "Hayvan Çiftliği, Matilda'nın okuduğu büyük kitaplardan biridir. Çiftlikte sahibine başkaldıran hayvanlar, Rus Devrimi'ni anlatır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Matilda_(novel)",
+     "https://en.wikipedia.org/wiki/Animal_Farm"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguin.co.uk/articles/childrens-article/matilda-by-roald-dahl-extract"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "robinsoncrusoecocukuyarlamasi",
+   "then": "robinsoncrusoe",
+   "why": "Çocuk uyarlaması, Defoe'nun romanını kısaltarak anlatır. Olayları bilen çocuk tam metni daha kolay okur.",
+   "next": "Tam metin, Robinson'un ıssız bir adada geçirdiği 28 yılı anlatır. Kısa baskıdaki olaylar burada bütün ayrıntısıyla vardır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Robinson_Crusoe"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/ebooks/521"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "defineadasicocukuyarlamasi",
+   "then": "treasureisland",
+   "why": "Çocuk uyarlaması, Stevenson'un romanını kısaltarak anlatır. Olayları bilen çocuk tam metne daha kolay geçer.",
+   "next": "Tam metin, Jim Hawkins'in define için çıktığı yolculuğu anlatır. Gemide Long John Silver ve korsanlar vardır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Treasure_Island"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/ebooks/120"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "robinsoncrusoecocukuyarlamasi",
+   "then": "defineadasicocukuyarlamasi",
+   "why": "Stevenson, Define Adası'nı yazarken Defoe'dan yararlandığını söyler. Romandaki papağanın Robinson Crusoe'dan geldiğini yazar.",
+   "next": "Define Adası'nda genç Jim, korsanların gömdüğü altını aramak için adaya gider. Gemideki korsanlar defineyi ele geçirmek ister.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Treasure_Island",
+     "https://en.wikipedia.org/wiki/Robinson_Crusoe"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/cache/epub/492/pg492-images.html",
+     "https://www.gutenberg.org/ebooks/120"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "momo",
+   "then": "dieunendlichegeschichte",
+   "why": "İki kitap da Michael Ende'nindir. Ende Momo'yu 1973'te, Bitmeyecek Öykü'yü 1979'da yayımladı.",
+   "next": "Bitmeyecek Öykü'de Bastian okuduğu kitabın içine girer. Fantazya ülkesini kendi hayal gücüyle kurtarır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Momo_(novel)",
+     "https://en.wikipedia.org/wiki/The_Neverending_Story"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://de.wikipedia.org/wiki/Michael_Ende",
+     "https://de.wikipedia.org/wiki/Die_unendliche_Geschichte"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "wonder",
+    "outofmymind"
+   ],
+   "reason": "Mucize'de yüzü farklı olan Auggie ilk kez okula başlar. İçimdeki Müzik'te konuşamayan zeki Melody, sınıfında kendini anlatmaya çalışır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wonder_(Palacio_novel)",
+     "https://en.wikipedia.org/wiki/Out_of_My_Mind_(Draper_novel)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.simonandschuster.ca/books/Out-of-My-Mind/Sharon-M-Draper/The-Out-of-My-Mind-Series/9781665979634",
+     "https://stonesoup.com/?p=15744",
+     "https://www.readbrightly.com/books-about-disabilities-and-differences/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "fadis",
+    "yurdumuozledim"
+   ],
+   "reason": "İki roman da Gülten Dayıoğlu'nundur. Yurdumu Özledim'de Atıl, işçi olarak Almanya'ya giden ailesiyle yaşar.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://kayiprihtim.com/haberler/edebiyat/fadis-gulten-dayioglu-50-yil-100-baski-ozel/",
+     "https://1000kitap.com/kitap/yurdumu-ozledim--21210",
+     "https://www.kitapyurdu.com/kitap/yurdumu-ozledim/3464.html",
+     "https://tr.wikipedia.org/wiki/G%C3%BClten_Day%C4%B1o%C4%9Flu"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.dr.com.tr/yazar/gulten-dayioglu/s=173403",
+     "https://acikbilim.yok.gov.tr/handle/20.500.12812/344635"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "sequence",
+   "first": "fadis",
+   "then": "monungizemi",
+   "why": "Fadiş, Gülten Dayıoğlu'nun çocuklar için yazdığı bir romandır. Mo'nun Gizemi ise aynı yazarın gençlere yönelik bilimkurgu dizisidir.",
+   "next": "Mo'nun Gizemi, gençler için yazılmış bir dizinin ilk kitabıdır. Yazar, romanı genetik alanındaki buluşlardan etkilenerek yazdığını söyler.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Fadi%C5%9F",
+     "https://www.iscihaber.net/gundem/gulten-dayioglu-kimdir-ve-eserleri-nelerdir/284411"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.dr.com.tr/yazar/gulten-dayioglu/s=173403",
+     "https://www.timeout.com/istanbul/tr/sanat/guelten-dayioglu-roeportaji"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "pufpufpufcufcufcufvecino",
+    "vanilyakokulumektuplar"
+   ],
+   "reason": "İki roman da Sevim Ak'ındır. Vanilya Kokulu Mektuplar'da Kıymık, gizemli mektupları kimin gönderdiğini araştırır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://tr.wikipedia.org/wiki/Puf_Pufpuf,_Cuf_Cufcuf_ve_Cino",
+     "https://tr.wikipedia.org/wiki/Sevim_Ak"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.nadirkitap.com/puf-pufpuf-cuf-cufcuf-ve-cino-sevim-ak-kitap45039242.html",
+     "https://www.nadirkitap.com/vanilya-kokulu-mektuplar-sevim-ak-kitap48368737.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "guesshowmuchiloveyou",
+    "goodnightmoon"
+   ],
+   "reason": "İki resimli kitap da uykudan önce okunan tavşan öyküleridir. İyi Geceler Ay'da tavşan odasına iyi geceler der, Bil Bakalım'da iki tavşan sevgisini ölçer.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Guess_How_Much_I_Love_You",
+     "https://en.wikipedia.org/wiki/Goodnight_Moon"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.booktrust.org.uk/book-recommendations/what-to-read-next/guess-how-much-i-love-you/",
+     "https://www.thebump.com/a/best-bedtime-books"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "storyofdoctordolittle",
+    "mejane"
+   ],
+   "reason": "Jane Goodall, çocukken okuduğu Doktor Dolittle'ın ona Afrika düşü verdiğini anlatır. Ben… Jane, küçük Jane'in hayvanlarla yaşama düşünü resimlerle anlatır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Story_of_Doctor_Dolittle",
+     "https://www.hachettebookgroup.com/titles/patrick-mcdonnell/me-jane/9780316045469/"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.goodmorningamerica.com/news/story/jane-goodall-book-hope-animals-world-8482621",
+     "https://www.news.janegoodall.org/2016/07/08/married-wrong-jane/"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "frederick",
+    "pezzettino"
+   ],
+   "reason": "İki resimli kitap da Leo Lionni'nindir. Frederick kış için renk ve sözcük toplar, Pezzettino ise kimin parçası olduğunu arar.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leo_Lionni",
+     "https://en.wikipedia.org/wiki/Frederick_(book)",
+     "https://www.kitapyurdu.com/kitap/pezzettino/282477.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.penguinrandomhouse.com/books/101916/frederick-by-leo-lionni/9780307974501/",
+     "https://www.goodreads.com/book/show/375901"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "veryhungrycaterpillar",
+    "frederick"
+   ],
+   "reason": "Eric Carle, Leo Lionni'yi ustası ve ömür boyu dostu sayar. Aç Tırtıl'da tırtıl kelebeğe dönüşür, Frederick'te fare kış için renk toplar.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leo_Lionni",
+     "https://en.wikipedia.org/wiki/The_Very_Hungry_Caterpillar",
+     "https://en.wikipedia.org/wiki/Frederick_(book)"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://carlemuseum.org/explore-art/collections/featured-artists/leo-lionni"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "storyofthethreelittlepigsenglishfolktale",
+    "grimmmasallari"
+   ],
+   "reason": "Joseph Jacobs, Üç Küçük Domuzcuk'u Grimm'deki “Kurt ile Yedi Küçük Keçi” masalına benzetir. Bu masal, Grimm Kardeşlerin tam derlemesinde 5. masaldır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://island-storynotes.montystoryteller.org/three-little-pigs.html",
+     "https://en.wikipedia.org/wiki/The_Three_Little_Pigs"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/cache/epub/7439/pg7439-images.html"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "gruffalo",
+    "weregoingonabearhunt"
+   ],
+   "reason": "Yayazula'da küçük fare, karanlık ormanda yürürken tehlikeli hayvanlarla karşılaşır. Ayı Avına Gidiyoruz'da aile çimen, nehir ve ormandan geçip mağarada ayıyla karşılaşır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Gruffalo",
+     "https://en.wikipedia.org/wiki/We%27re_Going_on_a_Bear_Hunt"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.booktrust.org.uk/book-recommendations/what-to-read-next/the-gruffalo/"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "harrypottervefelsefetasi",
+    "lionthewitchandthewardrobe"
+   ],
+   "reason": "J. K. Rowling, çocukken Narnia kitaplarını sevdiğini söyler. Harry'nin duvardan geçip 9¾ Peronu'na ulaşmasını yazarken Narnia'nın dolabını düşündüğünü anlatır.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Harry_Potter_influences_and_analogues"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://web.archive.org/web/20191218190511/http://www.accio-quote.org/articles/2001/1001-sydney-renton.htm"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "tuckeverlasting",
+    "peterandwendy"
+   ],
+   "reason": "Ölümsüz Aile'de Tuck ailesi bir pınardan içtiği için hiç yaşlanmaz. Peter Pan da hiç büyümeyen bir çocuktur, Wendy ise büyür.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tuck_Everlasting_(novel)",
+     "https://en.wikipedia.org/wiki/Peter_and_Wendy"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.dawsonenglishjournal.ca/article/framing-magic-through-paradox-in-peter-pan-and-tuck-everlasting-by-eden-daniels/",
+     "https://www.csmonitor.com/2002/1011/p14s03-almo.html"
+    ],
+    "verdict": "accepted"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "adventuresofsherlockholmes",
+    "emilunddiedetektive"
+   ],
+   "reason": "Emil'in öyküsünde Pony, çocuklara “Sherlock Holmes'unuz kim?” diye sorar. Holmes kitabı, bu ünlü dedektifin kısa öykülerini toplar.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Emil_and_the_Detectives",
+     "https://en.wikipedia.org/wiki/The_Adventures_of_Sherlock_Holmes"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://www.gutenberg.org/cache/epub/79102/pg79102-images.html",
+     "https://www.freitag.de/autoren/der-freitag/ein-erzaehler-fuer-alle-glueckwuensche-von-a-bis-z"
+    ],
+    "verdict": "rewritten"
+   }
+  },
+  {
+   "type": "companion",
+   "books": [
+    "georgeveevreneacilangizlianahtarseri",
+    "planetarium"
+   ],
+   "reason": "George ve Evren'e Açılan Gizli Anahtar, yıldızları, gezegenleri ve kara delikleri bir romanla anlatır. Planetarium aynı konuları resimli bir uzay müzesi gibi gezdirir.",
+   "batch": "bag-13",
+   "stage1": {
+    "reviewer": "claude-stage1-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://en.wikipedia.org/wiki/George%27s_Secret_Key_to_the_Universe",
+     "https://www.kitapyurdu.com/kitap/planetarium/638403.html"
+    ]
+   },
+   "stage2": {
+    "reviewer": "claude-stage2-bag-13",
+    "checkedAt": "2026-12-12",
+    "sources": [
+     "https://bookroo.com/books/topics/space-and-astronomy"
+    ],
+    "verdict": "accepted"
+   }
   }
  ]
 }

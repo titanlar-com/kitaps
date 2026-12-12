@@ -5820,7 +5820,12 @@
         ]
       },
       "animalfarm": {
-        "before": [],
+        "before": [
+          {
+            "id": "matilda",
+            "reason": "Matilda, kütüphanede okuduğu kitaplar arasında Hayvan Çiftliği'ni de okur. Bu kitabı Matilda'dan sonra okumak doğal bir adımdır."
+          }
+        ],
         "after": [],
         "companions": [
           {
@@ -8760,6 +8765,10 @@
           {
             "id": "gizliyedilerserisi",
             "reason": "Emil ve Dedektifler'de Berlinli çocuklar birlik olup bir hırsızı izler. Gizli Yediler'de de yedi çocuk gizli bir kulüp kurup gizem çözer."
+          },
+          {
+            "id": "adventuresofsherlockholmes",
+            "reason": "Emil'in öyküsünde Pony, çocuklara “Sherlock Holmes'unuz kim?” diye sorar. Holmes kitabı, bu ünlü dedektifin kısa öykülerini toplar."
           }
         ]
       },
@@ -8839,6 +8848,10 @@
           {
             "id": "marypoppins",
             "reason": "Eleştirmenler Peter Pan'ı, Mary Poppins'e örnek olan eski kitaplardan sayar. İki kitapta da Londra'daki bir ailenin çocukları büyülü maceralar yaşar."
+          },
+          {
+            "id": "tuckeverlasting",
+            "reason": "Ölümsüz Aile'de Tuck ailesi bir pınardan içtiği için hiç yaşlanmaz. Peter Pan da hiç büyümeyen bir çocuktur, Wendy ise büyür."
           }
         ]
       },
@@ -8933,12 +8946,21 @@
           {
             "id": "robinsoncrusoe",
             "reason": "Stevenson, Define Adası'ndaki papağanın Robinson Crusoe'dan geldiğini kendisi söyledi. Define Adası da ıssız adada yalnız kalmış bir adamı anlatır."
+          },
+          {
+            "id": "defineadasicocukuyarlamasi",
+            "reason": "Çocuk uyarlaması, Stevenson'un romanını kısaltarak anlatır. Olayları bilen çocuk tam metne daha kolay geçer."
           }
         ],
         "after": []
       },
       "robinsoncrusoe": {
-        "before": [],
+        "before": [
+          {
+            "id": "robinsoncrusoecocukuyarlamasi",
+            "reason": "Çocuk uyarlaması, Defoe'nun romanını kısaltarak anlatır. Olayları bilen çocuk tam metni daha kolay okur."
+          }
+        ],
         "after": [
           {
             "id": "treasureisland",
@@ -9011,7 +9033,13 @@
             "reason": "Tolkien ile C. S. Lewis, Oxford'daki aynı yazar topluluğundandı. Lewis, Narnia'yı Hobbit'ten yıllar sonra yazdı."
           }
         ],
-        "after": []
+        "after": [],
+        "companions": [
+          {
+            "id": "harrypottervefelsefetasi",
+            "reason": "J. K. Rowling, çocukken Narnia kitaplarını sevdiğini söyler. Harry'nin duvardan geçip 9¾ Peronu'na ulaşmasını yazarken Narnia'nın dolabını düşündüğünü anlatır."
+          }
+        ]
       },
       "hobbitorthereandbackagain": {
         "before": [],
@@ -9091,6 +9119,10 @@
           {
             "id": "andersenmasallari",
             "reason": "Grimm Kardeşler, halkın anlattığı eski masalları toplayıp yazdı. Andersen ise 1835'ten başlayarak çocuklar için kendi yazdığı masalları yayımladı."
+          },
+          {
+            "id": "storyofthethreelittlepigsenglishfolktale",
+            "reason": "Joseph Jacobs, Üç Küçük Domuzcuk'u Grimm'deki “Kurt ile Yedi Küçük Keçi” masalına benzetir. Bu masal, Grimm Kardeşlerin tam derlemesinde 5. masaldır."
           }
         ]
       },
@@ -9164,6 +9196,10 @@
           {
             "id": "godnattalfonsaberg",
             "reason": "İyi Geceler Alfons'ta Alfons yatmamak için babasından su, oyuncak ayı gibi şeyler ister. İyi Geceler Ay'da küçük tavşan uyumadan önce odasındaki her şeye iyi geceler der."
+          },
+          {
+            "id": "guesshowmuchiloveyou",
+            "reason": "İki resimli kitap da uykudan önce okunan tavşan öyküleridir. İyi Geceler Ay'da tavşan odasına iyi geceler der, Bil Bakalım'da iki tavşan sevgisini ölçer."
           }
         ]
       },
@@ -13807,6 +13843,306 @@
           {
             "id": "wayofzen",
             "reason": "Norbury, bir kedinin yolculuğunda eski Zen öykülerine dayanan kısa dersler anlatır. Watts, Zen Budizminin kökenini ve temel fikirlerini anlatır."
+          }
+        ]
+      },
+      "charlienincikolatafabrikasi": {
+        "before": [
+          {
+            "id": "fantasticmrfox",
+            "reason": "Yaman Tilki, Roald Dahl'ın 96 sayfalık kısa bir kitabıdır. Charlie'nin Çikolata Fabrikası aynı yazarın daha uzun bir romanıdır."
+          }
+        ],
+        "after": [
+          {
+            "id": "matilda",
+            "reason": "Matilda'da kitap okumayı çok seven zeki bir kız vardır. Matilda, kötü davranan büyüklere karşı durur."
+          }
+        ]
+      },
+      "fantasticmrfox": {
+        "before": [],
+        "after": [
+          {
+            "id": "charlienincikolatafabrikasi",
+            "reason": "Charlie'de yoksul ama sabırlı Charlie, Wonka'nın fabrikasını gezer. Açgözlü çocuklar elenir, fabrika Charlie'ye kalır."
+          }
+        ]
+      },
+      "matilda": {
+        "before": [
+          {
+            "id": "charlienincikolatafabrikasi",
+            "reason": "Charlie'nin Çikolata Fabrikası, Roald Dahl'ın 1964'te çıkan romanıdır. Matilda aynı yazarın 1988'de çıkan, daha uzun romanıdır."
+          }
+        ],
+        "after": [
+          {
+            "id": "animalfarm",
+            "reason": "Hayvan Çiftliği, Matilda'nın okuduğu büyük kitaplardan biridir. Çiftlikte sahibine başkaldıran hayvanlar, Rus Devrimi'ni anlatır."
+          }
+        ]
+      },
+      "robinsoncrusoecocukuyarlamasi": {
+        "before": [],
+        "after": [
+          {
+            "id": "robinsoncrusoe",
+            "reason": "Tam metin, Robinson'un ıssız bir adada geçirdiği 28 yılı anlatır. Kısa baskıdaki olaylar burada bütün ayrıntısıyla vardır."
+          },
+          {
+            "id": "defineadasicocukuyarlamasi",
+            "reason": "Define Adası'nda genç Jim, korsanların gömdüğü altını aramak için adaya gider. Gemideki korsanlar defineyi ele geçirmek ister."
+          }
+        ]
+      },
+      "defineadasicocukuyarlamasi": {
+        "before": [
+          {
+            "id": "robinsoncrusoecocukuyarlamasi",
+            "reason": "Stevenson, Define Adası'nı yazarken Defoe'dan yararlandığını söyler. Romandaki papağanın Robinson Crusoe'dan geldiğini yazar."
+          }
+        ],
+        "after": [
+          {
+            "id": "treasureisland",
+            "reason": "Tam metin, Jim Hawkins'in define için çıktığı yolculuğu anlatır. Gemide Long John Silver ve korsanlar vardır."
+          }
+        ]
+      },
+      "dieunendlichegeschichte": {
+        "before": [
+          {
+            "id": "momo",
+            "reason": "İki kitap da Michael Ende'nindir. Ende Momo'yu 1973'te, Bitmeyecek Öykü'yü 1979'da yayımladı."
+          }
+        ],
+        "after": []
+      },
+      "momo": {
+        "before": [],
+        "after": [
+          {
+            "id": "dieunendlichegeschichte",
+            "reason": "Bitmeyecek Öykü'de Bastian okuduğu kitabın içine girer. Fantazya ülkesini kendi hayal gücüyle kurtarır."
+          }
+        ]
+      },
+      "wonder": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "outofmymind",
+            "reason": "Mucize'de yüzü farklı olan Auggie ilk kez okula başlar. İçimdeki Müzik'te konuşamayan zeki Melody, sınıfında kendini anlatmaya çalışır."
+          }
+        ]
+      },
+      "outofmymind": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "wonder",
+            "reason": "Mucize'de yüzü farklı olan Auggie ilk kez okula başlar. İçimdeki Müzik'te konuşamayan zeki Melody, sınıfında kendini anlatmaya çalışır."
+          }
+        ]
+      },
+      "fadis": {
+        "before": [],
+        "after": [
+          {
+            "id": "monungizemi",
+            "reason": "Mo'nun Gizemi, gençler için yazılmış bir dizinin ilk kitabıdır. Yazar, romanı genetik alanındaki buluşlardan etkilenerek yazdığını söyler."
+          }
+        ],
+        "companions": [
+          {
+            "id": "yurdumuozledim",
+            "reason": "İki roman da Gülten Dayıoğlu'nundur. Yurdumu Özledim'de Atıl, işçi olarak Almanya'ya giden ailesiyle yaşar."
+          }
+        ]
+      },
+      "yurdumuozledim": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "fadis",
+            "reason": "İki roman da Gülten Dayıoğlu'nundur. Yurdumu Özledim'de Atıl, işçi olarak Almanya'ya giden ailesiyle yaşar."
+          }
+        ]
+      },
+      "monungizemi": {
+        "before": [
+          {
+            "id": "fadis",
+            "reason": "Fadiş, Gülten Dayıoğlu'nun çocuklar için yazdığı bir romandır. Mo'nun Gizemi ise aynı yazarın gençlere yönelik bilimkurgu dizisidir."
+          }
+        ],
+        "after": []
+      },
+      "pufpufpufcufcufcufvecino": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "vanilyakokulumektuplar",
+            "reason": "İki roman da Sevim Ak'ındır. Vanilya Kokulu Mektuplar'da Kıymık, gizemli mektupları kimin gönderdiğini araştırır."
+          }
+        ]
+      },
+      "vanilyakokulumektuplar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "pufpufpufcufcufcufvecino",
+            "reason": "İki roman da Sevim Ak'ındır. Vanilya Kokulu Mektuplar'da Kıymık, gizemli mektupları kimin gönderdiğini araştırır."
+          }
+        ]
+      },
+      "guesshowmuchiloveyou": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "goodnightmoon",
+            "reason": "İki resimli kitap da uykudan önce okunan tavşan öyküleridir. İyi Geceler Ay'da tavşan odasına iyi geceler der, Bil Bakalım'da iki tavşan sevgisini ölçer."
+          }
+        ]
+      },
+      "storyofdoctordolittle": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "mejane",
+            "reason": "Jane Goodall, çocukken okuduğu Doktor Dolittle'ın ona Afrika düşü verdiğini anlatır. Ben… Jane, küçük Jane'in hayvanlarla yaşama düşünü resimlerle anlatır."
+          }
+        ]
+      },
+      "mejane": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "storyofdoctordolittle",
+            "reason": "Jane Goodall, çocukken okuduğu Doktor Dolittle'ın ona Afrika düşü verdiğini anlatır. Ben… Jane, küçük Jane'in hayvanlarla yaşama düşünü resimlerle anlatır."
+          }
+        ]
+      },
+      "frederick": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "pezzettino",
+            "reason": "İki resimli kitap da Leo Lionni'nindir. Frederick kış için renk ve sözcük toplar, Pezzettino ise kimin parçası olduğunu arar."
+          },
+          {
+            "id": "veryhungrycaterpillar",
+            "reason": "Eric Carle, Leo Lionni'yi ustası ve ömür boyu dostu sayar. Aç Tırtıl'da tırtıl kelebeğe dönüşür, Frederick'te fare kış için renk toplar."
+          }
+        ]
+      },
+      "pezzettino": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "frederick",
+            "reason": "İki resimli kitap da Leo Lionni'nindir. Frederick kış için renk ve sözcük toplar, Pezzettino ise kimin parçası olduğunu arar."
+          }
+        ]
+      },
+      "veryhungrycaterpillar": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "frederick",
+            "reason": "Eric Carle, Leo Lionni'yi ustası ve ömür boyu dostu sayar. Aç Tırtıl'da tırtıl kelebeğe dönüşür, Frederick'te fare kış için renk toplar."
+          }
+        ]
+      },
+      "storyofthethreelittlepigsenglishfolktale": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "grimmmasallari",
+            "reason": "Joseph Jacobs, Üç Küçük Domuzcuk'u Grimm'deki “Kurt ile Yedi Küçük Keçi” masalına benzetir. Bu masal, Grimm Kardeşlerin tam derlemesinde 5. masaldır."
+          }
+        ]
+      },
+      "gruffalo": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "weregoingonabearhunt",
+            "reason": "Yayazula'da küçük fare, karanlık ormanda yürürken tehlikeli hayvanlarla karşılaşır. Ayı Avına Gidiyoruz'da aile çimen, nehir ve ormandan geçip mağarada ayıyla karşılaşır."
+          }
+        ]
+      },
+      "weregoingonabearhunt": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "gruffalo",
+            "reason": "Yayazula'da küçük fare, karanlık ormanda yürürken tehlikeli hayvanlarla karşılaşır. Ayı Avına Gidiyoruz'da aile çimen, nehir ve ormandan geçip mağarada ayıyla karşılaşır."
+          }
+        ]
+      },
+      "harrypottervefelsefetasi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "lionthewitchandthewardrobe",
+            "reason": "J. K. Rowling, çocukken Narnia kitaplarını sevdiğini söyler. Harry'nin duvardan geçip 9¾ Peronu'na ulaşmasını yazarken Narnia'nın dolabını düşündüğünü anlatır."
+          }
+        ]
+      },
+      "tuckeverlasting": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "peterandwendy",
+            "reason": "Ölümsüz Aile'de Tuck ailesi bir pınardan içtiği için hiç yaşlanmaz. Peter Pan da hiç büyümeyen bir çocuktur, Wendy ise büyür."
+          }
+        ]
+      },
+      "adventuresofsherlockholmes": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "emilunddiedetektive",
+            "reason": "Emil'in öyküsünde Pony, çocuklara “Sherlock Holmes'unuz kim?” diye sorar. Holmes kitabı, bu ünlü dedektifin kısa öykülerini toplar."
+          }
+        ]
+      },
+      "georgeveevreneacilangizlianahtarseri": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "planetarium",
+            "reason": "George ve Evren'e Açılan Gizli Anahtar, yıldızları, gezegenleri ve kara delikleri bir romanla anlatır. Planetarium aynı konuları resimli bir uzay müzesi gibi gezdirir."
+          }
+        ]
+      },
+      "planetarium": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "georgeveevreneacilangizlianahtarseri",
+            "reason": "George ve Evren'e Açılan Gizli Anahtar, yıldızları, gezegenleri ve kara delikleri bir romanla anlatır. Planetarium aynı konuları resimli bir uzay müzesi gibi gezdirir."
           }
         ]
       }
