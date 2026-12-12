@@ -1056,6 +1056,7 @@
       "massenpsychologieundichanalyse": "Kalabalıkların bir lidere neden bağlandığını anlamak için okuyun.",
       "leducationdelavolonte": "Dağınıklığı yenip düzenli çalışma alışkanlığı kazanmak için okuyun.",
       "skillwithpeople": "Karşınızdakini dinlemeyi ve ikna etmeyi öğrenmek için okuyun. Kitap takdir etmenin önemini de anlatır.",
+      "huhdetechniekvanhetomdenken": "Bir sorunu fırsata çevirmeyi öğrenmek için okuyun. Kitap bunun için 15 yol anlatır.",
       "makersofmodernstrategymilitarythoughtfrommachiavellitohitler": "Büyük stratejistlerin fikirlerini kendi dönemleri içinde tanımak için okuyun.",
       "makersofmodernstrategyfrommachiavellitothenuclearage": "Modern stratejinin nükleer çağa kadar nasıl değiştiğini görmek için okuyun.",
       "influenceofseapoweruponhistory16601783": "Ticaret yolları ile deniz gücü arasındaki bağı anlamak için okuyun.",
@@ -103615,6 +103616,127 @@
       ]
     },
     {
+      "id": "huhdetechniekvanhetomdenken",
+      "title": "Huh?! De techniek van het omdenken",
+      "titleTr": "Tersine Düşünmek",
+      "author": "Berthold Gunster",
+      "aliases": [
+        "Tersine Düşünmek"
+      ],
+      "years": [
+        2009
+      ],
+      "categories": [
+        "psychology",
+        "innovation"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-13",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Berthold Gunster’ın sorunları fırsata çevirme yöntemini anlatan kitabı. Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sepetine ekledi. Henüz sipariş etmedi.",
+          "role": "Sepet"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Berthold Gunster’ın sorunları fırsata çevirme yöntemini anlatan kitabı. Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sepetine ekledi. Henüz sipariş etmedi.",
+          "source": "Raftaki kitaplar · Sepet"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "nl",
+      "verifiedEdition": {
+        "title": "Tersine Düşünmek",
+        "isbn": "9786256370333",
+        "publisher": "Mona Kitap",
+        "translators": [
+          "Güneş Turhan"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.amazon.com.tr/dp/6256370333",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-13",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN'i (9786256370333) ve Mona Kitap yayınevini gösteriyor. Çeviriyi Güneş Turhan yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+        "year": 2023
+      },
+      "cover": {
+        "src": "covers/shelf-gunstertersine.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12055853/wh:5464a7629",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Tersine Düşünmek",
+        "author": "Berthold Gunster",
+        "publisher": "Mona Kitap",
+        "isbn": "9786256370333",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-tersine-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.dr.com.tr/search?q=9786256370333",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-tersine-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.amazon.com.tr/dp/6256370333",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Tersine Düşünmek",
+          "publisher": "Mona Kitap",
+          "isbn": "9786256370333",
+          "translators": [
+            "Güneş Turhan"
+          ],
+          "year": 2023
+        }
+      },
+      "originalTitle": "Huh?! De techniek van het omdenken",
+      "originalPublisher": "Lev. (A.W. Bruna Uitgevers)",
+      "addedAt": "2026-12-13",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-13"
+      ],
+      "pageCounts": {
+        "9786256370333": {
+          "pages": 312,
+          "sourceUrl": "https://www.amazon.com.tr/dp/6256370333",
+          "sourceName": "amazon.com.tr"
+        }
+      }
+    },
+    {
       "id": "birguntekbasina",
       "title": "Bir Gün Tek Başına",
       "titleTr": "Bir Gün Tek Başına",
@@ -114520,7 +114642,7 @@
       "id": "raf-fotograflari",
       "title": "Raftaki kitaplar",
       "short": "Raftaki kitaplar",
-      "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da sipariş ettiği kitabın sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
+      "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da alışveriş sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
       "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
       "context": {
         "purpose": "Rafta duran kitapları katalogda bulmak ve aynı konudaki öteki kitaplarla ilişkilendirmek.",
@@ -114531,7 +114653,7 @@
       "mark": "RF",
       "tag": "Raf fotoğrafı",
       "note": "Rafta bulunmak satın alındı işareti değildir. İşaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı aynı eserdir. Biri Prens, öteki İş Bankası Kültür Yayınları’nın Hükümdar’ıdır. Eser katalogda tek kayıttır.",
-      "count": 60,
+      "count": 61,
       "groupIds": [
         "raf-fotograflari:2026-10-22",
         "raf-fotograflari:2026-12-12",
@@ -115825,8 +115947,8 @@
     {
       "id": "raf-fotograflari:2026-12-13",
       "collectionId": "raf-fotograflari",
-      "title": "13 Aralık 2026 siparişi",
-      "count": 1
+      "title": "13 Aralık 2026 siparişi ve sepeti",
+      "count": 2
     },
     {
       "id": "sedat-peker-videolari:tavsiye",
@@ -115987,7 +116109,7 @@
     {
       "id": "psychology",
       "label": "Psikoloji ve davranış",
-      "count": 106
+      "count": 107
     },
     {
       "id": "productivity",
@@ -116017,7 +116139,7 @@
     {
       "id": "innovation",
       "label": "Yenilik ve tasarım",
-      "count": 45
+      "count": 46
     },
     {
       "id": "history",
@@ -117379,6 +117501,7 @@
     "shelfphotos:howtoreadabook": "howtoreadabook",
     "shelfphotos:thinkingfastandslow": "thinkingfastandslow",
     "shelfphotos:smartchoices": "smartchoices",
+    "shelfphotos:gunstertersine": "huhdetechniekvanhetomdenken",
     "peker:birguntekbasina": "birguntekbasina",
     "peker:cyranodebergerac": "cyranodebergerac",
     "peker:fiftyyearsinthesystem": "fiftyyearsinthesystem",
@@ -117525,7 +117648,7 @@
     "managementFounderWorks": 25,
     "managerProgramBooks": 15,
     "managerAreaBooks": 27,
-    "shelfPhotoBooks": 60,
+    "shelfPhotoBooks": 61,
     "pekerVideoBooks": 31,
     "stoicBooks": 6,
     "grandStrategyBooks": 9

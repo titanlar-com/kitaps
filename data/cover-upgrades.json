@@ -10338,6 +10338,22 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/shelf-gunstertersine.jpg": {
+   "bookId": "huhdetechniekvanhetomdenken",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12055853/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/shelf-hayalini-yorganina-gore-uzat.jpg": {
    "bookId": "hayaliniyorganinagoreuzat",
    "from": {

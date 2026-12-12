@@ -2,7 +2,7 @@
  "id": "raf-fotograflari",
  "title": "Raftaki kitaplar",
  "short": "Raftaki kitaplar",
- "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da sipariş ettiği kitabın sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
+ "description": "Kitaplığın sahibinin rafındaki kitaplar. Sahibi bu kitapları fotoğrafladı, adlarını bir listeye yazdı ya da alışveriş sayfasını gönderdi. Kitaplar bu günle gruplanır. Sırtında okunan baskı, araştırmada iki ayrı sitede doğrulandığında kitap sayfasında gösterilir.",
  "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
  "checkedAt": "2026-12-13",
  "context": {
@@ -22,7 +22,7 @@
   },
   {
    "id": "2026-12-13",
-   "title": "13 Aralık 2026 siparişi"
+   "title": "13 Aralık 2026 siparişi ve sepeti"
   }
  ],
  "books": [
@@ -1412,6 +1412,51 @@
    "role": "Sipariş",
    "existingId": "smartchoices",
    "reason": "Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sipariş etti. Gelecek baskı, Şebnem Özkan çevirisiyle Beyaz Yayınları’nın Karar Verme Sanatı’dır."
+  },
+  {
+   "key": "gunstertersine",
+   "group": "2026-12-13",
+   "role": "Sepet",
+   "title": "Huh?! De techniek van het omdenken",
+   "author": "Berthold Gunster",
+   "originalLanguage": "nl",
+   "categories": [
+    "psychology",
+    "innovation"
+   ],
+   "reason": "Berthold Gunster’ın sorunları fırsata çevirme yöntemini anlatan kitabı. Kitaplığın sahibi bu kitabı 13 Aralık 2026 günü sepetine ekledi. Henüz sipariş etmedi.",
+   "purpose": "Bir sorunu fırsata çevirmeyi öğrenmek için okuyun. Kitap bunun için 15 yol anlatır.",
+   "year": 2009,
+   "titleTr": "Tersine Düşünmek",
+   "edition": {
+    "title": "Tersine Düşünmek",
+    "isbn": "9786256370333",
+    "publisher": "Mona Kitap",
+    "translators": [
+     "Güneş Turhan"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.amazon.com.tr/dp/6256370333",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve amazon.com.tr aynı ISBN'i (9786256370333) ve Mona Kitap yayınevini gösteriyor. Çeviriyi Güneş Turhan yaptı. İkinci aşamada birinci aşamanın kullanmadığı sitelerle bağımsız olarak doğrulandı.",
+    "year": 2023
+   },
+   "cover": {
+    "src": "covers/shelf-gunstertersine.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12055853/wh:5464a7629",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Tersine Düşünmek",
+    "author": "Berthold Gunster",
+    "publisher": "Mona Kitap",
+    "isbn": "9786256370333",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
   }
  ],
  "links": [

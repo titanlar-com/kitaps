@@ -12343,6 +12343,44 @@
           "Şebnem Özkan"
         ]
       }
+    },
+    "huhdetechniekvanhetomdenken": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-tersine-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/tersine-dusunmek/666780.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.dr.com.tr/search?q=9786256370333",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-tersine-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/6256370333",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Tersine Düşünmek",
+        "publisher": "Mona Kitap",
+        "isbn": "9786256370333",
+        "translators": [
+          "Güneş Turhan"
+        ],
+        "year": 2023
+      }
     }
   }
 }

@@ -29099,6 +29099,32 @@
           }
         ]
       }
+    },
+    "huhdetechniekvanhetomdenken": {
+      "firstPublicationYear": 2009,
+      "firstPublisher": "Lev. (A.W. Bruna Uitgevers)",
+      "originalLanguage": "nl",
+      "originalTitle": "Huh?! De techniek van het omdenken",
+      "stage1": {
+        "reviewer": "claude-stage1-tersine-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.goodreads.com/book/show/8173252",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-tersine-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?q=huh+techniek+van+het+omdenken",
+            "type": "bibliographic"
+          }
+        ]
+      }
     }
   }
 }
