@@ -33011,6 +33011,8 @@
           "year": 2025
         }
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Currency",
       "originalTitle": "How Big Things Get Done",
       "addedAt": "2026-09-26",
       "collectionIds": [
@@ -52787,6 +52789,8 @@
         "checkedAt": "2026-09-28",
         "turkishStatus": "unverified"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Princeton University Press",
       "originalTitle": "The Founder’s Dilemmas",
       "addedAt": "2026-09-26",
       "collectionIds": [
@@ -53488,6 +53492,8 @@
         "verification": "Title, author and cover matched to the linked edition page",
         "turkishStatus": "unverified"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Crown",
       "originalTitle": "Talk: The Science of Conversation and the Art of Being Ourselves",
       "addedAt": "2026-09-26",
       "collectionIds": [
@@ -64408,6 +64414,9 @@
         "translators": [],
         "sourceType": "retailer"
       },
+      "originalTitle": "Yılankale",
+      "originalLanguage": "tr",
+      "originalPublisher": "Tudem",
       "addedAt": "2026-09-02",
       "collectionIds": [
         "kitaps-E",
@@ -64733,6 +64742,8 @@
         "language": "tr",
         "checkedAt": "2026-09-28"
       },
+      "originalTitle": "Suyu Arayan Adam",
+      "originalLanguage": "tr",
       "addedAt": "2026-09-02",
       "collectionIds": [
         "kitaps-F"
@@ -65273,6 +65284,9 @@
         "language": "tr",
         "checkedAt": "2026-09-28"
       },
+      "originalTitle": "Ağır Roman",
+      "originalLanguage": "tr",
+      "originalPublisher": "Metis Yayınları",
       "addedAt": "2026-09-02",
       "collectionIds": [
         "kitaps-F"
@@ -77021,6 +77035,7 @@
         "checkedAt": "2026-09-28"
       },
       "originalTitle": "Unstoppable Us: How Humans Took Over the World",
+      "originalLanguage": "en",
       "originalPublisher": "Bright Matter Books",
       "addedAt": "2026-09-02",
       "collectionIds": [
@@ -77619,6 +77634,8 @@
         "checkedAt": "2026-12-12",
         "turkishStatus": "unverified"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "CreateSpace Independent Publishing Platform",
       "originalTitle": "The Mom Test",
       "addedAt": "2026-09-28",
       "collectionIds": [
@@ -78608,6 +78625,8 @@
         "scope": "Türkçe baskı kapağı",
         "matchMethod": "manual-source-review"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Obsidian Press",
       "originalTitle": "Profit First",
       "addedAt": "2026-09-28",
       "collectionIds": [
@@ -78671,6 +78690,8 @@
       "sourceIssue": {
         "note": "Kapak görseli eser ve baskı kimliğiyle birlikte henüz yerel kataloğa alınmadı; doğrulanmış bibliyografik kayıt görünür tutuluyor."
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Harvard Business Review Press",
       "originalTitle": "The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success",
       "addedAt": "2026-09-28",
       "collectionIds": [
@@ -80383,6 +80404,8 @@
           ]
         }
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Yale University Press",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -80586,6 +80609,8 @@
         "verifiedAt": "2026-09-28",
         "verificationNote": "Aynı Türkçe başlıklı başka yazarların eserleri vardır; burada önerilen Nigel Warburton–Alfa eşleşmesidir. Katalogdaki örnek hedefler düşünürlerin temel eserleri değil biyografileridir."
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Yale University Press",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations",
@@ -81278,6 +81303,8 @@
         "scope": "Türkçe baskı kapağı",
         "isbn": "9789755391960"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "Basil Blackwell",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations",
@@ -81603,6 +81630,8 @@
         "verifiedAt": "2026-09-28",
         "verificationNote": "Eserin Almanca yazıldığı ve İngilizce baskı adı doğrulandı. Almanca özgün başlık bu incelemede doğrulanmadığı için orijinalAdi boş bırakıldı. İngilizce baskı adı ayrı alandadır. Türkçe çevirmen bu kaynaklarda doğrulanmadı."
       },
+      "originalLanguage": "de",
+      "originalPublisher": "Steyrermühl-Verlag",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations",
@@ -81868,6 +81897,8 @@
         "checkedAt": "2026-09-28",
         "originalLanguage": "tr"
       },
+      "originalLanguage": "tr",
+      "originalPublisher": "Türkiye İş Bankası Kültür Yayınları",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -81930,6 +81961,8 @@
         "scope": "Türkçe baskı kapağı",
         "isbn": "9789750506031"
       },
+      "originalLanguage": "en",
+      "originalPublisher": "I.B. Tauris",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -82185,6 +82218,8 @@
         "scope": "Türkçe baskı kapağı",
         "isbn": "9786257027052"
       },
+      "originalLanguage": "zh",
+      "originalPublisher": "麥田出版 (Rye Field Publications, Taipei)",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -83027,6 +83062,8 @@
           "year": 2019
         }
       },
+      "originalLanguage": "ru",
+      "originalPublisher": "Сочинения Николая Гоголя, том 3 (Gogol's collected works, St. Petersburg)",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -83088,6 +83125,8 @@
         "scope": "Türkçe baskı kapağı",
         "isbn": "9786257966702"
       },
+      "originalLanguage": "ru",
+      "originalPublisher": "Современник (Sovremennik, Pushkin's journal)",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -83194,6 +83233,8 @@
           "year": 2009
         }
       },
+      "originalLanguage": "ru",
+      "originalPublisher": "Русский вестник (The Russian Messenger, journal)",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations",
@@ -83530,6 +83571,8 @@
           "year": 2023
         }
       },
+      "originalLanguage": "en",
+      "originalPublisher": "The Leeds & Biddle Company (Philadelphia)",
       "addedAt": "2026-09-28",
       "collectionIds": [
         "foundations"
@@ -106066,7 +106109,9 @@
       "aliases": [
         "Siyasetname"
       ],
-      "years": [],
+      "years": [
+        1891
+      ],
       "categories": [
         "politics",
         "management",
@@ -106122,6 +106167,7 @@
         "scope": "Türkçe baskı kapağı"
       },
       "originalTitle": "سیاست‌نامه (Siyāsatnāma; also Siyar al-mulūk)",
+      "originalPublisher": "Ernest Leroux (Paris)",
       "addedAt": "2026-12-12",
       "collectionIds": [
         "eksik-temel-eserler"

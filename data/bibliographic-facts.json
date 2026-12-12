@@ -1965,25 +1965,44 @@
     "yilankale": {
       "firstPublicationYear": 2010,
       "stage1": {
-        "reviewer": "claude-stage1-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-006 + claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://tr.wikipedia.org/wiki/Miyase_Sertbarut",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yilankale/149104.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.kitapyurdu.com/index.php?route=product/list&filter_name=y%C4%B1lankale",
+            "type": "retailer"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-006 + claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.dr.com.tr/kitap/yilankale/miyase-sertbarut/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0000000330976",
             "type": "retailer"
+          },
+          {
+            "url": "https://www.tudem.com/urun/kultur/1008/tudem_edebiyat/1680/yilankale.aspx",
+            "type": "publisher"
+          },
+          {
+            "url": "https://store.calibro.com/ekitap/yilankale-miyase-sertbarut",
+            "type": "retailer"
           }
         ]
-      }
+      },
+      "originalTitle": "Yılankale",
+      "originalLanguage": "tr",
+      "firstPublisher": "Tudem"
     },
     "влюдяхvlyudyah": {
       "firstPublicationYear": 1916,
@@ -2045,18 +2064,26 @@
     "suyuarayanadam": {
       "firstPublicationYear": 1959,
       "stage1": {
-        "reviewer": "claude-stage1-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-006 + claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://tr.wikipedia.org/wiki/%C5%9Eevket_S%C3%BCreyya_Aydemir",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://tr.wikipedia.org/wiki/Suyu_Arayan_Adam",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ibl.kb.nl/article/0000000090102/6/3/13/lang/uk",
             "type": "bibliographic"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-006 + claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.turkedebiyati.org/suyu-arayan-adam/",
@@ -2065,9 +2092,19 @@
           {
             "url": "https://www.academia.edu/66708439/%C5%9Eevket_S%C3%BCreyya_Aydemir_Suyu_Arayan_Adam_Remzi_YIRMI_SEKIZINCI_BASlM",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.nadirkitap.com/suyu-arayan-adam-sevket-sureyya-aydemir-kitap47117329.html",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.yenicaggazetesi.com/bir-kusagin-ve-bir-imparatorlugun-anatomisi-suyu-arayan-adam-1077830h.htm",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "originalTitle": "Suyu Arayan Adam",
+      "originalLanguage": "tr"
     },
     "infographicworldwariilasecondeguerremondialeinfographie": {
       "firstPublicationYear": 2018,
@@ -2187,18 +2224,34 @@
     "agirroman": {
       "firstPublicationYear": 1990,
       "stage1": {
-        "reviewer": "claude-stage1-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-006 + claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://tr.wikipedia.org/wiki/Metin_Ka%C3%A7an",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://tr.wikipedia.org/wiki/Metin_Ka%C3%A7an",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://bosphorusreview.com/why-you-should-read-a-wretched-heaviness",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Metin_Ka%C3%A7an",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://repository.bilkent.edu.tr/items/a629a859-3d54-40ad-bbdc-3f05c3d566f2",
+            "type": "library-catalog"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-006",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-006 + claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://www.metiskitap.com/catalog/book/4920",
@@ -2207,9 +2260,20 @@
           {
             "url": "https://www.nadirkitap.com/agir-roman-birinci-baski-metin-kacan-kitap9141725.html",
             "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/agir-roman--148063",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/agir-roman--4015",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "originalTitle": "Ağır Roman",
+      "originalLanguage": "tr",
+      "firstPublisher": "Metis Yayınları"
     },
     "balladofreadinggaol": {
       "firstPublisher": "Leonard Smithers",
@@ -4686,25 +4750,46 @@
       "firstPublisher": "Bright Matter Books",
       "originalTitle": "Unstoppable Us: How Humans Took Over the World",
       "stage1": {
-        "reviewer": "claude-stage1-o-012",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage1-o-012 + claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari",
             "type": "bibliographic"
+          },
+          {
+            "url": "https://www.perlentaucher.de/buch/yuval-noah-harari/wie-wir-menschen-die-welt-eroberten.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://cris.huji.ac.il/en/publications/unstoppable-us-volume-1-how-humans-took-over-the-world/",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://penguinrandomhouse.com/books/714481/unstoppable-us-volume-1-how-humans-took-over-the-world-by-yuval-noah-harari-illustrated-by-ricard-zaplana-ruiz/9780593643464",
+            "type": "publisher"
           }
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-o-012",
-        "checkedAt": "2026-09-28",
+        "reviewer": "claude-stage2-o-012 + claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://openlibrary.org/search.json?q=Unstoppable+Us+Harari",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://portal.dnb.de/opac.htm?method=simpleSearch&query=9783423763967",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.bookshare.org/browse/book/6758059",
+            "type": "library-catalog"
           }
         ]
-      }
+      },
+      "originalLanguage": "en"
     },
     "georgeveevreneacilangizlianahtarseri": {
       "firstPublicationYear": 2007,
@@ -23610,9 +23695,17 @@
       "originalLanguage": "fa",
       "originalTitle": "سیاست‌نامه (Siyāsatnāma; also Siyar al-mulūk)",
       "stage1": {
-        "reviewer": "claude-stage1-eksik-2026-12-12",
+        "reviewer": "claude-stage1-eksik-2026-12-12 + claude-stage1-yil-5-2026-12-12",
         "checkedAt": "2026-12-12",
         "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Siyasatnama",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.deutsche-digitale-bibliothek.de/item/P45PB2XEQDYTDRLKCFPZZJSYS5E4WQIR",
+            "type": "library-catalog"
+          },
           {
             "url": "https://en.wikipedia.org/wiki/Siyasatnama",
             "type": "bibliographic"
@@ -23620,15 +23713,25 @@
         ]
       },
       "stage2": {
-        "reviewer": "claude-stage2-eksik-2026-12-12",
+        "reviewer": "claude-stage2-eksik-2026-12-12 + claude-stage2-yil-5-2026-12-12",
         "checkedAt": "2026-12-12",
         "sources": [
           {
             "url": "https://ci.nii.ac.jp/ncid/BA65560558",
             "type": "library-catalog"
+          },
+          {
+            "url": "https://islamansiklopedisi.org.tr/nizamulmulk",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL23568316M/Siy%C4%81sat%CA%B9n%C4%81mah",
+            "type": "bibliographic"
           }
         ]
-      }
+      },
+      "firstPublicationYear": 1891,
+      "firstPublisher": "Ernest Leroux (Paris)"
     },
     "crux": {
       "originalLanguage": "en",
@@ -27780,6 +27883,574 @@
           {
             "url": "https://www.abebooks.com/9780674729018/Make-Stick-Science-Successful-Learning-0674729013/plp",
             "type": "retailer"
+          }
+        ]
+      }
+    },
+    "howbigthingsgetdone": {
+      "originalLanguage": "en",
+      "firstPublisher": "Currency",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.penguinrandomhouse.com/books/672118/how-big-things-get-done-by-bent-flyvbjerg-and-dan-gardner/ebook/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL28442176W/How_Big_Things_Get_Done",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9780593239513",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ahml.info/catalog/record/4343479",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.theportobellobookshop.com/9780593239513",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.lovereading.co.uk/book/9781035018932/isbn/How-Big-Things-Get-Done-by-Bent-Flyvbjerg-and-Dan-Gardner.html",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "foundersdilemmas": {
+      "originalLanguage": "en",
+      "firstPublisher": "Princeton University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL25033454M/The_founder%27s_dilemmas",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9780691149134",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ddd.uab.cat/pub/pagweb/llibres-emprenedoria/561",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2012/08/09/book-review-the-founders-dilemmas/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "talk": {
+      "originalLanguage": "en",
+      "firstPublisher": "Crown",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL57569237M/Talk",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9780593443491",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguin.co.uk/books/448332/talk-by-brooks-alison-wood/9780241996829",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://lccn.loc.gov/2024028889/mods",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.tatteredcover.com/products/9780593443491",
+            "type": "retailer"
+          },
+          {
+            "url": "https://books.google.com.tr/books/about/Talk.html?id=CiQFEQAAQBAJ&redir_esc=y",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "momtest": {
+      "originalLanguage": "en",
+      "firstPublisher": "CreateSpace Independent Publishing Platform",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL31683609M/The_mom_test",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://booko.com.au/9781492180746",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.com/MOM-TEST-Fitzpatrick-Rob-CreateSpace-Independent/30327396968/bd",
+            "type": "retailer"
+          },
+          {
+            "url": "https://1000kitap.com/kitap/the-mom-test--429432",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "profitfirst": {
+      "originalLanguage": "en",
+      "firstPublisher": "Obsidian Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL28591362M/Profit_First",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.penguinrandomhouse.com/books/549696/profit-first-by-mike-michalowicz/9780735214163/",
+            "type": "publisher"
+          },
+          {
+            "url": "https://www.goodreads.com/work/editions/42119561-profit-first-a-simple-system-to-transform-any-business-from-a-cash-eati?page=1",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.abebooks.co.uk/9780981808291/Profit-First-Simple-System-Transform-0981808298/plp",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "outsiderseightunconventionalceosandtheirradicallyrationalblueprintforsuccess": {
+      "originalLanguage": "en",
+      "firstPublisher": "Harvard Business Review Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL25283027M/The_outsiders",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.publishersweekly.com/9781422162675",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bookshare.org/browse/book/869351",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.gsb.stanford.edu/alumni/news/books/outsiders-eight-unconventional-ceos-their-radically-rational-blueprint",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "ancientgreece": {
+      "originalLanguage": "en",
+      "firstPublisher": "Yale University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL794046M/Ancient_Greece",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://bmcr.brynmawr.edu/1997/1997.03.18/",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.bookshare.org/browse/book/413590",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "littlehistoryofphilosophy": {
+      "originalLanguage": "en",
+      "firstPublisher": "Yale University Press",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL25162003M/A_little_history_of_philosophy",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://lccn.loc.gov/2011013537/mods",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://www.timeshighereducation.com/books/a-little-history-of-philosophy/417542.article",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.overdrive.com/media/1911340/a-little-history-of-philosophy",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "thinkingsociologically": {
+      "originalLanguage": "en",
+      "firstPublisher": "Basil Blackwell",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL20075052M/Thinking_sociologically",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/books/OL7610173M/Thinking_Sociologically",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://portal.dnb.de/opac.htm?method=simpleSearch&query=Bauman+Vom+Nutzen+der+Soziologie",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://baumaninstitute.leeds.ac.uk/bauman-legacy/living-bibliography/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "littlehistoryoftheworld": {
+      "originalLanguage": "de",
+      "firstPublisher": "Steyrermühl-Verlag",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/A_Little_History_of_the_World",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://portal.dnb.de/opac.htm?method=simpleSearch&query=Gombrich+Weltgeschichte+1936",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://de.wikipedia.org/wiki/Eine_kurze_Weltgeschichte_f%C3%BCr_junge_Leser",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://archive.metromod.net/viewer.p/69/1470/object/5140-11259846",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "devletialiyyeosmanliimparatorluguuzerinearastirmalari": {
+      "originalLanguage": "tr",
+      "firstPublisher": "Türkiye İş Bankası Kültür Yayınları",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/books/OL30759342M/Devlet-i_%27Aliyye",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.idefix.com/devlet-i-aliyye-osmanli-imparatorlugu-uzerine-arastirmalar-1-p-183249",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/62679",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://www.yenisafak.com/hayat/osmanlilarin-degisim-yuzyili-636976",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "turkeyamodernhistory": {
+      "originalLanguage": "en",
+      "firstPublisher": "I.B. Tauris",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.dare.uva.nl/id/161e0edf-f922-499f-85ff-a6f13ec8fae1",
+            "type": "library-catalog"
+          },
+          {
+            "url": "https://resolve.cambridge.org/core/journals/review-of-middle-east-studies/article/turkey-a-modern-history-by-erik-j-zurcher-379-pages-glossary-maps-bibliographical-survey-biographical-notes-index-london-new-york-ib-tauris-1993-4995-cloth-isbn-1850430612/A43E6BED629758C354E36516B911FE3A",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Erik-Jan_Z%C3%BCrcher",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ci.nii.ac.jp/ncid/BA33767964",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "十个词汇里的中国": {
+      "originalLanguage": "zh",
+      "firstPublisher": "麥田出版 (Rye Field Publications, Taipei)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/China_in_Ten_Words",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.critiqueslibres.com/livre/26160-la-chine-en-dix-mots-hua-yu",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.eslite.com/product/1001156502000218",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://portal.dnb.de/opac.htm?method=simpleSearch&query=Yu+Hua+China+in+zehn+W%C3%B6rtern+Fischer",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://chinadigitaltimes.net/chinese/132179.html",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "шинель": {
+      "originalLanguage": "ru",
+      "firstPublisher": "Сочинения Николая Гоголя, том 3 (Gogol's collected works, St. Petersburg)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C_(%D0%BF%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D1%8C)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Overcoat",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ru.wikisource.org/wiki/%D0%A8%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)/%D0%9F%D0%A1%D0%A1_1938_(%D0%A1%D0%9E)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://www.bookbeat.com/no/book/shinel-559426",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "нос": {
+      "originalLanguage": "ru",
+      "firstPublisher": "Современник (Sovremennik, Pushkin's journal)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%81_(%D0%BF%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D1%8C)",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Nose_(Gogol_short_story)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://fantlab.ru/work43298",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ru.wikisource.org/wiki/%D0%A1_1836-1846/%D0%92%D0%A2/%D0%A2%D0%BE%D0%BC_III",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%81_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "отцыидети": {
+      "originalLanguage": "ru",
+      "firstPublisher": "Русский вестник (The Russian Messenger, journal)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D1%86%D1%8B_%D0%B8_%D0%B4%D0%B5%D1%82%D0%B8",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Fathers_and_Sons_(novel)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://www.encyclopedia.com/arts/educational-magazines/fathers-and-sons",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://ru.wikisource.org/wiki/%D0%9E%D1%82%D1%86%D1%8B_%D0%B8_%D0%B4%D0%B5%D1%82%D0%B8_(%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2)",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "bushidothesoulofjapan": {
+      "originalLanguage": "en",
+      "firstPublisher": "The Leeds & Biddle Company (Philadelphia)",
+      "stage1": {
+        "reviewer": "claude-stage1-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Bushido:_The_Soul_of_Japan",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://gutenberg.org/cache/epub/12096/pg12096-images.html",
+            "type": "bibliographic"
+          },
+          {
+            "url": "https://openlibrary.org/works/OL17921021W",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-yil-5-2026-12-12",
+        "checkedAt": "2026-12-12",
+        "sources": [
+          {
+            "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000000524989",
+            "type": "national-bibliography"
+          },
+          {
+            "url": "https://archive.org/details/bushidosoulofjap00nitouoft",
+            "type": "library-catalog"
           }
         ]
       }
