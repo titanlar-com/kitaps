@@ -48,7 +48,8 @@ test('the catalogue listing filters the shelf, keeps the page in range and cuts 
 
 // "Aldıklarımı gizle" (owner's request, 7 November 2026): on by default, it takes the
 // purchased books out of the catalogue. The owned shelf, which exists to show them, keeps them.
-test('hiding purchased books removes them from the catalogue but not from the owned shelf', () => {
+// The owner, 13 December 2026: the switch hides them on Favoriler too.
+test('hiding purchased books removes them from the catalogue and favourites but not from the owned shelf', () => {
  const states = { goal: ['alindi', 'onemli'], builttolast: ['alindi', 'okundu'], meditations: ['onemli'] };
  const listing = (view, hideOwned) => catalogListing({ books, states, view, filters: emptyFilters(), sort: 'title', page: 1, pageSize: 24, rankings: {}, hideOwned });
  const hidden = listing('books', true);
@@ -56,8 +57,8 @@ test('hiding purchased books removes them from the catalogue but not from the ow
  assert.ok(!hidden.filtered.some(book => ['goal', 'builttolast'].includes(book.id)));
  assert.equal(listing('books', false).filtered.length, books.length);
  assert.deepEqual(listing('owned', true).filtered.map(book => book.id).sort(), ['builttolast', 'goal']);
- // Favourites are a personal shelf as well: a purchased favourite stays there.
- assert.deepEqual(listing('favorites', true).filtered.map(book => book.id).sort(), ['goal', 'meditations']);
+ assert.deepEqual(listing('favorites', true).filtered.map(book => book.id), ['meditations']);
+ assert.deepEqual(listing('favorites', false).filtered.map(book => book.id).sort(), ['goal', 'meditations']);
 });
 
 // The redesign's header counters and reading summary (docs/UI-REDESIGN.md, phases 2 and 3).

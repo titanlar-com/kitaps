@@ -4,11 +4,13 @@ import { booksForShelf, filterBooks, sortBooks } from './query.js';
 // filtered and sorted list, and the page cut out of it. A page past the end shows the last one,
 // and an empty list still has one page. Pure, so tests/app-logic.test.js and the characterization tests check it in Node.
 // hideOwned ("Aldıklarımı gizle", on by default) takes purchased books out of the
-// catalogue while the reader browses; the owned shelf, and a filter by reading mark, keep them.
+// catalogue and, since the owner's request of 13 December 2026, out of the favourites; the owned
+// shelf, and a filter by reading mark, keep them.
 export function catalogListing({ books, states, view, filters, sort, page, pageSize, rankings, hideOwned = false }) {
+ const hides = hideOwned && (view === 'books' || view === 'favorites');
  const all = booksForShelf(books, states, view === 'owned' ? 'owned' : view === 'favorites' ? 'favorites' : 'catalog');
  // A filter by reading mark asks for those books by name, so purchases stay in it.
- const shelf = hideOwned && view === 'books' && !filters.states?.length ? all.filter(book => !(states[book.id] || []).includes('alindi')) : all;
+ const shelf = hides && !filters.states?.length ? all.filter(book => !(states[book.id] || []).includes('alindi')) : all;
  const ownedCount = booksForShelf(books, states, 'owned').length;
  // The header's counters: every favourite and every purchase, whatever the view hides.
  const favoriteCount = booksForShelf(books, states, 'favorites').length;
@@ -17,7 +19,7 @@ export function catalogListing({ books, states, view, filters, sort, page, pageS
  const currentPage = Math.min(page, pages);
  const displayed = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
  // The page says so when a reading-mark filter brings back purchases the switch hides while browsing.
- const showsHiddenPurchases = hideOwned && view === 'books' && Boolean(filters.states?.length) && filtered.some(book => (states[book.id] || []).includes('alindi'));
+ const showsHiddenPurchases = hides && Boolean(filters.states?.length) && filtered.some(book => (states[book.id] || []).includes('alindi'));
  // The list without the switch: what search engines are told cannot depend on what this reader bought.
  const open = shelf.length === all.length ? filtered : sortBooks(filterBooks(all, filters, states), sort, states, rankings, filters);
  const publicListing = { total: open.length, pages: Math.max(1, Math.ceil(open.length / pageSize)), books: open.slice((currentPage - 1) * pageSize, currentPage * pageSize) };
