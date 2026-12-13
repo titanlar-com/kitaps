@@ -29125,6 +29125,159 @@
           }
         ]
       }
+    },
+    "artofseduction": {
+      "firstPublicationYear": 2001,
+      "originalLanguage": "en",
+      "originalTitle": "The Art of Seduction",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_Art_of_Seduction",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL1968364W/editions.json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "50thlaw": {
+      "firstPublicationYear": 2009,
+      "firstPublisher": "HarperStudio",
+      "originalLanguage": "en",
+      "originalTitle": "The 50th Law",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/The_50th_Law",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=The+50th+Law&author=Robert+Greene",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "mastery": {
+      "firstPublicationYear": 2012,
+      "firstPublisher": "Viking",
+      "originalLanguage": "en",
+      "originalTitle": "Mastery",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Mastery_(book)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/search.json?title=Mastery&author=Robert+Greene",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "lawsofhumannature": {
+      "firstPublicationYear": 2018,
+      "originalLanguage": "en",
+      "originalTitle": "The Laws of Human Nature",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL19761410W/editions.json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "dailylaws": {
+      "firstPublicationYear": 2021,
+      "originalLanguage": "en",
+      "originalTitle": "The Daily Laws",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL24777278W/editions.json",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "lawofthesublime": {
+      "firstPublicationYear": 2026,
+      "firstPublisher": "Viking",
+      "originalLanguage": "en",
+      "originalTitle": "The Law of the Sublime",
+      "stage1": {
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.penguinrandomhouse.com/books/634294/the-law-of-the-sublime-by-robert-greene/",
+            "type": "publisher"
+          }
+        ]
+      }
     }
   }
 }

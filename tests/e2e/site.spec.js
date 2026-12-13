@@ -316,6 +316,8 @@ test.describe('the Kümeler tab', () => {
 
 // A list with the editor's order opens in that order, and the sort field says so (owner's request, 16 November 2026).
 test('an ordered list opens in its own order from the Kümeler tab', async ({ page }) => {
+  // The owner's live marks hide bought books, and the owner has bought the first books of this list.
+  await isolate(page.context());
   await page.setViewportSize({ width: 390, height: 900 });
   await page.goto('./?view=collections');
   const accordion = page.locator('.collections-accordion');

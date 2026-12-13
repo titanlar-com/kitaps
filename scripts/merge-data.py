@@ -326,7 +326,7 @@ def add_review_item(review,origin,item):
   note(b,placement['reason'],label)
   extra={k:v for k,v in (('role',item.get('role')),('order',placement.get('order'))) if v}
   member(b,cid,cid+':'+placement['id'],source=review['source'],note=placement['reason'],**extra)
-REVIEWS=[('data/shelf-review.json','shelf','RAF','Raf taraması'),('data/original-sources.json','originals','ÖZ','Özgün kaynak'),('data/management-founders.json','founders','YD','Kurucu eserler'),('data/manager-foundations.json','managerprep','YA','Yönetici adayı'),('data/manager-reading-areas.json','managerareas','OA','Okuma alanları'),('data/shelf-photos.json','shelfphotos','RF','Raf fotoğrafı'),('data/peker-videos.json','peker','SP','Peker videoları'),('data/stoicism-for-managers.json','stoic','ST','Stoacılık'),('data/grand-strategy.json','strategy','BS','Büyük strateji'),('data/missing-works.json','missingworks','EE','Eksik eser')]
+REVIEWS=[('data/shelf-review.json','shelf','RAF','Raf taraması'),('data/original-sources.json','originals','ÖZ','Özgün kaynak'),('data/management-founders.json','founders','YD','Kurucu eserler'),('data/manager-foundations.json','managerprep','YA','Yönetici adayı'),('data/manager-reading-areas.json','managerareas','OA','Okuma alanları'),('data/shelf-photos.json','shelfphotos','RF','Raf fotoğrafı'),('data/peker-videos.json','peker','SP','Peker videoları'),('data/stoicism-for-managers.json','stoic','ST','Stoacılık'),('data/grand-strategy.json','strategy','BS','Büyük strateji'),('data/missing-works.json','missingworks','EE','Eksik eser'),('data/robert-greene.json','greene','RG','Robert Greene')]
 reviews={};review_links=[];review_purposes={};deferred_reviews=[]
 for path,origin,mark,tag in REVIEWS:
  if not (ROOT/path).exists():continue

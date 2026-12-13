@@ -68,6 +68,12 @@
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
   },
+  "50thlaw": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "5typesofwealth": {
    "date": "2026-10-04",
    "repository": "kitaplik",
@@ -409,6 +415,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "artofseduction": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "artofstrategy": {
    "date": "2026-10-22",
@@ -1333,6 +1345,12 @@
    "repository": "kitaplik",
    "commit": "9fe9aa6",
    "matchedBy": "id"
+  },
+  "dailylaws": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "damagedgoods": {
    "date": "2026-09-26",
@@ -2885,8 +2903,8 @@
   "huhdetechniekvanhetomdenken": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "1db86a1",
+   "matchedBy": "id"
   },
   "humancompatible": {
    "date": "2026-09-26",
@@ -3325,6 +3343,18 @@
    "repository": "kitaplik",
    "commit": "4e63728",
    "matchedBy": "id"
+  },
+  "lawofthesublime": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "lawsofhumannature": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "leadershipbs": {
    "date": "2026-09-26",
@@ -3787,6 +3817,12 @@
    "repository": "kitaplik",
    "commit": "c453d5c",
    "matchedBy": "id"
+  },
+  "mastery": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "matchking": {
    "date": "2026-09-26",

@@ -1,0 +1,301 @@
+{
+ "id": "robert-greene",
+ "title": "Robert Greene’in bütün kitapları",
+ "short": "Robert Greene",
+ "description": "Robert Greene’in yazdığı sekiz kitabın hepsi. İlki 1998’de, sonuncusu 2026’da çıktı.",
+ "source": "https://github.com/titanlar-com/kitaps/blob/main/data/robert-greene.json",
+ "checkedAt": "2026-12-13",
+ "context": {
+  "purpose": "Robert Greene’in bütün kitaplarını bir arada görmek. Kitaplığın sahibi bu listeyi 13 Aralık 2026 Pazar günü istedi.",
+  "criterion": "Listede Greene’in yazdığı sekiz kitap var. Kitapların kısaltılmış baskıları ayrı kitap sayılmadı. Türkçe baskı yalnız iki ayrı sitede görüldüğünde gösterilir.",
+  "verdict": "Greene, kitaplarını ilk kez okuyacak kişiye İnsan Doğasının Yasaları kitabını öneriyor. Sonra ilginizi çeken konuya geçin. Güç konusu için İktidar kitabını okuyun. Strateji için 33 Stratejide Savaş kitabını okuyun."
+ },
+ "note": "Liste, kitaplığın sahibinin isteğiyle bir yazarın bütün kitaplarını toplar. Bu liste bağımsız bir öneri sayılmaz.",
+ "groups": [
+  {
+   "id": "kitaplar",
+   "title": "Greene’in kitapları"
+  }
+ ],
+ "books": [
+  {
+   "key": "48lawsofpower",
+   "group": "kitaplar",
+   "existingId": "48lawsofpower",
+   "reason": "Greene’in 1998’de çıkan ilk kitabı. Güç kazanmanın ve güce karşı korunmanın 48 kuralını tarihten örneklerle anlatır."
+  },
+  {
+   "key": "artofseduction",
+   "group": "kitaplar",
+   "title": "The Art of Seduction",
+   "author": "Robert Greene",
+   "originalLanguage": "en",
+   "year": 2001,
+   "categories": [
+    "psychology",
+    "communication"
+   ],
+   "reason": "Greene’in 2001’de çıkan ikinci kitabı. İnsanları etkilemenin ve kendine çekmenin yollarını tarihteki kişilerin hikâyeleriyle anlatır.",
+   "purpose": "İnsanların birbirini nasıl etkilediğini anlamak için okuyun.",
+   "titleTr": "Baştan Çıkarma Sanatı",
+   "edition": {
+    "title": "Baştan Çıkarma Sanatı",
+    "isbn": "9789752106680",
+    "publisher": "Altın Kitaplar",
+    "translators": [
+     "Füsun Doruker"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bastan-cikarma-sanati/77742.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/bastan-cikarma-sanati/egitim-basvuru/kisisel-gelisim/urunno=0000000196667",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752106680) gösteriyor. Yayınevi: Altın Kitaplar. Çevirmen: Füsun Doruker. Kitap 671 sayfadır.",
+    "year": 2006
+   },
+   "cover": {
+    "src": "covers/greene-artofseduction.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11847293/wh:ba1f5ac69",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/bastan-cikarma-sanati/77742.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Baştan Çıkarma Sanatı",
+    "author": "Robert Greene",
+    "publisher": "Altın Kitaplar",
+    "isbn": "9789752106680",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "33strategiesofwar",
+   "group": "kitaplar",
+   "existingId": "33strategiesofwar",
+   "reason": "Greene’in 2006’da çıkan üçüncü kitabı. Savaş stratejilerini iş ve günlük hayattaki çatışmalara uyarlar."
+  },
+  {
+   "key": "fiftiethlaw",
+   "group": "kitaplar",
+   "title": "The 50th Law",
+   "author": "Robert Greene (50 Cent ile)",
+   "originalLanguage": "en",
+   "year": 2009,
+   "categories": [
+    "strategy",
+    "psychology",
+    "biography"
+   ],
+   "reason": "Greene’in rapçi 50 Cent ile yazdığı kitap. Kitap 2009’da çıktı. Korkuyu yenmeyi 50 Cent’in hayatı üzerinden anlatır. Türkçe baskı 13 Aralık 2026 günü kitapçılarda tükenmişti.",
+   "purpose": "Korkunun kararlarınızı nasıl etkilediğini görmek için okuyun.",
+   "titleTr": "İktidarın 50. Yasası",
+   "edition": {
+    "title": "İktidarın 50. Yasası",
+    "isbn": "9789752113015",
+    "publisher": "Altın Kitaplar",
+    "translators": [
+     "Füsun Doruker"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/iktidarin-50-yasasi/250354.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/iktidarin-50-yasasi/egitim-basvuru/kisisel-gelisim/urunno=0000000355513",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752113015) gösteriyor. Yayınevi: Altın Kitaplar. Çevirmen: Füsun Doruker. Kitap 256 sayfadır. amazon.com.tr de aynı ISBN’i gösteriyor.",
+    "year": 2011
+   },
+   "cover": {
+    "src": "covers/greene-fiftiethlaw.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:34155/wi:500/wh:d75db7780",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/iktidarin-50-yasasi/250354.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İktidarın 50. Yasası",
+    "author": "Robert Greene, 50 Cent",
+    "publisher": "Altın Kitaplar",
+    "isbn": "9789752113015",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "mastery",
+   "group": "kitaplar",
+   "title": "Mastery",
+   "author": "Robert Greene",
+   "originalLanguage": "en",
+   "year": 2012,
+   "categories": [
+    "productivity",
+    "psychology",
+    "biography"
+   ],
+   "reason": "Greene’in 2012’de çıkan beşinci kitabı. Bir alanda ustalaşmanın yolunu ünlü ustaların hayatlarıyla anlatır.",
+   "purpose": "Bir işte zamanla nasıl usta olunacağını öğrenmek için okuyun.",
+   "titleTr": "Ustalık",
+   "edition": {
+    "title": "Ustalık",
+    "isbn": "9789752119635",
+    "publisher": "Altın Kitaplar",
+    "translators": [
+     "Füsun Doruker"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ustalik/365082.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/ustalik/egitim-basvuru/kisisel-gelisim/urunno=0000000641022",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752119635) gösteriyor. Yayınevi: Altın Kitaplar. Çevirmen: Füsun Doruker. Kitap 416 sayfadır.",
+    "year": 2015
+   },
+   "cover": {
+    "src": "covers/greene-mastery.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11808857/wi:500/wh:b85f48292",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/ustalik/365082.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Ustalık",
+    "author": "Robert Greene",
+    "publisher": "Altın Kitaplar",
+    "isbn": "9789752119635",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "lawsofhumannature",
+   "group": "kitaplar",
+   "title": "The Laws of Human Nature",
+   "author": "Robert Greene",
+   "originalLanguage": "en",
+   "year": 2018,
+   "categories": [
+    "psychology",
+    "communication"
+   ],
+   "reason": "Greene’in 2018’de çıkan altıncı kitabı. İnsan davranışını 18 yasayla anlatır. Greene, kitaplarını ilk kez okuyacak kişiye bu kitapla başlamasını öneriyor.",
+   "purpose": "İnsanların davranışlarının ardındaki nedenleri anlamak için okuyun.",
+   "titleTr": "İnsan Doğasının Yasaları",
+   "edition": {
+    "title": "İnsan Doğasının Yasaları",
+    "isbn": "9789752126862",
+    "publisher": "Altın Kitaplar",
+    "translators": [
+     "Füsun Doruker"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/insan-dogasinin-yasalari/597251.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/insan-dogasinin-yasalari/robert-greene/egitim-basvuru/kisisel-gelisim/urunno=0001945344001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752126862) gösteriyor. Yayınevi: Altın Kitaplar. Çevirmen: Füsun Doruker. Kitap 696 sayfadır.",
+    "year": 2021
+   },
+   "cover": {
+    "src": "covers/greene-lawsofhumannature.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11468346/wi:500/wh:b496db3b9",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/insan-dogasinin-yasalari/597251.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "İnsan Doğasının Yasaları",
+    "author": "Robert Greene",
+    "publisher": "Altın Kitaplar",
+    "isbn": "9789752126862",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "dailylaws",
+   "group": "kitaplar",
+   "title": "The Daily Laws",
+   "author": "Robert Greene",
+   "originalLanguage": "en",
+   "year": 2021,
+   "categories": [
+    "psychology",
+    "strategy"
+   ],
+   "reason": "Greene’in 2021’de çıkan yedinci kitabı. Yılın her günü için kısa bir ders verir. Dersler güç, ustalık, strateji ve insan doğası üzerinedir.",
+   "purpose": "Greene’in fikirlerini her gün birkaç dakikada tekrar etmek için okuyun.",
+   "titleTr": "Her Güne Bir Yasa",
+   "edition": {
+    "title": "Her Güne Bir Yasa",
+    "isbn": "9789752127708",
+    "publisher": "Altın Kitaplar",
+    "translators": [
+     "Füsun Doruker"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/her-gune-bir-yasa/628733.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/her-gune-bir-yasa/robert-greene/egitim-basvuru/kisisel-gelisim/urunno=0002006269001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN’i (9789752127708) gösteriyor. Yayınevi: Altın Kitaplar. Çevirmen: Füsun Doruker. Kitap 464 sayfadır.",
+    "year": 2022
+   },
+   "cover": {
+    "src": "covers/greene-dailylaws.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11614907/wi:500/wh:d89e80eea",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/her-gune-bir-yasa/628733.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Her Güne Bir Yasa",
+    "author": "Robert Greene",
+    "publisher": "Altın Kitaplar",
+    "isbn": "9789752127708",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "lawofthesublime",
+   "group": "kitaplar",
+   "title": "The Law of the Sublime",
+   "author": "Robert Greene",
+   "originalLanguage": "en",
+   "year": 2026,
+   "categories": [
+    "philosophy",
+    "psychology"
+   ],
+   "reason": "Greene’in sekizinci ve en yeni kitabı. İngilizcesi 10 Kasım 2026 günü çıktı. Hayranlık duygusunu ve hayatta anlam aramayı anlatır. Kitabın Türkçe baskısı 13 Aralık 2026 günü henüz yoktu.",
+   "purpose": "Günlük kaygıların ötesine geçip hayata hayranlıkla bakmayı öğrenmek için okuyun.",
+   "cover": {
+    "src": "covers/greene-lawofthesublime.jpg",
+    "imageUrl": "https://images.penguinrandomhouse.com/cover/700jpg/9781984881045",
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/634294/the-law-of-the-sublime-by-robert-greene/",
+    "sourceName": "penguinrandomhouse.com",
+    "title": "The Law of the Sublime",
+    "author": "Robert Greene",
+    "publisher": "Viking",
+    "isbn": "9781984881045",
+    "language": "en",
+    "checkedAt": "2026-12-13",
+    "scope": "Uluslararası baskı kapağı"
+   }
+  }
+ ],
+ "links": [
+  {
+   "type": "companion",
+   "books": [
+    "fiftiethlaw",
+    "48lawsofpower"
+   ],
+   "reason": "İktidarın 50. Yasası, adıyla İktidar kitabının 48 yasasına gönderme yapar. Kitap bu yasalara korkusuzluğu ekler."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "dailylaws",
+    "lawsofhumannature"
+   ],
+   "reason": "Her Güne Bir Yasa, Greene’in önceki kitaplarındaki fikirleri günlük kısa derslere böler. İnsan doğası bu derslerin konularından biridir."
+  }
+ ]
+}

@@ -12381,6 +12381,180 @@
         ],
         "year": 2023
       }
+    },
+    "artofseduction": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/bastan-cikarma-sanati/77742.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/bastan-cikarma-sanati/egitim-basvuru/kisisel-gelisim/urunno=0000000196667",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Baştan Çıkarma Sanatı",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752106680",
+        "translators": [
+          "Füsun Doruker"
+        ],
+        "year": 2006
+      }
+    },
+    "50thlaw": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/iktidarin-50-yasasi/250354.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/iktidarin-50-yasasi/egitim-basvuru/kisisel-gelisim/urunno=0000000355513",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.amazon.com.tr/dp/975211301X",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "İktidarın 50. Yasası",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752113015",
+        "translators": [
+          "Füsun Doruker"
+        ],
+        "year": 2011
+      }
+    },
+    "mastery": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/ustalik/365082.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/ustalik/egitim-basvuru/kisisel-gelisim/urunno=0000000641022",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Ustalık",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752119635",
+        "translators": [
+          "Füsun Doruker"
+        ],
+        "year": 2015
+      }
+    },
+    "lawsofhumannature": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/insan-dogasinin-yasalari/597251.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/insan-dogasinin-yasalari/robert-greene/egitim-basvuru/kisisel-gelisim/urunno=0001945344001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "İnsan Doğasının Yasaları",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752126862",
+        "translators": [
+          "Füsun Doruker"
+        ],
+        "year": 2021
+      }
+    },
+    "dailylaws": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/her-gune-bir-yasa/628733.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-greene-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/her-gune-bir-yasa/robert-greene/egitim-basvuru/kisisel-gelisim/urunno=0002006269001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Her Güne Bir Yasa",
+        "publisher": "Altın Kitaplar",
+        "isbn": "9789752127708",
+        "translators": [
+          "Füsun Doruker"
+        ],
+        "year": 2022
+      }
     }
   }
 }

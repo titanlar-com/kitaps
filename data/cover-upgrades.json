@@ -8899,6 +8899,80 @@
     "hashDistance": 0
    }
   },
+  "covers/greene-artofseduction.jpg": {
+   "bookId": "artofseduction",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11847293/wi:1600",
+    "hashDistance": 0
+   }
+  },
+  "covers/greene-dailylaws.jpg": {
+   "bookId": "dailylaws",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/greene-fiftiethlaw.jpg": {
+   "bookId": "50thlaw",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:34155/wi:1600",
+    "hashDistance": 2
+   }
+  },
+  "covers/greene-lawofthesublime.jpg": {
+   "bookId": "lawofthesublime",
+   "from": {
+    "width": 461,
+    "effective": 461
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/greene-lawsofhumannature.jpg": {
+   "bookId": "lawsofhumannature",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "kept-no-larger-copy"
+  },
+  "covers/greene-mastery.jpg": {
+   "bookId": "mastery",
+   "from": {
+    "width": 500,
+    "effective": 350,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 1600,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11808857/wi:1600",
+    "hashDistance": 1
+   }
+  },
   "covers/manager-akillikararlaricinstratejikdusunmeyontemleri.jpg": {
    "bookId": "intelligentthinking",
    "from": {
