@@ -47,6 +47,7 @@
  --focus-gap:4px;
  /* The smallest hit area a control keeps, at any text size. */
  --touch-target:44px;
+ --stack-inset-sticky:8px;
  /* A medium button's side inset and the gap to its icon at the default text size. A button whose
     label wraps keeps them as the text grows, so the extra width goes to the words. */
  --button-inset:22px;
@@ -157,7 +158,7 @@
 
 /* ---------- Base ---------- */
 *{box-sizing:border-box}
-html{font-size:100%;scroll-padding-top:96px;scroll-padding-bottom:calc(var(--dock-height) + var(--back-to-top-room) + var(--focus-gap) + var(--focus-bar) + 12px);-webkit-text-size-adjust:100%}
+html{font-size:100%;scroll-padding-top:calc(96px + var(--search-block,0px));scroll-padding-bottom:calc(var(--dock-height) + var(--back-to-top-room) + var(--focus-gap) + var(--focus-bar) + 12px);-webkit-text-size-adjust:100%}
 body{margin:0;padding-bottom:calc(var(--dock-height) + env(safe-area-inset-bottom));background:var(--paper);background-image:var(--grain);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 #root{min-height:100vh}
 button,input,a,select{touch-action:manipulation}
@@ -205,7 +206,7 @@ html[data-focus-mode="keyboard"] :is(p,li,dd,td,blockquote) a[href]:not(.mantine
 /* Firefox also stops on a scrolling panel (the filter sheet's body). Its bar runs along the
    panel's top and stays there while the panel scrolls. The main content, focused by the skip link
    and when a dialog closes, keeps its bar just under the sticky header (--header-block, App.jsx). */
-html[data-focus-mode="keyboard"] #main-content:focus-visible::before{content:"";position:sticky;top:var(--header-block,0px);z-index:3;display:block;height:var(--focus-bar);margin-bottom:calc(-1 * var(--focus-bar));background:var(--focus);pointer-events:none}
+html[data-focus-mode="keyboard"] #main-content:focus-visible::before{content:"";position:sticky;top:var(--header-block,0px);z-index:91;display:block;height:var(--focus-bar);margin-bottom:calc(-1 * var(--focus-bar));background:var(--focus);pointer-events:none}
 html[data-focus-mode="keyboard"] .mantine-Drawer-body:focus-visible::before{content:"";position:sticky;top:0;z-index:3;display:block;height:var(--focus-bar);margin-bottom:calc(-1 * var(--focus-bar));background:var(--focus);pointer-events:none}
 .mantine-Input-input:is([data-error],[aria-invalid="true"]){border-color:var(--mantine-color-error)}
 /* Forced colours: the one exception, a 2px CanvasText outline in keyboard mode only. */
@@ -338,6 +339,9 @@ html[data-focus-mode="keyboard"] .mantine-Drawer-body:focus-visible::before{cont
 .site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);box-shadow:none;transition:box-shadow var(--motion-move) var(--motion-ease),border-color var(--motion-move) var(--motion-ease)}
 /* Once the page scrolls, the header lifts off it (docs/UI-REDESIGN.md, phase 2). */
 .site-header[data-scrolled]{border-bottom-color:transparent;box-shadow:var(--shadow-md)}
+/* While the search row stands under it, the header keeps its line and hands the row its shadow
+   (App.jsx sets data-joined). */
+.site-header[data-joined]{border-bottom-color:var(--line);box-shadow:none}
 @supports not (backdrop-filter:blur(1px)){.site-header{background:var(--paper)}}
 .site-header-inner{display:flex;flex-wrap:wrap;align-items:stretch;column-gap:8px;max-width:1200px;min-height:64px;margin:0 auto;padding:0 8px}
 .site-header-inner>.brand-link,.site-header-inner>.header-shortcuts,.site-header-inner>.theme-toggle{align-self:center;margin-block:10px}
@@ -434,6 +438,22 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 #main-content{padding-top:20px;padding-bottom:32px;transition-property:none}
 @media (max-width:39.99em){#main-content{padding-top:12px}}
 
+/* The owner, 13 December 2026: the search row stays under the header while the catalogue scrolls.
+   Narrower than 75em the field and "Filtreler" stay; from 75em the reading counts share their row
+   and stay with them. A window shorter than 30em keeps its whole height for reading, so there the
+   row scrolls away. Once the row reaches the header (App.jsx sets data-stuck) it becomes a tray on the
+   header's surface: its sides reach into the page padding, its lower corners round off and it takes
+   the header's shadow, while the header keeps its line above it.
+   --search-block, its height, pads the page scroll so a focused card never hides under it. */
+@media (min-height:30em) and (max-width:74.99em){
+ .catalog-bar{display:contents}
+ .search-panel{position:sticky;top:var(--header-block,0px);z-index:90;margin-block:calc(-1 * var(--stack-inset-sticky));padding-block:var(--stack-inset-sticky)}
+}
+@media (min-height:30em) and (min-width:75em){
+ .catalog-bar{position:sticky;top:var(--header-block,0px);z-index:90;margin-block:calc(-1 * var(--stack-inset-sticky));padding-block:var(--stack-inset-sticky)}
+}
+:is(.catalog-bar,.search-panel)[data-stuck]{margin-inline:calc(-1 * var(--stack-inset-sticky));padding-inline:var(--stack-inset-sticky);border-radius:0 0 var(--radius-lg) var(--radius-lg);background:color-mix(in srgb,var(--surface) 90%,var(--paper));box-shadow:var(--shadow-md)}
+
 /* ---------- Catalog controls ---------- */
 /* The search field and the filter button share a row while the field keeps room for its whole hint;
    with less room, or with larger text, the button takes its own row. The owner, 13 December 2026:
@@ -445,7 +465,7 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 .catalog-search .mantine-Input-section[data-position=left]{width:48px;color:var(--muted)}
 .search-tools{display:flex;flex:1 0 auto}
 .search-tools .mantine-Button-root{flex:1 0 auto;min-height:52px;padding-inline:16px;border-radius:var(--radius)}
-.active-filters{flex:1 0 100%;min-width:0}
+.active-filters{min-width:0;margin-top:10px}
 .active-filters .mantine-Chip-label{height:auto;min-height:var(--touch-target);padding-block:.4rem;font-weight:600;white-space:normal;text-align:start}
 
 /* Start-here banner. The button sits beside the text and moves

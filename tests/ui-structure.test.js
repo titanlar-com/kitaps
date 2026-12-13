@@ -97,3 +97,16 @@ test('removed card category component stays unused',()=>{
  assert.doesNotMatch(bookCard,/CategoryPill|card-categories|category-more/);
 });
 
+
+// The owner, 13 December 2026: the search row stays under the header while the catalogue scrolls.
+// A window shorter than 30em keeps its whole height for reading, so the row scrolls away there.
+test('the search row sticks under the header, leaves the filter chips behind and pads the page scroll',()=>{
+ const css=fs.readFileSync(new URL('../src/styles.css',import.meta.url),'utf8');
+ assert.match(css,/@media \(min-height:30em\) and \(max-width:74\.99em\)\{\s*\.catalog-bar\{display:contents\}\s*\.search-panel\{position:sticky;top:var\(--header-block,0px\)/);
+ assert.match(css,/@media \(min-height:30em\) and \(min-width:75em\)\{\s*\.catalog-bar\{position:sticky;top:var\(--header-block,0px\)/);
+ assert.match(css,/scroll-padding-top:calc\(96px \+ var\(--search-block,0px\)\)/);
+ // The chips of the active filters follow the row instead of sticking with it.
+ assert.match(app,/onSelect=\{onSummary\}\/>\}\s*<\/div>\s*<ActiveFilters filters=\{filters\} onChange=\{changeFilters\}\/>/);
+ assert.match(app,/className="catalog-bar" ref=\{catalogBarRef\}/);
+ assert.match(app,/className="search-panel" ref=\{searchPanelRef\} role="search"/);
+});

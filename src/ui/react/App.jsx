@@ -96,6 +96,32 @@ function AtlasApp({kitaplik}) {
  // The header lifts off the page with a shadow once the page has scrolled (docs/UI-REDESIGN.md, phase 2).
  // The attribute is set on the header itself, so scrolling never re-renders the app.
  useEffect(()=>{const header=headerRef.current;if(!header)return;const check=()=>{if(window.scrollY>4)header.setAttribute('data-scrolled','true');else header.removeAttribute('data-scrolled')};check();window.addEventListener('scroll',check,{passive:true});return()=>window.removeEventListener('scroll',check)},[]);
+ // The owner, 13 December 2026: the search row stays under the header while the catalogue scrolls
+ // (styles.css). Whichever element the stylesheet made sticky marks itself once it reaches the header,
+ // so it takes the header's surface, and its height pads the page scroll, so a focused card never
+ // hides under it. Like the header above, it sets attributes and never re-renders the app.
+ const catalogBarRef=useRef(null);
+ const searchPanelRef=useRef(null);
+ useEffect(()=>{
+  const root=document.documentElement;
+  const header=headerRef.current;
+  const parts=()=>[catalogBarRef.current,searchPanelRef.current].filter(Boolean);
+  const check=()=>{
+   const bar=parts().find(element=>getComputedStyle(element).position==='sticky');
+   for(const element of parts())if(element!==bar)element.removeAttribute('data-stuck');
+   if(!bar||!header){root.style.removeProperty('--search-block');header?.removeAttribute('data-joined');return}
+   const box=bar.getBoundingClientRect();
+   root.style.setProperty('--search-block',`${box.height}px`);
+   const stuck=window.scrollY>0&&box.top<=header.getBoundingClientRect().bottom+1;
+   for(const [element,name] of [[bar,'data-stuck'],[header,'data-joined']])if(stuck)element.setAttribute(name,'true');else element.removeAttribute(name);
+  };
+  check();
+  const observer=typeof ResizeObserver==='function'?new ResizeObserver(check):null;
+  for(const element of parts())observer?.observe(element);
+  window.addEventListener('scroll',check,{passive:true});
+  window.addEventListener('resize',check);
+  return()=>{observer?.disconnect();window.removeEventListener('scroll',check);window.removeEventListener('resize',check);root.style.removeProperty('--search-block');header?.removeAttribute('data-joined')};
+ },[view]);
  // The marker under the chosen section slides from tab to tab (Mantine FloatingIndicator).
  const [tabList,setTabList]=useState(null);
  const [tabNodes,setTabNodes]=useState({});
@@ -227,14 +253,14 @@ function AtlasApp({kitaplik}) {
     <Tabs.Panel value="books">
     {['books','owned','favorites'].includes(view)&&<>
      {catalogue.shelfHeading&&<Title order={1} className="visually-hidden">{catalogue.shelfHeading}</Title>}
-     <div className="catalog-bar">
-     <div className="search-panel" role="search">
+     <div className="catalog-bar" ref={catalogBarRef}>
+     <div className="search-panel" ref={searchPanelRef} role="search">
       <TextInput className="catalog-search" label={catalogue.search.label} placeholder={catalogue.search.placeholder} ref={searchField} leftSection={<IconSearch size={21}/>} rightSectionWidth={catalogue.search.clear?44:36} rightSectionPointerEvents={catalogue.search.clear?'all':'none'} rightSection={catalogue.search.clear?<ActionIcon variant="subtle" aria-label={catalogue.search.clear} onClick={()=>changeFilters({...filters,query:''})}><IconX size={20}/></ActionIcon>:<Kbd className="search-shortcut" size="md" aria-hidden="true">{catalogue.search.shortcut}</Kbd>} value={filters.query} onFocus={()=>prepareSearch(books)} onChange={e=>changeFilters({...filters,query:e.currentTarget.value})}/>
       <div className="search-tools"><Button variant="light" leftSection={<IconFilter size={20}/>} onClick={()=>{setToastShown(false);setDraft(filters);setDraftSort(catalogue.sort.value);setSheetShown(true);setOpened(true)}}>{catalogue.filtersButton}</Button></div>
-      <ActiveFilters filters={filters} onChange={changeFilters}/>
      </div>
      {catalogue.showsReadingSummary&&<ReadingSummary summary={summary} waiting={marksAwaited(githubSync,summary)} onSelect={onSummary}/>}
      </div>
+     <ActiveFilters filters={filters} onChange={changeFilters}/>
      {catalogue.showsAgeLibrary&&<AgeLibrary onGroup={goCollection}/>}
      {catalogue.showsPrioritySummary&&<ReadingPrioritySummary ranking={readingRanking}/>}
      <div className="results-heading" ref={resultsRef}><div><Title order={catalogue.results.order}>{catalogue.results.title}</Title><div role="status" aria-live="polite"><Text c="dimmed">{catalogue.results.count}</Text>{catalogue.results.purchasesNote&&<Text className="purchases-note">{catalogue.results.purchasesNote}</Text>}</div></div><Group gap={4}>{catalogue.results.clear&&<Button variant="subtle" onClick={()=>changeFilters(emptyFilters())}>{catalogue.results.clear}</Button>}<Tooltip label={catalogue.results.copy}><ActionIcon variant="subtle" aria-label={catalogue.results.copy} onClick={copyLink}>{copied?<IconCheck size={22}/>:<IconLink size={22}/>}</ActionIcon></Tooltip></Group></div>
