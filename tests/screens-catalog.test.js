@@ -110,6 +110,9 @@ test('the count says how many and which ones, and nothing more when there are no
 test('the note on hidden purchases appears only when it is true', () => {
   assert.equal(screen().results.purchasesNote, null);
   assert.equal(screen({ showsHiddenPurchases: true }).results.purchasesNote, 'Satın aldığın kitaplar da listede, çünkü okuma işaretine göre süzdün.');
+  // The owner, 13 December 2026: a search brings purchases back too, and the note names it.
+  assert.equal(screen({ showsHiddenPurchases: true, filters: filters({ query: 'Payot' }) }).results.purchasesNote, 'Satın aldığın kitaplar da listede, çünkü arama yaptın.');
+  assert.equal(screen({ showsHiddenPurchases: true, filters: filters({ query: 'Payot', states: ['okundu'] }) }).results.purchasesNote, 'Satın aldığın kitaplar da listede, çünkü okuma işaretine göre süzdün.');
 });
 
 test('the clear button counts the search, and the link button says what happened', () => {

@@ -103,3 +103,18 @@ test('the listing says when a reading-mark filter shows purchases the switch wou
  assert.equal(listing({ states: ['okunuyor'] }).showsHiddenPurchases, false, 'no purchased book in the result');
  assert.equal(listing({ states: ['okundu'] }, true, 'owned').showsHiddenPurchases, false, 'the owned shelf shows purchases anyway');
 });
+
+// The owner, 13 December 2026: a search asks for books by name too, so it finds a purchased book
+// while the switch hides purchases, and the page says why the book shows. Before, the hidden
+// title sent the search on to looser matches: "İrade Eğitimi" showed Porter's Rekabet Stratejisi.
+test('a search finds the purchases the switch hides while browsing, and the listing says so', () => {
+ const states = { leducationdelavolonte: ['alindi'], goal: ['alindi', 'onemli'] };
+ const listing = (filters, hideOwned = true, view = 'books') => catalogListing({ books, states, view, filters: { ...emptyFilters(), ...filters }, sort: 'title', page: 1, pageSize: 24, rankings: {}, hideOwned });
+ const found = listing({ query: 'İrade Eğitimi' });
+ assert.deepEqual(found.filtered.map(book => book.id), ['leducationdelavolonte']);
+ assert.equal(found.showsHiddenPurchases, true);
+ assert.equal(listing({ query: 'İrade Eğitimi' }, false).showsHiddenPurchases, false, 'the switch is off');
+ assert.deepEqual(listing({ query: 'Goldratt' }, true, 'favorites').filtered.map(book => book.id), ['goal'], 'favourites too');
+ assert.ok(!listing({ query: '  ' }).filtered.some(book => book.id === 'leducationdelavolonte'), 'a blank search is browsing');
+ assert.equal(listing({ query: 'Meditations' }).showsHiddenPurchases, false, 'no purchase found');
+});

@@ -67,7 +67,7 @@ export function catalogScreen({ view, filters, sort: chosen, total, page, pageSi
       title: resultsTitle({ filters, view, collections, groups }),
       order: /** @type {1 | 2} */ (isShelf(view) ? 2 : 1),
       count: countSentence({ total, page, pageSize }),
-      purchasesNote: showsHiddenPurchases ? 'Satın aldığın kitaplar da listede, çünkü okuma işaretine göre süzdün.' : null,
+      purchasesNote: showsHiddenPurchases ? `Satın aldığın kitaplar da listede, çünkü ${!filters.states?.length && filters.query?.trim() ? 'arama yaptın' : 'okuma işaretine göre süzdün'}.` : null,
       clear: anyFilter ? 'Temizle' : null,
       copy: copied ? 'Bağlantı kopyalandı' : 'Bağlantıyı kopyala',
     },
