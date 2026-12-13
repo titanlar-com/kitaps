@@ -45512,13 +45512,13 @@
           "collectionId": "raf-fotograflari",
           "groupId": "raf-fotograflari:2026-12-12",
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
-          "note": "Rafta Boyner Yayınları baskısıyla.",
+          "note": "Kitaplığın sahibindeki baskı Boyner Yayınları’nın baskısıdır.",
           "role": "Raf"
         }
       ],
       "notes": [
         {
-          "text": "Rafta Boyner Yayınları baskısıyla.",
+          "text": "Kitaplığın sahibindeki baskı Boyner Yayınları’nın baskısıdır.",
           "source": "Raftaki kitaplar · Raf"
         }
       ],
@@ -45530,17 +45530,32 @@
       "legacyKeys": [],
       "tags": [],
       "cover": {
-        "title": "The Power of Habit",
+        "src": "covers/shelf-duhigg-aliskanliklar.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12107479/wh:6e08692df",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-ne-yatar/283685.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Alışkanlıkların Gücü",
         "author": "Charles Duhigg",
-        "sourceUrl": "https://ig.ft.com/sites/business-book-award/books/2012/longlist/the-power-of-habit-by-charles-duhigg",
-        "imageUrl": "https://www.ft.com/__origami/service/image/v2/images/raw/https://ig.ft.com/static/sites/business-book-of-the-year/covers/The_Power_of_Habit.jpg?source=business-books-of-the-year&width=400",
-        "sourceName": "Financial Times",
-        "publisher": "",
-        "isbn": "",
-        "src": "covers/cc62f2f468aa31c9.jpg",
-        "language": "en",
-        "checkedAt": "2026-09-28",
-        "turkishStatus": "unverified"
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004677",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı",
+        "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
+      },
+      "verifiedEdition": {
+        "title": "Alışkanlıkların Gücü",
+        "publisher": "Boyner Yayınları",
+        "isbn": "9789757004677",
+        "translators": [
+          "Handan Balkara Çevikus"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-ne-yatar/283685.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.nadirkitap.com/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-neler-yatar-charles-duhigg-kitap50239547.html",
+        "checkedAt": "2026-12-13",
+        "year": 2012,
+        "note": "kitapyurdu.com ve nadirkitap.com aynı ISBN’i ve çevirmeni gösteriyor. İlk Türkçe baskı 2012 yılında çıktı. Kitaplığın sahibi kapağı 13 Aralık 2026 günü gönderdi."
       },
       "translationResearch": {
         "status": "available",
@@ -45573,10 +45588,11 @@
         "edition": {
           "title": "Alışkanlıkların Gücü",
           "publisher": "Boyner Yayınları",
-          "isbn": "",
-          "translators": [],
-          "isbnUnavailable": true,
-          "year": 2017
+          "isbn": "9789757004677",
+          "translators": [
+            "Handan Balkara Çevikus"
+          ],
+          "year": 2012
         }
       },
       "originalLanguage": "en",
@@ -45590,7 +45606,14 @@
       "groupIds": [
         "ft:14",
         "raf-fotograflari:2026-12-12"
-      ]
+      ],
+      "pageCounts": {
+        "9789757004677": {
+          "pages": 432,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-ne-yatar/283685.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
     },
     {
       "id": "whatchinesewant",
@@ -103427,7 +103450,8 @@
       "titleTr": "İrade Terbiyesi",
       "author": "Jules Payot",
       "aliases": [
-        "İrade Terbiyesi"
+        "İrade Terbiyesi",
+        "İrade Eğitimi"
       ],
       "years": [
         1894
@@ -103441,13 +103465,13 @@
           "collectionId": "raf-fotograflari",
           "groupId": "raf-fotograflari:2026-12-12",
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
-          "note": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Sırttaki küçük K işareti birkaç yayınevine uyduğu için Türkçe baskı gösterilmiyor.",
+          "note": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Kitaplığın sahibinde bu kitabın iki Türkçe baskısı var. Biri Koridor Yayıncılık’ın İrade Terbiyesi baskısıdır. Öbürü İş Bankası Kültür Yayınları’nın İrade Eğitimi baskısıdır.",
           "role": "Raf"
         }
       ],
       "notes": [
         {
-          "text": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Sırttaki küçük K işareti birkaç yayınevine uyduğu için Türkçe baskı gösterilmiyor.",
+          "text": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Kitaplığın sahibinde bu kitabın iki Türkçe baskısı var. Biri Koridor Yayıncılık’ın İrade Terbiyesi baskısıdır. Öbürü İş Bankası Kültür Yayınları’nın İrade Eğitimi baskısıdır.",
           "source": "Raftaki kitaplar · Raf"
         }
       ],
@@ -103458,8 +103482,36 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "fr",
-      "sourceIssue": {
-        "note": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+      "verifiedEdition": {
+        "title": "İrade Terbiyesi",
+        "isbn": "9786057572509",
+        "publisher": "Koridor Yayıncılık",
+        "translators": [
+          "Süleyman Doğru"
+        ],
+        "sourceLanguage": "Fransızca",
+        "sourceUrl": "https://www.koridoryayincilik.com.tr/urun/irade-terbiyesi-bez-cilt",
+        "sourceType": "publisher",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/irade-terbiyesi/felsefe/felsefe-bilimi/urunno=0001869781001",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-13",
+        "basis": "two-stage check",
+        "year": 2020,
+        "note": "Koridor Yayıncılık’ın sayfası ISBN’i, çevirmeni ve 343 sayfayı gösteriyor. D&R sitesi de aynı barkodu ve 343 sayfayı gösteriyor. Bu baskı bez ciltlidir ve ilk kez 2020 yılında basıldı. Kitaplığın sahibinde ikinci bir baskı da var. O baskı İş Bankası Kültür Yayınları’nın İrade Eğitimi kitabıdır. Ali Berktay bu baskıyı Fransızca aslından çevirdi. Karton kapaklı baskının ISBN’i 9786254055737’dir."
+      },
+      "cover": {
+        "src": "covers/shelf-payot-irade-terbiyesi.jpg",
+        "imageUrl": "https://www.koridoryayincilik.com.tr/idea/fc/56/myassets/products/175/ekran-alintisi.JPG?revision=1766397051",
+        "sourceUrl": "https://www.koridoryayincilik.com.tr/urun/irade-terbiyesi-bez-cilt",
+        "sourceName": "koridoryayincilik.com.tr",
+        "title": "İrade Terbiyesi",
+        "author": "Jules Payot",
+        "publisher": "Koridor Yayıncılık",
+        "isbn": "9786057572509",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı",
+        "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
       },
       "originalTitle": "L'Éducation de la volonté",
       "originalPublisher": "Félix Alcan",
@@ -103469,7 +103521,14 @@
       ],
       "groupIds": [
         "raf-fotograflari:2026-12-12"
-      ]
+      ],
+      "pageCounts": {
+        "9786057572509": {
+          "pages": 343,
+          "sourceUrl": "https://www.koridoryayincilik.com.tr/urun/irade-terbiyesi-bez-cilt",
+          "sourceName": "koridoryayincilik.com.tr"
+        }
+      }
     },
     {
       "id": "skillwithpeople",
@@ -103491,13 +103550,13 @@
           "collectionId": "raf-fotograflari",
           "groupId": "raf-fotograflari:2026-12-12",
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
-          "note": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Sırtında yayınevi okunmadığı için Türkçe baskı gösterilmiyor.",
+          "note": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Kitaplığın sahibindeki baskı Sistem Yayıncılık’ın 1998 baskısıdır.",
           "role": "Raf"
         }
       ],
       "notes": [
         {
-          "text": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Sırtında yayınevi okunmadığı için Türkçe baskı gösterilmiyor.",
+          "text": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Kitaplığın sahibindeki baskı Sistem Yayıncılık’ın 1998 baskısıdır.",
           "source": "Raftaki kitaplar · Raf"
         }
       ],
@@ -103508,8 +103567,27 @@
       "legacyKeys": [],
       "tags": [],
       "originalLanguage": "en",
-      "sourceIssue": {
-        "note": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+      "verifiedEdition": {
+        "title": "İnsan İlişkilerinde Ustalık",
+        "publisher": "Sistem Yayıncılık",
+        "translators": [],
+        "sourceUrl": "https://www.nadirkitap.com/insan-iliskilerinde-ustalik-les-giblin-kitap47547877.html",
+        "sourceType": "retailer",
+        "checkedAt": "2026-12-13",
+        "year": 1998,
+        "note": "Kapak ve nadirkitap.com ilanları yayınevini Sistem Yayıncılık olarak gösteriyor. İlanlar baskı yılını 1998 olarak veriyor. Bu eski baskı yeni kitapçılarda satılmıyor. Çevirmenin adı ve ISBN yalnız bir ilanda geçiyor. Bu yüzden ikisi de doğrulanmış sayılmadı. İngilizce aslın adı da hiçbir ilanda yazmıyor. Giblin’in daha uzun kitabının adı How to Have Confidence and Power’dır. Sistem Yayıncılık o kitabı başka bir adla bastı. Bu yüzden bu kısa kitap büyük olasılıkla Skill with People çevirisidir."
+      },
+      "cover": {
+        "src": "covers/shelf-giblin-ustalik.jpg",
+        "sourceUrl": "https://www.nadirkitap.com/insan-iliskilerinde-ustalik-les-giblin-kitap47547877.html",
+        "sourceName": "nadirkitap.com",
+        "title": "İnsan İlişkilerinde Ustalık",
+        "author": "Les Giblin",
+        "publisher": "Sistem Yayıncılık",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı",
+        "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
       },
       "originalTitle": "Skill with People",
       "addedAt": "2026-12-12",

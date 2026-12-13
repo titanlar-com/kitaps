@@ -4289,5 +4289,19 @@
     "checkedAt": "2026-12-13",
     "scope": "Türkçe baskı kapağı",
     "matchMethod": "isbn-on-source-page"
+  },
+  "powerofhabit": {
+    "src": "covers/shelf-duhigg-aliskanliklar.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12107479/wh:6e08692df",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-ne-yatar/283685.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Alışkanlıkların Gücü",
+    "author": "Charles Duhigg",
+    "publisher": "Boyner Yayınları",
+    "isbn": "9789757004677",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı",
+    "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
   }
 }

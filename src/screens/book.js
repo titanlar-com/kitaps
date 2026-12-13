@@ -189,7 +189,10 @@ function checkedEdition(e, book) {
       ...(e.editors ? [`Editör: ${e.editors.join(' · ')}`] : []),
       ...(e.sourceLanguage ? [`Çeviri dili: ${e.sourceLanguage}`] : []),
     ],
-    cover: book.cover?.isbn === e.isbn ? 'Gösterilen kapak bu ISBN’ye ait.' : book.cover ? 'Gösterilen kapak farklı bir baskıya ait; bu künye o kapağın çevirmenini doğrulamaz.' : 'Bu baskının kapağı henüz eklenmedi.',
+    // An old printing with no ISBN on record is matched by its publisher, never by two missing ISBNs.
+    cover: e.isbn && book.cover?.isbn === e.isbn ? 'Gösterilen kapak bu ISBN’ye ait.'
+      : !e.isbn && !book.cover?.isbn && book.cover?.publisher && book.cover.publisher === e.publisher ? 'Gösterilen kapak bu yayınevinin baskısına ait.'
+      : book.cover ?'Gösterilen kapak farklı bir baskıya ait; bu künye o kapağın çevirmenini doğrulamaz.' : 'Bu baskının kapağı henüz eklenmedi.',
     correction: e.correction ? { title: 'Künye düzeltildi', text: e.correction } : null,
     note: e.note || null,
     links: [

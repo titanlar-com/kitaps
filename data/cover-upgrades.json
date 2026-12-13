@@ -10336,6 +10336,14 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/shelf-duhigg-aliskanliklar.jpg": {
+   "bookId": "powerofhabit",
+   "from": {
+    "width": 1000,
+    "effective": 1000
+   },
+   "status": "kept"
+  },
   "covers/shelf-dunyayi-degistiren-makine.jpg": {
    "bookId": "machinethatchangedtheworld",
    "from": {
@@ -10379,6 +10387,15 @@
     "effective": 500
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-giblin-ustalik.jpg": {
+   "bookId": "skillwithpeople",
+   "from": {
+    "width": 412,
+    "effective": 412,
+    "watermark": true
+   },
+   "status": "kept"
   },
   "covers/shelf-gitomersalesbible.jpg": {
    "bookId": "salesbible",
@@ -10606,6 +10623,14 @@
     "effective": 320
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-payot-irade-terbiyesi.jpg": {
+   "bookId": "leducationdelavolonte",
+   "from": {
+    "width": 329,
+    "effective": 329
+   },
+   "status": "kept"
   },
   "covers/shelf-purdikkat.jpg": {
    "bookId": "deepwork",

@@ -4563,10 +4563,11 @@
       "edition": {
         "title": "Alışkanlıkların Gücü",
         "publisher": "Boyner Yayınları",
-        "isbn": "",
-        "translators": [],
-        "isbnUnavailable": true,
-        "year": 2017
+        "isbn": "9789757004677",
+        "translators": [
+          "Handan Balkara Çevikus"
+        ],
+        "year": 2012
       }
     },
     "artofchoosing": {

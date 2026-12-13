@@ -1208,11 +1208,44 @@
     "psychology",
     "productivity"
    ],
-   "reason": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Sırttaki küçük K işareti birkaç yayınevine uyduğu için Türkçe baskı gösterilmiyor.",
+   "reason": "Öğrencilere iradeyi güçlendirmeyi ve düzenli çalışmayı anlatan eski bir kitap. Kitaplığın sahibinde bu kitabın iki Türkçe baskısı var. Biri Koridor Yayıncılık’ın İrade Terbiyesi baskısıdır. Öbürü İş Bankası Kültür Yayınları’nın İrade Eğitimi baskısıdır.",
    "purpose": "Dağınıklığı yenip düzenli çalışma alışkanlığı kazanmak için okuyun.",
    "year": 1894,
    "titleTr": "İrade Terbiyesi",
-   "issue": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+   "aliases": [
+    "İrade Eğitimi"
+   ],
+   "edition": {
+    "title": "İrade Terbiyesi",
+    "isbn": "9786057572509",
+    "publisher": "Koridor Yayıncılık",
+    "translators": [
+     "Süleyman Doğru"
+    ],
+    "sourceLanguage": "Fransızca",
+    "sourceUrl": "https://www.koridoryayincilik.com.tr/urun/irade-terbiyesi-bez-cilt",
+    "sourceType": "publisher",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/irade-terbiyesi/felsefe/felsefe-bilimi/urunno=0001869781001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "year": 2020,
+    "note": "Koridor Yayıncılık’ın sayfası ISBN’i, çevirmeni ve 343 sayfayı gösteriyor. D&R sitesi de aynı barkodu ve 343 sayfayı gösteriyor. Bu baskı bez ciltlidir ve ilk kez 2020 yılında basıldı. Kitaplığın sahibinde ikinci bir baskı da var. O baskı İş Bankası Kültür Yayınları’nın İrade Eğitimi kitabıdır. Ali Berktay bu baskıyı Fransızca aslından çevirdi. Karton kapaklı baskının ISBN’i 9786254055737’dir."
+   },
+   "cover": {
+    "src": "covers/shelf-payot-irade-terbiyesi.jpg",
+    "imageUrl": "https://www.koridoryayincilik.com.tr/idea/fc/56/myassets/products/175/ekran-alintisi.JPG?revision=1766397051",
+    "sourceUrl": "https://www.koridoryayincilik.com.tr/urun/irade-terbiyesi-bez-cilt",
+    "sourceName": "koridoryayincilik.com.tr",
+    "title": "İrade Terbiyesi",
+    "author": "Jules Payot",
+    "publisher": "Koridor Yayıncılık",
+    "isbn": "9786057572509",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı",
+    "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
+   }
   },
   {
    "key": "giblinustalik",
@@ -1225,11 +1258,32 @@
     "communication",
     "psychology"
    ],
-   "reason": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Sırtında yayınevi okunmadığı için Türkçe baskı gösterilmiyor.",
+   "reason": "İnsanlarla iyi geçinmenin kurallarını anlatan kısa bir kitap. Kitaplığın sahibindeki baskı Sistem Yayıncılık’ın 1998 baskısıdır.",
    "purpose": "Karşınızdakini dinlemeyi ve ikna etmeyi öğrenmek için okuyun. Kitap takdir etmenin önemini de anlatır.",
    "year": 1968,
    "titleTr": "İnsan İlişkilerinde Ustalık",
-   "issue": "Rafta duran baskının yayınevi belirlenemedi. Bu yüzden kapak ve Türkçe baskı gösterilmiyor."
+   "edition": {
+    "title": "İnsan İlişkilerinde Ustalık",
+    "publisher": "Sistem Yayıncılık",
+    "translators": [],
+    "sourceUrl": "https://www.nadirkitap.com/insan-iliskilerinde-ustalik-les-giblin-kitap47547877.html",
+    "sourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "year": 1998,
+    "note": "Kapak ve nadirkitap.com ilanları yayınevini Sistem Yayıncılık olarak gösteriyor. İlanlar baskı yılını 1998 olarak veriyor. Bu eski baskı yeni kitapçılarda satılmıyor. Çevirmenin adı ve ISBN yalnız bir ilanda geçiyor. Bu yüzden ikisi de doğrulanmış sayılmadı. İngilizce aslın adı da hiçbir ilanda yazmıyor. Giblin’in daha uzun kitabının adı How to Have Confidence and Power’dır. Sistem Yayıncılık o kitabı başka bir adla bastı. Bu yüzden bu kısa kitap büyük olasılıkla Skill with People çevirisidir."
+   },
+   "cover": {
+    "src": "covers/shelf-giblin-ustalik.jpg",
+    "sourceUrl": "https://www.nadirkitap.com/insan-iliskilerinde-ustalik-les-giblin-kitap47547877.html",
+    "sourceName": "nadirkitap.com",
+    "title": "İnsan İlişkilerinde Ustalık",
+    "author": "Les Giblin",
+    "publisher": "Sistem Yayıncılık",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı",
+    "localCopy": "Görseli kitaplığın sahibi 13 Aralık 2026 günü gönderdi."
+   }
   },
   {
    "key": "arthasastra",
@@ -1285,7 +1339,7 @@
    "group": "2026-12-12",
    "role": "Raf",
    "existingId": "powerofhabit",
-   "reason": "Rafta Boyner Yayınları baskısıyla."
+   "reason": "Kitaplığın sahibindeki baskı Boyner Yayınları’nın baskısıdır."
   },
   {
    "key": "influenceandpersuasion",

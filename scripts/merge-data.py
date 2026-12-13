@@ -306,6 +306,9 @@ def add_review_item(review,origin,item):
  # A new recommendation must not silently merge into an unrelated catalog book.
  assert item.get('existingId') or b['origins']==[origin],(item['key'],b['id'])
  mapping[origin+':'+item['key']]=b['id']
+ # Another edition's title the owner also has, so the search finds the book by it.
+ for t in item.get('aliases',[]):
+  if t!=b['title'] and t not in b['aliases']:b['aliases'].append(t)
  if not item.get('existingId'):
   if item.get('titleTr'):b['titleTr']=item['titleTr']
   b['originalLanguage']=item['originalLanguage']

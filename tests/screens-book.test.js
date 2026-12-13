@@ -317,6 +317,11 @@ test('the guide says whether the cover shown belongs to this edition', () => {
   assert.equal(cover('111'), 'Gösterilen kapak bu ISBN’ye ait.');
   assert.equal(cover('222'), 'Gösterilen kapak farklı bir baskıya ait; bu künye o kapağın çevirmenini doğrulamaz.');
   assert.equal(guideOf({ verifiedEdition: verified() }).edition.cover, 'Bu baskının kapağı henüz eklenmedi.');
+  // An old printing with no ISBN on record is matched by its publisher, never by two missing ISBNs.
+  const unnumbered = publisher => guideOf({ verifiedEdition: verified({ isbn: undefined }), cover: { publisher } }).edition.cover;
+  assert.equal(unnumbered('İthaki'), 'Gösterilen kapak bu yayınevinin baskısına ait.');
+  assert.equal(unnumbered('Can'), 'Gösterilen kapak farklı bir baskıya ait; bu künye o kapağın çevirmenini doğrulamaz.');
+  assert.equal(unnumbered(undefined), 'Gösterilen kapak farklı bir baskıya ait; bu künye o kapağın çevirmenini doğrulamaz.');
 });
 
 test('the archive of older notes appears only when there are some, and names what is missing', () => {

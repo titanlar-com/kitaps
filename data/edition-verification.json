@@ -1388,5 +1388,19 @@
     "sourceUrl": "https://www.kitapyurdu.com/kitap/peloponnessos-savaslari/248081.html",
     "sourceType": "retailer",
     "checkedAt": "2026-11-16"
+  },
+  "powerofhabit": {
+    "title": "Alışkanlıkların Gücü",
+    "publisher": "Boyner Yayınları",
+    "isbn": "9789757004677",
+    "translators": [
+      "Handan Balkara Çevikus"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-ne-yatar/283685.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.nadirkitap.com/aliskanliklarin-gucu-ozel-ve-is-hayatimizda-aliskanliklarimizin-ardinda-neler-yatar-charles-duhigg-kitap50239547.html",
+    "checkedAt": "2026-12-13",
+    "year": 2012,
+    "note": "kitapyurdu.com ve nadirkitap.com aynı ISBN’i ve çevirmeni gösteriyor. İlk Türkçe baskı 2012 yılında çıktı. Kitaplığın sahibi kapağı 13 Aralık 2026 günü gönderdi."
   }
 }
