@@ -1,15 +1,15 @@
 import React, { useId } from 'react';
 import { Progress, Skeleton, Text, ThemeIcon, UnstyledButton } from '@mantine/core';
-import { IconBook, IconCheck, IconHeart, IconListNumbers } from '@tabler/icons-react';
+import { IconBook, IconCheck, IconHeart, IconListNumbers, IconSearchOff } from '@tabler/icons-react';
 import { BookshelfIcon } from '../app/icons';
 import { readingSummaryScreen } from '../../../screens/catalog.js';
 
 // The catalogue's reading band (docs/UI-REDESIGN.md, phase 3). The numbers come from
 // readingSummary in the data core and the words from its screen model. Every count is a way to its
-// shelf: onSelect gets 'read', 'reading', 'queued', 'owned' or 'favorites'. The share is a bar with
+// shelf: onSelect gets 'read', 'reading', 'queued', 'owned', 'favorites' or 'missing'. The share is a bar with
 // square ends (owner's rule: no corner over 5 px), and the band's name is a label, not a heading,
 // because the band comes before the page's h1.
-const ICONS = { read: IconCheck, reading: IconBook, queued: IconListNumbers, owned: BookshelfIcon, favorites: IconHeart };
+const ICONS = { read: IconCheck, reading: IconBook, queued: IconListNumbers, owned: BookshelfIcon, favorites: IconHeart, missing: IconSearchOff };
 
 export default function ReadingSummary({ summary, waiting = false, onSelect }) {
   const titleId = useId();

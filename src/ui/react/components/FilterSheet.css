@@ -23,6 +23,11 @@
 .filter-query { margin: 0 var(--gap-xs) var(--card-gap); color: var(--muted); overflow-wrap: anywhere; }
 .filter-query strong { color: var(--ink); font-weight: 500; }
 
+/* The sort field, above the headings (the owner, 13 December 2026). */
+.filter-sort { margin-bottom: var(--card-gap); }
+.filter-sort-field { padding: 4px var(--gap-xs) 0; }
+.filter-sort-field .mantine-Input-input { min-height: var(--touch-target); font-weight: 500; }
+
 /* The headings, in three groups. */
 .filter-groups { display: grid; gap: var(--card-gap); }
 .filter-group-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--gap-xs); padding: 0 var(--gap-xs); margin-bottom: 2px; }

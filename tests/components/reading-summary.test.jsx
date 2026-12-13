@@ -5,7 +5,7 @@ import ReadingSummary from '../../src/ui/react/components/ReadingSummary';
 
 // The catalogue's reading band (docs/UI-REDESIGN.md, phase 3): what the reader has read,
 // is reading, owns, likes and has queued, each a way into that shelf.
-const summary = { total: 1002, read: 120, reading: 3, owned: 17, favorites: 1, queued: 2, readShare: 120 / 1002 };
+const summary = { total: 1002, read: 120, reading: 3, owned: 17, favorites: 1, missing: 5, queued: 2, readShare: 120 / 1002 };
 
 describe('ReadingSummary', () => {
   it('names the band and gives the read share of the catalogue in Turkish', () => {
@@ -27,7 +27,7 @@ describe('ReadingSummary', () => {
   it('turns every count into a way to that shelf', () => {
     const onSelect = vi.fn();
     renderWithTheme(<ReadingSummary summary={summary} onSelect={onSelect} />);
-    const shelves = [['Okunan: 120 kitap', 'read'], ['Okuyorum: 3 kitap', 'reading'], ['Sıramda: 2 kitap', 'queued'], ['Kitaplığım: 17 kitap', 'owned'], ['Favoriler: 1 kitap', 'favorites']];
+    const shelves = [['Okunan: 120 kitap', 'read'], ['Okuyorum: 3 kitap', 'reading'], ['Sıramda: 2 kitap', 'queued'], ['Kitaplığım: 17 kitap', 'owned'], ['Favoriler: 1 kitap', 'favorites'], ['Bulunamayan: 5 kitap', 'missing']];
     for (const [name, key] of shelves) {
       fireEvent.click(screen.getByRole('button', { name }));
       expect(onSelect).toHaveBeenLastCalledWith(key);

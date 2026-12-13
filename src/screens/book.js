@@ -11,7 +11,7 @@ import { STATE_LABELS, WORK_TEXT, formatDay, yearText } from '../core/text.js';
 /** How many more suggestions one press of the button shows. */
 export const RELATED_STEP = 4;
 
-const PAGE_MARKS = ['onemli', 'alinacak', 'alindi'];
+const PAGE_MARKS = ['onemli', 'alinacak', 'alindi', 'bulunamadi'];
 const READING_MARKS = ['okunuyor', 'araverildi', 'birakildi', 'okundu'];
 // The two personal marks a reader wants to see on the cover itself.
 const RIBBON_MARKS = ['okundu', 'alindi'];

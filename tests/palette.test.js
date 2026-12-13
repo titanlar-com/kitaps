@@ -16,7 +16,7 @@ const light=read(block(css,':root{'));
 const WOODS=['ceviz','mese','akasya'];
 const MODES=['dark','light'];
 const scheme=(wood,mode)=>read(block(woodsCss,`[data-wood='${wood}'][data-mantine-color-scheme='${mode}']`));
-const COLOURS=['--paper','--surface','--surface-2','--surface-3','--ink','--ink-2','--muted','--line','--line-strong','--control-line','--control-border','--accent-border','--accent','--accent-hover','--accent-ink','--accent-soft','--accent-soft-hover','--accent-strong','--ok','--bad','--hero','--hero-ink','--hero-muted','--tone-read','--tone-reading','--tone-queue','--tone-owned','--tone-favorite'];
+const COLOURS=['--paper','--surface','--surface-2','--surface-3','--ink','--ink-2','--muted','--line','--line-strong','--control-line','--control-border','--accent-border','--accent','--accent-hover','--accent-ink','--accent-soft','--accent-soft-hover','--accent-strong','--ok','--bad','--hero','--hero-ink','--hero-muted','--tone-read','--tone-reading','--tone-queue','--tone-owned','--tone-favorite','--tone-missing'];
 
 const rgb=hex=>{const value=hex.replace('#','');return [0,2,4].map(index=>parseInt(value.slice(index,index+2),16))};
 const luminance=hex=>{const [r,g,b]=rgb(hex).map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*r+.7152*g+.0722*b};
@@ -32,7 +32,7 @@ for(const wood of WOODS)for(const mode of MODES){
   COLOURS.forEach(value);
   const surfaces={paper:value('--paper'),surface:value('--surface'),'surface-2':value('--surface-2')};
   const failures=[];
-  for(const text of ['--ink','--ink-2','--muted','--accent','--accent-strong','--ok','--bad','--tone-read','--tone-reading','--tone-queue','--tone-owned','--tone-favorite'])for(const [where,colour] of Object.entries(surfaces))if(ratio(value(text),colour)<4.5)failures.push(`${text} on ${where}: ${ratio(value(text),colour).toFixed(2)}`);
+  for(const text of ['--ink','--ink-2','--muted','--accent','--accent-strong','--ok','--bad','--tone-read','--tone-reading','--tone-queue','--tone-owned','--tone-favorite','--tone-missing'])for(const [where,colour] of Object.entries(surfaces))if(ratio(value(text),colour)<4.5)failures.push(`${text} on ${where}: ${ratio(value(text),colour).toFixed(2)}`);
   for(const boundary of ['--control-border','--accent-border'])for(const [where,colour] of Object.entries(surfaces))if(ratio(value(boundary),colour)<3)failures.push(`${boundary} on ${where}: ${ratio(value(boundary),colour).toFixed(2)}`);
   for(const [fg,bg,min] of [['--accent-ink','--accent',4.5],['--accent-ink','--accent-hover',4.5],['--accent-strong','--accent-soft',4.5],['--ink','--accent-soft',4.5],['--hero-ink','--hero',4.5],['--hero-muted','--hero',4.5]])if(ratio(value(fg),value(bg))<min)failures.push(`${fg} on ${bg}: ${ratio(value(fg),value(bg)).toFixed(2)}`);
   assert.deepEqual(failures,[]);
@@ -44,7 +44,7 @@ for(const wood of WOODS)for(const mode of MODES){
  });
  test(`${wood} ${mode}: the scheme holds several clearly different colours`,()=>{
   const tokens=scheme(wood,mode);
-  const hues=['--tone-read','--tone-reading','--tone-queue','--tone-favorite'].map(token=>hsl(tokens[token]).h);
+  const hues=['--tone-read','--tone-reading','--tone-queue','--tone-favorite','--tone-missing'].map(token=>hsl(tokens[token]).h);
   for(let i=0;i<hues.length;i++)for(let j=i+1;j<hues.length;j++)assert.ok(hueGap(hues[i],hues[j])>=25,`tones ${i} and ${j}: ${hues[i].toFixed(0)} and ${hues[j].toFixed(0)}`);
  });
 }

@@ -1,8 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 // The header (owner's request, 7 November 2026): the logo area keeps a plain mark and no
-// "Kitaplık" text, and a switch left of the shortcuts, "Satın aldıklarımı gösterme", is on by
-// default and takes purchased books out of the catalogue.
+// "Kitaplık" text, and a switch left of the shortcuts, "Aldıklarımı gizle", is on by
+// default and takes purchased books out of the catalogue. The owner, 13 December 2026: it reads
+// "Aldıklarımı gizle".
 const EMPTY = { schemaVersion: 2, updatedAt: '1970-01-01T00:00:00.000Z', books: {}, queue: null };
 const BOOK = './?book=good-to-great-by-jim-collins';
 
@@ -11,7 +12,7 @@ test.beforeEach(async ({ context }) => {
   await context.route('https://api.github.com/**', route => route.fulfill({ status: 404, json: { message: 'Not Found' } }));
 });
 
-const toggle = page => page.getByRole('switch', { name: 'Satın aldıklarımı gösterme' });
+const toggle = page => page.getByRole('switch', { name: 'Aldıklarımı gizle' });
 // A finger or a mouse presses the switch's track; the input itself is invisible under it.
 const press = page => page.locator('.header-switch .mantine-Switch-track').click();
 const shown = page => page.locator('.results-heading [role="status"]').textContent().then(text => Number(text.match(/^(\d+)/)[1]));

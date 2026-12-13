@@ -105,14 +105,15 @@ test('sorting and filtering change the address in place; a new page is an entry 
   expect(await entries(page)).toBe(before);
   await page.getByRole('textbox', { name: 'Katalogda ara' }).fill('');
   await expect.poll(() => address(page)).toBe('');
-  await page.getByRole('combobox', { name: 'Kitapları sırala' }).click();
-  await page.getByRole('option', { name: 'Yazar · A–Z' }).click();
-  await expect.poll(() => address(page)).toBe('?sort=author');
-  expect(await entries(page)).toBe(before);
-  await page.getByRole('combobox', { name: 'Kitapları sırala' }).click();
-  await page.getByRole('option', { name: 'Yazar · A–Z' }).click();
-  await expect.poll(() => address(page)).toBe('?sort=author');
-  expect(await entries(page)).toBe(before);
+  // The sort field is in the filter sheet (the owner, 13 December 2026) and applies with it.
+  for (let time = 0; time < 2; time++) {
+    await page.getByRole('button', { name: /^Filtreler/ }).click();
+    await page.getByRole('combobox', { name: 'Kitapları sırala' }).click();
+    await page.getByRole('option', { name: 'Yazar · A–Z' }).click();
+    await page.getByRole('button', { name: 'Kitapları göster' }).click();
+    await expect.poll(() => address(page)).toBe('?sort=author');
+    expect(await entries(page)).toBe(before);
+  }
   await page.goto('./?sort=title');
   await expect(firstTitle(page)).toBeVisible();
   const listed = await entries(page);
@@ -140,14 +141,14 @@ test('the header switch and the brand keep their rules', async ({ page }) => {
   await page.goto('./?q=strateji&sort=title');
   await expect(firstTitle(page)).toBeVisible();
   const before = await entries(page);
-  const hide = page.getByRole('switch', { name: 'Satın aldıklarımı gösterme' });
+  const hide = page.getByRole('switch', { name: 'Aldıklarımı gizle' });
   await expect(hide).toBeChecked();
   await hide.uncheck({ force: true });
   expect(await address(page)).toBe('?q=strateji&sort=title');
   expect(await entries(page)).toBe(before);
   expect(await page.evaluate(() => localStorage.getItem('kitaplik:hide-owned:v1'))).toBe('off');
   await page.reload();
-  await expect(page.getByRole('switch', { name: 'Satın aldıklarımı gösterme' })).not.toBeChecked();
+  await expect(page.getByRole('switch', { name: 'Aldıklarımı gizle' })).not.toBeChecked();
   await page.locator('.brand-link').click();
   await expect.poll(() => address(page)).toBe('');
   await page.goBack();

@@ -36,9 +36,11 @@ Son kontrol: 28 Eylül 2026. Kontrollerin çoğu otomatik testlere bağlıdır; 
 
 ## Okuma özeti ve satın alınanlar (8 Kasım 2026)
 
-- Okuma özeti bandı okunan oranını bir çubukla ve beş sayıyla gösterir: Okunan, Okuyorum, Sıramda, Kitaplığım, Favoriler. Her sayı kendi rafını açar ve odak ana içeriğe geçer.
-- Bant katalogda her genişlikte görünür. Sayı simgenin yanında, yazı simgenin altındadır. Beş kutu sığdığı sürece tek sıradır. Sığmadığında iki tam satıra geçer: üstte üç, altta iki kutu (proje sahibinin 8 Kasım 2026 isteği). Sıram sayfasında bant sıranın altındadır.
-- "Satın aldıklarımı gösterme" açıkken satın alınan kitaplar göz atarken katalogdan çıkar. Okur kataloğu bir okuma işaretine göre süzdüğünde (örneğin Okundu) o kitapları adıyla istemiş olur. Bu yüzden satın alınanlar listede kalır ve sonuç sayısının altında "Satın aldığın kitaplar da listede, çünkü okuma işaretine göre süzdün." yazar. Filtre panelindeki canlı sayı da aynı kuralla sayar. Testler: `tests/app-logic.test.js`, `tests/e2e/reading-summary.spec.js`.
+- Okuma özeti bandı okunan oranını bir çubukla gösterir. Bantta altı sayı da vardır: Okunan, Okuyorum, Sıramda, Kitaplığım, Favoriler, Bulunamayan. Her sayı kendi rafını açar ve odak ana içeriğe geçer.
+- "Bulunamayan" kutusu, okurun bulamadığı kitapları listeler. Okur bir kitabı kartındaki dördüncü düğmeyle bu listeye ekler. Kitap satın alınınca bu işaret kalkar. Bu, proje sahibinin 13 Aralık 2026 Pazar günkü isteğidir.
+- Bant katalogda her genişlikte görünür. Sayı simgenin yanında, yazı simgenin altındadır. Altı kutu sığdığı sürece tek sıradır. Sığmadığında iki tam satıra geçer: üstte üç, altta üç kutu. Telefonun en dar ekranında üç satıra geçer: her satırda iki kutu olur. En uzun yazı "Bulunamayan" olduğu için sınırları bu yazı belirler. Sıram sayfasında bant sıranın altındadır.
+- Sıralama kutusu filtre panelinin en üstündedir. Okur sıralamayı "Kitapları göster" düğmesine basınca uygular. Bu, proje sahibinin 13 Aralık 2026 Pazar günkü isteğidir.
+- "Aldıklarımı gizle" açıkken satın alınan kitaplar göz atarken katalogdan çıkar. Okur kataloğu bir okuma işaretine göre süzdüğünde (örneğin Okundu) o kitapları adıyla istemiş olur. Bu yüzden satın alınanlar listede kalır ve sonuç sayısının altında "Satın aldığın kitaplar da listede, çünkü okuma işaretine göre süzdün." yazar. Filtre panelindeki canlı sayı da aynı kuralla sayar. Testler: `tests/app-logic.test.js`, `tests/e2e/reading-summary.spec.js`.
 - Satın alınmamış bir kitap okunamaz. Okuma işareti (Okunuyor, Okundu, Ara verdim, Bıraktım) konunca kitap Kitaplığım'a da eklenir ve "Kitaplığa eklendi" bildirimi çıkar. İşaretlerden biri sonradan kaldırılırsa öteki değişmez. Testler: `tests/reading.test.js`, `tests/e2e/reading-marks.spec.js`.
 
 ## Bekleme durumları (8 Kasım 2026)

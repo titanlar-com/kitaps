@@ -53,8 +53,8 @@ test('the cover caption says whose cover it is, and is absent without a cover', 
   assert.equal(detail({ cover: { language: 'tr', scope: 'İlk baskı', sourceUrl: 'https://k.test/' } }).coverCaption.text, 'İlk baskı');
 });
 
-test('the three marks of the page are offered in their order, pressed when set', () => {
-  assert.deepEqual(detail({}, ['alindi']).marks, [{ key: 'onemli', label: 'Favori', pressed: false }, { key: 'alinacak', label: 'Alınacak', pressed: false }, { key: 'alindi', label: 'Satın alındı', pressed: true }]);
+test('the four marks of the page are offered in their order, pressed when set', () => {
+  assert.deepEqual(detail({}, ['alindi']).marks, [{ key: 'onemli', label: 'Favori', pressed: false }, { key: 'alinacak', label: 'Alınacak', pressed: false }, { key: 'alindi', label: 'Satın alındı', pressed: true }, { key: 'bulunamadi', label: 'Bulunamadı', pressed: false }]);
 });
 
 test('a parent note appears only when the book has one', () => {

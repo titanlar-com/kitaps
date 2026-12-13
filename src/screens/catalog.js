@@ -38,10 +38,20 @@ function resultsTitle({ filters, view, collections, groups }) {
 const countSentence = ({ total, page, pageSize }) => `${total} eser${total ? `, ${((page - 1) * pageSize) + 1}–${Math.min(page * pageSize, total)} arası gösteriliyor` : ''}`;
 const neverFilled = ({ view, ownedCount, favoriteCount }) => (view === 'owned' && !ownedCount) || (view === 'favorites' && !favoriteCount);
 
+/** The sort field. `listOrder`: exactly one list is filtered and its books carry the editor's
+ * order. Without one ordered list, the list order is the reading priority, and the field says so.
+ * The owner, 13 December 2026: the field sits in the filter sheet, beside the filters. */
+export const sortScreen = ({ sort, listOrder = false }) => ({
+  title: 'Sıralama',
+  label: 'Kitapları sırala',
+  options: listOrder ? [...SORT_OPTIONS, LIST_ORDER] : SORT_OPTIONS,
+  value: sort === 'list' && !listOrder ? 'reading' : sort,
+});
+
 /** `listOrder`: exactly one list is filtered and its books carry the editor's order. */
 export function catalogScreen({ view, filters, sort: chosen, total, page, pageSize, showsHiddenPurchases, copied, ownedCount, favoriteCount, coreCount, collections, groups, listOrder = false }) {
-  // Without one ordered list, the list order is the reading priority, and the field says so.
-  const sort = chosen === 'list' && !listOrder ? 'reading' : chosen;
+  const sortField = sortScreen({ sort: chosen, listOrder });
+  const sort = sortField.value;
   const anyFilter = filterCount(filters) > 0;
   const activeCount = filterCount({ ...filters, query: '' });
   const wholeCatalogue = view === 'books' && !anyFilter;
@@ -49,7 +59,7 @@ export function catalogScreen({ view, filters, sort: chosen, total, page, pageSi
     shelfHeading: isShelf(view) ? viewById[view].heading : null,
     search: { label: SEARCH_LABELS[view] ?? 'Katalogda ara', placeholder: 'Kitap, yazar, çevirmen…', clear: filters.query ? 'Aramayı temizle' : null, shortcut: '/' },
     filtersButton: `Filtreler${activeCount ? ` · ${activeCount}` : ''}`,
-    sort: { label: 'Kitapları sırala', options: listOrder ? [...SORT_OPTIONS, LIST_ORDER] : SORT_OPTIONS, value: sort },
+    sort: { label: sortField.label, options: sortField.options, value: sort },
     showsReadingSummary: wholeCatalogue,
     route: wholeCatalogue ? { label: 'Nereden başlamalı?', title: 'Nereden başlamalı?', body: `${coreCount ?? ''} kitaplık çekirdek, düşünceden uygulamaya.`, action: 'Seçkiye git' } : null,
     showsAgeLibrary: view === 'books' && childrenShelf(filters) && onlyFilters(filters, ['categories']),
@@ -84,11 +94,11 @@ function cardPublisher(book) {
   return (['available', 'original'].includes(translationStatus(book).status) && turkishEdition(book)?.publisher) || book.cover?.publisher || '';
 }
 
-// Favourites, purchases and finished books have their own signs on a card.
-const OWN_SIGN = ['onemli', 'alindi', 'okundu'];
+// Favourites, purchases, books not found and finished books have their own signs on a card.
+const OWN_SIGN = ['onemli', 'alindi', 'bulunamadi', 'okundu'];
 
 export function bookCardScreen({ book, marks }) {
-  const title = displayTitle(book), saved = marks.includes('onemli'), owned = marks.includes('alindi');
+  const title = displayTitle(book), saved = marks.includes('onemli'), owned = marks.includes('alindi'), missing = marks.includes('bulunamadi');
   return {
     title,
     read: marks.includes('okundu'),
@@ -98,6 +108,7 @@ export function bookCardScreen({ book, marks }) {
     readingBadges: marks.filter(mark => !OWN_SIGN.includes(mark)).map(id => ({ id, label: STATE_LABELS[id] })),
     favorite: { pressed: saved, tooltip: saved ? 'Favorilerden çıkar' : 'Favorilerime ekle', label: `${title}: favori ${saved ? 'işaretini kaldır' : 'olarak işaretle'}` },
     owned: { pressed: owned, tooltip: owned ? 'Kitaplığımdan çıkar' : 'Satın aldım', label: `${title}: ${owned ? 'kitaplığımdan çıkar' : 'satın aldım'}` },
+    missing: { pressed: missing, tooltip: missing ? 'Bulunamayanlardan çıkar' : 'Bulamadım', label: `${title}: bulunamadı ${missing ? 'işaretini kaldır' : 'olarak işaretle'}` },
   };
 }
 
@@ -128,7 +139,8 @@ export const ageLibraryScreen = ({ library, groups }) => ({
 const number = new Intl.NumberFormat('tr-TR');
 // A share under one percent keeps one decimal, so a read book never shows as %0.
 const percent = share => new Intl.NumberFormat('tr-TR', { style: 'percent', maximumFractionDigits: share > 0 && share < 0.01 ? 1 : 0 }).format(share);
-const SUMMARY_STATS = [['read', 'Okunan'], ['reading', 'Okuyorum'], ['queued', 'Sıramda'], ['owned', 'Kitaplığım'], ['favorites', 'Favoriler']];
+// The owner, 13 December 2026: a sixth count lists the books the reader could not find.
+const SUMMARY_STATS = [['read', 'Okunan'], ['reading', 'Okuyorum'], ['queued', 'Sıramda'], ['owned', 'Kitaplığım'], ['favorites', 'Favoriler'], ['missing', 'Bulunamayan']];
 
 /** Until the first read of the saved marks answers, a device with none of its own has no numbers to show. */
 export const marksAwaited = (sync, summary) => sync.status === 'loading' && !sync.lastReadAt && SUMMARY_STATS.every(([key]) => !summary[key]);

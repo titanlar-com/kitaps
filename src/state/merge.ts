@@ -18,7 +18,7 @@ import {
 } from './types.ts';
 
 const validTimestamp = (value: unknown): value is string => typeof value === 'string' && Number.isFinite(Date.parse(value));
-const readingStates = new Set<ReadingState>(['onemli', 'alinacak', 'alindi', 'okunuyor', 'araverildi', 'birakildi', 'okundu']);
+const readingStates = new Set<ReadingState>(['onemli', 'alinacak', 'alindi', 'bulunamadi', 'okunuyor', 'araverildi', 'birakildi', 'okundu']);
 const exactKeys = (value: object, allowed: string[]): boolean => Object.keys(value).every(key => allowed.includes(key));
 const isObject = (value: unknown): value is Record<string, unknown> => Boolean(value) && typeof value === 'object' && !Array.isArray(value);
 const later = (left: string | undefined, right: string | undefined): string | undefined =>
@@ -132,7 +132,7 @@ export const sameMarks = (left: readonly string[], right: readonly string[]): bo
 
 /** Marks, three-way: what this device removed since its base goes, what it added comes,
  * everything else is the shared file's. Two marks that exclude each other (alinacak and
- * alindi; okunuyor, okundu, araverildi and birakildi) leave the one set later. */
+ * alindi; bulunamadi and alindi; okunuyor, okundu, araverildi and birakildi) leave the one set later. */
 export function mergeStates(base: readonly ReadingState[], local: readonly ReadingState[], remote: readonly ReadingState[], remoteLater: boolean): ReadingState[] {
   const added = local.filter(state => !base.includes(state));
   const removed = new Set(base.filter(state => !local.includes(state)));

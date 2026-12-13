@@ -327,9 +327,11 @@ test('an ordered list opens in its own order from the Kümeler tab', async ({ pa
   const titles = page.locator('main .book-card h3');
   await expect(titles.first()).toHaveText('Büyük Strateji');
   await expect(titles.nth(1)).toHaveText('Peloponnesos Savaşları');
+  await page.getByRole('button', { name: /^Filtreler/ }).click();
   await expect(page.getByRole('combobox', { name: 'Kitapları sırala' })).toContainText('Listedeki sıra');
   // Leaving the list keeps the field honest: the whole catalogue reads by priority again.
   await page.goto('./?sort=list');
+  await page.getByRole('button', { name: /^Filtreler/ }).click();
   await expect(page.getByRole('combobox', { name: 'Kitapları sırala' })).toContainText('Okuma önceliği');
 });
 
@@ -431,15 +433,19 @@ test('long select values wrap instead of being cut off at 320 px with 200% text'
   await expect(page.locator('.book-card').first()).toBeVisible();
   await page.addStyleTag({ content: LARGE_TEXT + WIDE_FONT });
   await settled(page);
+  // The sort field is in the filter sheet (the owner, 13 December 2026).
+  await page.getByRole('button', { name: /^Filtreler/ }).click();
   const sort = page.getByRole('combobox', { name: 'Kitapları sırala' });
+  await expect(sort).toBeVisible();
+  await settled(page);
   for (const [font, wide] of Object.entries(fonts)) {
     await useFont(page, wide);
     expect(await showsWholeValue(sort), `${font}: the sort value is cut off`).toBe(true);
     expect(await clipped(sort), font).toEqual([]);
     expect(await shownValue(sort), font).toBe('Okuma önceliği');
   }
-  // One focus indicator: a bar under the field, nothing around it.
-  await page.getByRole('button', { name: /^Filtreler/ }).focus();
+  // One focus indicator: a bar under the field, nothing around it. The field follows the sheet's close button.
+  await page.getByRole('button', { name: 'Filtreleri uygulamadan kapat' }).focus();
   await page.keyboard.press('Tab');
   await expect(sort).toBeFocused();
   await expect(sort).toHaveCSS('outline-style', 'none');
@@ -453,7 +459,8 @@ test('long select values wrap instead of being cut off at 320 px with 200% text'
   await page.keyboard.press('Enter');
   await expect(sort).toHaveText('En çok kesişen');
   await expect(sort).toHaveAttribute('aria-expanded', 'false');
-  await expect(page).toHaveURL(/sort=shared/);
+  // The choice waits for "Kitapları göster", like the filters beside it.
+  await expect(page).not.toHaveURL(/sort=/);
   await page.keyboard.press('Space');
   await expect(sort).toHaveAttribute('aria-expanded', 'true');
   await page.keyboard.press('Escape');
@@ -469,6 +476,7 @@ test('long select values wrap instead of being cut off at 320 px with 200% text'
   await expect(sort).toHaveAttribute('aria-expanded', 'false');
   await expect(sort).toBeFocused();
   expect(await pageFits(page)).toBe(true);
+  await page.keyboard.press('Escape');
   // The related-books select in the book sheet shows the whole label of its chosen option.
   await page.goto('./?book=good-to-great-by-jim-collins');
   const related = page.getByRole('combobox', { name: 'Önerilerin konusu veya kümesi' });

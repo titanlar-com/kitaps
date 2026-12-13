@@ -21,7 +21,7 @@ export function shellScreen({ view, filters, favoriteCount, ownedCount, updated,
     skipLink: 'İçeriğe geç',
     brand: 'Kitaplık · filtresiz ana sayfa',
     tabs: { label: 'Kitaplık bölümleri', items: HEADER_VIEWS.map(id => ({ id, label: viewById[id].label })) },
-    hideOwned: 'Satın aldıklarımı gösterme',
+    hideOwned: 'Aldıklarımı gizle',
     backToTop: 'Başa dön',
     shortcuts: {
       label: 'Hızlı erişim',

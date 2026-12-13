@@ -18,7 +18,6 @@ import ThemeTweaker from './components/ThemeTweaker';
 import FooterMenu from './components/FooterMenu';
 import FilterSheet from './components/FilterSheet';
 import LibraryToast from './components/LibraryToast';
-import WrappingSelect from './components/WrappingSelect';
 import TranslationCriteria from './components/TranslationCriteria';
 import ReadingPrioritySummary from './components/ReadingPrioritySummary';
 import SyncMergeDialog from './components/SyncMergeDialog';
@@ -36,7 +35,7 @@ import { cssVariablesResolver, theme } from './app/theme';
 import { catalog, books, bookIds, readingRanking, byId, collectionMap, groupMap, orderedGroups, authorOptions, exportAllBooks } from './app/catalogData';
 import { GirlIcon, BookshelfIcon, BrandMark } from './app/icons';
 import { AgeLibrary } from './app/AgeLibrary';
-import { catalogScreen, marksAwaited } from '../../screens/catalog.js';
+import { catalogScreen, marksAwaited, sortScreen } from '../../screens/catalog.js';
 import { shellScreen } from '../../screens/shell.js';
 import { ActiveFilters } from './app/ActiveFilters';
 import { BookCover, ThumbCover } from './app/BookCover';
@@ -55,6 +54,8 @@ const BookFairsPage=React.lazy(()=>import('./components/BookFairsPage'));
 const CommandPalette=React.lazy(()=>import('./components/CommandPalette'));
 // The pages themselves are listed once, in src/views.js; this is only each page's icon.
 const VIEW_ICONS={books:IconBook2,queue:IconListNumbers,collections:IconLayersIntersect,bookstores:IconBuildingStore,fairs:IconCalendarEvent,notes:IconFileText,favorites:IconHeart,owned:BookshelfIcon};
+// The counts in the reading band that list the books carrying one mark.
+const SUMMARY_MARKS={read:'okundu',reading:'okunuyor',missing:'bulunamadi'};
 const FOOTER_ICONS={...VIEW_ICONS,children:GirlIcon,palette:IconSearch,guide:IconLanguage,sync:IconRefresh,export:IconDownload};
 // A leaving toast no longer takes the pointer.
 /** @type {import('@mantine/core').MantineTransition} */
@@ -74,9 +75,11 @@ function AtlasApp({kitaplik}) {
  const githubSync=useGitHubStateSync({bookIds,source:library});
  const [opened,setOpened]=useState(false);
  const [draft,setDraft]=useState(emptyFilters);
+ // The sort field sits in the filter sheet (the owner, 13 December 2026) and applies with its filters.
+ const [draftSort,setDraftSort]=useState('reading');
  const [bookTrail,setBookTrail]=useState([]);
  const [copied,setCopied]=useState(false);
- // "Satın aldıklarımı gösterme": on by default, remembered on this device.
+ // "Aldıklarımı gizle": on by default, remembered on this device.
  const {hideOwned}=useViewModel(kitaplik.settings);
  const setHideOwned=on=>execute({type:'setHideOwned',on});
  const [transfer,setTransfer]=useState(null);const [toastShown,setToastShown]=useState(false);
@@ -132,7 +135,7 @@ function AtlasApp({kitaplik}) {
  const focusMain=()=>requestAnimationFrame(()=>document.getElementById('main-content')?.focus({preventScroll:true}));
  const onSummary=key=>{
   if(key==='queued'&&view==='queue'){window.scrollTo({top:0,behavior:'instant'});return focusMain();}
-  if(key==='read'||key==='reading'){navigate({...route,view:'books',book:null,page:1,filters:{...emptyFilters(),states:[key==='read'?'okundu':'okunuyor']}});window.scrollTo({top:0,behavior:'instant'})}
+  if(SUMMARY_MARKS[key]){navigate({...route,view:'books',book:null,page:1,filters:{...emptyFilters(),states:[SUMMARY_MARKS[key]]}});window.scrollTo({top:0,behavior:'instant'})}
   else if(key==='queued')onQueue();
   else goView(key);
   focusMain();
@@ -207,6 +210,7 @@ function AtlasApp({kitaplik}) {
  // This page's words and what it shows come from its screen models (ADR 003, K6).
  const shell=shellScreen({view,filters,favoriteCount,ownedCount,updated:catalog.updated,personalSaved});
  const catalogue=catalogScreen({view,filters,sort,total,page:currentPage,pageSize,showsHiddenPurchases,copied,ownedCount,favoriteCount,coreCount:collectionMap.core?.count,collections:collectionMap,groups:groupMap,listOrder:filters.groups.length===1&&orderedGroups.has(filters.groups[0])});
+ const draftSortField=sortScreen({sort:draftSort,listOrder:draft.groups.length===1&&orderedGroups.has(draft.groups[0])});
  // What each footer item does. Every other page, Notes included, opens through goView.
  const footerActions={books:onBrowse,queue:onQueue,children:()=>goCategory('children'),palette:openPalette,guide:()=>setGuideOpened(true),sync:()=>openSync(),export:exportAllBooks};
  const footerGroups=shell.footer.groups.map(group=>({...group,items:group.items.map(item=>({...item,icon:FOOTER_ICONS[item.id],onSelect:footerActions[item.id]??(()=>goView(item.id)),onIntent:item.id==='palette'?warmPalette:undefined}))}));
@@ -226,7 +230,7 @@ function AtlasApp({kitaplik}) {
      <div className="catalog-bar">
      <div className="search-panel" role="search">
       <TextInput className="catalog-search" label={catalogue.search.label} placeholder={catalogue.search.placeholder} ref={searchField} leftSection={<IconSearch size={21}/>} rightSectionWidth={catalogue.search.clear?44:36} rightSectionPointerEvents={catalogue.search.clear?'all':'none'} rightSection={catalogue.search.clear?<ActionIcon variant="subtle" aria-label={catalogue.search.clear} onClick={()=>changeFilters({...filters,query:''})}><IconX size={20}/></ActionIcon>:<Kbd className="search-shortcut" size="md" aria-hidden="true">{catalogue.search.shortcut}</Kbd>} value={filters.query} onFocus={()=>prepareSearch(books)} onChange={e=>changeFilters({...filters,query:e.currentTarget.value})}/>
-      <div className="search-tools"><Button variant="light" leftSection={<IconFilter size={20}/>} onClick={()=>{setToastShown(false);setDraft(filters);setSheetShown(true);setOpened(true)}}>{catalogue.filtersButton}</Button><WrappingSelect aria-label={catalogue.sort.label} value={catalogue.sort.value} onChange={next=>execute({type:'changeSort',sort:next})} data={catalogue.sort.options}/></div>
+      <div className="search-tools"><Button variant="light" leftSection={<IconFilter size={20}/>} onClick={()=>{setToastShown(false);setDraft(filters);setDraftSort(catalogue.sort.value);setSheetShown(true);setOpened(true)}}>{catalogue.filtersButton}</Button></div>
       <ActiveFilters filters={filters} onChange={changeFilters}/>
      </div>
      {catalogue.showsReadingSummary&&<ReadingSummary summary={summary} waiting={marksAwaited(githubSync,summary)} onSelect={onSummary}/>}
@@ -254,7 +258,7 @@ function AtlasApp({kitaplik}) {
   {/* Opened from the book sheet too, so it sits above the sheet (Mantine's layer 200) and below the toast (310). */}
   <Modal opened={syncOpened} onClose={closeSync} closeOnEscape={!asking} zIndex={300} returnFocus={false} onExitTransitionEnd={syncClosed} title={shell.modals.sync} size="lg" centered className="sync-modal" closeButtonProps={{'aria-label':shell.modals.close}}><div inert={!syncOpened||undefined}><GitHubSyncPanel sync={githubSync} framed={false}/></div></Modal>
   <Modal opened={guideOpened} onClose={()=>setGuideOpened(false)} closeOnEscape={!asking} title={shell.modals.guide} size="lg" centered className="global-guide-modal" closeButtonProps={{'aria-label':shell.modals.close}}><TranslationCriteria/></Modal>
-  <FilterSheet opened={opened} covered={asking} onClose={()=>setOpened(false)} onExited={()=>setSheetShown(false)} value={draft} onChange={setDraft} onReset={()=>setDraft({...emptyFilters(),query:filters.query})} onApply={()=>{changeFilters(draft);setOpened(false)}} count={draftCount} catalog={catalog} authors={authorOptions} shelf={draftListing?.shelf??shelfBooks}/>
+  <FilterSheet opened={opened} covered={asking} onClose={()=>setOpened(false)} onExited={()=>setSheetShown(false)} value={draft} onChange={setDraft} onReset={()=>setDraft({...emptyFilters(),query:filters.query})} sort={{...draftSortField,onChange:setDraftSort}} onApply={()=>{changeFilters(draft);if(draftSortField.value!==catalogue.sort.value)execute({type:'changeSort',sort:draftSortField.value});setOpened(false)}} count={draftCount} catalog={catalog} authors={authorOptions} shelf={draftListing?.shelf??shelfBooks}/>
   {!book&&transferNotice}
   <BookDetail feedback={transferNotice} ranking={readingRanking.byId[book]} onOpen={onOpen} onBack={previousBook} hasBack={bookTrail.length>0} book={byId[book]} onClose={closeBook} states={states} onToggle={onToggle} onCollection={goCollection} onCategory={goCategory} personal={personal} onReading={onReading} onAdd={onAdd} onQueue={onQueue} onShelf={goView} view={view} storageError={!personalSaved} sync={githubSync} onSync={openSync} covered={syncCovering||asking}/>
  </>;

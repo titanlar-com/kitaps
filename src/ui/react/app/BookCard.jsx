@@ -3,7 +3,7 @@ import { catalog } from './catalogData';
 import { ActionIcon, Badge, Card, Group, HoverCard, Text, Title, Tooltip } from '@mantine/core';
 import { useMediaQuery } from '@mantine/hooks';
 import { DataList } from './dataList';
-import { IconShoppingBagCheck, IconHeart } from '@tabler/icons-react';
+import { IconShoppingBagCheck, IconHeart, IconSearchOff } from '@tabler/icons-react';
 import { QueueButton } from '../components/ReadingPanel';
 import TranslationStatus from '../components/TranslationStatus';
 import ReadingPriorityBadge from '../components/ReadingPriorityBadge';
@@ -44,6 +44,7 @@ export function BookCard({book:b,ranking,states,onOpen,onToggle,queue,onAdd,onQu
     <Tooltip label={model.favorite.tooltip} withArrow><ActionIcon className="cover-save" variant="subtle" aria-label={model.favorite.label} aria-pressed={model.favorite.pressed} onClick={()=>onToggle(b.id,'onemli')}><IconHeart size={21} fill={model.favorite.pressed?'currentColor':'none'}/></ActionIcon></Tooltip>
     <Tooltip label={model.owned.tooltip} withArrow><ActionIcon className="cover-owned" variant="subtle" aria-label={model.owned.label} aria-pressed={model.owned.pressed} onClick={e=>onToggle(b.id,'alindi',e.currentTarget)}><IconShoppingBagCheck size={21}/></ActionIcon></Tooltip>
     <QueueButton id={b.id} title={model.title} queue={queue} onAdd={onAdd} onQueue={onQueue} iconOnly/>
+    <Tooltip label={model.missing.tooltip} withArrow><ActionIcon className="cover-missing" variant="subtle" aria-label={model.missing.label} aria-pressed={model.missing.pressed} onClick={()=>onToggle(b.id,'bulunamadi')}><IconSearchOff size={21}/></ActionIcon></Tooltip>
    </div>
   </div>
  </Card>

@@ -15,7 +15,7 @@ test('the frame names the skip link, the brand and the four tabs', () => {
   assert.equal(model.brand, 'Kitaplık · filtresiz ana sayfa');
   assert.equal(model.tabs.label, 'Kitaplık bölümleri');
   assert.deepEqual(model.tabs.items, [{ id: 'books', label: 'Kitaplar' }, { id: 'queue', label: 'Sıram' }, { id: 'collections', label: 'Kümeler' }, { id: 'bookstores', label: 'Kitapçılar' }]);
-  assert.equal(model.hideOwned, 'Satın aldıklarımı gösterme');
+  assert.equal(model.hideOwned, 'Aldıklarımı gizle');
 });
 
 test('the shortcuts carry their counts in Turkish numbers, and an empty shelf shows no number', () => {

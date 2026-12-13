@@ -12,7 +12,7 @@ export { STATE_LABELS, migrateStates, toggleState };
 export { ORIGIN_LABELS, QUALITY_LABELS, formatDay };
 
 const routeFields={categories:'category',collections:'collection',groups:'group',states:'status',authors:'author',origins:'source',awards:'award',awardYears:'award-year',qualities:'edition-status',addedDates:'added'};
-const englishValues={onemli:'important',alinacak:'wishlist',alindi:'purchased',okunuyor:'reading',araverildi:'paused',birakildi:'abandoned',okundu:'finished',Kazanan:'winner','Kısa liste':'shortlist','Uzun liste':'longlist'};
+const englishValues={onemli:'important',alinacak:'wishlist',alindi:'purchased',bulunamadi:'not-found',okunuyor:'reading',araverildi:'paused',birakildi:'abandoned',okundu:'finished',Kazanan:'winner','Kısa liste':'shortlist','Uzun liste':'longlist'};
 const originalValues=Object.fromEntries(Object.entries(englishValues).map(([key,value])=>[value,key]));
 const englishBookTitles={'преступлениеинаказание':'Crime and Punishment','братьякарамазовы':'The Brothers Karamazov','запискиизподполья':'Notes from Underground','идиот':'The Idiot','воинаимир':'War and Peace','аннакаренина':'Anna Karenina','смертьиванаильича':'The Death of Ivan Ilyich','чемлюдиживы':'What Men Live By','шинель':'The Overcoat','нос':'The Nose',
  // Bandura's 1977 article and his 1997 book share the words before their colon.

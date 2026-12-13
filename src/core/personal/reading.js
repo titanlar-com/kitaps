@@ -55,7 +55,7 @@ export function restorePersonal(current,input,bookIds) {
 }
 
 /** The reader's summary for the catalogue's reading band (docs/UI-REDESIGN.md, phase 3): how many
- * books are read, being read, purchased, favourites and queued, and the read share of the
+ * books are read, being read, purchased, favourites, not found and queued, and the read share of the
  * catalogue. Records and queue entries for books the catalogue no longer has are left out. */
 export function readingSummary({ books, states, queue }) {
   const known = new Set(books.map(book => book.id));
@@ -67,6 +67,7 @@ export function readingSummary({ books, states, queue }) {
     reading: count('okunuyor'),
     owned: count('alindi'),
     favorites: count('onemli'),
+    missing: count('bulunamadi'),
     queued: queue.filter(id => known.has(id)).length,
     readShare: books.length ? read / books.length : 0,
   };

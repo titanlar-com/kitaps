@@ -32,8 +32,8 @@ test('the header keeps its logo link, four section tabs, the purchases switch, s
         - tab "Kitapçılar":
           - img
           - text: Kitapçılar
-      - switch "Satın aldıklarımı gösterme" [checked]
-      - text: Satın aldıklarımı gösterme
+      - switch "Aldıklarımı gizle" [checked]
+      - text: Aldıklarımı gizle
       - navigation "Hızlı erişim":
         - button "Kızım için"
         - 'button "Favoriler: 0 kitap"':

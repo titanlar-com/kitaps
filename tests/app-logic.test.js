@@ -46,7 +46,7 @@ test('the catalogue listing filters the shelf, keeps the page in range and cuts 
  assert.equal(listing('favorites', 3).currentPage, 1);
 });
 
-// "Satın aldıklarımı gösterme" (owner's request, 7 November 2026): on by default, it takes the
+// "Aldıklarımı gizle" (owner's request, 7 November 2026): on by default, it takes the
 // purchased books out of the catalogue. The owned shelf, which exists to show them, keeps them.
 test('hiding purchased books removes them from the catalogue but not from the owned shelf', () => {
  const states = { goal: ['alindi', 'onemli'], builttolast: ['alindi', 'okundu'], meditations: ['onemli'] };
@@ -71,12 +71,12 @@ test('the listing counts favourites on every shelf, whether or not purchases are
 });
 
 test('the reading summary counts each mark once and gives the read share of the catalogue', () => {
- const states = { goal: ['alindi', 'okundu'], meditations: ['onemli', 'okunuyor'], builttolast: ['okundu'], unknown: ['okundu'] };
+ const states = { goal: ['alindi', 'okundu'], meditations: ['onemli', 'okunuyor'], builttolast: ['okundu', 'bulunamadi'], unknown: ['okundu', 'bulunamadi'] };
  const summary = readingSummary({ books, states, queue: ['goal', 'meditations', 'missing'] });
- assert.deepEqual(summary, { total: books.length, read: 2, reading: 1, owned: 1, favorites: 1, queued: 2, readShare: 2 / books.length });
+ assert.deepEqual(summary, { total: books.length, read: 2, reading: 1, owned: 1, favorites: 1, missing: 1, queued: 2, readShare: 2 / books.length });
  // Records for books the catalogue no longer has, and queue entries for them, are left out.
  const empty = readingSummary({ books, states: {}, queue: [] });
- assert.deepEqual(empty, { total: books.length, read: 0, reading: 0, owned: 0, favorites: 0, queued: 0, readShare: 0 });
+ assert.deepEqual(empty, { total: books.length, read: 0, reading: 0, owned: 0, favorites: 0, missing: 0, queued: 0, readShare: 0 });
  assert.equal(readingSummary({ books: [], states, queue: [] }).readShare, 0, 'an empty catalogue does not divide by zero');
 });
 

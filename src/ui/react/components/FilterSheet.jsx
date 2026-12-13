@@ -4,6 +4,7 @@ import { ActionIcon, Badge, Button, Drawer, NumberInput, TextInput } from '@mant
 import { useReducedMotion } from '@mantine/hooks';
 import { IconArrowLeft, IconArrowRight, IconBooks, IconCalendar, IconCalendarPlus, IconCheck, IconChevronRight, IconListCheck, IconSearch, IconTags, IconUser, IconWriting } from '@tabler/icons-react';
 import { CHOICE_STEP, choicesScreen, filtersScreen } from '../../../screens/filters.js';
+import WrappingSelect from './WrappingSelect';
 import './FilterSheet.css';
 
 const toggle = (values, value) => values.includes(value) ? values.filter(v => v !== value) : [...values, value];
@@ -36,7 +37,9 @@ function Choices({ title, options, value, onChange, searchable = false, compact 
  </fieldset>;
 }
 
-export default function FilterSheet({ opened, covered = false, onClose, onExited, value: f, onChange, onReset, onApply, count, catalog, authors, shelf = catalog.books }) {
+// `sort`: the sort field's model (sortScreen) and its onChange. The owner, 13 December 2026: the
+// field sits here, above the filter headings, and applies with them.
+export default function FilterSheet({ opened, covered = false, onClose, onExited, value: f, onChange, onReset, onApply, count, catalog, authors, shelf = catalog.books, sort = null }) {
  const [section, setSection] = useState(null);
  const leftSection = useRef(null);
  const [viewport, setViewport] = useState(null);
@@ -83,6 +86,10 @@ export default function FilterSheet({ opened, covered = false, onClose, onExited
    <Drawer.Body ref={bodyRef}>
     <p className="filter-hint filter-intro" id="filter-sheet-description">{model.header.intro}</p>
     {model.query && <p className="filter-query">{model.query.label} <strong>{model.query.value}</strong></p>}
+    {!section && sort && <div className="filter-group filter-sort" role="group" aria-labelledby={`${headingBase}-sort`}>
+     <div className="filter-group-heading"><span className="filter-group-title" id={`${headingBase}-sort`}>{sort.title}</span></div>
+     <div className="filter-sort-field"><WrappingSelect aria-label={sort.label} value={sort.value} onChange={sort.onChange} data={sort.options}/></div>
+    </div>}
     {!section && <nav className="filter-groups" aria-label={model.nav}>{model.groups.map(group => <div className="filter-group" role="group" aria-labelledby={`${headingBase}-${group.id}`} key={group.id}>
      <div className="filter-group-heading"><span className="filter-group-title" id={`${headingBase}-${group.id}`}>{group.title}</span>{group.chosen && <span className="filter-group-count">{group.chosen}</span>}</div>
      <div className="filter-sections">{group.sections.map(row => {

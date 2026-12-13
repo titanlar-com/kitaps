@@ -87,7 +87,9 @@ for (const width of [1280, 320]) {
     await page.keyboard.press('Escape'); await pause(page);
 
     // A dropdown, the footer menu, a dialog.
+    await page.getByRole('button', { name: /^Filtreler/ }).click(); await moved(page, 'filter-sheet'); await pause(page);
     await page.getByRole('combobox', { name: 'Kitapları sırala' }).click(); await pause(page);
+    await page.keyboard.press('Escape'); await pause(page);
     await page.keyboard.press('Escape'); await pause(page);
     await page.locator('.footer-dock').click(); await pause(page);
     await page.getByRole('button', { name: 'Cihaz eşitleme' }).click(); await moved(page, 'sync-modal'); await pause(page);

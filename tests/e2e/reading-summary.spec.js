@@ -47,14 +47,15 @@ const rowLayout = page => page.evaluate(() => {
     listScrolls: list.scrollWidth > list.clientWidth + 1,
   };
 });
-// The owner, 8 November 2026: on a small screen the counts take two rows, three above two, and
-// nothing is cut off at the edge.
+// The owner, 8 November 2026: on a small screen the counts take full rows and nothing is cut off at
+// the edge. The owner, 13 December 2026: a sixth count, "Bulunamayan". Its label is the longest, so
+// a band of three across needs about 20rem; the narrowest phones show three rows of two.
 const rows = page => page.evaluate(() => {
   const tops = new Map();
   for (const stat of document.querySelectorAll('.reading-summary-stat')) { const top = Math.round(stat.getBoundingClientRect().top); tops.set(top, (tops.get(top) ?? 0) + 1); }
   return [...tops.values()];
 });
-for (const [width, expected] of [[320, [3, 2]], [360, [3, 2]], [390, [3, 2]], [430, [3, 2]], [576, [5]], [768, [5]], [1024, [5]], [1280, [5]], [1920, [5]]]) {
+for (const [width, expected] of [[320, [2, 2, 2]], [360, [3, 3]], [390, [3, 3]], [430, [3, 3]], [576, [3, 3]], [768, [6]], [1024, [6]], [1280, [6]], [1920, [6]]]) {
   test(`at ${width} px the counts stand ${expected.join(' over ')}, whole and with their labels under the icons`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('./');
@@ -83,7 +84,7 @@ for (const width of [320, 390, 768, 800, 900, 1024, 1280]) {
       range.selectNodeContents(label);
       return new Set([...range.getClientRects()].map(rect => Math.round(rect.top))).size;
     }));
-    expect(lines).toEqual([1, 1, 1, 1, 1]);
+    expect(lines).toEqual([1, 1, 1, 1, 1, 1]);
   });
 }
 
@@ -111,7 +112,7 @@ const barBoxes = page => page.evaluate(() => {
   const pen = document.createElement('canvas').getContext('2d');
   pen.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
   return {
-    search: box('.catalog-search .mantine-Input-input'), filter: box('.search-tools .mantine-Button-root'), sort: box('.search-tools .mantine-Input-input'),
+    search: box('.catalog-search .mantine-Input-input'), filter: box('.search-tools .mantine-Button-root'),
     share: box('.reading-summary-share'), count: box('.reading-summary-stat'), counts: box('.reading-summary-stats'), next: box('.reading-route'),
     placeholderRoom: field.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - pen.measureText(field.placeholder).width,
     pageFits: document.documentElement.scrollWidth <= window.innerWidth,
@@ -125,17 +126,16 @@ for (const width of [1200, 1280, 1440, 1920]) {
     await expect(band(page)).toBeVisible();
     const row = await barBoxes(page);
     const middle = box => (box.top + box.bottom) / 2;
-    for (const part of [row.filter, row.sort, row.share, row.count]) expect(Math.abs(middle(part) - middle(row.search))).toBeLessThanOrEqual(2);
-    for (const part of [row.filter, row.sort, row.count]) expect(Math.abs(part.height - row.search.height)).toBeLessThanOrEqual(1);
+    for (const part of [row.filter, row.share, row.count]) expect(Math.abs(middle(part) - middle(row.search))).toBeLessThanOrEqual(2);
+    for (const part of [row.filter, row.count]) expect(Math.abs(part.height - row.search.height)).toBeLessThanOrEqual(1);
     expect(row.search.right).toBeLessThanOrEqual(row.filter.left);
-    expect(row.filter.right).toBeLessThanOrEqual(row.sort.left);
-    expect(row.sort.right).toBeLessThanOrEqual(row.share.left);
+    expect(row.filter.right).toBeLessThanOrEqual(row.share.left);
     expect(row.share.right).toBeLessThanOrEqual(row.counts.left);
     expect(row.search.width).toBeLessThanOrEqual(320);
     expect(row.placeholderRoom, 'the whole hint shows in the narrower field').toBeGreaterThanOrEqual(0);
     expect(row.next.top - row.count.bottom).toBeGreaterThanOrEqual(16);
     expect(row.pageFits).toBe(true);
-    expect(await rows(page)).toEqual([5]);
+    expect(await rows(page)).toEqual([6]);
   });
 }
 

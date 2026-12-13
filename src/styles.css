@@ -342,7 +342,7 @@ html[data-focus-mode="keyboard"] .mantine-Drawer-body:focus-visible::before{cont
 .site-header-inner{display:flex;flex-wrap:wrap;align-items:stretch;column-gap:8px;max-width:1200px;min-height:64px;margin:0 auto;padding:0 8px}
 .site-header-inner>.brand-link,.site-header-inner>.header-shortcuts,.site-header-inner>.theme-toggle{align-self:center;margin-block:10px}
 .site-header-inner>.header-shortcuts{margin-left:auto}
-/* "Satın aldıklarımı gösterme" sits left of the shortcuts. Its name is read out at every width and
+/* "Aldıklarımı gizle" sits left of the shortcuts. Its name is read out at every width and
    shown beside it from 80em; on narrower screens the switch shows its icon and a tooltip. */
 .site-header-inner>.header-switch{align-self:center;margin-left:auto}
 .header-switch+.header-shortcuts{margin-left:0}
@@ -414,21 +414,18 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 @media (max-width:39.99em){#main-content{padding-top:12px}}
 
 /* ---------- Catalog controls ---------- */
-.search-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
-.search-panel>.mantine-TextInput-root{min-width:0}
+/* The search field and the filter button share a row while the field keeps room for its whole hint;
+   with less room, or with larger text, the button takes its own row. The owner, 13 December 2026:
+   the sort field moved into the filter sheet. */
+.search-panel{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
+.search-panel>.mantine-TextInput-root{flex:999 1 15rem;min-width:0}
 .catalog-search .mantine-InputWrapper-label{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 .catalog-search .mantine-Input-input{min-height:52px;padding-left:48px;border-radius:var(--radius);font-size:1.0625rem;box-shadow:var(--shadow-sm)}
 .catalog-search .mantine-Input-section[data-position=left]{width:48px;color:var(--muted)}
-.search-tools{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px}
-.search-tools .mantine-Button-root{min-height:52px;padding-inline:16px;border-radius:var(--radius)}
-.search-tools .mantine-Input-input{min-height:52px;border-radius:var(--radius);font-weight:500}
-.active-filters{grid-column:1/-1}
+.search-tools{display:flex;flex:1 0 auto}
+.search-tools .mantine-Button-root{flex:1 0 auto;min-height:52px;padding-inline:16px;border-radius:var(--radius)}
+.active-filters{flex:1 0 100%;min-width:0}
 .active-filters .mantine-Chip-label{height:auto;min-height:var(--touch-target);padding-block:.4rem;font-weight:600;white-space:normal;text-align:start}
-@media (min-width:40em){
- .search-panel{grid-template-columns:minmax(0,1fr) auto;align-items:start}
- .search-tools{grid-template-columns:auto 220px}
-}
-@media (max-width:22em){.search-tools{grid-template-columns:1fr}.search-tools .mantine-Button-section{display:none}}
 
 /* Start-here banner. The button sits beside the text and moves
    below it, at its own width, when the text would get narrower than --reflow-title-min. */
@@ -561,10 +558,11 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 .book-meta-row>.translation-status{flex-shrink:0}
 .book-publisher{flex:1 1 0;min-width:0;margin:0;color:var(--muted);font-size:.875rem;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .book-actions{display:flex;align-items:center;margin:auto calc(var(--card-text-inset) * -1) 0;padding-top:6px}
-.book-actions .mantine-ActionIcon-root{width:44px;height:var(--touch-target);min-height:var(--touch-target);border:0;border-radius:var(--radius);background:transparent;color:var(--muted);transition:color var(--motion-control) var(--motion-ease),background-color var(--motion-control) var(--motion-ease),opacity var(--motion-control) var(--motion-ease)}
+.book-actions .mantine-ActionIcon-root{flex:0 1 44px;width:44px;min-width:24px;height:var(--touch-target);min-height:var(--touch-target);border:0;border-radius:var(--radius);background:transparent;color:var(--muted);transition:color var(--motion-control) var(--motion-ease),background-color var(--motion-control) var(--motion-ease),opacity var(--motion-control) var(--motion-ease)}
 .book-actions .mantine-ActionIcon-root:hover{background:var(--surface-2);color:var(--ink)}
 .book-actions .mantine-ActionIcon-root[aria-pressed=true]{color:var(--accent)}
 .book-actions .cover-owned[aria-pressed=true]{color:var(--ok)}
+.book-actions .cover-missing[aria-pressed=true]{color:var(--tone-missing)}
 .book-state-badges{margin-top:6px}
 @media (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)){
  .book-actions .mantine-ActionIcon-root:not([aria-pressed=true]){opacity:0}
@@ -863,8 +861,7 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
  .brand-link .mantine-ThemeIcon-root{width:32px;min-width:32px;height:32px}
  .search-panel{gap:8px}
  .catalog-search .mantine-Input-input{min-height:48px;font-size:1rem}
- .search-tools{gap:8px}
- .search-tools .mantine-Button-root,.search-tools .mantine-Input-input{min-height:48px}
+ .search-tools .mantine-Button-root{min-height:48px}
  .reading-route{margin-top:12px;padding:10px 12px 10px 16px;border-radius:var(--radius-lg)}
  .reading-route .mantine-Text-root+.mantine-Text-root{display:none}
  .priority-summary{margin-top:6px}
@@ -887,18 +884,20 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 .reading-summary-title{font-size:var(--text-xl);font-weight:650;letter-spacing:var(--heading-tracking)}
 .reading-summary-share{display:grid;flex:1 1 8rem;gap:var(--gap-xs);min-width:0}
 .reading-summary-share-value{font-size:var(--text-xl);font-weight:650;line-height:1.1}
-/* The five counts stand in one row while they fit. A band too narrow for that takes two full rows,
-   three above two. These queries measure the band, so they follow the reader's text size too. */
-.reading-summary-stats{display:grid;flex:999 1 30rem;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap-xs);min-width:0;margin:0;padding:0;list-style:none}
+/* The six counts stand in one row while they fit. A narrower band takes two full rows, three above
+   three, and a phone's band three rows of two. The longest label, "Bulunamayan", sets the widths.
+   These queries measure the band, so they follow the reader's text size too. */
+.reading-summary-stats{display:grid;flex:999 1 42rem;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap-xs);min-width:0;margin:0;padding:0;list-style:none}
 .reading-summary-stats>li{min-width:0}
-@container reading-band (max-width:33rem){
- .reading-summary-stats{grid-template-columns:repeat(6,minmax(0,1fr))}
- .reading-summary-stats>li{grid-column:span 2}
- .reading-summary-stats>li:nth-child(n+4){grid-column:span 3}
+@container reading-band (max-width:42rem){
+ .reading-summary-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
  .reading-summary-stat{padding:6px}
 }
-@container reading-band (max-width:13rem){
- .reading-summary-stats>li,.reading-summary-stats>li:nth-child(n+4){grid-column:1 / -1}
+@container reading-band (max-width:20rem){
+ .reading-summary-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container reading-band (max-width:13.5rem){
+ .reading-summary-stats{grid-template-columns:minmax(0,1fr)}
 }
 .reading-summary-stat{display:grid;position:relative;grid-template-columns:auto 1fr;grid-template-areas:"icon value" "label label";align-items:center;gap:var(--radius) var(--gap-xs);width:100%;min-height:var(--touch-target);padding:var(--gap-xs);border:1px solid color-mix(in srgb,var(--control-border) 50%,transparent);border-radius:var(--radius);background:transparent;color:var(--ink);transition:background-color var(--motion-control) var(--motion-ease),border-color var(--motion-control) var(--motion-ease)}
 /* A count is known by its icon and words, with no filled box that would need a 3:1 boundary (WCAG 1.4.11). */
@@ -910,6 +909,7 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 .reading-summary-stat[data-tone=queued]{--tone:var(--tone-queue)}
 .reading-summary-stat[data-tone=owned]{--tone:var(--tone-owned)}
 .reading-summary-stat[data-tone=favorites]{--tone:var(--tone-favorite)}
+.reading-summary-stat[data-tone=missing]{--tone:var(--tone-missing)}
 .reading-summary-icon.mantine-ThemeIcon-root{background:color-mix(in srgb,var(--tone) 18%,transparent);color:var(--tone)}
 .reading-summary-value{grid-area:value;font-size:var(--text-lg);font-weight:650;line-height:1.2}
 .reading-summary-wait.mantine-Skeleton-root{grid-area:value;width:1.75rem;height:1.25rem}
@@ -944,9 +944,8 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 @media (min-width:75em){
  .catalog-bar{--bar-height:56px;display:flex;align-items:flex-start;gap:var(--card-gap)}
  .catalog-bar>.search-panel{flex:1 1 0;min-width:0}
- .catalog-bar .search-tools{grid-template-columns:auto 11rem}
- .catalog-bar .catalog-search .mantine-Input-input,.catalog-bar .search-tools .mantine-Button-root,.catalog-bar .search-tools .mantine-Input-input{min-height:var(--bar-height)}
- .catalog-bar .reading-summary{flex:0 0 34rem;flex-wrap:nowrap;gap:var(--gap-xs);margin-block:0;padding-block:0;padding-inline:var(--gap-xs) 0}
+ .catalog-bar .catalog-search .mantine-Input-input,.catalog-bar .search-tools .mantine-Button-root{min-height:var(--bar-height)}
+ .catalog-bar .reading-summary{flex:0 0 46rem;flex-wrap:nowrap;gap:var(--gap-xs);margin-block:0;padding-block:0;padding-inline:var(--gap-xs) 0}
  .catalog-bar .reading-summary-head{flex:0 0 3.5rem}
  .catalog-bar .reading-summary-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
  .catalog-bar .reading-summary-share{flex:1 1 auto}

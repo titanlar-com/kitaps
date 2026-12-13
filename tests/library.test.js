@@ -80,9 +80,18 @@ test('reading states migrate across all edition keys; explicit cleared states st
  assert.deepEqual(migrateStates(books,{[b.id]:[]},{[b.legacyKeys[0]]:['onemli']})[b.id],[]);
  assert.deepEqual(toggleState(['onemli','alinacak'],'alindi'),['onemli','alindi']);
  assert.deepEqual(toggleState(['alindi','okunuyor'],'okundu'),['alindi','okundu']);
+ // The owner, 13 December 2026: "Bulunamadı" marks a book the reader could not find. A bought
+ // or started book has been found, so those marks take it off; a wish to buy it stays.
+ assert.deepEqual(toggleState(['alinacak','bulunamadi'],'alindi'),['alindi']);
+ assert.deepEqual(toggleState(['onemli','alindi'],'bulunamadi'),['onemli','bulunamadi']);
+ assert.deepEqual(toggleState(['alinacak'],'bulunamadi'),['alinacak','bulunamadi']);
+ assert.deepEqual(toggleState(['bulunamadi'],'okunuyor').sort(),['alindi','okunuyor']);
+ assert.deepEqual(toggleState(['bulunamadi'],'bulunamadi'),[]);
  assert.equal(filter({states:['onemli']},{[b.id]:['onemli']}).length,1);
 });
 test('filters survive shareable URL and malformed routes recover',()=>{
+ assert.deepEqual(decodeRoute('?status=not-found',catalog).filters.states,['bulunamadi']);
+ assert.equal(encodeRoute({view:'books',sort:'reading',book:null,page:1,pageSize:DEFAULT_PAGE_SIZE,filters:{...emptyFilters(),states:['bulunamadi']}}),'status=not-found');
  const route={view:'books',sort:'title',book:books[0].id,page:1,pageSize:DEFAULT_PAGE_SIZE,filters:{...emptyFilters(),categories:['strategy','psychology'],categoryMode:'all',yearMin:1980,query:'İyi Strateji'}};
  assert.deepEqual(decodeRoute('#'+encodeRoute(route),catalog),route);
  assert.equal(decodeRoute('#f=broken',catalog).filters.query,'');

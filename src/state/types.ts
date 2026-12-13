@@ -26,10 +26,12 @@ export const GITHUB_STATE_CONNECT_REVIEW_KEY = 'kitapatlasi:github-state:connect
  * names the owner's identity itself (the owner's standing authorship rule). */
 export const GITHUB_STATE_COMMIT_IDENTITY = { name: 'karacaismail', email: '35493655+karacaismail@users.noreply.github.com' } as const;
 
-export type ReadingState = 'onemli' | 'alinacak' | 'alindi' | 'okunuyor' | 'araverildi' | 'birakildi' | 'okundu';
+export type ReadingState = 'onemli' | 'alinacak' | 'alindi' | 'bulunamadi' | 'okunuyor' | 'araverildi' | 'birakildi' | 'okundu';
 
-/** Marks that exclude each other on a book, as the mark buttons set them (toggleState). */
-export const EXCLUSIVE_STATE_GROUPS: readonly (readonly ReadingState[])[] = [['alinacak', 'alindi'], ['okunuyor', 'okundu', 'araverildi', 'birakildi']];
+/** Marks that exclude each other on a book, as the mark buttons set them (toggleState). A bought
+ * book has been found, so "alindi" also excludes "bulunamadi" (the owner, 13 December 2026).
+ * Older pages reject a mark they do not know and leave the shared file alone until reloaded. */
+export const EXCLUSIVE_STATE_GROUPS: readonly (readonly ReadingState[])[] = [['alinacak', 'alindi'], ['bulunamadi', 'alindi'], ['okunuyor', 'okundu', 'araverildi', 'birakildi']];
 
 export interface ReadingProgress {
   startedAt?: string;

@@ -195,7 +195,7 @@ test('a card names the publisher of the edition it knows, or what an article is'
 });
 
 test('a card badges the reading marks only: favourites, purchases and finished books have their own signs', () => {
-  const card = bookCardScreen({ book: book(), marks: ['onemli', 'alindi', 'okundu', 'okunuyor', 'alinacak'] });
+  const card = bookCardScreen({ book: book(), marks: ['onemli', 'alindi', 'okundu', 'okunuyor', 'alinacak', 'bulunamadi'] });
   assert.deepEqual(card.readingBadges, [{ id: 'okunuyor', label: 'Okunuyor' }, { id: 'alinacak', label: 'Alınacak' }]);
   assert.equal(card.read, true);
   assert.equal(bookCardScreen({ book: book(), marks: [] }).read, false);
@@ -208,6 +208,12 @@ test('the heart and the bag say what pressing them will do', () => {
   const on = bookCardScreen({ book: book(), marks: ['onemli', 'alindi'] });
   assert.deepEqual(on.favorite, { pressed: true, tooltip: 'Favorilerden çıkar', label: 'Kitap: favori işaretini kaldır' });
   assert.deepEqual(on.owned, { pressed: true, tooltip: 'Kitaplığımdan çıkar', label: 'Kitap: kitaplığımdan çıkar' });
+});
+
+// The owner, 13 December 2026: a fourth button on the card marks a book the reader could not find.
+test('the not-found button says what pressing it will do', () => {
+  assert.deepEqual(bookCardScreen({ book: book(), marks: [] }).missing, { pressed: false, tooltip: 'Bulamadım', label: 'Kitap: bulunamadı olarak işaretle' });
+  assert.deepEqual(bookCardScreen({ book: book(), marks: ['bulunamadi'] }).missing, { pressed: true, tooltip: 'Bulunamayanlardan çıkar', label: 'Kitap: bulunamadı işaretini kaldır' });
 });
 
 test('the preview lists the facts it has and leaves out the others', () => {
@@ -243,7 +249,7 @@ test('the age shelves name each band by its first part and count', () => {
   });
 });
 
-const summary = { total: 1002, read: 3, reading: 2, queued: 1, owned: 1500, favorites: 0, readShare: 3 / 1002 };
+const summary = { total: 1002, read: 3, reading: 2, queued: 1, owned: 1500, favorites: 0, missing: 4, readShare: 3 / 1002 };
 
 test('the reading band says how much is read, in Turkish numbers', () => {
   const band = readingSummaryScreen(summary);
@@ -257,13 +263,15 @@ test('the reading band says how much is read, in Turkish numbers', () => {
   assert.equal(readingSummaryScreen({ ...summary, read: 501, readShare: 0.5 }).share, '%50');
 });
 
-test('the band lists its five shelves with what a screen reader hears', () => {
+// The owner, 13 December 2026: a sixth count, "Bulunamayan", lists the books the reader could not find.
+test('the band lists its six shelves with what a screen reader hears', () => {
   assert.deepEqual(readingSummaryScreen(summary).stats, [
     { key: 'read', label: 'Okunan', value: '3', spoken: 'Okunan: 3 kitap' },
     { key: 'reading', label: 'Okuyorum', value: '2', spoken: 'Okuyorum: 2 kitap' },
     { key: 'queued', label: 'Sıramda', value: '1', spoken: 'Sıramda: 1 kitap' },
     { key: 'owned', label: 'Kitaplığım', value: '1.500', spoken: 'Kitaplığım: 1.500 kitap' },
     { key: 'favorites', label: 'Favoriler', value: '0', spoken: 'Favoriler: 0 kitap' },
+    { key: 'missing', label: 'Bulunamayan', value: '4', spoken: 'Bulunamayan: 4 kitap' },
   ]);
 });
 

@@ -10,7 +10,7 @@ export interface KeyValueStore {
 export const HIDE_OWNED_KEY = 'kitaplik:hide-owned:v1';
 
 export interface SettingsSnapshot {
-  /** "Satın aldıklarımı gösterme": on unless the reader turned it off. */
+  /** "Aldıklarımı gizle": on unless the reader turned it off. */
   readonly hideOwned: boolean;
   /** False when the browser refused to keep the last choice; it still holds for this visit. */
   readonly saved: boolean;
