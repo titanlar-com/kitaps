@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {translationStatus} from '../src/translation.js';
+import {translationStatus,displayTitle} from '../src/translation.js';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url)));
 const source=read('../data/shelf-photos.json');
@@ -27,4 +27,29 @@ test('being on the shelf is not a purchase mark, and an unverified edition is no
   const status=translationStatus(byId[resolve(item.key)]).status;
   if(!item.edition)assert.notEqual(status,'available',item.key);
  }
+});
+
+// The owner wrote two names on 13 December 2026: Moriya's 36 stratagems and Munenori's Hayat Veren Kılıç.
+test('the two books the owner listed on 13 December 2026 show their Turkish edition and their companions',()=>{
+ const host=url=>new URL(url).hostname.replace(/^www\./,'');
+ const expected={moriya36:['Savaş Sanatlarında 36 Gizli Strateji','9789944756136','Kırmızı Kedi Yayınevi','三十六计'],munenorikilic:['Hayat Veren Kılıç: Asıl Başarı Zihindedir','9786258361391','Maya Kitap','五輪書gorinnosho']};
+ for(const [key,[title,isbn,publisher,companion]] of Object.entries(expected)){
+  const item=source.books.find(entry=>entry.key===key);
+  assert.equal(item?.group,'2026-12-13',key);
+  assert.equal(item.role,'Liste',key);
+  const book=byId[resolve(key)];
+  assert.equal(displayTitle(book),title,key);
+  assert.equal(translationStatus(book).status,'available',key);
+  assert.equal(book.verifiedEdition.isbn,isbn,key);
+  assert.equal(book.verifiedEdition.publisher,publisher,key);
+  assert.equal(book.verifiedEdition.translators.length,1,key);
+  assert.notEqual(host(book.verifiedEdition.sourceUrl),host(book.verifiedEdition.secondSourceUrl),key);
+  assert.equal(book.cover.isbn,isbn,key);
+  assert.ok(fs.statSync(new URL(`../public/${book.cover.src}`,import.meta.url)).size>1000,key);
+  assert.ok(book.pageCounts?.[isbn]?.pages>0,key);
+  assert.ok(catalog.readingGuides.overrides[book.id]?.companions?.some(entry=>entry.id===companion),key);
+  for(const text of [item.reason,item.purpose])assert.doesNotMatch(text,/[;—–→]/,key);
+  assert.match(item.purpose,/için okuyun\./,key);
+ }
+ assert.equal(source.groups.find(group=>group.id==='2026-12-13').title,'13 Aralık 2026 siparişi, sepeti ve listesi');
 });

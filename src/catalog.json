@@ -1056,6 +1056,8 @@
       "leducationdelavolonte": "Dağınıklığı yenip düzenli çalışma alışkanlığı kazanmak için okuyun.",
       "skillwithpeople": "Karşınızdakini dinlemeyi ve ikna etmeyi öğrenmek için okuyun. Kitap takdir etmenin önemini de anlatır.",
       "huhdetechniekvanhetomdenken": "Bir sorunu fırsata çevirmeyi öğrenmek için okuyun. Kitap bunun için 15 yol anlatır.",
+      "兵法三十六計heihosanjurokkei": "Çin’in otuz altı savaş hilesini tanımak için okuyun. Kitap her hileyi tarihten bir örnekle anlatır.",
+      "兵法家伝書heihokadensho": "Kılıç ustalığının zihinle ilgili yanını öğrenmek için okuyun. Munenori’ye göre asıl üstünlük dövüşten önce zihinde kazanılır.",
       "makersofmodernstrategymilitarythoughtfrommachiavellitohitler": "Büyük stratejistlerin fikirlerini kendi dönemleri içinde tanımak için okuyun.",
       "makersofmodernstrategyfrommachiavellitothenuclearage": "Modern stratejinin nükleer çağa kadar nasıl değiştiğini görmek için okuyun.",
       "influenceofseapoweruponhistory16601783": "Ticaret yolları ile deniz gücü arasındaki bağı anlamak için okuyun.",
@@ -5348,6 +5350,10 @@
         ],
         "companions": [
           {
+            "id": "兵法家伝書heihokadensho",
+            "reason": "İki kitabı da 17. yüzyılda yaşamış iki Japon kılıç ustası yazdı. İki usta da kılıç yolunu hayatın geneline uygular."
+          },
+          {
             "id": "独行道dokkodothewayofwalkingalone",
             "reason": "Dokkōdō, Musashi'nin ölümünden bir hafta önce yazdığı 21 kuraldır. Musashi bu metni Beş Çember Kitabı ile birlikte öğrencisi Terao Magonojō'ya verdi."
           }
@@ -6602,6 +6608,40 @@
           }
         ]
       },
+      "兵法三十六計heihosanjurokkei": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "三十六计",
+            "reason": "Moriya bu kitapta Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar."
+          }
+        ]
+      },
+      "三十六计": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "兵法三十六計heihosanjurokkei",
+            "reason": "Moriya bu kitapta Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar."
+          },
+          {
+            "id": "孫子兵法sunzibingfa",
+            "reason": "İki metin de Çin strateji geleneğindendir. Sun Tzu ilkeleri, Otuz Altı Strateji ise somut hileleri anlatır."
+          }
+        ]
+      },
+      "兵法家伝書heihokadensho": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "五輪書gorinnosho",
+            "reason": "İki kitabı da 17. yüzyılda yaşamış iki Japon kılıç ustası yazdı. İki usta da kılıç yolunu hayatın geneline uygular."
+          }
+        ]
+      },
       "eigersanction": {
         "before": [
           {
@@ -7330,16 +7370,6 @@
         "companions": [
           {
             "id": "三十六计",
-            "reason": "İki metin de Çin strateji geleneğindendir. Sun Tzu ilkeleri, Otuz Altı Strateji ise somut hileleri anlatır."
-          }
-        ]
-      },
-      "三十六计": {
-        "before": [],
-        "after": [],
-        "companions": [
-          {
-            "id": "孫子兵法sunzibingfa",
             "reason": "İki metin de Çin strateji geleneğindendir. Sun Tzu ilkeleri, Otuz Altı Strateji ise somut hileleri anlatır."
           }
         ]
@@ -103612,6 +103642,243 @@
       }
     },
     {
+      "id": "兵法三十六計heihosanjurokkei",
+      "title": "兵法三十六計 (Heihō Sanjūrokkei)",
+      "titleTr": "Savaş Sanatlarında 36 Gizli Strateji",
+      "author": "Hiroshi Moriya",
+      "aliases": [
+        "Savaş Sanatlarında 36 Gizli Strateji"
+      ],
+      "years": [
+        1982
+      ],
+      "categories": [
+        "strategy",
+        "history"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-13",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Japon yazar Hiroshi Moriya’nın kitabı. Moriya, Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+          "role": "Liste"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Japon yazar Hiroshi Moriya’nın kitabı. Moriya, Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+          "source": "Raftaki kitaplar · Liste"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "ja",
+      "verifiedEdition": {
+        "title": "Savaş Sanatlarında 36 Gizli Strateji",
+        "isbn": "9789944756136",
+        "publisher": "Kırmızı Kedi Yayınevi",
+        "translators": [
+          "Utku Umut Bulsun"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/savas-sanatlarinda-36-gizli-strateji/felsefe/bilgelik/urunno=0000000315279",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-13",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9789944756136) ve Kırmızı Kedi Yayınevi’ni gösteriyor. Çeviriyi Utku Umut Bulsun yaptı. Çevirmenin adını kitapyurdu.com ve nadirkitap.com veriyor. İlk Türkçe baskı 2009 yılında çıktı. Kapakta İngilizce çevirmen William Scott Wilson’ın önsözü yazıyor. Kitap 13 Aralık 2026 günü iki kitapçıda da satışta değildi.",
+        "year": 2009
+      },
+      "cover": {
+        "src": "covers/shelf-moriya36.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:126723/wh:de71c1981",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Savaş Sanatlarında 36 Gizli Strateji",
+        "author": "Hiroshi Moriya",
+        "publisher": "Kırmızı Kedi Yayınevi",
+        "isbn": "9789944756136",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-moriya-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-moriya-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/savas-sanatlarinda-36-gizli-strateji/felsefe/bilgelik/urunno=0000000315279",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.nadirkitap.com/savas-sanatlarinda-36-gizli-strateji-savasta-is-dunyasinda-ve-yasamda-basari-icin-hiroshi-moriya-kitap48391324.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Savaş Sanatlarında 36 Gizli Strateji",
+          "publisher": "Kırmızı Kedi Yayınevi",
+          "isbn": "9789944756136",
+          "translators": [
+            "Utku Umut Bulsun"
+          ],
+          "year": 2009
+        }
+      },
+      "originalPublisher": "竹井出版",
+      "originalTitle": "兵法三十六計 (Heihō Sanjūrokkei)",
+      "addedAt": "2026-12-13",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-13"
+      ],
+      "pageCounts": {
+        "9789944756136": {
+          "pages": 240,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
+    },
+    {
+      "id": "兵法家伝書heihokadensho",
+      "title": "兵法家伝書 (Heihō Kadensho)",
+      "titleTr": "Hayat Veren Kılıç: Asıl Başarı Zihindedir",
+      "author": "Yagyū Munenori",
+      "aliases": [
+        "Hayat Veren Kılıç"
+      ],
+      "years": [
+        1632
+      ],
+      "categories": [
+        "strategy",
+        "philosophy"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-13",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Japon kılıç ustası Yagyū Munenori’nin 1632 yılında yazdığı kitap. Munenori iki şogunun kılıç hocasıydı. Kitap kılıç eğitimini Zen öğretisiyle birleştirir. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+          "role": "Liste"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Japon kılıç ustası Yagyū Munenori’nin 1632 yılında yazdığı kitap. Munenori iki şogunun kılıç hocasıydı. Kitap kılıç eğitimini Zen öğretisiyle birleştirir. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+          "source": "Raftaki kitaplar · Liste"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "ja",
+      "verifiedEdition": {
+        "title": "Hayat Veren Kılıç: Asıl Başarı Zihindedir",
+        "isbn": "9786258361391",
+        "publisher": "Maya Kitap",
+        "translators": [
+          "Sena Dalgıç"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/hayat-veren-kilic-asil-basari-zihindedir/yagyu-munenori/felsefe/felsefe-bilimi/urunno=0002077769001",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-13",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9786258361391), Maya Kitap yayınevini ve çevirmen Sena Dalgıç’ı gösteriyor. Kitapyurdu kitabın özgün adını The Life Giving Sword diye yazıyor. Bu ad, kitabın İngilizce çevirisinin adıdır. Kırmızı Kedi Yayınevi’nin 2010 yılında çıkardığı daha eski bir baskı da var.",
+        "year": 2023
+      },
+      "cover": {
+        "src": "covers/shelf-munenorikilic.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11775004/wh:0ab0cf872",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hayat Veren Kılıç",
+        "author": "Yagyu Munenori",
+        "publisher": "Maya Kitap",
+        "isbn": "9786258361391",
+        "language": "tr",
+        "checkedAt": "2026-12-13",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-moriya-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-moriya-12-13",
+          "checkedAt": "2026-12-13",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/hayat-veren-kilic-asil-basari-zihindedir/yagyu-munenori/felsefe/felsefe-bilimi/urunno=0002077769001",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hayat Veren Kılıç: Asıl Başarı Zihindedir",
+          "publisher": "Maya Kitap",
+          "isbn": "9786258361391",
+          "translators": [
+            "Sena Dalgıç"
+          ],
+          "year": 2023
+        }
+      },
+      "originalTitle": "兵法家伝書 (Heihō Kadensho)",
+      "addedAt": "2026-12-13",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-13"
+      ],
+      "pageCounts": {
+        "9786258361391": {
+          "pages": 144,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
+    },
+    {
       "id": "birguntekbasina",
       "title": "Bir Gün Tek Başına",
       "titleTr": "Bir Gün Tek Başına",
@@ -115175,7 +115442,7 @@
       "mark": "RF",
       "tag": "Raf fotoğrafı",
       "note": "Rafta bulunmak satın alındı işareti değildir. İşaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı aynı eserdir. Biri Prens, öteki İş Bankası Kültür Yayınları’nın Hükümdar’ıdır. Eser katalogda tek kayıttır.",
-      "count": 61,
+      "count": 63,
       "groupIds": [
         "raf-fotograflari:2026-10-22",
         "raf-fotograflari:2026-12-12",
@@ -116490,8 +116757,8 @@
     {
       "id": "raf-fotograflari:2026-12-13",
       "collectionId": "raf-fotograflari",
-      "title": "13 Aralık 2026 siparişi ve sepeti",
-      "count": 2
+      "title": "13 Aralık 2026 siparişi, sepeti ve listesi",
+      "count": 4
     },
     {
       "id": "sedat-peker-videolari:tavsiye",
@@ -116633,7 +116900,7 @@
     {
       "id": "strategy",
       "label": "Strateji ve rekabet",
-      "count": 123
+      "count": 125
     },
     {
       "id": "management",
@@ -116693,7 +116960,7 @@
     {
       "id": "history",
       "label": "Tarih",
-      "count": 149
+      "count": 150
     },
     {
       "id": "biography",
@@ -116723,7 +116990,7 @@
     {
       "id": "philosophy",
       "label": "Felsefe",
-      "count": 45
+      "count": 46
     },
     {
       "id": "children",
@@ -118048,6 +118315,8 @@
     "shelfphotos:thinkingfastandslow": "thinkingfastandslow",
     "shelfphotos:smartchoices": "smartchoices",
     "shelfphotos:gunstertersine": "huhdetechniekvanhetomdenken",
+    "shelfphotos:moriya36": "兵法三十六計heihosanjurokkei",
+    "shelfphotos:munenorikilic": "兵法家伝書heihokadensho",
     "peker:birguntekbasina": "birguntekbasina",
     "peker:cyranodebergerac": "cyranodebergerac",
     "peker:fiftyyearsinthesystem": "fiftyyearsinthesystem",
@@ -118202,7 +118471,7 @@
     "managementFounderWorks": 24,
     "managerProgramBooks": 15,
     "managerAreaBooks": 27,
-    "shelfPhotoBooks": 61,
+    "shelfPhotoBooks": 63,
     "pekerVideoBooks": 31,
     "stoicBooks": 6,
     "grandStrategyBooks": 9

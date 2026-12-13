@@ -10549,11 +10549,36 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/shelf-moriya36.jpg": {
+   "bookId": "兵法三十六計heihosanjurokkei",
+   "from": {
+    "width": 200,
+    "effective": 200,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:126723/wi:1600",
+    "hashDistance": 0
+   }
+  },
   "covers/shelf-mukemmelin-pesinde.jpg": {
    "bookId": "pursuitofperfect",
    "from": {
     "width": 800,
     "effective": 800,
+    "watermark": true
+   },
+   "status": "kept"
+  },
+  "covers/shelf-munenorikilic.jpg": {
+   "bookId": "兵法家伝書heihokadensho",
+   "from": {
+    "width": 1535,
+    "effective": 1535,
     "watermark": true
    },
    "status": "kept"

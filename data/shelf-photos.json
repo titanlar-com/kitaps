@@ -22,7 +22,7 @@
   },
   {
    "id": "2026-12-13",
-   "title": "13 Aralık 2026 siparişi ve sepeti"
+   "title": "13 Aralık 2026 siparişi, sepeti ve listesi"
   }
  ],
  "books": [
@@ -1457,6 +1457,96 @@
     "checkedAt": "2026-12-13",
     "scope": "Türkçe baskı kapağı"
    }
+  },
+  {
+   "key": "moriya36",
+   "group": "2026-12-13",
+   "role": "Liste",
+   "title": "兵法三十六計 (Heihō Sanjūrokkei)",
+   "author": "Hiroshi Moriya",
+   "originalLanguage": "ja",
+   "categories": [
+    "strategy",
+    "history"
+   ],
+   "reason": "Japon yazar Hiroshi Moriya’nın kitabı. Moriya, Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+   "purpose": "Çin’in otuz altı savaş hilesini tanımak için okuyun. Kitap her hileyi tarihten bir örnekle anlatır.",
+   "year": 1982,
+   "titleTr": "Savaş Sanatlarında 36 Gizli Strateji",
+   "edition": {
+    "title": "Savaş Sanatlarında 36 Gizli Strateji",
+    "isbn": "9789944756136",
+    "publisher": "Kırmızı Kedi Yayınevi",
+    "translators": [
+     "Utku Umut Bulsun"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/savas-sanatlarinda-36-gizli-strateji/felsefe/bilgelik/urunno=0000000315279",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9789944756136) ve Kırmızı Kedi Yayınevi’ni gösteriyor. Çeviriyi Utku Umut Bulsun yaptı. Çevirmenin adını kitapyurdu.com ve nadirkitap.com veriyor. İlk Türkçe baskı 2009 yılında çıktı. Kapakta İngilizce çevirmen William Scott Wilson’ın önsözü yazıyor. Kitap 13 Aralık 2026 günü iki kitapçıda da satışta değildi.",
+    "year": 2009
+   },
+   "cover": {
+    "src": "covers/shelf-moriya36.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:126723/wh:de71c1981",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Savaş Sanatlarında 36 Gizli Strateji",
+    "author": "Hiroshi Moriya",
+    "publisher": "Kırmızı Kedi Yayınevi",
+    "isbn": "9789944756136",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
+  },
+  {
+   "key": "munenorikilic",
+   "group": "2026-12-13",
+   "role": "Liste",
+   "title": "兵法家伝書 (Heihō Kadensho)",
+   "author": "Yagyū Munenori",
+   "originalLanguage": "ja",
+   "categories": [
+    "strategy",
+    "philosophy"
+   ],
+   "reason": "Japon kılıç ustası Yagyū Munenori’nin 1632 yılında yazdığı kitap. Munenori iki şogunun kılıç hocasıydı. Kitap kılıç eğitimini Zen öğretisiyle birleştirir. Kitaplığın sahibi bu kitabın eklenmesini 13 Aralık 2026 günü istedi.",
+   "purpose": "Kılıç ustalığının zihinle ilgili yanını öğrenmek için okuyun. Munenori’ye göre asıl üstünlük dövüşten önce zihinde kazanılır.",
+   "year": 1632,
+   "titleTr": "Hayat Veren Kılıç",
+   "edition": {
+    "title": "Hayat Veren Kılıç: Asıl Başarı Zihindedir",
+    "isbn": "9786258361391",
+    "publisher": "Maya Kitap",
+    "translators": [
+     "Sena Dalgıç"
+    ],
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+    "sourceType": "retailer",
+    "secondSourceUrl": "https://www.dr.com.tr/kitap/hayat-veren-kilic-asil-basari-zihindedir/yagyu-munenori/felsefe/felsefe-bilimi/urunno=0002077769001",
+    "secondSourceType": "retailer",
+    "checkedAt": "2026-12-13",
+    "basis": "two-stage check",
+    "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9786258361391), Maya Kitap yayınevini ve çevirmen Sena Dalgıç’ı gösteriyor. Kitapyurdu kitabın özgün adını The Life Giving Sword diye yazıyor. Bu ad, kitabın İngilizce çevirisinin adıdır. Kırmızı Kedi Yayınevi’nin 2010 yılında çıkardığı daha eski bir baskı da var.",
+    "year": 2023
+   },
+   "cover": {
+    "src": "covers/shelf-munenorikilic.jpg",
+    "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11775004/wh:0ab0cf872",
+    "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+    "sourceName": "kitapyurdu.com",
+    "title": "Hayat Veren Kılıç",
+    "author": "Yagyu Munenori",
+    "publisher": "Maya Kitap",
+    "isbn": "9786258361391",
+    "language": "tr",
+    "checkedAt": "2026-12-13",
+    "scope": "Türkçe baskı kapağı"
+   }
   }
  ],
  "links": [
@@ -1489,6 +1579,22 @@
     "goal"
    ],
    "reason": "İkisi de işletmenin toplam akışını iyileştirmeyi ele alır: Ohno Toyota üretim sistemini, Goldratt darboğazları ve kısıtlar teorisini anlatır."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "moriya36",
+    "三十六计"
+   ],
+   "reason": "Moriya bu kitapta Çin’in eski otuz altı savaş hilesini çevirir. Her hileyi tarihten örneklerle açıklar."
+  },
+  {
+   "type": "companion",
+   "books": [
+    "munenorikilic",
+    "五輪書gorinnosho"
+   ],
+   "reason": "İki kitabı da 17. yüzyılda yaşamış iki Japon kılıç ustası yazdı. İki usta da kılıç yolunu hayatın geneline uygular."
   }
  ]
 }

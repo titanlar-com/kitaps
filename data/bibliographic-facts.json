@@ -29254,6 +29254,55 @@
           }
         ]
       }
+    },
+    "兵法三十六計heihosanjurokkei": {
+      "firstPublicationYear": 1982,
+      "firstPublisher": "竹井出版",
+      "originalLanguage": "ja",
+      "stage1": {
+        "reviewer": "claude-stage1-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001631964",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://ci.nii.ac.jp/ncid/BN08790296",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "兵法家伝書heihokadensho": {
+      "firstPublicationYear": 1632,
+      "originalLanguage": "ja",
+      "stage1": {
+        "reviewer": "claude-stage1-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Heih%C5%8D_kadensho",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E6%B3%95%E5%AE%B6%E4%BC%9D%E6%9B%B8",
+            "type": "bibliographic"
+          }
+        ]
+      }
     }
   }
 }

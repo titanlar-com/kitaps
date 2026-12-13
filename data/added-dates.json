@@ -71,8 +71,8 @@
   "50thlaw": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "5typesofwealth": {
    "date": "2026-10-04",
@@ -419,8 +419,8 @@
   "artofseduction": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "artofstrategy": {
    "date": "2026-10-22",
@@ -1349,8 +1349,8 @@
   "dailylaws": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "damagedgoods": {
    "date": "2026-09-26",
@@ -3341,14 +3341,14 @@
   "lawofthesublime": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "lawsofhumannature": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "leadershipbs": {
    "date": "2026-09-26",
@@ -3815,8 +3815,8 @@
   "mastery": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "9ae8999",
+   "matchedBy": "id"
   },
   "matchking": {
    "date": "2026-09-26",
@@ -6715,6 +6715,18 @@
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "兵法三十六計heihosanjurokkei": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "兵法家伝書heihokadensho": {
+   "date": "2026-12-13",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "十个词汇里的中国": {
    "date": "2026-09-28",

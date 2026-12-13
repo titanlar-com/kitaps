@@ -12555,6 +12555,78 @@
         ],
         "year": 2022
       }
+    },
+    "兵法三十六計heihosanjurokkei": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/savas-sanatlarinda-36-gizli-strateji/129710.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/savas-sanatlarinda-36-gizli-strateji/felsefe/bilgelik/urunno=0000000315279",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.nadirkitap.com/savas-sanatlarinda-36-gizli-strateji-savasta-is-dunyasinda-ve-yasamda-basari-icin-hiroshi-moriya-kitap48391324.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Savaş Sanatlarında 36 Gizli Strateji",
+        "publisher": "Kırmızı Kedi Yayınevi",
+        "isbn": "9789944756136",
+        "translators": [
+          "Utku Umut Bulsun"
+        ],
+        "year": 2009
+      }
+    },
+    "兵法家伝書heihokadensho": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-moriya-12-13",
+        "checkedAt": "2026-12-13",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/hayat-veren-kilic-asil-basari-zihindedir/yagyu-munenori/felsefe/felsefe-bilimi/urunno=0002077769001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hayat Veren Kılıç: Asıl Başarı Zihindedir",
+        "publisher": "Maya Kitap",
+        "isbn": "9786258361391",
+        "translators": [
+          "Sena Dalgıç"
+        ],
+        "year": 2023
+      }
     }
   }
 }
