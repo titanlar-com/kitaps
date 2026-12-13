@@ -345,6 +345,17 @@ html[data-focus-mode="keyboard"] .mantine-Drawer-body:focus-visible::before{cont
 /* "Aldıklarımı gizle" sits left of the shortcuts. Its name is read out at every width and
    shown beside it from 80em; on narrower screens the switch shows its icon and a tooltip. */
 .site-header-inner>.header-switch{align-self:center;margin-left:auto}
+/* "Seçkiye git" (the owner, 13 December 2026) sits beside the sections: after the tabs on a wide
+   screen and after the logo on a phone. Its words show from 68em; narrower, the icon and a tooltip
+   stand for them, and its name is read out at every width. */
+.site-header-inner>.header-route{align-self:center;min-height:var(--touch-target);padding-inline:12px;border-radius:var(--radius)}
+.header-route .mantine-Button-label{font-weight:600}
+@media (max-width:67.99em){
+ .site-header-inner>.header-route{width:var(--touch-target);padding-inline:0}
+ .header-route .mantine-Button-section{margin-inline-end:0}
+ .header-route-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+
 .header-switch+.header-shortcuts{margin-left:0}
 .header-switch .mantine-Switch-body{align-items:center;min-height:var(--touch-target);padding-inline:6px;cursor:pointer}
 .header-switch .mantine-Switch-label{color:var(--ink-2);font-weight:500;white-space:nowrap}
@@ -375,6 +386,13 @@ html[data-focus-mode="keyboard"] .mantine-Drawer-body:focus-visible::before{cont
 .header-shortcuts .mantine-ActionIcon-root[aria-current=page]{border:1px solid var(--accent-border);background:var(--accent-soft);color:var(--accent-strong)}
 .theme-toggle.mantine-ActionIcon-root{width:44px;height:44px;border:1px solid var(--control-border);border-radius:var(--radius);background:var(--surface);color:var(--ink-2)}
 .theme-toggle.mantine-ActionIcon-root:hover{background:var(--surface-2);color:var(--ink)}
+/* Below 23.5em (376 px) the logo, "Seçkiye git", the switch, the three shortcuts and the theme
+   button only share one row with the gaps taken out; every control keeps its 44 px target. */
+@media (max-width:23.49em){
+ .site-header-inner{column-gap:0;padding-inline:4px}
+ .header-switch .mantine-Switch-body{padding-inline:3px}
+ .header-shortcuts{gap:0}
+}
 
 /* Section tabs sit in the header: beside the wordmark on wide screens, as a
    second full-width row on phones. The active line meets the header rule. When
@@ -400,6 +418,9 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
  .main-tabs.mantine-Tabs-list{order:0;flex:0 1 auto;align-self:stretch;margin-left:20px}
  .main-tabs .mantine-Tabs-tab{flex:0 0 auto;padding:0 14px}
 }
+/* Until "Seçkiye git" shows its words the tabs stand a little closer, so the first row keeps room
+   for the button and for four-digit counts. */
+@media (min-width:56em) and (max-width:67.99em){.main-tabs .mantine-Tabs-tab{padding:0 10px}}
 /* On a phone the four sections share one row. When the row is too narrow for an icon beside each
    label, the icons go and the labels keep their whole words; with enlarged text a tab may still
    move to a second row. */
@@ -429,21 +450,6 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 
 /* Start-here banner. The button sits beside the text and moves
    below it, at its own width, when the text would get narrower than --reflow-title-min. */
-.reading-route{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--reflow-row-gap) 16px;margin-top:18px;padding:18px 22px;border:0;border-radius:var(--radius-lg);background:var(--hero);color:var(--hero-ink);box-shadow:var(--shadow-md)}
-.reading-route>*{position:relative;z-index:1}
-.reading-route{--focus:var(--hero-ink)}
-.reading-route>div{flex:999 1 var(--reflow-title-min);min-width:0}
-.reading-route .mantine-Text-root:first-child{font-family:var(--serif);font-size:1.25rem;font-weight:600;line-height:1.3;color:var(--hero-ink)}
-.reading-route .mantine-Text-root+.mantine-Text-root{margin-top:2px;color:var(--hero-muted)}
-.reading-route .mantine-Button-root{flex:none;background:var(--hero-ink);color:var(--hero);border:0}
-.reading-route .mantine-Button-root:hover{background:var(--hero-button-hover)}
-@media (max-width:39.99em){
- .reading-route{column-gap:12px;padding:14px 16px}
- .reading-route .mantine-Text-root:first-child{font-size:1.0625rem}
- .reading-route .mantine-Text-root+.mantine-Text-root{font-size:.9375rem;line-height:1.4}
- .reading-route .mantine-Button-root{padding-inline:14px}
- .reading-route .mantine-Button-section{display:none}
-}
 
 /* Reading-priority notice: one quiet line that opens into the criteria. */
 .priority-summary{margin-top:14px}
@@ -848,7 +854,7 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
 }
 @media print{
  .cover-stage img{opacity:1}
- .site-header,.main-tabs,.search-panel,.site-footer,.back-to-top,.catalog-pagination,.reading-route,.priority-summary,.book-actions{display:none}
+ .site-header,.main-tabs,.search-panel,.site-footer,.back-to-top,.catalog-pagination,.priority-summary,.book-actions{display:none}
  body{background:#fff}
  .books-grid{--books-columns:3}
  .book-card{break-inside:avoid}
@@ -862,8 +868,6 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
  .search-panel{gap:8px}
  .catalog-search .mantine-Input-input{min-height:48px;font-size:1rem}
  .search-tools .mantine-Button-root{min-height:48px}
- .reading-route{margin-top:12px;padding:10px 12px 10px 16px;border-radius:var(--radius-lg)}
- .reading-route .mantine-Text-root+.mantine-Text-root{display:none}
  .priority-summary{margin-top:6px}
  .results-heading{margin:12px 0 12px}
  .books-grid{gap:22px 12px}
@@ -951,6 +955,9 @@ html[data-focus-mode="keyboard"] .main-tabs .mantine-Tabs-tab:focus-visible::aft
  .catalog-bar .reading-summary-share{flex:1 1 auto}
  .catalog-bar .reading-summary-stats{flex:1 1 0}
  .catalog-bar .reading-summary-stat{align-content:center;min-height:var(--bar-height);padding:4px 6px;row-gap:2px}
+ /* The band's row keeps the 18 px the "Nereden başlamalı?" band left below it before that band moved
+    into the header (the owner, 13 December 2026). */
+ .catalog-bar:has(.reading-summary)+.priority-summary{margin-top:18px}
  .catalog-bar .reading-summary-icon.mantine-ThemeIcon-root{width:24px;min-width:24px;height:24px;min-height:24px}
 }
 

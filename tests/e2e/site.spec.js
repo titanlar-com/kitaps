@@ -554,7 +554,6 @@ test('titles keep whole words and move their controls below them at 320 px with 
   await isolate(context);
   const page = await context.newPage();
   const views = [
-    { path: './', box: '.reading-route', title: '.reading-route .mantine-Text-root:first-child', text: '.reading-route>div', controls: '.reading-route .mantine-Button-root' },
     { path: './?q=zzzz', box: '.results-heading', title: '.results-heading h1', text: '.results-heading>div:first-child', controls: '.results-heading>div:last-child' },
   ];
   for (const { path, box, title, text, controls } of views) {

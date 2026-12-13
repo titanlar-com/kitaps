@@ -18,6 +18,15 @@ test('the frame names the skip link, the brand and the four tabs', () => {
   assert.equal(model.hideOwned, 'Aldıklarımı gizle');
 });
 
+// The owner, 13 December 2026: the "Seçkiye git" button sits in the header, beside the sections.
+test('the header leads to the core collection and says what it holds', () => {
+  assert.deepEqual(screen({ coreCount: 11 }).route, { label: 'Seçkiye git', spoken: 'Nereden başlamalı? Seçkiye git', tooltip: 'Nereden başlamalı? 11 kitaplık çekirdek, düşünceden uygulamaya.', current: false });
+  assert.equal(screen({ coreCount: undefined }).route.tooltip, 'Nereden başlamalı? Çekirdek kitaplar, düşünceden uygulamaya.');
+  assert.equal(screen({ filters: { ...emptyFilters(), collections: ['core'] } }).route.current, true);
+  assert.equal(screen({ filters: { ...emptyFilters(), collections: ['core'], query: 'x' } }).route.current, false);
+  assert.equal(screen({ view: 'favorites', filters: { ...emptyFilters(), collections: ['core'] } }).route.current, false);
+});
+
 test('the shortcuts carry their counts in Turkish numbers, and an empty shelf shows no number', () => {
   const { shortcuts } = screen();
   assert.equal(shortcuts.label, 'Hızlı erişim');

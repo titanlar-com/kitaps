@@ -96,7 +96,7 @@ for (const width of [768, 1024]) {
     await expect(band(page)).toBeVisible();
     const boxes = await page.evaluate(() => {
       const box = selector => document.querySelector(selector).getBoundingClientRect();
-      return { search: box('.search-panel').bottom, top: box('.reading-summary').top, bottom: box('.reading-summary').bottom, next: box('.reading-route').top };
+      return { search: box('.search-panel').bottom, top: box('.reading-summary').top, bottom: box('.reading-summary').bottom, next: box('.priority-summary').top };
     });
     expect(boxes.top - boxes.search).toBeGreaterThanOrEqual(16);
     expect(boxes.next - boxes.bottom).toBeGreaterThanOrEqual(16);
@@ -113,7 +113,7 @@ const barBoxes = page => page.evaluate(() => {
   pen.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
   return {
     search: box('.catalog-search .mantine-Input-input'), filter: box('.search-tools .mantine-Button-root'),
-    share: box('.reading-summary-share'), count: box('.reading-summary-stat'), counts: box('.reading-summary-stats'), next: box('.reading-route'),
+    share: box('.reading-summary-share'), count: box('.reading-summary-stat'), counts: box('.reading-summary-stats'), next: box('.priority-summary'),
     placeholderRoom: field.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - pen.measureText(field.placeholder).width,
     pageFits: document.documentElement.scrollWidth <= window.innerWidth,
   };

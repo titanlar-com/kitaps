@@ -56,18 +56,13 @@ test('one list with its own order adds “Listedeki sıra”, and without such a
   assert.equal(screen({ sort: 'title' }).sort.value, 'title');
 });
 
-test('the reading band and the route appear only on the whole catalogue', () => {
-  const start = screen();
-  assert.equal(start.showsReadingSummary, true);
-  assert.deepEqual(start.route, { label: 'Nereden başlamalı?', title: 'Nereden başlamalı?', body: '12 kitaplık çekirdek, düşünceden uygulamaya.', action: 'Seçkiye git' });
+test('the reading band appears only on the whole catalogue', () => {
+  assert.equal(screen().showsReadingSummary, true);
   for (const other of [screen({ view: 'owned' }), screen({ view: 'favorites' }), screen({ filters: filters({ query: 'x' }) }), screen({ filters: filters({ states: ['okundu'] }) })]) {
     assert.equal(other.showsReadingSummary, false);
-    assert.equal(other.route, null);
   }
-});
-
-test('a catalogue without the core collection leaves the number out, as it always has', () => {
-  assert.equal(screen({ coreCount: undefined }).route.body, ' kitaplık çekirdek, düşünceden uygulamaya.');
+  // The owner, 13 December 2026: "Seçkiye git" moved into the header (shellScreen), and its band went.
+  assert.equal('route' in screen(), false);
 });
 
 test('the age shelves appear only on the children shelf with nothing else chosen', () => {

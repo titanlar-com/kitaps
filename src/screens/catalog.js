@@ -61,7 +61,6 @@ export function catalogScreen({ view, filters, sort: chosen, total, page, pageSi
     filtersButton: `Filtreler${activeCount ? ` · ${activeCount}` : ''}`,
     sort: { label: sortField.label, options: sortField.options, value: sort },
     showsReadingSummary: wholeCatalogue,
-    route: wholeCatalogue ? { label: 'Nereden başlamalı?', title: 'Nereden başlamalı?', body: `${coreCount ?? ''} kitaplık çekirdek, düşünceden uygulamaya.`, action: 'Seçkiye git' } : null,
     showsAgeLibrary: view === 'books' && childrenShelf(filters) && onlyFilters(filters, ['categories']),
     showsPrioritySummary: view === 'books' && sort === 'reading',
     results: {
