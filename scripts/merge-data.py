@@ -444,6 +444,13 @@ for item in read('data/category-additions.json')['books']:
  assert item['id'] in books,'category-additions.json names an unknown book: '+item['id']
  assert set(item['categories'])<=set(categoryNames),'category-additions.json names an unknown category: '+item['id']
  addcat(books[item['id']],*item['categories'])
+# The owner removes a book from the whole site (data/removed-books.json, see its note):
+# the book, the keys that point to it and every reading guide entry about it go.
+removed_ids={item['id'] for item in read('data/removed-books.json')['books']}
+assert removed_ids<=set(books),'removed-books.json names an unknown book: '+', '.join(sorted(removed_ids-set(books)))
+removed_keys={k for k,v in mapping.items() if v in removed_ids}
+for bid in removed_ids:del books[bid]
+for k in removed_keys:del mapping[k]
 for b in books.values():
  if not b['categories']:addcat(b,'management')
  b['collectionIds']=list(dict.fromkeys(m['collectionId'] for m in b['memberships']));b['groupIds']=list(dict.fromkeys(m['groupId'] for m in b['memberships']))
@@ -492,6 +499,7 @@ for preparation_id,target_titles,reason in preparation_links:
 # the books (same authors, same system, same subject). A sequence is a suggested
 # order, never a requirement; companions are read side by side.
 def review_book(origin,reference):
+ if origin+':'+reference in removed_keys or reference in removed_ids:return None
  bid=mapping.get(origin+':'+reference,reference)
  assert bid in books,(origin,reference)
  return bid
@@ -500,6 +508,7 @@ for bid,purpose in review_purposes.items():readingGuides['purposes'].setdefault(
 for origin,link in review_links:
  if link['type']=='sequence':
   first,then=review_book(origin,link['first']),review_book(origin,link['then'])
+  if None in (first,then):continue
   then_override=readingGuides['overrides'].setdefault(then,{'before':[],'after':[]})
   first_override=readingGuides['overrides'].setdefault(first,{'before':[],'after':[]})
   if not any(item['id']==first for item in then_override['before']):then_override['before'].append({'id':first,'reason':link['why']}|({'required':True} if link.get('required') else {}))
@@ -507,9 +516,19 @@ for origin,link in review_links:
  else:
   assert link['type']=='companion',link
   left,right=(review_book(origin,reference) for reference in link['books'])
+  if None in (left,right):continue
   for one,other in ((left,right),(right,left)):
    companions=readingGuides['overrides'].setdefault(one,{'before':[],'after':[]}).setdefault('companions',[])
    if not any(item['id']==other for item in companions):companions.append({'id':other,'reason':link['reason']})
+for bid in removed_ids:
+ for part in ('purposes','overrides','sources'):readingGuides[part].pop(bid,None)
+for override in readingGuides['overrides'].values():
+ for part in ('before','after','companions'):
+  if part in override:override[part]=[item for item in override[part] if item['id'] not in removed_ids]
+ if override.get('companions')==[]:del override['companions']
+for route in readingGuides['routes']:
+ route['books']=[bid for bid in route['books'] if bid not in removed_ids]
+ for bid in removed_ids:route.get('reasons',{}).pop(bid,None)
 for b in books.values():attach_page_counts(b)
 MONTHS=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık']
 def checked_dates():

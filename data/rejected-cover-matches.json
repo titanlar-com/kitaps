@@ -1,20 +1,4 @@
 {
-  "effectiveexecutive": {
-    "rejectedCover": {
-      "src": "covers/404f9ee4e6af7cb3.jpg",
-      "imageUrl": "https://asset.kitapsepeti.com/etkin-yonetici-dogru-olani-basarmak-icin-bir-rehber-204621-23-O.jpg",
-      "sourceUrl": "https://www.kitapsepeti.com/etkin-yonetici-dogru-olani-basarmak-icin-bir-rehber",
-      "sourceName": "Kitapsepeti",
-      "title": "Etkin Yönetici: Doğru Olanı Başarmak için Bir Rehber",
-      "author": "Peter F. Drucker",
-      "publisher": "Stabil Kitap",
-      "isbn": "9786057081179",
-      "language": "tr",
-      "checkedAt": "2026-09-28"
-    },
-    "reason": "The Effective Executive in Action is a companion workbook, not The Effective Executive.",
-    "sourceUrl": "https://www.kitapyurdu.com/kitap/etkin-yonetici-dogru-olani-basarmak-icin-bir-rehber/608558.html"
-  },
   "birseftalibinseftali": {
     "rejectedCover": {
       "src": "covers/8739b02ec19d21ce.jpg",

@@ -9,7 +9,10 @@ import { bookSlug, decodeRoute } from '../src/library.js';
 //   node tests/characterization/record-identity.mjs
 // A rename needs its own reviewed change that keeps the old link working.
 const catalog = JSON.parse(fs.readFileSync(new URL('../src/catalog.json', import.meta.url), 'utf8'));
-const locked = JSON.parse(fs.readFileSync(new URL('./fixtures/identity/books.json', import.meta.url), 'utf8'));
+const lockedFile = JSON.parse(fs.readFileSync(new URL('./fixtures/identity/books.json', import.meta.url), 'utf8'));
+// A book the owner removed from the site (data/removed-books.json) has no address any more.
+const removed = new Set(JSON.parse(fs.readFileSync(new URL('../data/removed-books.json', import.meta.url), 'utf8')).books.map(item => item.id));
+const locked = Object.fromEntries(Object.entries(lockedFile).filter(([id]) => !removed.has(id)));
 
 test('every locked book keeps its id, and its old address still opens it', () => {
   const byId = new Map(catalog.books.map(book => [book.id, book]));

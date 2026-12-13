@@ -1082,30 +1082,6 @@
         ]
       }
     },
-    "effectiveexecutive": {
-      "firstPublisher": "Harper & Row",
-      "originalLanguage": "en",
-      "stage1": {
-        "reviewer": "claude-stage1-o-003",
-        "checkedAt": "2026-09-28",
-        "sources": [
-          {
-            "url": "https://en.wikipedia.org/wiki/The_Effective_Executive",
-            "type": "bibliographic"
-          }
-        ]
-      },
-      "stage2": {
-        "reviewer": "claude-stage2-o-003",
-        "checkedAt": "2026-09-28",
-        "sources": [
-          {
-            "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22effective+executive%22%29+AND+creator%3A%28drucker%29",
-            "type": "library-catalog"
-          }
-        ]
-      }
-    },
     "blueoceanstrategy": {
       "firstPublicationYear": 2005,
       "originalLanguage": "en",

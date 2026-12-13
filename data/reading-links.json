@@ -12439,32 +12439,6 @@
    }
   },
   {
-   "type": "companion",
-   "books": [
-    "poweroffullengagement",
-    "effectiveexecutive"
-   ],
-   "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar.",
-   "batch": "bag-12",
-   "stage1": {
-    "reviewer": "claude-stage1-bag-12",
-    "checkedAt": "2026-12-12",
-    "sources": [
-     "https://personalmba.com/review/power-of-full-engagement/",
-     "https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker"
-    ]
-   },
-   "stage2": {
-    "reviewer": "claude-stage2-bag-12",
-    "checkedAt": "2026-12-12",
-    "sources": [
-     "https://discover.library.unt.edu/catalog/b5510273",
-     "https://www.goodreads.com/book/show/48019.The_Effective_Executive"
-    ],
-    "verdict": "accepted"
-   }
-  },
-  {
    "type": "sequence",
    "first": "10daystofasterreading",
    "then": "howtoreadabook",

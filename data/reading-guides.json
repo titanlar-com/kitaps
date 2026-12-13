@@ -38,7 +38,6 @@
     "resiliententerprise": "Kesintiler karşısında iş sürekliliğini düşünmek, tedarik zinciri ve örgütte dayanıklılık sağlayan tercihleri incelemek için okuyun.",
     "execution": "Stratejik hedeflerin insan, sorumluluk ve iş takibiyle nasıl uygulamaya dönüştürüleceğini düşünmek için okuyun.",
     "highoutputmanagement": "Yöneticinin etkisini toplantı, geri bildirim, eğitim ve süreç tasarımı üzerinden artırmak ve ekibin çıktısını sistem olarak ele almak için okuyun.",
-    "effectiveexecutive": "Zamanınızı, katkınızı ve önceliklerinizi gözden geçirmek, etkin karar vermek ve güçlü yanları sonuca dönüştürmek için okuyun.",
     "personalmbamastertheartofbusiness": "Değer yaratma, pazarlama, satış, finans ve sistemlerin ortak dilini edinmek ve uzmanlık kitaplarını yerleştireceğiniz bir işletme haritası kurmak için okuyun.",
     "outofthecrisis": "Kalite sorunlarını yalnızca çalışan hatasına bağlamak yerine yönetim sistemi ve değişkenlik açısından değerlendirmek için okuyun.",
     "toyotaproductionsystem": "İsrafı, akışı ve yerinde problem çözmeyi düşünmek ve yalın üretimin arkasındaki yönetim mantığını incelemek için okuyun.",
@@ -1032,7 +1031,6 @@
       "goal": "Yöneticinin kararlarıyla ekiplerin çalışma koşulları ve sonuçları arasındaki ilişkiyi değerlendirmek.",
       "books": [
         "howtowinfriendsandinfluencepeople",
-        "effectiveexecutive",
         "highoutputmanagement",
         "drive",
         "radicalcandor",
@@ -1046,8 +1044,7 @@
       ],
       "reasons": {
         "howtowinfriendsandinfluencepeople": "Yönetim okumalarına başlamadan önce dinleme, takdir etme ve ikna gibi günlük insan ilişkileri becerilerini basit ve sınanmış ilkelerle oturtur.",
-        "effectiveexecutive": "Genel ilişki becerisinden yöneticinin kendi zamanını, katkısını ve önceliklerini bilinçli yönetmesine geçer. Etkin kararın kişisel disiplinini kurar.",
-        "highoutputmanagement": "Kişisel etkinlikten ekibin çıktısına geçer. Toplantı, geri bildirim, eğitim ve süreç tasarımının yöneticinin gerçek kaldıraç noktaları olduğunu gösterir.",
+        "highoutputmanagement": "Kişisel becerilerden ekibin çıktısına geçer. Toplantı, geri bildirim, eğitim ve süreç tasarımının yöneticinin gerçek kaldıraç noktaları olduğunu gösterir.",
         "drive": "Çıktıyı artıracak araçlardan sonra, ekibi gerçekte neyin motive ettiğini sorar. Özerklik, ustalık ve amacın çalışma koşullarıyla bağını kurar.",
         "radicalcandor": "Motivasyon bilgisini somut bir geri bildirim çerçevesine taşır. Özen ile doğrudanlığı birleştirip zor konuşmalardan kaçınmamayı öğretir.",
         "fivedysfunctionsofateam": "Bire bir geri bildirimden takım düzeyine geçer. Güven eksikliği, çatışmadan kaçınma ve hesap sormama gibi aksaklıkları bir anlatı üzerinden gösterir.",
@@ -1188,7 +1185,6 @@
       "books": [
         "7habitsofhighlyeffectivepeople",
         "howtowinfriendsandinfluencepeople",
-        "effectiveexecutive",
         "powerofless",
         "gettingthingsdone",
         "atomichabits",
@@ -1199,8 +1195,7 @@
       "reasons": {
         "7habitsofhighlyeffectivepeople": "Değerlerinizi önceliklerinizle ilişkilendiren karakter temelli bir çerçeve kurar. Günlük davranışların bu önceliklerle nerede çeliştiğini görmeye buradan başlamak uygundur.",
         "howtowinfriendsandinfluencepeople": "Bir önceki kitabın ilişki odaklı alışkanlıklarını gündelik pratiğe indirger. İnsanlarla kurulan etkileşimde basit ama sınanmış davranış kuralları sunar.",
-        "effectiveexecutive": "Kişisel karaktere dayalı yaklaşımı profesyonel pratiğe taşır. Zamanınızı, katkınızı ve önceliklerinizi düzenli gözden geçirerek etkin karar vermeyi öğretir.",
-        "powerofless": "Katkı odaklı bakışı uç noktasına taşır. Az sayıda önceliğe odaklanmanın günlük dağınıklığı nasıl azalttığını basit bir dille gösterir.",
+        "powerofless": "Az sayıda önceliğe odaklanmanın günlük dağınıklığı nasıl azalttığını basit bir dille gösterir.",
         "gettingthingsdone": "Az sayıdaki önceliği somut bir sisteme dönüştürür. Açık işleri zihnin dışında güvenilir bir yerde toplayıp bir sonraki eylemi netleştirme alışkanlığı kurar.",
         "atomichabits": "Sistemi tek seferlik bir düzenlemeden sürdürülebilir bir alışkanlığa dönüştürür. Çevre ve tekrar tasarımıyla küçük davranışları kalıcı hale getirir.",
         "poweroffullengagement": "Zaman ve görev yönetiminin ötesine geçer. Sürdürülebilir performansın zamandan çok fiziksel, duygusal ve zihinsel enerjinin yönetimine bağlı olduğunu savunur.",

@@ -9,13 +9,16 @@ test('all three inputs and every record survive the merge',()=>{
  const atlas=JSON.parse(fs.readFileSync(new URL('../data/sources/atlas-v1.json',import.meta.url)));
  const kitaps=JSON.parse(fs.readFileSync(new URL('../data/sources/kitaps.json',import.meta.url)));
  const local=JSON.parse(fs.readFileSync(new URL('../data/sources/okuma-kumeleri.json',import.meta.url)));
+ // Only a book the owner removed from the site (data/removed-books.json) may leave its source records behind.
+ const removed=JSON.parse(fs.readFileSync(new URL('../data/removed-books.json',import.meta.url))).books;
+ const kept=record=>!removed.some(item=>item.id===record.key||item.title===record.title);
  assert.equal(books.length,new Set(books.map(b=>b.id)).size);
- for(const c of atlas.collections)for(const g of c.groups)for(const b of g.books){
+ for(const c of atlas.collections)for(const g of c.groups)for(const b of g.books.filter(kept)){
   const merged=books.find(x=>x.id===catalog.mapping['atlas:'+b.key]);
   assert.ok(merged?.collectionIds.includes(c.id),b.title);
  }
  for(const b of kitaps.books)assert.ok(books.some(x=>x.editions.some(e=>e.key===b.key)),b.key);
- for(const b of local.books)assert.ok(books.some(x=>[x.title,...x.aliases].includes(b.title)),b.title);
+ for(const b of local.books.filter(kept))assert.ok(books.some(x=>[x.title,...x.aliases].includes(b.title)),b.title);
  for(const b of books){assert.ok(b.title);assert.ok(b.memberships.length);assert.ok(b.categories.length);}
 });
 test('the researched entrepreneurship route is unique and stays below the requested cap',()=>{

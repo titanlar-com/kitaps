@@ -7502,20 +7502,6 @@
     "verification": "Title, author and cover matched to the linked edition page",
     "turkishStatus": "unverified"
   },
-  "effectiveexecutive": {
-    "title": "The Effective Executive",
-    "author": "Peter F. Drucker",
-    "publisher": "HarperBusiness",
-    "isbn": "9780060833459",
-    "language": "en",
-    "src": "covers/479b80d5935f356e.jpg",
-    "imageUrl": "https://covers.openlibrary.org/b/id/37442-M.jpg",
-    "sourceUrl": "https://openlibrary.org/books/OL7282673M",
-    "sourceName": "Open Library",
-    "checkedAt": "2026-09-28",
-    "verification": "Title, author and cover matched to the linked edition page",
-    "turkishStatus": "unverified"
-  },
   "cocuklaricinyunanmitolojisi": {
     "title": "Orchard Greek Myths",
     "author": "Geraldine McCaughrean",

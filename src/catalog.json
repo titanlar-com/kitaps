@@ -57,7 +57,6 @@
       "resiliententerprise": "Kesintiler karşısında iş sürekliliğini düşünmek, tedarik zinciri ve örgütte dayanıklılık sağlayan tercihleri incelemek için okuyun.",
       "execution": "Stratejik hedeflerin insan, sorumluluk ve iş takibiyle nasıl uygulamaya dönüştürüleceğini düşünmek için okuyun.",
       "highoutputmanagement": "Yöneticinin etkisini toplantı, geri bildirim, eğitim ve süreç tasarımı üzerinden artırmak ve ekibin çıktısını sistem olarak ele almak için okuyun.",
-      "effectiveexecutive": "Zamanınızı, katkınızı ve önceliklerinizi gözden geçirmek, etkin karar vermek ve güçlü yanları sonuca dönüştürmek için okuyun.",
       "personalmbamastertheartofbusiness": "Değer yaratma, pazarlama, satış, finans ve sistemlerin ortak dilini edinmek ve uzmanlık kitaplarını yerleştireceğiniz bir işletme haritası kurmak için okuyun.",
       "outofthecrisis": "Kalite sorunlarını yalnızca çalışan hatasına bağlamak yerine yönetim sistemi ve değişkenlik açısından değerlendirmek için okuyun.",
       "toyotaproductionsystem": "İsrafı, akışı ve yerinde problem çözmeyi düşünmek ve yalın üretimin arkasındaki yönetim mantığını incelemek için okuyun.",
@@ -1175,7 +1174,6 @@
         "goal": "Yöneticinin kararlarıyla ekiplerin çalışma koşulları ve sonuçları arasındaki ilişkiyi değerlendirmek.",
         "books": [
           "howtowinfriendsandinfluencepeople",
-          "effectiveexecutive",
           "highoutputmanagement",
           "drive",
           "radicalcandor",
@@ -1189,8 +1187,7 @@
         ],
         "reasons": {
           "howtowinfriendsandinfluencepeople": "Yönetim okumalarına başlamadan önce dinleme, takdir etme ve ikna gibi günlük insan ilişkileri becerilerini basit ve sınanmış ilkelerle oturtur.",
-          "effectiveexecutive": "Genel ilişki becerisinden yöneticinin kendi zamanını, katkısını ve önceliklerini bilinçli yönetmesine geçer. Etkin kararın kişisel disiplinini kurar.",
-          "highoutputmanagement": "Kişisel etkinlikten ekibin çıktısına geçer. Toplantı, geri bildirim, eğitim ve süreç tasarımının yöneticinin gerçek kaldıraç noktaları olduğunu gösterir.",
+          "highoutputmanagement": "Kişisel becerilerden ekibin çıktısına geçer. Toplantı, geri bildirim, eğitim ve süreç tasarımının yöneticinin gerçek kaldıraç noktaları olduğunu gösterir.",
           "drive": "Çıktıyı artıracak araçlardan sonra, ekibi gerçekte neyin motive ettiğini sorar. Özerklik, ustalık ve amacın çalışma koşullarıyla bağını kurar.",
           "radicalcandor": "Motivasyon bilgisini somut bir geri bildirim çerçevesine taşır. Özen ile doğrudanlığı birleştirip zor konuşmalardan kaçınmamayı öğretir.",
           "fivedysfunctionsofateam": "Bire bir geri bildirimden takım düzeyine geçer. Güven eksikliği, çatışmadan kaçınma ve hesap sormama gibi aksaklıkları bir anlatı üzerinden gösterir.",
@@ -1331,7 +1328,6 @@
         "books": [
           "7habitsofhighlyeffectivepeople",
           "howtowinfriendsandinfluencepeople",
-          "effectiveexecutive",
           "powerofless",
           "gettingthingsdone",
           "atomichabits",
@@ -1342,8 +1338,7 @@
         "reasons": {
           "7habitsofhighlyeffectivepeople": "Değerlerinizi önceliklerinizle ilişkilendiren karakter temelli bir çerçeve kurar. Günlük davranışların bu önceliklerle nerede çeliştiğini görmeye buradan başlamak uygundur.",
           "howtowinfriendsandinfluencepeople": "Bir önceki kitabın ilişki odaklı alışkanlıklarını gündelik pratiğe indirger. İnsanlarla kurulan etkileşimde basit ama sınanmış davranış kuralları sunar.",
-          "effectiveexecutive": "Kişisel karaktere dayalı yaklaşımı profesyonel pratiğe taşır. Zamanınızı, katkınızı ve önceliklerinizi düzenli gözden geçirerek etkin karar vermeyi öğretir.",
-          "powerofless": "Katkı odaklı bakışı uç noktasına taşır. Az sayıda önceliğe odaklanmanın günlük dağınıklığı nasıl azalttığını basit bir dille gösterir.",
+          "powerofless": "Az sayıda önceliğe odaklanmanın günlük dağınıklığı nasıl azalttığını basit bir dille gösterir.",
           "gettingthingsdone": "Az sayıdaki önceliği somut bir sisteme dönüştürür. Açık işleri zihnin dışında güvenilir bir yerde toplayıp bir sonraki eylemi netleştirme alışkanlığı kurar.",
           "atomichabits": "Sistemi tek seferlik bir düzenlemeden sürdürülebilir bir alışkanlığa dönüştürür. Çevre ve tekrar tasarımıyla küçük davranışları kalıcı hale getirir.",
           "poweroffullengagement": "Zaman ve görev yönetiminin ötesine geçer. Sürdürülebilir performansın zamandan çok fiziksel, duygusal ve zihinsel enerjinin yönetimine bağlı olduğunu savunur.",
@@ -5677,34 +5672,6 @@
           }
         ]
       },
-      "effectiveexecutiveinaction": {
-        "before": [
-          {
-            "id": "effectiveexecutive",
-            "reason": "Uygulama defteri bu ana eserin ilkelerini sorular ve not alanlarıyla çalıştırır; Drucker’a ilk kez başlanacaksa önce Etkin Yöneticilik okunmalı."
-          }
-        ],
-        "after": []
-      },
-      "effectiveexecutive": {
-        "before": [],
-        "after": [
-          {
-            "id": "effectiveexecutiveinaction",
-            "reason": "Okuduğun ilkeleri sorular ve not alanlarıyla kendi işine uygulamak için."
-          }
-        ],
-        "companions": [
-          {
-            "id": "hbrs10mustreadsonmanagingyourself",
-            "reason": "Seçkinin açılış yazısı Drucker’ın “Kendinizi Yönetmek” makalesi; Etkin Yöneticilik aynı yazarın insanın kendi etkinliğini yönetmesi üzerine ana eseri."
-          },
-          {
-            "id": "poweroffullengagement",
-            "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar."
-          }
-        ]
-      },
       "leanthinking": {
         "before": [
           {
@@ -5794,16 +5761,6 @@
           {
             "id": "influence",
             "reason": "İkisi de etkileme ve ikna üzerine. HBR seçkisi Cialdini’nin ikna bilimi üzerine bir makalesini de içerir; İknanın Psikolojisi aynı ilkeleri bütünlüklü bir kitapta işler."
-          }
-        ]
-      },
-      "hbrs10mustreadsonmanagingyourself": {
-        "before": [],
-        "after": [],
-        "companions": [
-          {
-            "id": "effectiveexecutive",
-            "reason": "Seçkinin açılış yazısı Drucker’ın “Kendinizi Yönetmek” makalesi; Etkin Yöneticilik aynı yazarın insanın kendi etkinliğini yönetmesi üzerine ana eseri."
           }
         ]
       },
@@ -14505,16 +14462,6 @@
           }
         ],
         "after": []
-      },
-      "poweroffullengagement": {
-        "before": [],
-        "after": [],
-        "companions": [
-          {
-            "id": "effectiveexecutive",
-            "reason": "İki kitap etkili çalışmak için neyin yönetileceğini sorar. Drucker zamanı yönetmeyi, Loehr ile Schwartz enerjiyi yönetmeyi öne koyar."
-          }
-        ]
       },
       "10daystofasterreading": {
         "before": [],
@@ -28433,145 +28380,6 @@
       ],
       "groupIds": [
         "pmba:19"
-      ]
-    },
-    {
-      "id": "effectiveexecutive",
-      "title": "The Effective Executive",
-      "titleTr": "Etkin Yöneticilik",
-      "author": "Peter Drucker",
-      "aliases": [
-        "Etkin Yönetici"
-      ],
-      "years": [
-        1967
-      ],
-      "categories": [
-        "management",
-        "productivity"
-      ],
-      "memberships": [
-        {
-          "collectionId": "pmba",
-          "groupId": "pmba:19",
-          "source": "https://personalmba.com/review/effective-executive/",
-          "award": null,
-          "awardYear": null
-        },
-        {
-          "collectionId": "hundred",
-          "groupId": "hundred:0",
-          "source": "https://www.penguinrandomhouse.com/books/536326/the-100-best-business-books-of-all-time-by-jack-covert-and-todd-sattersten-with-sally-haldorson/",
-          "award": null,
-          "awardYear": null
-        },
-        {
-          "collectionId": "core",
-          "groupId": "core:1",
-          "source": "https://personalmba.com/review/effective-executive/",
-          "award": null,
-          "awardYear": null
-        },
-        {
-          "collectionId": "raf-degerlendirmesi",
-          "groupId": "raf-degerlendirmesi:ihtiyaca-gore",
-          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-review.json",
-          "note": "Drucker’a ilk kez başlanacaksa önce bu ana eser okunmalı; rafta duran Etkin Yönetici, bunun uygulama defteridir ve ardından gelir. Ana eserin Türkçe baskısı şu anda kitapçılarda satışta bulunamadı."
-        },
-        {
-          "collectionId": "yonetim-kuruculari",
-          "groupId": "yonetim-kuruculari:nasil-yonetilir",
-          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/management-founders.json",
-          "note": "Etkin yöneticilik: öncelik belirleme, zaman ve karar yönetimi.",
-          "role": "Diğer etkili eser"
-        }
-      ],
-      "notes": [
-        {
-          "text": "Zamanı, öncelikleri ve güçlü yönleri anlamlı bir katkıya dönüştür.",
-          "source": "Çekirdek seçki"
-        },
-        {
-          "text": "Öncelik belirleme, zamanı kullanma, güçlü yönlerden yararlanma ve karar verme.",
-          "source": "Okuma Kümeleri"
-        },
-        {
-          "text": "Öncelik belirleme, zamanı kullanma, insanların güçlü yönlerinden yararlanma ve karar verme. “Çok iş yapıyorum” ile “doğru katkıyı üretiyorum” ayrımını kurmak için.",
-          "source": "Önerilen Çekirdek · 12 Kitap"
-        },
-        {
-          "text": "Drucker’a ilk kez başlanacaksa önce bu ana eser okunmalı; rafta duran Etkin Yönetici, bunun uygulama defteridir ve ardından gelir. Ana eserin Türkçe baskısı şu anda kitapçılarda satışta bulunamadı.",
-          "source": "Raf taraması"
-        },
-        {
-          "text": "Etkin yöneticilik: öncelik belirleme, zaman ve karar yönetimi.",
-          "source": "Yönetim kurucuları · Diğer etkili eser"
-        }
-      ],
-      "editions": [],
-      "origins": [
-        "atlas",
-        "local",
-        "shelf",
-        "founders"
-      ],
-      "legacyKeys": [],
-      "tags": [
-        "belgede-anilan",
-        "eklenen"
-      ],
-      "cover": {
-        "title": "Etkin Yöneticilik",
-        "author": "Peter F. Drucker",
-        "publisher": "Eti Kitapları",
-        "isbn": "",
-        "isbnUnavailable": true,
-        "language": "tr",
-        "src": "covers/404f9ee4e6af7cb3.jpg",
-        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:115897/wh:2fcd60416/miw:600/mih:900",
-        "sourceUrl": "https://www.kitapyurdu.com/kitap/etkin-yoneticilik/20131.html",
-        "sourceName": "Kitapyurdu",
-        "checkedAt": "2026-09-28",
-        "matchMethod": "manual-source-review",
-        "verification": "Title, author, publisher, Turkish language and cover matched to the cited product page"
-      },
-      "verifiedEdition": {
-        "title": "Etkin Yöneticilik",
-        "publisher": "Eti Kitapları",
-        "isbn": "",
-        "isbnUnavailable": true,
-        "translators": [
-          "Ahmet Özden",
-          "Nuray Tunalı"
-        ],
-        "sourceType": "retailer",
-        "sourceUrl": "https://www.kitapyurdu.com/kitap/etkin-yoneticilik/20131.html",
-        "checkedAt": "2026-09-28",
-        "note": "Kitapyurdu ürün künyesi Türkçe baskıyı, Eti Kitapları yayınevini ve Ahmet Özden ile Nuray Tunalı çevirisini doğruluyor. İkinci doğrulama Sakarya Üniversitesi kaynakçasında aynı eser, çevirmenler ve yayıneviyle yer alıyor.",
-        "correction": "Stabil Kitap’ın Etkin Yönetici adıyla yayımladığı 9786057081179 ISBN’li kitap, The Effective Executive in Action adlı ayrı bir uygulama defteridir. Bu eserle karıştırılmamalı.",
-        "secondarySourceUrl": "https://acikerisim.sakarya.edu.tr/bitstream/handle/20.500.12619/93934/T01539.pdf?sequence=1"
-      },
-      "sourceIssue": {
-        "note": "Stabil Kitap’ın Etkin Yönetici adıyla yayımladığı 9786057081179 ISBN’li kitap, The Effective Executive in Action adlı ayrı bir uygulama defteridir. Bu eserle karıştırılmamalı.",
-        "sourceUrl": "https://www.kitapyurdu.com/kitap/etkin-yonetici-dogru-olani-basarmak-icin-bir-rehber/608558.html"
-      },
-      "originalLanguage": "en",
-      "originalPublisher": "Harper & Row",
-      "originalTitle": "The Effective Executive",
-      "addedAt": "2026-09-26",
-      "collectionIds": [
-        "pmba",
-        "hundred",
-        "core",
-        "raf-degerlendirmesi",
-        "yonetim-kuruculari"
-      ],
-      "groupIds": [
-        "pmba:19",
-        "hundred:0",
-        "core:1",
-        "raf-degerlendirmesi:ihtiyaca-gore",
-        "yonetim-kuruculari:nasil-yonetilir"
       ]
     },
     {
@@ -94047,7 +93855,7 @@
           "collectionId": "raf-degerlendirmesi",
           "groupId": "raf-degerlendirmesi:ihtiyaca-gore",
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-review.json",
-          "note": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri. Drucker’a ilk kez başlanacaksa önce ana eser Etkin Yöneticilik okunmalı."
+          "note": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri."
         },
         {
           "collectionId": "yoneticinin-okuma-alanlari",
@@ -94074,7 +93882,7 @@
       ],
       "notes": [
         {
-          "text": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri. Drucker’a ilk kez başlanacaksa önce ana eser Etkin Yöneticilik okunmalı.",
+          "text": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri.",
           "source": "Raf taraması"
         },
         {
@@ -114608,7 +114416,7 @@
       "roles": [
         "Genel okuma haritası"
       ],
-      "count": 100,
+      "count": 99,
       "groupIds": [
         "pmba:0",
         "pmba:1",
@@ -114749,7 +114557,7 @@
         "fullCount": 100
       },
       "roles": [],
-      "count": 101,
+      "count": 100,
       "groupIds": [
         "hundred:0",
         "hundred:1",
@@ -114822,7 +114630,7 @@
         "fullCount": 12
       },
       "roles": [],
-      "count": 12,
+      "count": 11,
       "groupIds": [
         "core:0",
         "core:1"
@@ -115220,7 +115028,7 @@
       "mark": "RAF",
       "tag": "Raf taraması",
       "note": "Değerlendirmedeki tablo biçimli öncelik listeleri aktarılan metinde yer almadığı için yalnızca adıyla anılan kitaplar alındı. Öncelikler not ve alt küme olarak tutulur, puana eklenmez; puanlar diğer kitaplarla aynı motordan gelir. Yeni Türkçe baskılar iki ayrı sitede doğrulandı. 21 Ekim 2026’da ikinci bir fotoğraf değerlendirmesi eklendi: Sosyolojik Düşünmek öncelikli okuma, İnsanlık 2.0 seçerek okunacak uzun vadeli bir kitap.",
-      "count": 33,
+      "count": 32,
       "groupIds": [
         "raf-degerlendirmesi:oncelikli",
         "raf-degerlendirmesi:uzun-vadeli",
@@ -115273,7 +115081,7 @@
       "mark": "YD",
       "tag": "Kurucu eserler",
       "note": "Roller (birinci tercih, diğer etkili eser, kısa alternatif) not ve alt küme olarak tutulur, puana eklenmez. Önerilen okuma sırası stratejik planlama, dijital dönüşüm ve üst düzey işletme yönetimi içindir.",
-      "count": 25,
+      "count": 24,
       "groupIds": [
         "yonetim-kuruculari:nasil-yonetilir",
         "yonetim-kuruculari:kalite",
@@ -115654,7 +115462,7 @@
       "original": "Corporate Skills",
       "id": "pmba:19",
       "collectionId": "pmba",
-      "count": 4
+      "count": 3
     },
     {
       "title": "Kurumsal strateji",
@@ -115865,7 +115673,7 @@
       "title": "Kişisel etkililik",
       "id": "hundred:0",
       "collectionId": "hundred",
-      "count": 12
+      "count": 11
     },
     {
       "title": "Liderlik",
@@ -115968,7 +115776,7 @@
       "title": "Seçkiyi tamamlayan sekiz kitap",
       "id": "core:1",
       "collectionId": "core",
-      "count": 8
+      "count": 7
     },
     {
       "title": "Sistemi anlamak",
@@ -116371,7 +116179,7 @@
       "id": "raf-degerlendirmesi:ihtiyaca-gore",
       "collectionId": "raf-degerlendirmesi",
       "title": "Belirli bir ihtiyaç için",
-      "count": 14
+      "count": 13
     },
     {
       "id": "raf-degerlendirmesi:kizim-icin",
@@ -116449,7 +116257,7 @@
       "id": "yonetim-kuruculari:nasil-yonetilir",
       "collectionId": "yonetim-kuruculari",
       "title": "Bir işletme nasıl yönetilir, iş nasıl örgütlenir? Drucker, Fayol, Taylor",
-      "count": 7
+      "count": 6
     },
     {
       "id": "yonetim-kuruculari:kalite",
@@ -116830,7 +116638,7 @@
     {
       "id": "management",
       "label": "Yönetim ve liderlik",
-      "count": 185
+      "count": 184
     },
     {
       "id": "enterprise",
@@ -116855,7 +116663,7 @@
     {
       "id": "productivity",
       "label": "Üretkenlik ve alışkanlıklar",
-      "count": 46
+      "count": 45
     },
     {
       "id": "systems",
@@ -117036,7 +116844,6 @@
     "atlas:marketingmetrics": "marketingmetrics",
     "atlas:economistnumbersguide": "economistnumbersguide",
     "atlas:unwrittenlawsofbusiness": "unwrittenlawsofbusiness",
-    "atlas:effectiveexecutive": "effectiveexecutive",
     "atlas:simplicitysurvivalhandbook": "simplicitysurvivalhandbook",
     "atlas:hirewithyourhead": "hirewithyourhead",
     "atlas:purpose": "purpose",
@@ -118056,7 +117863,6 @@
     "shelf:hayvan-ciftligi": "animalfarm",
     "shelf:hizli-ve-yavas-dusunme": "thinkingfastandslow",
     "shelf:markalar-nasil-buyur": "howbrandsgrow",
-    "shelf:etkin-yoneticilik": "effectiveexecutive",
     "shelf:ikinci-beyin": "buildingasecondbrain",
     "shelf:asla-yalniz-yeme": "nevereatalone",
     "shelf:iletisim-catismalari-empati": "iletisimcatismalariveempati",
@@ -118121,7 +117927,6 @@
     "originals:comingtechnologicalsingularity": "comingtechnologicalsingularity",
     "originals:singularityisnear": "singularityisnear",
     "founders:practiceofmanagement": "practiceofmanagement",
-    "founders:effectiveexecutive": "effectiveexecutive",
     "founders:managementtasksresponsibilitiespractices": "managementtasksresponsibilitiespractices",
     "founders:innovationandentrepreneurship": "innovationandentrepreneurship",
     "founders:administrationindustrielleetgenerale": "administrationindustrielleetgenerale",
@@ -118392,9 +118197,9 @@
     "preparationRecommendations": 10,
     "entrepreneurshipBooks": 35,
     "childrenLibraryBooks": 125,
-    "shelfReviewBooks": 33,
+    "shelfReviewBooks": 32,
     "originalSourceWorks": 39,
-    "managementFounderWorks": 25,
+    "managementFounderWorks": 24,
     "managerProgramBooks": 15,
     "managerAreaBooks": 27,
     "shelfPhotoBooks": 61,

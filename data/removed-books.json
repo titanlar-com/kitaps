@@ -1,0 +1,13 @@
+{
+ "note": "Bu listedeki kitaplar sitenin hiçbir yerinde görünmez. Kaynak listelerde geçseler de katalogdan çıkarılırlar. Bir kitabı geri getirmek için kaydını bu listeden silin.",
+ "books": [
+  {
+   "id": "effectiveexecutive",
+   "title": "The Effective Executive",
+   "titleTr": "Etkin Yöneticilik",
+   "author": "Peter Drucker",
+   "removedOn": "2026-12-13",
+   "reason": "Proje sahibi bu kitabın sitede hiç görünmemesini istedi."
+  }
+ ]
+}

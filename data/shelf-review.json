@@ -91,12 +91,6 @@
    "reason": "Pazarlama bilgisini geliştirmek öncelikse Her Zamanki Gibi’nin yerine alınacak kitap; serinin birinci kitabıyla başlanmalı."
   },
   {
-   "key": "etkin-yoneticilik",
-   "existingId": "effectiveexecutive",
-   "group": "ihtiyaca-gore",
-   "reason": "Drucker’a ilk kez başlanacaksa önce bu ana eser okunmalı; rafta duran Etkin Yönetici, bunun uygulama defteridir ve ardından gelir. Ana eserin Türkçe baskısı şu anda kitapçılarda satışta bulunamadı."
-  },
-  {
    "key": "ikinci-beyin",
    "existingId": null,
    "group": "oncelikli",
@@ -708,7 +702,7 @@
    "key": "etkin-yonetici-rehber",
    "existingId": null,
    "group": "ihtiyaca-gore",
-   "reason": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri. Drucker’a ilk kez başlanacaksa önce ana eser Etkin Yöneticilik okunmalı.",
+   "reason": "Drucker ve Maciariello’nun sorular ve not alanları içeren uygulama defteri.",
    "title": "The Effective Executive in Action",
    "titleTr": "Etkin Yönetici",
    "author": "Peter F. Drucker, Joseph A. Maciariello",
@@ -1115,13 +1109,6 @@
  "links": [
   {
    "type": "sequence",
-   "first": "effectiveexecutive",
-   "then": "etkin-yonetici-rehber",
-   "why": "Uygulama defteri bu ana eserin ilkelerini sorular ve not alanlarıyla çalıştırır; Drucker’a ilk kez başlanacaksa önce Etkin Yöneticilik okunmalı.",
-   "next": "Okuduğun ilkeleri sorular ve not alanlarıyla kendi işine uygulamak için."
-  },
-  {
-   "type": "sequence",
    "first": "dunyayi-degistiren-makine",
    "then": "leanthinking",
    "why": "Aynı yazarların yalın üretimi tanıttığı ilk kitap: Toyota üzerine yapılan MIT araştırması, Yalın Düşünce’deki ilkelerin nereden geldiğini gösterir.",
@@ -1165,14 +1152,6 @@
     "hbr-etkileme-ikna"
    ],
    "reason": "İkisi de etkileme ve ikna üzerine. HBR seçkisi Cialdini’nin ikna bilimi üzerine bir makalesini de içerir; İknanın Psikolojisi aynı ilkeleri bütünlüklü bir kitapta işler."
-  },
-  {
-   "type": "companion",
-   "books": [
-    "hbr-kendinizi-yonetmek",
-    "effectiveexecutive"
-   ],
-   "reason": "Seçkinin açılış yazısı Drucker’ın “Kendinizi Yönetmek” makalesi; Etkin Yöneticilik aynı yazarın insanın kendi etkinliğini yönetmesi üzerine ana eseri."
   },
   {
    "type": "companion",

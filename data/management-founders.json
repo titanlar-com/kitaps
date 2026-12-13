@@ -66,13 +66,6 @@
    ]
   },
   {
-   "key": "effectiveexecutive",
-   "group": "nasil-yonetilir",
-   "role": "Diğer etkili eser",
-   "existingId": "effectiveexecutive",
-   "reason": "Etkin yöneticilik: öncelik belirleme, zaman ve karar yönetimi."
-  },
-  {
    "key": "managementtasksresponsibilitiespractices",
    "group": "nasil-yonetilir",
    "role": "Diğer etkili eser",

@@ -1739,22 +1739,6 @@
     "hashDistance": 0
    }
   },
-  "covers/404f9ee4e6af7cb3.jpg": {
-   "bookId": "effectiveexecutive",
-   "from": {
-    "width": 600,
-    "effective": 300,
-    "watermark": true
-   },
-   "status": "upgraded",
-   "to": {
-    "width": 720,
-    "effective": 1600,
-    "source": "kaynağın büyük kopyası",
-    "url": "https://img.kitapyurdu.com/v1/getImage/fn:115897/wi:1600",
-    "hashDistance": 4
-   }
-  },
   "covers/40e06d5fd4eac86d.jpg": {
    "bookId": "workplacemanagement",
    "from": {
