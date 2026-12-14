@@ -12628,6 +12628,182 @@
         ],
         "year": 2023
       }
+    },
+    "talkliketedthe9publicspeakingsecretsoftheworldstopminds": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/ted-gibi-konus-dunyanin-en-iyi-beyinlerine-gore-topluluk-onunde-konusmanin-9-sirri/377399.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/ted-gibi-konus/egitim-basvuru/kisisel-gelisim/urunno=0000000666166",
+            "type": "retailer"
+          },
+          {
+            "url": "https://www.idefix.com/ted-gibi-konus-p-225382",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı",
+        "publisher": "Aganta Kitap",
+        "isbn": "9786059851558",
+        "translators": [
+          "Figen Bingül"
+        ],
+        "year": 2015
+      }
+    },
+    "resolveconflictsinyourlife": {
+      "status": "available",
+      "stage1": {
+        "decision": "available",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/hayatinizdaki-catismalardan-kurtulun/708802.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "available",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/hayatinizdaki-catismalardan-kurtulun/dale-carnegie/egitim-basvuru/kisisel-gelisim/urunno=0001904681001",
+            "type": "retailer"
+          }
+        ]
+      },
+      "edition": {
+        "title": "Hayatınızdaki Çatışmalardan Kurtulun",
+        "publisher": "Salon Yayınları",
+        "isbn": "9786057879899",
+        "translators": [
+          "Eda Aksan Pak"
+        ],
+        "year": 2021
+      }
+    },
+    "inovasyonveinovasyonyonetimi": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/52305",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
+    },
+    "yeniurungelistirmedeinovasyonyeniuruninovasyonu": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/9750226461",
+            "type": "retailer"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
+    },
+    "yazilimtestiisanalizikullanilabilirlik": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.legalkitabevi.com/lutfi-koray-yitmen/bilgi-teknolojileri-projelerinin-basarisi-icin-yazilim-testi-is-analizi-kullanilabilirlik-bt-projeleri-icin-essiz-bir-kaynak-.htm",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20160311200747/http://www.seckin.com.tr/9789750233456",
+            "type": "publisher"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
+    },
+    "yoneticilericinbilisimteknolojileriveenformasyonsistemleri": {
+      "status": "original",
+      "stage1": {
+        "decision": "original",
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "decision": "original",
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/43926",
+            "type": "library-catalog"
+          }
+        ]
+      },
+      "originalLanguage": "tr"
     }
   }
 }

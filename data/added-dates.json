@@ -3086,6 +3086,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "inovasyonveinovasyonyonetimi": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "insearchofexcellence": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -4964,6 +4970,12 @@
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
   },
+  "resolveconflictsinyourlife": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "restart": {
    "date": "2026-09-26",
    "repository": "kitap-atlasi",
@@ -5731,6 +5743,12 @@
    "repository": "kitap-atlasi",
    "commit": "b0324f5",
    "matchedBy": "atlas-key"
+  },
+  "talkliketedthe9publicspeakingsecretsoftheworldstopminds": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "teamhandbook": {
    "date": "2026-09-26",
@@ -6524,11 +6542,29 @@
    "commit": "2d35e9c",
    "matchedBy": "id"
   },
+  "yazilimtestiisanalizikullanilabilirlik": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
+  "yeniurungelistirmedeinovasyonyeniuruninovasyonu": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
+  },
   "yilankale": {
    "date": "2026-09-02",
    "repository": "kitaps",
    "commit": "8f6190d",
    "matchedBy": "first-kitaps-id"
+  },
+  "yoneticilericinbilisimteknolojileriveenformasyonsistemleri": {
+   "date": "2026-12-14",
+   "repository": "kitaplik",
+   "commit": null,
+   "matchedBy": "working-tree"
   },
   "yourfacebelongstous": {
    "date": "2026-09-26",
@@ -6719,14 +6755,14 @@
   "兵法三十六計heihosanjurokkei": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "b16541f",
+   "matchedBy": "id"
   },
   "兵法家伝書heihokadensho": {
    "date": "2026-12-13",
    "repository": "kitaplik",
-   "commit": null,
-   "matchedBy": "working-tree"
+   "commit": "b16541f",
+   "matchedBy": "id"
   },
   "十个词汇里的中国": {
    "date": "2026-09-28",

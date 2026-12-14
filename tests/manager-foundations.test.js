@@ -27,7 +27,8 @@ test('every book of the manager-candidate programme is one catalog book in its s
   const book=mapped(item.key);
   assert.equal(book.memberships.find(entry=>entry.groupId===`${source.id}:${item.group}`)?.role,item.role,item.key);
   if(item.existingId)assert.equal(book.id,item.existingId,item.key);
-  else assert.deepEqual(book.origins,['managerprep'],item.key);
+  // The collection made this record. A later collection may join it by existingId.
+  else assert.equal(book.origins[0],'managerprep',item.key);
  }
 });
 

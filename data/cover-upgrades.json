@@ -1,6 +1,6 @@
 {
  "note": "Each cover's real resolution and, where one existed, the larger copy of the same image from the same source that replaced it. Written by scripts/upgrade-covers.py.",
- "checkedAt": "2026-12-13",
+ "checkedAt": "2026-12-14",
  "target": 540,
  "covers": {
   "covers/00300821ba7a54b2.jpg": {
@@ -5683,14 +5683,6 @@
    },
    "status": "kept-no-larger-copy"
   },
-  "covers/cc62f2f468aa31c9.jpg": {
-   "bookId": "powerofhabit",
-   "from": {
-    "width": 400,
-    "effective": 400
-   },
-   "status": "kept-no-larger-copy"
-  },
   "covers/cd3ec07b9fa6b8fa.jpg": {
    "bookId": "abundance-ezrakleinderekthompson",
    "from": {
@@ -10303,6 +10295,22 @@
    },
    "status": "kept-no-larger-copy"
   },
+  "covers/shelf-carnegiecatisma.jpg": {
+   "bookId": "resolveconflictsinyourlife",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 720,
+    "effective": 800,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:12013640/wi:1600",
+    "hashDistance": 2
+   }
+  },
   "covers/shelf-carnegiedegisim.jpg": {
    "bookId": "embracechangeforsuccess",
    "from": {
@@ -10327,6 +10335,22 @@
     "watermark": true
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-curabilisim.jpg": {
+   "bookId": "yoneticilericinbilisimteknolojileriveenformasyonsistemleri",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:26807/wi:1600",
+    "hashDistance": 2
+   }
   },
   "covers/shelf-descartesdiscours.jpg": {
    "bookId": "discoursdelamethode",
@@ -10387,6 +10411,22 @@
     "effective": 500
    },
    "status": "kept-no-larger-copy"
+  },
+  "covers/shelf-gallotedgibikonus.jpg": {
+   "bookId": "talkliketedthe9publicspeakingsecretsoftheworldstopminds",
+   "from": {
+    "width": 500,
+    "effective": 500,
+    "watermark": true
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 672,
+    "effective": 672,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://img.kitapyurdu.com/v1/getImage/fn:11708148/wi:1600",
+    "hashDistance": 0
+   }
   },
   "covers/shelf-giblin-ustalik.jpg": {
    "bookId": "skillwithpeople",
@@ -10546,6 +10586,36 @@
     "source": "kaynağın büyük kopyası",
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:983120/wi:1600",
     "hashDistance": 2
+   }
+  },
+  "covers/shelf-kilicinovasyonyonetimi.jpg": {
+   "bookId": "inovasyonveinovasyonyonetimi",
+   "from": {
+    "width": 281,
+    "effective": 281
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 350,
+    "effective": 350,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0000000572492-1.jpg",
+    "hashDistance": 0
+   }
+  },
+  "covers/shelf-kilicyeniurun.jpg": {
+   "bookId": "yeniurungelistirmedeinovasyonyeniuruninovasyonu",
+   "from": {
+    "width": 277,
+    "effective": 277
+   },
+   "status": "upgraded",
+   "to": {
+    "width": 350,
+    "effective": 350,
+    "source": "kaynağın büyük kopyası",
+    "url": "https://i.dr.com.tr/originals/0000000572482-1.jpg",
+    "hashDistance": 0
    }
   },
   "covers/shelf-kucuk-aliskanliklar.jpg": {
@@ -10780,6 +10850,14 @@
     "url": "https://img.kitapyurdu.com/v1/getImage/fn:12208330/wi:1600",
     "hashDistance": 0
    }
+  },
+  "covers/shelf-yitmenyazilimtesti.jpg": {
+   "bookId": "yazilimtestiisanalizikullanilabilirlik",
+   "from": {
+    "width": 400,
+    "effective": 400
+   },
+   "status": "kept-no-larger-copy"
   },
   "covers/shelf-zen-ogreten-kedi.jpg": {
    "bookId": "catwhotaughtzen",

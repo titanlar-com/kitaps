@@ -17,7 +17,8 @@ test('each photographed book is one catalog book in the group of its photo’s d
   assert.ok(book,item.key);
   assert.ok(book.memberships.some(entry=>entry.groupId===`${source.id}:${item.group}`),item.key);
   if(item.existingId)assert.equal(book.id,item.existingId,item.key);
-  else assert.deepEqual(book.origins,['shelfphotos'],item.key);
+  // The collection made this record. A later collection may join it by existingId.
+  else assert.equal(book.origins[0],'shelfphotos',item.key);
  }
 });
 
@@ -85,4 +86,44 @@ test('the owner’s covers of 13 December 2026 give Payot, Giblin and Duhigg the
  const payot=byId[resolve('payotvolonte')];
  assert.ok(payot.aliases.includes('İrade Eğitimi'));
  assert.match(source.books.find(entry=>entry.key==='payotvolonte').reason,/İş Bankası/);
+});
+
+// On 14 December 2026 the owner photographed eight books they bought. Six were new to the
+// catalogue. Seçkin gives every printing its own ISBN, so each shows the printing on the spine.
+test('the owner’s photo of 14 December 2026 adds six books with the printings on their spines',()=>{
+ const host=url=>new URL(url).hostname.replace(/^www\./,'');
+ const expected={
+  gallotedgibikonus:{title:'TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı',isbn:'9786059851558',publisher:'Aganta Kitap',translators:['Figen Bingül'],pages:280,status:'available'},
+  carnegiecatisma:{title:'Hayatınızdaki Çatışmalardan Kurtulun',isbn:'9786057879899',publisher:'Salon Yayınları',translators:['Eda Aksan Pak'],pages:176,status:'available'},
+  kilicinovasyonyonetimi:{title:'İnovasyon ve İnovasyon Yönetimi',isbn:'9789750226458',publisher:'Seçkin Yayıncılık',translators:[],pages:261,status:'original'},
+  kilicyeniurun:{title:'Yeni Ürün Geliştirmede İnovasyon (Yeni Ürün İnovasyonu)',isbn:'9789750226465',publisher:'Seçkin Yayıncılık',translators:[],pages:200,status:'original'},
+  yitmenyazilimtesti:{title:'Bilgi Teknolojileri Projelerinin Başarısı İçin Yazılım Testi - İş Analizi - Kullanılabilirlik',isbn:'9789750233456',publisher:'Seçkin Yayıncılık',translators:[],pages:207,status:'original'},
+  curabilisim:{title:'Yöneticiler İçin Bilişim Teknolojileri ve Enformasyon Sistemleri',isbn:'9789753225243',publisher:'Sistem Yayıncılık',translators:[],pages:232,status:'original'},
+ };
+ for(const [key,{title,isbn,publisher,translators,pages,status}] of Object.entries(expected)){
+  const item=source.books.find(entry=>entry.key===key);
+  assert.equal(item?.group,'2026-12-14',key);
+  assert.equal(item.existingId,undefined,key);
+  const book=byId[resolve(key)];
+  assert.ok(book,key);
+  assert.equal(translationStatus(book).status,status,key);
+  assert.equal(book.verifiedEdition.title,title,key);
+  assert.equal(book.verifiedEdition.isbn,isbn,key);
+  assert.equal(book.verifiedEdition.publisher,publisher,key);
+  assert.deepEqual(book.verifiedEdition.translators,translators,key);
+  assert.notEqual(host(book.verifiedEdition.sourceUrl),host(book.verifiedEdition.secondSourceUrl),key);
+  assert.equal(book.cover.isbn,isbn,key);
+  assert.equal(book.cover.language,'tr',key);
+  assert.ok(fs.statSync(new URL(`../public/${book.cover.src}`,import.meta.url)).size>1000,key);
+  assert.equal(book.pageCounts?.[isbn]?.pages,pages,key);
+  for(const text of [item.reason,item.purpose])assert.doesNotMatch(text,/[;—–→]/,key);
+  assert.match(item.purpose,/için okuyun\./,key);
+ }
+ // The spine of Yitmen's book says "2. Baskı", and the book page names that printing.
+ assert.match(byId[resolve('yitmenyazilimtesti')].verifiedEdition.note,/2\. baskı/);
+ // Two photographed books were already in the catalogue; they join the day's group.
+ for(const id of ['intelligentthinking','sprinthowtosolvebigproblemsandtestnewideasinjustfivedays'])
+  assert.ok(source.books.some(entry=>entry.group==='2026-12-14'&&entry.existingId===id),id);
+ assert.equal(source.groups.find(group=>group.id==='2026-12-14').title,'14 Aralık 2026 fotoğrafı');
+ assert.ok(catalog.readingGuides.overrides[resolve('kilicinovasyonyonetimi')]?.companions?.some(entry=>entry.id===resolve('kilicyeniurun')));
 });

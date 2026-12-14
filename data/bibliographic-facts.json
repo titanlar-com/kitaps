@@ -29303,6 +29303,131 @@
           }
         ]
       }
+    },
+    "talkliketedthe9publicspeakingsecretsoftheworldstopminds": {
+      "firstPublicationYear": 2014,
+      "firstPublisher": "St. Martin's Press",
+      "originalLanguage": "en",
+      "stage1": {
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://openlibrary.org/works/OL17076301W",
+            "type": "bibliographic"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.kirkusreviews.com/book-reviews/carmine-gallo/talk-like-ted/",
+            "type": "bibliographic"
+          }
+        ]
+      }
+    },
+    "inovasyonveinovasyonyonetimi": {
+      "firstPublicationYear": 2013,
+      "firstPublisher": "Seçkin Yayıncılık",
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/52305",
+            "type": "library-catalog"
+          }
+        ]
+      }
+    },
+    "yeniurungelistirmedeinovasyonyeniuruninovasyonu": {
+      "firstPublicationYear": 2013,
+      "firstPublisher": "Seçkin Yayıncılık",
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.amazon.com.tr/dp/9750226461",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "yazilimtestiisanalizikullanilabilirlik": {
+      "firstPublicationYear": 2014,
+      "firstPublisher": "Seçkin Yayıncılık",
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20141026114538/http://www.seckin.com.tr:80/9789750230400",
+            "type": "publisher"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.legalkitabevi.com/lutfu-koray-yitmen/bilgi-teknolojileri-projelerinin-basarisi-icin-yazilim-testi-is-analizi-kullanilabilirlik-bt-projeleri-icin-essiz-bir-kaynak.htm",
+            "type": "retailer"
+          }
+        ]
+      }
+    },
+    "yoneticilericinbilisimteknolojileriveenformasyonsistemleri": {
+      "firstPublicationYear": 2009,
+      "firstPublisher": "Sistem Yayıncılık",
+      "originalLanguage": "tr",
+      "stage1": {
+        "reviewer": "claude-stage1-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
+            "type": "retailer"
+          }
+        ]
+      },
+      "stage2": {
+        "reviewer": "claude-stage2-foto-12-14",
+        "checkedAt": "2026-12-14",
+        "sources": [
+          {
+            "url": "https://katalog.bilecik.edu.tr/bib/43926",
+            "type": "library-catalog"
+          }
+        ]
+      }
     }
   }
 }

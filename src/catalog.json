@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "13 Aralık 2026",
+  "updated": "14 Aralık 2026",
   "learningFocus": {
     "goal": "Strateji, kurumsal strateji, iş yönetimi, yöneticilik, iletişim ve ilişkiler alanlarında kendini geliştirmek.",
     "categories": {
@@ -16,7 +16,7 @@
       "ethics": 0.5
     }
   },
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-14",
   "readingGuides": {
     "note": "Kitap Atlası için hazırlanmış editoryal okuma amaçları ve isteğe bağlı sıralar. Kaynakların zorunlu önkoşul iddiası değildir. Kitaba özel not bulunmayan eserler için mevcut konu etiketlerinden açıkça belirtilen bir çalışma amacı üretilir.",
     "purposes": {
@@ -1058,6 +1058,12 @@
       "huhdetechniekvanhetomdenken": "Bir sorunu fırsata çevirmeyi öğrenmek için okuyun. Kitap bunun için 15 yol anlatır.",
       "兵法三十六計heihosanjurokkei": "Çin’in otuz altı savaş hilesini tanımak için okuyun. Kitap her hileyi tarihten bir örnekle anlatır.",
       "兵法家伝書heihokadensho": "Kılıç ustalığının zihinle ilgili yanını öğrenmek için okuyun. Munenori’ye göre asıl üstünlük dövüşten önce zihinde kazanılır.",
+      "talkliketedthe9publicspeakingsecretsoftheworldstopminds": "Topluluk önünde daha etkili konuşmak için okuyun. Kitap her sırrı bir TED konuşmasıyla örnekler.",
+      "resolveconflictsinyourlife": "Bir anlaşmazlığı kavgaya dönüştürmeden çözmek için okuyun. Kitap karşı görüşü dinlemeyi ve uzlaşmayı anlatır.",
+      "inovasyonveinovasyonyonetimi": "Bir şirkette yeniliği plana bağlamayı öğrenmek için okuyun.",
+      "yeniurungelistirmedeinovasyonyeniuruninovasyonu": "Yeni bir ürünü adım adım geliştirmeyi öğrenmek için okuyun.",
+      "yazilimtestiisanalizikullanilabilirlik": "Bir yazılım projesinde hataları erkenden yakalamayı öğrenmek için okuyun. Kitap, ISTQB ve CBAP sınavlarına hazırlananlara da yardım eder.",
+      "yoneticilericinbilisimteknolojileriveenformasyonsistemleri": "Şirketteki bilgisayar sistemlerini bir yöneticinin gözüyle anlamak için okuyun. Kitap bilişim teknolojisi ile bilgi sistemi arasındaki farkı da anlatır.",
       "makersofmodernstrategymilitarythoughtfrommachiavellitohitler": "Büyük stratejistlerin fikirlerini kendi dönemleri içinde tanımak için okuyun.",
       "makersofmodernstrategyfrommachiavellitothenuclearage": "Modern stratejinin nükleer çağa kadar nasıl değiştiğini görmek için okuyun.",
       "influenceofseapoweruponhistory16601783": "Ticaret yolları ile deniz gücü arasındaki bağı anlamak için okuyun.",
@@ -5787,6 +5793,10 @@
           {
             "id": "nonviolentcommunication",
             "reason": "İkisi de iletişim çatışmalarında empatiyi merkeze alır: Rosenberg dört adımlı bir konuşma yöntemi önerir; Dökmen empatiyi ve çatışmaları gündelik hayattan, edebiyattan ve kendi kültürümüzden örneklerle inceler."
+          },
+          {
+            "id": "resolveconflictsinyourlife",
+            "reason": "İki kitap da insanlar arasındaki çatışmaları ve çözüm yollarını anlatır."
           }
         ]
       },
@@ -6639,6 +6649,140 @@
           {
             "id": "五輪書gorinnosho",
             "reason": "İki kitabı da 17. yüzyılda yaşamış iki Japon kılıç ustası yazdı. İki usta da kılıç yolunu hayatın geneline uygular."
+          }
+        ]
+      },
+      "inovasyonveinovasyonyonetimi": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yeniurungelistirmedeinovasyonyeniuruninovasyonu",
+            "reason": "İki kitabı da Serkan Kılıç yazdı. Biri inovasyonu genel olarak, öteki yeni ürün geliştirmeyi anlatır."
+          },
+          {
+            "id": "innovationandentrepreneurship",
+            "reason": "İki kitap da bir şirkette yeniliğin nasıl yönetileceğini anlatır."
+          }
+        ]
+      },
+      "yeniurungelistirmedeinovasyonyeniuruninovasyonu": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "inovasyonveinovasyonyonetimi",
+            "reason": "İki kitabı da Serkan Kılıç yazdı. Biri inovasyonu genel olarak, öteki yeni ürün geliştirmeyi anlatır."
+          },
+          {
+            "id": "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays",
+            "reason": "İki kitap da yeni bir ürün fikrinin nasıl geliştirileceğini ve deneneceğini anlatır."
+          }
+        ]
+      },
+      "innovationandentrepreneurship": {
+        "before": [
+          {
+            "id": "essentialdrucker",
+            "reason": "Temel Drucker, girişimci işletme ve girişimci stratejiler bölümlerini bu kitaptan alır."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "inovasyonveinovasyonyonetimi",
+            "reason": "İki kitap da bir şirkette yeniliğin nasıl yönetileceğini anlatır."
+          }
+        ]
+      },
+      "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yeniurungelistirmedeinovasyonyeniuruninovasyonu",
+            "reason": "İki kitap da yeni bir ürün fikrinin nasıl geliştirileceğini ve deneneceğini anlatır."
+          },
+          {
+            "id": "inspiredhowtocreateproductscustomerslove",
+            "reason": "İki kitap da ürünü yapmadan önce fikri prototiple müşteriye denemeyi önerir. Cagan bunu sürekli keşif süreci, Knapp beş günlük tasarım koşusu olarak anlatır."
+          }
+        ]
+      },
+      "yazilimtestiisanalizikullanilabilirlik": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "mythicalmanmonthessaysonsoftwareengineering",
+            "reason": "İki kitap da yazılım projelerinin neden zorlandığını ve nasıl başarılı olacağını anlatır."
+          }
+        ]
+      },
+      "mythicalmanmonthessaysonsoftwareengineering": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "yazilimtestiisanalizikullanilabilirlik",
+            "reason": "İki kitap da yazılım projelerinin neden zorlandığını ve nasıl başarılı olacağını anlatır."
+          },
+          {
+            "id": "peoplewareproductiveprojectsandteams",
+            "reason": "İki kitap da yazılım projelerinin neden geciktiğini ve ekiplerin nasıl yönetileceğini anlatır."
+          }
+        ]
+      },
+      "talkliketedthe9publicspeakingsecretsoftheworldstopminds": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "presentationzen",
+            "reason": "İki kitap da etkili bir sunumu anlatır. Gallo konuşmanın kendisine, Reynolds slaytlara odaklanır."
+          }
+        ]
+      },
+      "presentationzen": {
+        "before": [
+          {
+            "id": "madetostick",
+            "reason": "Reynolds, akılda kalan mesaj bölümünde Made to Stick'in altı ilkesini kullanır."
+          }
+        ],
+        "after": [],
+        "companions": [
+          {
+            "id": "talkliketedthe9publicspeakingsecretsoftheworldstopminds",
+            "reason": "İki kitap da etkili bir sunumu anlatır. Gallo konuşmanın kendisine, Reynolds slaytlara odaklanır."
+          },
+          {
+            "id": "artofthestart20",
+            "reason": "İki kitap da sunumda az ve büyük yazılı slayt kullanmayı önerir. Kawasaki on slayt, yirmi dakika ve otuz punto kuralını verir, Reynolds sade sunumu anlatır."
+          }
+        ]
+      },
+      "resolveconflictsinyourlife": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "iletisimcatismalariveempati",
+            "reason": "İki kitap da insanlar arasındaki çatışmaları ve çözüm yollarını anlatır."
+          },
+          {
+            "id": "embracechangeforsuccess",
+            "reason": "İki kitap da Salon Yayınları’nın Dale Carnegie Başarı Serisi’ndendir."
+          }
+        ]
+      },
+      "embracechangeforsuccess": {
+        "before": [],
+        "after": [],
+        "companions": [
+          {
+            "id": "resolveconflictsinyourlife",
+            "reason": "İki kitap da Salon Yayınları’nın Dale Carnegie Başarı Serisi’ndendir."
           }
         ]
       },
@@ -8704,15 +8848,6 @@
           }
         ]
       },
-      "innovationandentrepreneurship": {
-        "before": [
-          {
-            "id": "essentialdrucker",
-            "reason": "Temel Drucker, girişimci işletme ve girişimci stratejiler bölümlerini bu kitaptan alır."
-          }
-        ],
-        "after": []
-      },
       "unitx": {
         "before": [],
         "after": [],
@@ -8812,21 +8947,6 @@
           {
             "id": "frictionproject",
             "reason": "MacKenzie büyük şirketteki kural yumağının yaratıcılığı boğduğunu anlatır. Sutton ve Rao doğru işi zorlaştıran kural ve süreçleri azaltmayı önerir."
-          }
-        ]
-      },
-      "presentationzen": {
-        "before": [
-          {
-            "id": "madetostick",
-            "reason": "Reynolds, akılda kalan mesaj bölümünde Made to Stick'in altı ilkesini kullanır."
-          }
-        ],
-        "after": [],
-        "companions": [
-          {
-            "id": "artofthestart20",
-            "reason": "İki kitap da sunumda az ve büyük yazılı slayt kullanmayı önerir. Kawasaki on slayt, yirmi dakika ve otuz punto kuralını verir, Reynolds sade sunumu anlatır."
           }
         ]
       },
@@ -11960,16 +12080,6 @@
           }
         ]
       },
-      "mythicalmanmonthessaysonsoftwareengineering": {
-        "before": [],
-        "after": [],
-        "companions": [
-          {
-            "id": "peoplewareproductiveprojectsandteams",
-            "reason": "İki kitap da yazılım projelerinin neden geciktiğini ve ekiplerin nasıl yönetileceğini anlatır."
-          }
-        ]
-      },
       "peoplewareproductiveprojectsandteams": {
         "before": [],
         "after": [],
@@ -12412,16 +12522,6 @@
         "companions": [
           {
             "id": "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays",
-            "reason": "İki kitap da ürünü yapmadan önce fikri prototiple müşteriye denemeyi önerir. Cagan bunu sürekli keşif süreci, Knapp beş günlük tasarım koşusu olarak anlatır."
-          }
-        ]
-      },
-      "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
-        "before": [],
-        "after": [],
-        "companions": [
-          {
-            "id": "inspiredhowtocreateproductscustomerslove",
             "reason": "İki kitap da ürünü yapmadan önce fikri prototiple müşteriye denemeyi önerir. Cagan bunu sürekli keşif süreci, Knapp beş günlük tasarım koşusu olarak anlatır."
           }
         ]
@@ -98626,6 +98726,13 @@
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/manager-foundations.json",
           "note": "Karar verme: Doğru Karar’ın yanında, kısa bir uygulama kitabı.",
           "role": "Programa eklenen"
+        },
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Kitaplığın sahibi bu kitabı 14 Aralık 2026 günü öteki kitaplarıyla birlikte fotoğrafladı.",
+          "role": "Raf"
         }
       ],
       "notes": [
@@ -98636,11 +98743,16 @@
         {
           "text": "Karar verme: Doğru Karar’ın yanında, kısa bir uygulama kitabı.",
           "source": "Yönetici adayı · Programa eklenen"
+        },
+        {
+          "text": "Kitaplığın sahibi bu kitabı 14 Aralık 2026 günü öteki kitaplarıyla birlikte fotoğrafladı.",
+          "source": "Raftaki kitaplar · Raf"
         }
       ],
       "editions": [],
       "origins": [
-        "managerprep"
+        "managerprep",
+        "shelfphotos"
       ],
       "legacyKeys": [],
       "tags": [],
@@ -98727,11 +98839,13 @@
       "originalTitle": "Intelligent Thinking",
       "addedAt": "2026-10-22",
       "collectionIds": [
-        "yonetici-adayi"
+        "yonetici-adayi",
+        "raf-fotograflari"
       ],
       "groupIds": [
         "yonetici-adayi:ekler",
-        "yonetici-adayi:asama-1"
+        "yonetici-adayi:asama-1",
+        "raf-fotograflari:2026-12-14"
       ],
       "pageCounts": {
         "9786255942227": {
@@ -103952,6 +104066,662 @@
         "9786258361391": {
           "pages": 144,
           "sourceUrl": "https://www.kitapyurdu.com/kitap/hayat-veren-kilic-asil-basari-zihindedir/660147.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
+    },
+    {
+      "id": "talkliketedthe9publicspeakingsecretsoftheworldstopminds",
+      "title": "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds",
+      "titleTr": "TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı",
+      "author": "Carmine Gallo",
+      "aliases": [
+        "TED Gibi Konuş"
+      ],
+      "years": [
+        2014
+      ],
+      "categories": [
+        "communication"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Carmine Gallo 100’den fazla TED konuşmasını inceledi. Kitap, etkili bir konuşmanın dokuz sırrını anlatır.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Carmine Gallo 100’den fazla TED konuşmasını inceledi. Kitap, etkili bir konuşmanın dokuz sırrını anlatır.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "en",
+      "verifiedEdition": {
+        "title": "TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı",
+        "isbn": "9786059851558",
+        "publisher": "Aganta Kitap",
+        "translators": [
+          "Figen Bingül"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ted-gibi-konus-dunyanin-en-iyi-beyinlerine-gore-topluluk-onunde-konusmanin-9-sirri/377399.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/ted-gibi-konus/egitim-basvuru/kisisel-gelisim/urunno=0000000666166",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9786059851558) ve Aganta Kitap yayınevini gösteriyor. Çeviriyi Figen Bingül yaptı. Çevirmenin adını dr.com.tr ve idefix.com veriyor. İlk Türkçe baskı 2015 yılında çıktı.",
+        "year": 2015
+      },
+      "cover": {
+        "src": "covers/shelf-gallotedgibikonus.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:11708148/wh:b43cb3e46",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/ted-gibi-konus-dunyanin-en-iyi-beyinlerine-gore-topluluk-onunde-konusmanin-9-sirri/377399.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı",
+        "author": "Carmine Gallo",
+        "publisher": "Aganta Kitap",
+        "isbn": "9786059851558",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/ted-gibi-konus-dunyanin-en-iyi-beyinlerine-gore-topluluk-onunde-konusmanin-9-sirri/377399.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/ted-gibi-konus/egitim-basvuru/kisisel-gelisim/urunno=0000000666166",
+              "type": "retailer"
+            },
+            {
+              "url": "https://www.idefix.com/ted-gibi-konus-p-225382",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "TED Gibi Konuş: Dünyanın En İyi Beyinlerine Göre Topluluk Önünde Konuşmanın 9 Sırrı",
+          "publisher": "Aganta Kitap",
+          "isbn": "9786059851558",
+          "translators": [
+            "Figen Bingül"
+          ],
+          "year": 2015
+        }
+      },
+      "originalPublisher": "St. Martin's Press",
+      "originalTitle": "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9786059851558": {
+          "pages": 280,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/ted-gibi-konus-dunyanin-en-iyi-beyinlerine-gore-topluluk-onunde-konusmanin-9-sirri/377399.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
+    },
+    {
+      "id": "resolveconflictsinyourlife",
+      "title": "Resolve Conflicts in Your Life",
+      "titleTr": "Hayatınızdaki Çatışmalardan Kurtulun",
+      "author": "Dale Carnegie",
+      "aliases": [
+        "Hayatınızdaki Çatışmalardan Kurtulun"
+      ],
+      "years": [],
+      "categories": [
+        "communication",
+        "psychology"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Dale Carnegie’nin ilkelerinden derlenen bir kitap. Kitap, iş hayatındaki ve özel hayattaki çatışmaları çözmenin yollarını anlatır. Kitap, Salon Yayınları’nın Dale Carnegie Başarı Serisi’ndendir.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Dale Carnegie’nin ilkelerinden derlenen bir kitap. Kitap, iş hayatındaki ve özel hayattaki çatışmaları çözmenin yollarını anlatır. Kitap, Salon Yayınları’nın Dale Carnegie Başarı Serisi’ndendir.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "en",
+      "verifiedEdition": {
+        "title": "Hayatınızdaki Çatışmalardan Kurtulun",
+        "isbn": "9786057879899",
+        "publisher": "Salon Yayınları",
+        "translators": [
+          "Eda Aksan Pak"
+        ],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatinizdaki-catismalardan-kurtulun/708802.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.dr.com.tr/kitap/hayatinizdaki-catismalardan-kurtulun/dale-carnegie/egitim-basvuru/kisisel-gelisim/urunno=0001904681001",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve dr.com.tr aynı ISBN'i (9786057879899), Salon Yayınları’nı ve çevirmen Eda Aksan Pak’ı gösteriyor. İlk Türkçe baskı 2021 yılında çıktı. Fotoğraftaki kitabın sırtı ve kapağı bu baskıyla aynı. Nemesis Kitap’ın 2017 yılında çıkardığı aynı adlı bir kitap da var. Özgün kitabın ilk yılı ve ilk yayınevi bulunamadı.",
+        "year": 2021
+      },
+      "cover": {
+        "src": "covers/shelf-carnegiecatisma.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:12013640/wh:ba54353c0",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatinizdaki-catismalardan-kurtulun/708802.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Hayatınızdaki Çatışmalardan Kurtulun",
+        "author": "Dale Carnegie",
+        "publisher": "Salon Yayınları",
+        "isbn": "9786057879899",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "available",
+        "stage1": {
+          "decision": "available",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/hayatinizdaki-catismalardan-kurtulun/708802.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "available",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/hayatinizdaki-catismalardan-kurtulun/dale-carnegie/egitim-basvuru/kisisel-gelisim/urunno=0001904681001",
+              "type": "retailer"
+            }
+          ]
+        },
+        "edition": {
+          "title": "Hayatınızdaki Çatışmalardan Kurtulun",
+          "publisher": "Salon Yayınları",
+          "isbn": "9786057879899",
+          "translators": [
+            "Eda Aksan Pak"
+          ],
+          "year": 2021
+        }
+      },
+      "originalTitle": "Resolve Conflicts in Your Life",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9786057879899": {
+          "pages": 176,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/hayatinizdaki-catismalardan-kurtulun/708802.html",
+          "sourceName": "kitapyurdu.com"
+        }
+      }
+    },
+    {
+      "id": "inovasyonveinovasyonyonetimi",
+      "title": "İnovasyon ve İnovasyon Yönetimi",
+      "titleTr": "İnovasyon ve İnovasyon Yönetimi",
+      "author": "Serkan Kılıç",
+      "aliases": [],
+      "years": [
+        2013
+      ],
+      "categories": [
+        "innovation",
+        "management"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Serkan Kılıç’ın inovasyon üzerine yazdığı ders kitabı. İnovasyon, yeni bir ürün, yöntem ya da iş yapma biçimi bulmaktır. Kitap, bir şirketin yeniliği nasıl yöneteceğini anlatır.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Serkan Kılıç’ın inovasyon üzerine yazdığı ders kitabı. İnovasyon, yeni bir ürün, yöntem ya da iş yapma biçimi bulmaktır. Kitap, bir şirketin yeniliği nasıl yöneteceğini anlatır.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "tr",
+      "verifiedEdition": {
+        "title": "İnovasyon ve İnovasyon Yönetimi",
+        "isbn": "9789750226458",
+        "publisher": "Seçkin Yayıncılık",
+        "translators": [],
+        "sourceUrl": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://katalog.bilecik.edu.tr/bib/52305",
+        "secondSourceType": "library-catalog",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "dr.com.tr ve katalog.bilecik.edu.tr aynı ISBN'i (9789750226458) ve Seçkin Yayıncılık’ı gösteriyor. Bu, kitabın 2013 yılındaki 1. baskısıdır. Fotoğraftaki kitabın sırtında baskı işareti yok. Seçkin sonraki baskılara ayrı ISBN verdi.",
+        "year": 2013,
+        "originalLanguage": "tr"
+      },
+      "cover": {
+        "src": "covers/shelf-kilicinovasyonyonetimi.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000572492-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+        "sourceName": "dr.com.tr",
+        "title": "İnovasyon ve İnovasyon Yönetimi",
+        "author": "Serkan Kılıç",
+        "publisher": "Seçkin Yayıncılık",
+        "isbn": "9789750226458",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "original",
+        "stage1": {
+          "decision": "original",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "original",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://katalog.bilecik.edu.tr/bib/52305",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "originalLanguage": "tr"
+      },
+      "originalPublisher": "Seçkin Yayıncılık",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9789750226458": {
+          "pages": 261,
+          "sourceUrl": "https://www.dr.com.tr/kitap/inovasyon-ve-inovasyon-yonetimi/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572492",
+          "sourceName": "dr.com.tr"
+        }
+      }
+    },
+    {
+      "id": "yeniurungelistirmedeinovasyonyeniuruninovasyonu",
+      "title": "Yeni Ürün Geliştirmede İnovasyon (Yeni Ürün İnovasyonu)",
+      "titleTr": "Yeni Ürün Geliştirmede İnovasyon",
+      "author": "Serkan Kılıç",
+      "aliases": [
+        "Yeni Ürün Geliştirmede İnovasyon"
+      ],
+      "years": [
+        2013
+      ],
+      "categories": [
+        "innovation",
+        "marketing"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Serkan Kılıç’ın yeni ürün geliştirme üzerine yazdığı kitap. Kitap, yeni bir ürünün fikirden satışa kadar nasıl geliştirildiğini anlatır.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Serkan Kılıç’ın yeni ürün geliştirme üzerine yazdığı kitap. Kitap, yeni bir ürünün fikirden satışa kadar nasıl geliştirildiğini anlatır.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "tr",
+      "verifiedEdition": {
+        "title": "Yeni Ürün Geliştirmede İnovasyon (Yeni Ürün İnovasyonu)",
+        "isbn": "9789750226465",
+        "publisher": "Seçkin Yayıncılık",
+        "translators": [],
+        "sourceUrl": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://www.amazon.com.tr/dp/9750226461",
+        "secondSourceType": "retailer",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "dr.com.tr ve amazon.com.tr aynı ISBN'i (9789750226465) ve Seçkin Yayıncılık’ı gösteriyor. Bu, kitabın 2013 yılındaki 1. baskısıdır. Fotoğraftaki kitabın sırtında baskı işareti yok. Seçkin sonraki baskılara ayrı ISBN verdi.",
+        "year": 2013,
+        "originalLanguage": "tr"
+      },
+      "cover": {
+        "src": "covers/shelf-kilicyeniurun.jpg",
+        "imageUrl": "https://i.dr.com.tr/cache/500x400-0/originals/0000000572482-1.jpg",
+        "sourceUrl": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+        "sourceName": "dr.com.tr",
+        "title": "Yeni Ürün Geliştirmede İnovasyon (Yeni Ürün İnovasyonu)",
+        "author": "Serkan Kılıç",
+        "publisher": "Seçkin Yayıncılık",
+        "isbn": "9789750226465",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "original",
+        "stage1": {
+          "decision": "original",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "original",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.amazon.com.tr/dp/9750226461",
+              "type": "retailer"
+            }
+          ]
+        },
+        "originalLanguage": "tr"
+      },
+      "originalPublisher": "Seçkin Yayıncılık",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9789750226465": {
+          "pages": 200,
+          "sourceUrl": "https://www.dr.com.tr/kitap/yeni-urun-gelistirmede-inovasyon/serkan-kilic/egitim-basvuru/is-ekonomi-hukuk/satis-pazarlama-halkla-iliskiler/urunno=0000000572482",
+          "sourceName": "dr.com.tr"
+        }
+      }
+    },
+    {
+      "id": "yazilimtestiisanalizikullanilabilirlik",
+      "title": "Yazılım Testi - İş Analizi - Kullanılabilirlik",
+      "titleTr": "Yazılım Testi - İş Analizi - Kullanılabilirlik",
+      "author": "L. Koray Yitmen",
+      "aliases": [],
+      "years": [
+        2014
+      ],
+      "categories": [
+        "technology",
+        "management"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Koray Yitmen’in bilişim projeleri için yazdığı kitap. Kitap üç konuyu anlatır: yazılım testi, iş analizi ve kullanılabilirlik. Kullanılabilirlik, bir programın kolay kullanılmasıdır.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Koray Yitmen’in bilişim projeleri için yazdığı kitap. Kitap üç konuyu anlatır: yazılım testi, iş analizi ve kullanılabilirlik. Kullanılabilirlik, bir programın kolay kullanılmasıdır.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "tr",
+      "verifiedEdition": {
+        "title": "Bilgi Teknolojileri Projelerinin Başarısı İçin Yazılım Testi - İş Analizi - Kullanılabilirlik",
+        "isbn": "9789750233456",
+        "publisher": "Seçkin Yayıncılık",
+        "translators": [],
+        "sourceUrl": "https://www.legalkitabevi.com/lutfi-koray-yitmen/bilgi-teknolojileri-projelerinin-basarisi-icin-yazilim-testi-is-analizi-kullanilabilirlik-bt-projeleri-icin-essiz-bir-kaynak-.htm",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://web.archive.org/web/20160311200747/http://www.seckin.com.tr/9789750233456",
+        "secondSourceType": "publisher",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "legalkitabevi.com ve Seçkin’in web.archive.org’daki eski sayfası aynı ISBN'i (9789750233456) gösteriyor. Bu, Haziran 2015 tarihli 2. baskıdır. Fotoğraftaki kitabın sırtında da “2. Baskı” yazıyor. Kitabın 1. baskısı Ekim 2014’te çıktı.",
+        "year": 2015,
+        "originalLanguage": "tr"
+      },
+      "cover": {
+        "src": "covers/shelf-yitmenyazilimtesti.jpg",
+        "imageUrl": "https://web.archive.org/web/20160311200747im_/http://www.seckin.com.tr/getimage/book/711555464_400_wm.jpg",
+        "sourceUrl": "https://web.archive.org/web/20160311200747/http://www.seckin.com.tr/9789750233456",
+        "sourceName": "web.archive.org",
+        "title": "Bilgi Teknolojileri Projelerinin Başarısı İçin Yazılım Testi - İş Analizi - Kullanılabilirlik",
+        "author": "L. Koray Yitmen",
+        "publisher": "Seçkin Yayıncılık",
+        "isbn": "9789750233456",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "original",
+        "stage1": {
+          "decision": "original",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.legalkitabevi.com/lutfi-koray-yitmen/bilgi-teknolojileri-projelerinin-basarisi-icin-yazilim-testi-is-analizi-kullanilabilirlik-bt-projeleri-icin-essiz-bir-kaynak-.htm",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "original",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20160311200747/http://www.seckin.com.tr/9789750233456",
+              "type": "publisher"
+            }
+          ]
+        },
+        "originalLanguage": "tr"
+      },
+      "originalPublisher": "Seçkin Yayıncılık",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9789750233456": {
+          "pages": 207,
+          "sourceUrl": "https://www.legalkitabevi.com/lutfi-koray-yitmen/bilgi-teknolojileri-projelerinin-basarisi-icin-yazilim-testi-is-analizi-kullanilabilirlik-bt-projeleri-icin-essiz-bir-kaynak-.htm",
+          "sourceName": "legalkitabevi.com"
+        }
+      }
+    },
+    {
+      "id": "yoneticilericinbilisimteknolojileriveenformasyonsistemleri",
+      "title": "Yöneticiler İçin Bilişim Teknolojileri ve Enformasyon Sistemleri",
+      "titleTr": "Yöneticiler İçin Bilişim Teknolojileri ve Enformasyon Sistemleri",
+      "author": "Tunçhan Cura",
+      "aliases": [],
+      "years": [
+        2009
+      ],
+      "categories": [
+        "technology",
+        "management"
+      ],
+      "memberships": [
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Tunçhan Cura’nın yöneticiler için yazdığı ders kitabı. Kitap, bir şirketin bilgisayar sistemlerini konuyu hiç bilmeyen okur için anlatır.",
+          "role": "Raf"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Tunçhan Cura’nın yöneticiler için yazdığı ders kitabı. Kitap, bir şirketin bilgisayar sistemlerini konuyu hiç bilmeyen okur için anlatır.",
+          "source": "Raftaki kitaplar · Raf"
+        }
+      ],
+      "editions": [],
+      "origins": [
+        "shelfphotos"
+      ],
+      "legacyKeys": [],
+      "tags": [],
+      "originalLanguage": "tr",
+      "verifiedEdition": {
+        "title": "Yöneticiler İçin Bilişim Teknolojileri ve Enformasyon Sistemleri",
+        "isbn": "9789753225243",
+        "publisher": "Sistem Yayıncılık",
+        "translators": [],
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
+        "sourceType": "retailer",
+        "secondSourceUrl": "https://katalog.bilecik.edu.tr/bib/43926",
+        "secondSourceType": "library-catalog",
+        "checkedAt": "2026-12-14",
+        "basis": "two-stage check",
+        "note": "kitapyurdu.com ve katalog.bilecik.edu.tr aynı ISBN'i (9789753225243) ve Sistem Yayıncılık’ı gösteriyor. Kitap 2009 yılında İstanbul’da çıktı. Kitap 14 Aralık 2026 günü kitapyurdu.com’da satışta değildi.",
+        "year": 2009,
+        "originalLanguage": "tr"
+      },
+      "cover": {
+        "src": "covers/shelf-curabilisim.jpg",
+        "imageUrl": "https://img.kitapyurdu.com/v1/getImage/fn:26807/wh:85a02841a",
+        "sourceUrl": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
+        "sourceName": "kitapyurdu.com",
+        "title": "Yöneticiler İçin Bilişim Teknolojileri ve Enformasyon Sistemleri",
+        "author": "Tunçhan Cura",
+        "publisher": "Sistem Yayıncılık",
+        "isbn": "9789753225243",
+        "language": "tr",
+        "checkedAt": "2026-12-14",
+        "scope": "Türkçe baskı kapağı"
+      },
+      "translationResearch": {
+        "status": "original",
+        "stage1": {
+          "decision": "original",
+          "reviewer": "claude-stage1-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
+              "type": "retailer"
+            }
+          ]
+        },
+        "stage2": {
+          "decision": "original",
+          "reviewer": "claude-stage2-foto-12-14",
+          "checkedAt": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://katalog.bilecik.edu.tr/bib/43926",
+              "type": "library-catalog"
+            }
+          ]
+        },
+        "originalLanguage": "tr"
+      },
+      "originalPublisher": "Sistem Yayıncılık",
+      "addedAt": "2026-12-14",
+      "collectionIds": [
+        "raf-fotograflari"
+      ],
+      "groupIds": [
+        "raf-fotograflari:2026-12-14"
+      ],
+      "pageCounts": {
+        "9789753225243": {
+          "pages": 232,
+          "sourceUrl": "https://www.kitapyurdu.com/kitap/yoneticiler-icin-bilisim-teknolojileri-ve-enformasyon-sistemleri/124740.html",
           "sourceName": "kitapyurdu.com"
         }
       }
@@ -112445,17 +113215,29 @@
           "groupId": "eksik-temel-eserler:pratik",
           "source": "https://github.com/titanlar-com/kitaps/blob/main/data/missing-works.json",
           "note": "Büyük bir sorunu beş günde çözüp denemeyi anlatan Google Ventures yöntemidir."
+        },
+        {
+          "collectionId": "raf-fotograflari",
+          "groupId": "raf-fotograflari:2026-12-14",
+          "source": "https://github.com/titanlar-com/kitaps/blob/main/data/shelf-photos.json",
+          "note": "Kitaplığın sahibi bu kitabı 14 Aralık 2026 günü öteki kitaplarıyla birlikte fotoğrafladı. Raftaki baskı Buzdağı Yayınevi’nindir.",
+          "role": "Raf"
         }
       ],
       "notes": [
         {
           "text": "Büyük bir sorunu beş günde çözüp denemeyi anlatan Google Ventures yöntemidir.",
           "source": "Eksik eserler"
+        },
+        {
+          "text": "Kitaplığın sahibi bu kitabı 14 Aralık 2026 günü öteki kitaplarıyla birlikte fotoğrafladı. Raftaki baskı Buzdağı Yayınevi’nindir.",
+          "source": "Raftaki kitaplar · Raf"
         }
       ],
       "editions": [],
       "origins": [
-        "missingworks"
+        "missingworks",
+        "shelfphotos"
       ],
       "legacyKeys": [],
       "tags": [],
@@ -112492,10 +113274,12 @@
       "originalTitle": "Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days",
       "addedAt": "2026-12-12",
       "collectionIds": [
-        "eksik-temel-eserler"
+        "eksik-temel-eserler",
+        "raf-fotograflari"
       ],
       "groupIds": [
-        "eksik-temel-eserler:pratik"
+        "eksik-temel-eserler:pratik",
+        "raf-fotograflari:2026-12-14"
       ],
       "pageCounts": {
         "9786058213227": {
@@ -115520,11 +116304,12 @@
       "mark": "RF",
       "tag": "Raf fotoğrafı",
       "note": "Rafta bulunmak satın alındı işareti değildir. İşaretler kitap sayfasından konur. Raftaki iki Machiavelli baskısı aynı eserdir. Biri Prens, öteki İş Bankası Kültür Yayınları’nın Hükümdar’ıdır. Eser katalogda tek kayıttır.",
-      "count": 63,
+      "count": 71,
       "groupIds": [
         "raf-fotograflari:2026-10-22",
         "raf-fotograflari:2026-12-12",
-        "raf-fotograflari:2026-12-13"
+        "raf-fotograflari:2026-12-13",
+        "raf-fotograflari:2026-12-14"
       ],
       "countsAsSelection": false
     },
@@ -116839,6 +117624,12 @@
       "count": 4
     },
     {
+      "id": "raf-fotograflari:2026-12-14",
+      "collectionId": "raf-fotograflari",
+      "title": "14 Aralık 2026 fotoğrafı",
+      "count": 8
+    },
+    {
       "id": "sedat-peker-videolari:tavsiye",
       "collectionId": "sedat-peker-videolari",
       "title": "Açıkça önerdikleri",
@@ -116983,7 +117774,7 @@
     {
       "id": "management",
       "label": "Yönetim ve liderlik",
-      "count": 184
+      "count": 187
     },
     {
       "id": "enterprise",
@@ -116993,17 +117784,17 @@
     {
       "id": "marketing",
       "label": "Pazarlama ve satış",
-      "count": 45
+      "count": 46
     },
     {
       "id": "communication",
       "label": "İletişim ve müzakere",
-      "count": 56
+      "count": 58
     },
     {
       "id": "psychology",
       "label": "Psikoloji ve davranış",
-      "count": 113
+      "count": 114
     },
     {
       "id": "productivity",
@@ -117028,12 +117819,12 @@
     {
       "id": "technology",
       "label": "Teknoloji ve yapay zekâ",
-      "count": 82
+      "count": 84
     },
     {
       "id": "innovation",
       "label": "Yenilik ve tasarım",
-      "count": 46
+      "count": 48
     },
     {
       "id": "history",
@@ -118395,6 +119186,13 @@
     "shelfphotos:gunstertersine": "huhdetechniekvanhetomdenken",
     "shelfphotos:moriya36": "兵法三十六計heihosanjurokkei",
     "shelfphotos:munenorikilic": "兵法家伝書heihokadensho",
+    "shelfphotos:gallotedgibikonus": "talkliketedthe9publicspeakingsecretsoftheworldstopminds",
+    "shelfphotos:carnegiecatisma": "resolveconflictsinyourlife",
+    "shelfphotos:kilicinovasyonyonetimi": "inovasyonveinovasyonyonetimi",
+    "shelfphotos:kilicyeniurun": "yeniurungelistirmedeinovasyonyeniuruninovasyonu",
+    "shelfphotos:yitmenyazilimtesti": "yazilimtestiisanalizikullanilabilirlik",
+    "shelfphotos:curabilisim": "yoneticilericinbilisimteknolojileriveenformasyonsistemleri",
+    "shelfphotos:bathlastratejikdusunme": "intelligentthinking",
     "peker:birguntekbasina": "birguntekbasina",
     "peker:cyranodebergerac": "cyranodebergerac",
     "peker:fiftyyearsinthesystem": "fiftyyearsinthesystem",
@@ -118534,7 +119332,8 @@
     "managerareas:nakedstatistics": "nakedstatisticsstrippingthedreadfromthedata",
     "shelfphotos:howtobeastoic": "howtobeastoic",
     "shelfphotos:deira": "deira",
-    "shelfphotos:siyasatnama": "siyasatnama"
+    "shelfphotos:siyasatnama": "siyasatnama",
+    "shelfphotos:sprintbuzdagi": "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays"
   },
   "sourceCounts": {
     "atlasEntries": 619,
@@ -118549,7 +119348,7 @@
     "managementFounderWorks": 24,
     "managerProgramBooks": 15,
     "managerAreaBooks": 27,
-    "shelfPhotoBooks": 63,
+    "shelfPhotoBooks": 71,
     "pekerVideoBooks": 31,
     "stoicBooks": 6,
     "grandStrategyBooks": 9
